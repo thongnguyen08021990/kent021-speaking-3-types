@@ -1,0 +1,615 @@
+# dp-expand-23-rainy-ferry — Boarding a Ferry in the Rain
+
+- **Dạng bài:** Describe a photo
+- **Level:** A2 · **Topic:** transportation · **Status:** draft · **Revision:** 4
+- **Timing (giây):** {'learn': 0, 'practice': 65, 'challenge': 30, 'prep': 45}
+
+![Passengers with umbrellas and backpacks walk up a metal ramp onto a white-and-blue ferry at a wet harbour.](../photos/dp-expand-23-rainy-ferry.jpg)
+
+## Alt text
+
+Passengers with umbrellas and backpacks walk up a metal ramp onto a white-and-blue ferry at a wet harbour.
+
+## Observable facts (theo dữ liệu)
+
+- Several people are walking towards a ferry beside the water.
+- A woman in a green jacket is stepping onto a sloping metal ramp.
+- Other passengers are holding umbrellas and carrying bags.
+- The wooden pier looks wet, and water is visible beside the boat.
+- One orange life ring is visible on the side of the ferry.
+
+## Possible inferences (theo dữ liệu)
+
+- The people may be taking a ferry to another place despite the rainy weather.
+
+## Prompt
+
+Describe this photograph. Start with the overall scene, then explain visible actions and positions. If you make an inference, signal that it is uncertain.
+
+## Pedagogy (trong catalog)
+
+- **grammarRefs**:
+  - present-continuous
+  - there-is-are
+  - place-prepositions
+- **analysisPrompt**: Identify the overall scene, main people, visible actions, relative positions and supporting objects. Treat any intention or future event as a cautious inference.
+- **sentenceFrames**:
+  - The photograph shows ...
+  - In the foreground, ...
+  - On the left/right, ...
+  - Behind the main subject, ...
+  - They may be ...
+
+## Transfer prompt
+
+Describe another rainy travel scene, focusing on the people, the transport, the weather and how the passengers are moving.
+
+## Photo teaching (pilotPhotoTeaching)
+
+- **taskId**: dp-expand-23-rainy-ferry
+- **reviewStatus**: draft
+- **descriptionSequence**:
+  - overall
+  - main_subject
+  - visible_actions
+  - spatial_details
+  - secondary_details
+  - cautious_inference
+- **observableFacts**:
+  - Several people are walking towards a ferry beside the water.
+  - A woman in a green jacket is stepping onto a sloping metal ramp.
+  - Other passengers are holding umbrellas and carrying bags.
+  - The wooden pier looks wet, and water is visible beside the boat.
+  - One orange life ring is visible on the side of the ferry.
+- **possibleInferences**:
+  - The people may be taking a ferry to another place despite the rainy weather.
+- **guidedQuestions**:
+  - What kind of transport is shown?
+  - Where are the passengers walking?
+  - What are some passengers carrying to protect themselves from the weather?
+  - Which details show that the pier is wet?
+  - Where might the ferry be going, and can the destination be seen?
+- **vocabularyTargets**:
+  - board a ferry
+  - wet pier
+  - hold an umbrella
+  - boarding ramp
+- **grammarRefs**:
+  - present-continuous
+  - there-is-are
+  - place-prepositions
+- **referenceDescription**: The picture shows people boarding a ferry at a wet pier. A person in a green jacket is stepping onto the metal ramp, while other passengers are waiting behind with umbrellas and bags. Water is visible beside the vessel, and an orange life ring is attached to the ferry’s side. The wet boards suggest recent rain. The passengers may be preparing to travel across the water, but the image does not show their destination.
+- **evidencePolicy**: Only describe what can be seen as certain; qualify unobservable relationships, intentions, events and outcomes with may/might/could.
+- **learnerActivities**:
+  - label-observable-facts
+  - sort-observation-vs-inference
+  - organise-description-moves
+  - build-grammatical-sentences
+  - record-first-take
+  - record-second-take
+  - transfer-new-photo
+- **transferPrompt**: Describe another rainy travel scene, focusing on the people, the transport, the weather and how the passengers are moving.
+- **referencePurpose**: This is one evidence-grounded route; students may use different accurate observations and natural wording.
+- **observationVsInferenceDrill**:
+  - **visibleClaims**:
+    - Several people are walking towards a ferry beside the water.
+    - A woman in a green jacket is stepping onto a sloping metal ramp.
+    - Other passengers are holding umbrellas and carrying bags.
+    - The wooden pier looks wet, and water is visible beside the boat.
+    - One orange life ring is visible on the side of the ferry.
+  - **tentativeClaims**:
+    - The people may be taking a ferry to another place despite the rainy weather.
+  - **feedbackRule**: Descriptions must match the visible image. Avoid inferring private facts, identities, relationships, diagnoses or unshown events.
+- **languageFunctions**:
+  - locate-the-scene
+  - identify-main-subject
+  - describe-actions
+  - position-and-details
+  - hedge-inference
+- **descriptionRehearsal**:
+  - [1]
+    - **step**: overview
+    - **prompt**: Summarise the setting with one image-grounded sentence.
+  - [2]
+    - **step**: main-action
+    - **prompt**: Identify the main subject and form a present-continuous sentence.
+  - [3]
+    - **step**: spatial-detail
+    - **prompt**: Connect two visible details using accurate position phrases.
+  - [4]
+    - **step**: inference
+    - **prompt**: Add an optional cautious possibility with may or might.
+  - [5]
+    - **step**: independent-take
+    - **prompt**: Describe the picture without reading the reference answer.
+- **modelDisclosure**: after-independent-first-attempt-or-recorded-skip
+- **wordCountModel**: 74
+- **deepLanguage**:
+  - **version**: 1.0-draft-image-grounded
+  - **assetId**: dp-expand-23-rainy-ferry
+  - **learningObjectiveVi**: Từ mô tả quan sát được đến 4–6 câu liên kết; sử dụng ngôn ngữ phù hợp ảnh, không học thuộc bài mẫu.
+  - **observationChecklist**:
+    - [1]
+      - **factRef**: 0
+      - **claim**: Several people are walking towards a ferry beside the water.
+      - **status**: visible_observation_from_source
+      - **learnerQuestionVi**: Chỉ vào chi tiết trong ảnh chứng minh phát biểu này.
+    - [2]
+      - **factRef**: 1
+      - **claim**: A woman in a green jacket is stepping onto a sloping metal ramp.
+      - **status**: visible_observation_from_source
+      - **learnerQuestionVi**: Chỉ vào chi tiết trong ảnh chứng minh phát biểu này.
+    - [3]
+      - **factRef**: 2
+      - **claim**: Other passengers are holding umbrellas and carrying bags.
+      - **status**: visible_observation_from_source
+      - **learnerQuestionVi**: Chỉ vào chi tiết trong ảnh chứng minh phát biểu này.
+    - [4]
+      - **factRef**: 3
+      - **claim**: The wooden pier looks wet, and water is visible beside the boat.
+      - **status**: visible_observation_from_source
+      - **learnerQuestionVi**: Chỉ vào chi tiết trong ảnh chứng minh phát biểu này.
+    - [5]
+      - **factRef**: 4
+      - **claim**: One orange life ring is visible on the side of the ferry.
+      - **status**: visible_observation_from_source
+      - **learnerQuestionVi**: Chỉ vào chi tiết trong ảnh chứng minh phát biểu này.
+  - **cautiousInferenceChecklist**:
+    - [1]
+      - **inferenceRef**: 0
+      - **claim**: The people may be taking a ferry to another place despite the rainy weather.
+      - **learnerQuestionVi**: Thông tin nào chỉ là suy đoán? Hãy dùng may/might/seem.
+  - **vocabularyAndCollocations**:
+    - [1]
+      - **id**: dp-expand-23-rainy-ferry:lex:01
+      - **phrase**: board a ferry
+      - **meaningVi**: lên phà/tàu chở khách
+      - **kind**: collocation
+      - **evidence**:
+        - **type**: observable
+        - **factIndex**: 0
+        - **exactSourceFact**: Several people are walking towards a ferry beside the water.
+        - **semanticReviewNoteVi**: Đã đối chiếu với chi tiết ảnh và nguồn câu; chỉ là cách diễn đạt gợi ý, không khẳng định đây là duy nhất một cách mô tả đúng.
+      - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+      - **claimClass**: visible
+      - **usageInThisImageVi**: Board là động từ lên phương tiện; không dùng get on boat ở bài nói trang trọng.
+      - **groundedExampleSentence**: Several people are walking towards a ferry beside the water.
+      - **activeRecall**:
+        - **promptVi**: Nhìn ảnh, diễn đạt bằng tiếng Anh ý: “lên phà/tàu chở khách”.
+        - **answer**: board a ferry
+        - **acceptableVariationPolicy**: Đáp án gợi ý, không dùng exact-match để bác bỏ cách diễn đạt đúng khác.
+      - **transferPromptVi**: Áp dụng cụm “board a ferry” vào một ảnh khác có bối cảnh phù hợp; nếu không có chi tiết tương ứng, không được tự bịa.
+    - [2]
+      - **id**: dp-expand-23-rainy-ferry:lex:02
+      - **phrase**: wet pier
+      - **meaningVi**: cầu cảng ướt
+      - **kind**: noun_phrase
+      - **evidence**:
+        - **type**: observable
+        - **factIndex**: 3
+        - **exactSourceFact**: The wooden pier looks wet, and water is visible beside the boat.
+        - **semanticReviewNoteVi**: Đã đối chiếu với chi tiết ảnh và nguồn câu; chỉ là cách diễn đạt gợi ý, không khẳng định đây là duy nhất một cách mô tả đúng.
+      - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+      - **claimClass**: visible
+      - **usageInThisImageVi**: Pier là lối đi/cầu dẫn ra tàu; mặt sàn ướt là quan sát được.
+      - **groundedExampleSentence**: The wooden pier looks wet, and water is visible beside the boat.
+      - **activeRecall**:
+        - **promptVi**: Nhìn ảnh, diễn đạt bằng tiếng Anh ý: “cầu cảng ướt”.
+        - **answer**: wet pier
+        - **acceptableVariationPolicy**: Đáp án gợi ý, không dùng exact-match để bác bỏ cách diễn đạt đúng khác.
+      - **transferPromptVi**: Áp dụng cụm “wet pier” vào một ảnh khác có bối cảnh phù hợp; nếu không có chi tiết tương ứng, không được tự bịa.
+    - [3]
+      - **id**: dp-expand-23-rainy-ferry:lex:03
+      - **phrase**: hold an umbrella
+      - **meaningVi**: cầm ô
+      - **kind**: collocation
+      - **evidence**:
+        - **type**: observable
+        - **factIndex**: 2
+        - **exactSourceFact**: Other passengers are holding umbrellas and carrying bags.
+        - **semanticReviewNoteVi**: Đã đối chiếu với chi tiết ảnh và nguồn câu; chỉ là cách diễn đạt gợi ý, không khẳng định đây là duy nhất một cách mô tả đúng.
+      - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+      - **claimClass**: visible
+      - **usageInThisImageVi**: Hold tập trung hành động có thể nhìn thấy, không kết luận thời tiết lúc chụp.
+      - **groundedExampleSentence**: Other passengers are holding umbrellas and carrying bags.
+      - **activeRecall**:
+        - **promptVi**: Nhìn ảnh, diễn đạt bằng tiếng Anh ý: “cầm ô”.
+        - **answer**: hold an umbrella
+        - **acceptableVariationPolicy**: Đáp án gợi ý, không dùng exact-match để bác bỏ cách diễn đạt đúng khác.
+      - **transferPromptVi**: Áp dụng cụm “hold an umbrella” vào một ảnh khác có bối cảnh phù hợp; nếu không có chi tiết tương ứng, không được tự bịa.
+    - [4]
+      - **id**: dp-expand-23-rainy-ferry:lex:04
+      - **phrase**: boarding ramp
+      - **meaningVi**: cầu dẫn lên tàu
+      - **kind**: noun_phrase
+      - **evidence**:
+        - **type**: observable
+        - **factIndex**: 1
+        - **exactSourceFact**: A woman in a green jacket is stepping onto a sloping metal ramp.
+        - **semanticReviewNoteVi**: Đã đối chiếu với chi tiết ảnh và nguồn câu; chỉ là cách diễn đạt gợi ý, không khẳng định đây là duy nhất một cách mô tả đúng.
+      - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+      - **claimClass**: visible
+      - **usageInThisImageVi**: Ramp là mặt phẳng dốc nối cầu cảng với cửa tàu.
+      - **groundedExampleSentence**: A woman in a green jacket is stepping onto a sloping metal ramp.
+      - **activeRecall**:
+        - **promptVi**: Nhìn ảnh, diễn đạt bằng tiếng Anh ý: “cầu dẫn lên tàu”.
+        - **answer**: boarding ramp
+        - **acceptableVariationPolicy**: Đáp án gợi ý, không dùng exact-match để bác bỏ cách diễn đạt đúng khác.
+      - **transferPromptVi**: Áp dụng cụm “boarding ramp” vào một ảnh khác có bối cảnh phù hợp; nếu không có chi tiết tương ứng, không được tự bịa.
+    - [5]
+      - **id**: dp-expand-23-rainy-ferry:lex:05
+      - **phrase**: life ring
+      - **meaningVi**: phao cứu sinh dạng vòng
+      - **kind**: noun_phrase
+      - **evidence**:
+        - **type**: observable
+        - **factIndex**: 4
+        - **exactSourceFact**: One orange life ring is visible on the side of the ferry.
+        - **semanticReviewNoteVi**: Đã đối chiếu với chi tiết ảnh và nguồn câu; chỉ là cách diễn đạt gợi ý, không khẳng định đây là duy nhất một cách mô tả đúng.
+      - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+      - **claimClass**: visible
+      - **usageInThisImageVi**: Life ring là thiết bị an toàn màu cam treo bên ngoài tàu.
+      - **groundedExampleSentence**: One orange life ring is visible on the side of the ferry.
+      - **activeRecall**:
+        - **promptVi**: Nhìn ảnh, diễn đạt bằng tiếng Anh ý: “phao cứu sinh dạng vòng”.
+        - **answer**: life ring
+        - **acceptableVariationPolicy**: Đáp án gợi ý, không dùng exact-match để bác bỏ cách diễn đạt đúng khác.
+      - **transferPromptVi**: Áp dụng cụm “life ring” vào một ảnh khác có bối cảnh phù hợp; nếu không có chi tiết tương ứng, không được tự bịa.
+  - **grammarInContext**:
+    - [1]
+      - **theoryRef**: present-continuous
+      - **title**: Present Continuous — hoạt động đang diễn ra
+      - **pattern**: S + am/is/are + V-ing
+      - **imageEvidenceRef**:
+        - **type**: observable
+        - **index**: 0
+      - **example**: Several people are walking towards a ferry beside the water.
+      - **focusText**: are walking
+      - **useInThisPhotoVi**: Trong “Several people are walking towards a ferry beside the water.”, cụm “are walking” gồm are + V-ing, dùng để mô tả hành động đang diễn ra tại thời điểm chụp. Học viên phải giữ cả trợ động từ và động từ V-ing; hình ảnh không cho biết người này thường làm việc đó hay không.
+      - **commonErrorVi**: Sai: thay “are walking” bằng V nguyên mẫu hoặc bỏ are; chủ ngữ và are phải hòa hợp số ít/số nhiều, còn động từ chính giữ dạng V-ing.
+      - **activeRecall**:
+        - **prompt**: Several people ____ towards a ferry beside the water.
+        - **answer**: are walking
+        - **explanationVi**: Trong “Several people are walking towards a ferry beside the water.”, cụm “are walking” gồm are + V-ing, dùng để mô tả hành động đang diễn ra tại thời điểm chụp. Học viên phải giữ cả trợ động từ và động từ V-ing; hình ảnh không cho biết người này thường làm việc đó hay không.
+      - **transferPromptVi**: Tạo một câu mới theo cấu trúc trên về bối cảnh khác; giữ nguyên ranh giới giữa quan sát và suy đoán.
+    - [2]
+      - **theoryRef**: place-prepositions
+      - **title**: Spatial prepositions — vị trí trong ảnh
+      - **pattern**: in / on / at / beside / behind / near / across + noun phrase
+      - **imageEvidenceRef**:
+        - **type**: observable
+        - **index**: 0
+      - **example**: Several people are walking towards a ferry beside the water.
+      - **focusText**: towards
+      - **useInThisPhotoVi**: Trong câu nguồn, towards chỉ quan hệ không gian giữa những đối tượng đang hiện diện trong ảnh. Dùng để tạo sơ đồ tiền cảnh, hậu cảnh, trái/phải; giới từ phải phù hợp vật thể thực sự.
+      - **commonErrorVi**: Không hoán đổi on, in, at hoặc beside/behind chỉ để có câu dài hơn.
+      - **activeRecall**:
+        - **prompt**: Several people are walking ____ a ferry beside the water.
+        - **answer**: towards
+        - **explanationVi**: Trong câu nguồn, towards chỉ quan hệ không gian giữa những đối tượng đang hiện diện trong ảnh. Dùng để tạo sơ đồ tiền cảnh, hậu cảnh, trái/phải; giới từ phải phù hợp vật thể thực sự.
+      - **transferPromptVi**: Tạo một câu mới theo cấu trúc trên về bối cảnh khác; giữ nguyên ranh giới giữa quan sát và suy đoán.
+    - [3]
+      - **theoryRef**: possibility-modals
+      - **title**: Cautious inference — suy đoán có điều kiện
+      - **pattern**: S + may/might/could + base verb
+      - **imageEvidenceRef**:
+        - **type**: inference
+        - **index**: 0
+      - **example**: The people may be taking a ferry to another place despite the rainy weather.
+      - **focusText**: may
+      - **useInThisPhotoVi**: Trong câu nguồn, may đánh dấu mức độ chắc chắn hạn chế: người học không thể nhìn thấy mục đích thật. Đánh dấu suy đoán về mục đích/quan hệ, không trình bày như sự thật đã nhìn thấy.
+      - **commonErrorVi**: Không dùng "may to + verb" hoặc nói chắc điều không thể nhìn thấy.
+      - **activeRecall**:
+        - **prompt**: The people ____ be taking a ferry to another place despite the rainy weather.
+        - **answer**: may
+        - **explanationVi**: Trong câu nguồn, may đánh dấu mức độ chắc chắn hạn chế: người học không thể nhìn thấy mục đích thật. Đánh dấu suy đoán về mục đích/quan hệ, không trình bày như sự thật đã nhìn thấy.
+      - **transferPromptVi**: Tạo một câu mới theo cấu trúc trên về bối cảnh khác; giữ nguyên ranh giới giữa quan sát và suy đoán.
+    - [4]
+      - **theoryRef**: passive-forms
+      - **title**: Present passive — nhấn mạnh vật thể/trạng thái
+      - **pattern**: S + is/are + past participle
+      - **imageEvidenceRef**:
+        - **type**: authored_model_grounded_in_visible_facts
+      - **example**: An orange life ring is attached to the boat.
+      - **focusText**: is attached
+      - **useInThisPhotoVi**: Thể bị động giúp đưa đồ vật và trạng thái quan sát được lên làm chủ ngữ, khi người thực hiện không quan trọng hoặc không thấy rõ.
+      - **commonErrorVi**: Không nhầm is displayed (bị động) với is displaying (đang trưng bày).
+      - **activeRecall**:
+        - **prompt**: An orange life ring ____ to the boat.
+        - **answer**: is attached
+        - **explanationVi**: Thể bị động giúp đưa đồ vật và trạng thái quan sát được lên làm chủ ngữ, khi người thực hiện không quan trọng hoặc không thấy rõ.
+      - **transferPromptVi**: Mô tả một vật được đặt hoặc trưng bày ở ảnh khác bằng hiện tại bị động.
+  - **exam30SecondModel**:
+    - **text**: The picture shows people boarding a ferry. One passenger is walking up a metal ramp, while others are waiting on a wet pier. Some people are holding umbrellas and carrying bags. An orange life ring is attached to the boat. The passengers appear to be boarding for a trip across the water.
+    - **wordCount**: 52
+    - **prepSeconds**: 45
+    - **responseSeconds**: 30
+    - **purpose**: one_possible_response_not_single_correct_answer
+    - **modelDisclosure**: after_first_take_or_explicit_skip
+  - **claimSafetyVi**: Không khẳng định điểm đến, giờ khởi hành hoặc trời đang mưa liên tục.
+  - **independentSpeakingPlan**:
+    - [1]
+      - **move**: scene
+      - **instructionVi**: Nói 1 câu giới thiệu khung cảnh dựa vào những gì nhìn thấy.
+    - [2]
+      - **move**: main_action
+      - **instructionVi**: Nói 1–2 câu về người/vật và hành động chính bằng hiện tại tiếp diễn.
+    - [3]
+      - **move**: spatial_details
+      - **instructionVi**: Nói 1 câu làm rõ vị trí và một chi tiết phụ.
+    - [4]
+      - **move**: optional_inference
+      - **instructionVi**: Nếu còn thời gian, đưa ra 1 suy đoán dè dặt và không gán ý định chắc chắn.
+  - **retrievalPractice**:
+    - **observableVsInference**:
+      - **visible**: Several people are walking towards a ferry beside the water.
+      - **tentative**: The people may be taking a ferry to another place despite the rainy weather.
+      - **questionVi**: Trong hai phát biểu, phát biểu nào chỉ là suy đoán?
+      - **answer**: tentative
+    - **sequenceAnswer**:
+      - scene
+      - main_action
+      - spatial_details
+      - optional_inference
+    - **rebuildPromptVi**: Nhìn lại ảnh 10 giây, sau đó nói mà không đọc bài mẫu.
+  - **transfer**:
+    - **taskVi**: Describe another rainy travel scene, focusing on the people, the transport, the weather and how the passengers are moving.
+    - **successCriteriaVi**:
+      - Mô tả đúng chi tiết nhìn thấy
+      - Dùng ít nhất một hành động V-ing
+      - Dùng một cụm chỉ vị trí
+      - Không biến suy đoán thành sự thật
+  - **review**:
+    - **semanticTextStatus**: DRAFT_REQUIRES_ITEM_LEVEL_REVIEW
+    - **audioStatus**: BROWSER_TTS_OPTIONAL_NO_REFERENCED_AUDIO_REQUIRED
+    - **photoVisualStatus**: contact_sheet_plus_targeted_fullsize_revision; final_fullsize_item_signoff_pending
+    - **semanticAuditRound**: photo-image-corpus-2026-11-06-evidence-and-grammar-fix
+    - **semanticAuditScope**: 33 images contact-sheet visual cross-check; targeted full-size review for ambiguous claims; authored language anchors reviewed; not a claim of finished independent approval
+    - **semanticGraphSha256**: 0b66896f0ef3a0e1cb64356c20ed9ceb5a192015a1b00b3fb4399d305d7693b8
+    - **visualCrosscheckNote**: 2026-11-06: Compared manually against contact-sheet and relevant full-resolution photo; corrected unsupported scene/title/count claims; photo asset bytes unchanged.
+- **taskRevision**: 4
+
+## Deep teaching V56
+
+- **version**: 1.0-draft-image-grounded
+- **assetId**: dp-expand-23-rainy-ferry
+- **learningObjectiveVi**: Từ mô tả quan sát được đến 4–6 câu liên kết; sử dụng ngôn ngữ phù hợp ảnh, không học thuộc bài mẫu.
+- **observationChecklist**:
+  - [1]
+    - **factRef**: 0
+    - **claim**: Several people are walking towards a ferry beside the water.
+    - **status**: visible_observation_from_source
+    - **learnerQuestionVi**: Chỉ vào chi tiết trong ảnh chứng minh phát biểu này.
+  - [2]
+    - **factRef**: 1
+    - **claim**: A woman in a green jacket is stepping onto a sloping metal ramp.
+    - **status**: visible_observation_from_source
+    - **learnerQuestionVi**: Chỉ vào chi tiết trong ảnh chứng minh phát biểu này.
+  - [3]
+    - **factRef**: 2
+    - **claim**: Other passengers are holding umbrellas and carrying bags.
+    - **status**: visible_observation_from_source
+    - **learnerQuestionVi**: Chỉ vào chi tiết trong ảnh chứng minh phát biểu này.
+  - [4]
+    - **factRef**: 3
+    - **claim**: The wooden pier looks wet, and water is visible beside the boat.
+    - **status**: visible_observation_from_source
+    - **learnerQuestionVi**: Chỉ vào chi tiết trong ảnh chứng minh phát biểu này.
+  - [5]
+    - **factRef**: 4
+    - **claim**: One orange life ring is visible on the side of the ferry.
+    - **status**: visible_observation_from_source
+    - **learnerQuestionVi**: Chỉ vào chi tiết trong ảnh chứng minh phát biểu này.
+- **cautiousInferenceChecklist**:
+  - [1]
+    - **inferenceRef**: 0
+    - **claim**: The people may be taking a ferry to another place despite the rainy weather.
+    - **learnerQuestionVi**: Thông tin nào chỉ là suy đoán? Hãy dùng may/might/seem.
+- **vocabularyAndCollocations**:
+  - [1]
+    - **id**: dp-expand-23-rainy-ferry:lex:01
+    - **phrase**: board a ferry
+    - **meaningVi**: lên phà/tàu chở khách
+    - **kind**: collocation
+    - **evidence**:
+      - **type**: observable
+      - **factIndex**: 0
+      - **exactSourceFact**: Several people are walking towards a ferry beside the water.
+      - **semanticReviewNoteVi**: Đã đối chiếu với chi tiết ảnh và nguồn câu; chỉ là cách diễn đạt gợi ý, không khẳng định đây là duy nhất một cách mô tả đúng.
+    - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+    - **claimClass**: visible
+    - **usageInThisImageVi**: Board là động từ lên phương tiện; không dùng get on boat ở bài nói trang trọng.
+    - **groundedExampleSentence**: Several people are walking towards a ferry beside the water.
+    - **activeRecall**:
+      - **promptVi**: Nhìn ảnh, diễn đạt bằng tiếng Anh ý: “lên phà/tàu chở khách”.
+      - **answer**: board a ferry
+      - **acceptableVariationPolicy**: Đáp án gợi ý, không dùng exact-match để bác bỏ cách diễn đạt đúng khác.
+    - **transferPromptVi**: Áp dụng cụm “board a ferry” vào một ảnh khác có bối cảnh phù hợp; nếu không có chi tiết tương ứng, không được tự bịa.
+  - [2]
+    - **id**: dp-expand-23-rainy-ferry:lex:02
+    - **phrase**: wet pier
+    - **meaningVi**: cầu cảng ướt
+    - **kind**: noun_phrase
+    - **evidence**:
+      - **type**: observable
+      - **factIndex**: 3
+      - **exactSourceFact**: The wooden pier looks wet, and water is visible beside the boat.
+      - **semanticReviewNoteVi**: Đã đối chiếu với chi tiết ảnh và nguồn câu; chỉ là cách diễn đạt gợi ý, không khẳng định đây là duy nhất một cách mô tả đúng.
+    - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+    - **claimClass**: visible
+    - **usageInThisImageVi**: Pier là lối đi/cầu dẫn ra tàu; mặt sàn ướt là quan sát được.
+    - **groundedExampleSentence**: The wooden pier looks wet, and water is visible beside the boat.
+    - **activeRecall**:
+      - **promptVi**: Nhìn ảnh, diễn đạt bằng tiếng Anh ý: “cầu cảng ướt”.
+      - **answer**: wet pier
+      - **acceptableVariationPolicy**: Đáp án gợi ý, không dùng exact-match để bác bỏ cách diễn đạt đúng khác.
+    - **transferPromptVi**: Áp dụng cụm “wet pier” vào một ảnh khác có bối cảnh phù hợp; nếu không có chi tiết tương ứng, không được tự bịa.
+  - [3]
+    - **id**: dp-expand-23-rainy-ferry:lex:03
+    - **phrase**: hold an umbrella
+    - **meaningVi**: cầm ô
+    - **kind**: collocation
+    - **evidence**:
+      - **type**: observable
+      - **factIndex**: 2
+      - **exactSourceFact**: Other passengers are holding umbrellas and carrying bags.
+      - **semanticReviewNoteVi**: Đã đối chiếu với chi tiết ảnh và nguồn câu; chỉ là cách diễn đạt gợi ý, không khẳng định đây là duy nhất một cách mô tả đúng.
+    - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+    - **claimClass**: visible
+    - **usageInThisImageVi**: Hold tập trung hành động có thể nhìn thấy, không kết luận thời tiết lúc chụp.
+    - **groundedExampleSentence**: Other passengers are holding umbrellas and carrying bags.
+    - **activeRecall**:
+      - **promptVi**: Nhìn ảnh, diễn đạt bằng tiếng Anh ý: “cầm ô”.
+      - **answer**: hold an umbrella
+      - **acceptableVariationPolicy**: Đáp án gợi ý, không dùng exact-match để bác bỏ cách diễn đạt đúng khác.
+    - **transferPromptVi**: Áp dụng cụm “hold an umbrella” vào một ảnh khác có bối cảnh phù hợp; nếu không có chi tiết tương ứng, không được tự bịa.
+  - [4]
+    - **id**: dp-expand-23-rainy-ferry:lex:04
+    - **phrase**: boarding ramp
+    - **meaningVi**: cầu dẫn lên tàu
+    - **kind**: noun_phrase
+    - **evidence**:
+      - **type**: observable
+      - **factIndex**: 1
+      - **exactSourceFact**: A woman in a green jacket is stepping onto a sloping metal ramp.
+      - **semanticReviewNoteVi**: Đã đối chiếu với chi tiết ảnh và nguồn câu; chỉ là cách diễn đạt gợi ý, không khẳng định đây là duy nhất một cách mô tả đúng.
+    - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+    - **claimClass**: visible
+    - **usageInThisImageVi**: Ramp là mặt phẳng dốc nối cầu cảng với cửa tàu.
+    - **groundedExampleSentence**: A woman in a green jacket is stepping onto a sloping metal ramp.
+    - **activeRecall**:
+      - **promptVi**: Nhìn ảnh, diễn đạt bằng tiếng Anh ý: “cầu dẫn lên tàu”.
+      - **answer**: boarding ramp
+      - **acceptableVariationPolicy**: Đáp án gợi ý, không dùng exact-match để bác bỏ cách diễn đạt đúng khác.
+    - **transferPromptVi**: Áp dụng cụm “boarding ramp” vào một ảnh khác có bối cảnh phù hợp; nếu không có chi tiết tương ứng, không được tự bịa.
+  - [5]
+    - **id**: dp-expand-23-rainy-ferry:lex:05
+    - **phrase**: life ring
+    - **meaningVi**: phao cứu sinh dạng vòng
+    - **kind**: noun_phrase
+    - **evidence**:
+      - **type**: observable
+      - **factIndex**: 4
+      - **exactSourceFact**: One orange life ring is visible on the side of the ferry.
+      - **semanticReviewNoteVi**: Đã đối chiếu với chi tiết ảnh và nguồn câu; chỉ là cách diễn đạt gợi ý, không khẳng định đây là duy nhất một cách mô tả đúng.
+    - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+    - **claimClass**: visible
+    - **usageInThisImageVi**: Life ring là thiết bị an toàn màu cam treo bên ngoài tàu.
+    - **groundedExampleSentence**: One orange life ring is visible on the side of the ferry.
+    - **activeRecall**:
+      - **promptVi**: Nhìn ảnh, diễn đạt bằng tiếng Anh ý: “phao cứu sinh dạng vòng”.
+      - **answer**: life ring
+      - **acceptableVariationPolicy**: Đáp án gợi ý, không dùng exact-match để bác bỏ cách diễn đạt đúng khác.
+    - **transferPromptVi**: Áp dụng cụm “life ring” vào một ảnh khác có bối cảnh phù hợp; nếu không có chi tiết tương ứng, không được tự bịa.
+- **grammarInContext**:
+  - [1]
+    - **theoryRef**: present-continuous
+    - **title**: Present Continuous — hoạt động đang diễn ra
+    - **pattern**: S + am/is/are + V-ing
+    - **imageEvidenceRef**:
+      - **type**: observable
+      - **index**: 0
+    - **example**: Several people are walking towards a ferry beside the water.
+    - **focusText**: are walking
+    - **useInThisPhotoVi**: Trong “Several people are walking towards a ferry beside the water.”, cụm “are walking” gồm are + V-ing, dùng để mô tả hành động đang diễn ra tại thời điểm chụp. Học viên phải giữ cả trợ động từ và động từ V-ing; hình ảnh không cho biết người này thường làm việc đó hay không.
+    - **commonErrorVi**: Sai: thay “are walking” bằng V nguyên mẫu hoặc bỏ are; chủ ngữ và are phải hòa hợp số ít/số nhiều, còn động từ chính giữ dạng V-ing.
+    - **activeRecall**:
+      - **prompt**: Several people ____ towards a ferry beside the water.
+      - **answer**: are walking
+      - **explanationVi**: Trong “Several people are walking towards a ferry beside the water.”, cụm “are walking” gồm are + V-ing, dùng để mô tả hành động đang diễn ra tại thời điểm chụp. Học viên phải giữ cả trợ động từ và động từ V-ing; hình ảnh không cho biết người này thường làm việc đó hay không.
+    - **transferPromptVi**: Tạo một câu mới theo cấu trúc trên về bối cảnh khác; giữ nguyên ranh giới giữa quan sát và suy đoán.
+  - [2]
+    - **theoryRef**: place-prepositions
+    - **title**: Spatial prepositions — vị trí trong ảnh
+    - **pattern**: in / on / at / beside / behind / near / across + noun phrase
+    - **imageEvidenceRef**:
+      - **type**: observable
+      - **index**: 0
+    - **example**: Several people are walking towards a ferry beside the water.
+    - **focusText**: towards
+    - **useInThisPhotoVi**: Trong câu nguồn, towards chỉ quan hệ không gian giữa những đối tượng đang hiện diện trong ảnh. Dùng để tạo sơ đồ tiền cảnh, hậu cảnh, trái/phải; giới từ phải phù hợp vật thể thực sự.
+    - **commonErrorVi**: Không hoán đổi on, in, at hoặc beside/behind chỉ để có câu dài hơn.
+    - **activeRecall**:
+      - **prompt**: Several people are walking ____ a ferry beside the water.
+      - **answer**: towards
+      - **explanationVi**: Trong câu nguồn, towards chỉ quan hệ không gian giữa những đối tượng đang hiện diện trong ảnh. Dùng để tạo sơ đồ tiền cảnh, hậu cảnh, trái/phải; giới từ phải phù hợp vật thể thực sự.
+    - **transferPromptVi**: Tạo một câu mới theo cấu trúc trên về bối cảnh khác; giữ nguyên ranh giới giữa quan sát và suy đoán.
+  - [3]
+    - **theoryRef**: possibility-modals
+    - **title**: Cautious inference — suy đoán có điều kiện
+    - **pattern**: S + may/might/could + base verb
+    - **imageEvidenceRef**:
+      - **type**: inference
+      - **index**: 0
+    - **example**: The people may be taking a ferry to another place despite the rainy weather.
+    - **focusText**: may
+    - **useInThisPhotoVi**: Trong câu nguồn, may đánh dấu mức độ chắc chắn hạn chế: người học không thể nhìn thấy mục đích thật. Đánh dấu suy đoán về mục đích/quan hệ, không trình bày như sự thật đã nhìn thấy.
+    - **commonErrorVi**: Không dùng "may to + verb" hoặc nói chắc điều không thể nhìn thấy.
+    - **activeRecall**:
+      - **prompt**: The people ____ be taking a ferry to another place despite the rainy weather.
+      - **answer**: may
+      - **explanationVi**: Trong câu nguồn, may đánh dấu mức độ chắc chắn hạn chế: người học không thể nhìn thấy mục đích thật. Đánh dấu suy đoán về mục đích/quan hệ, không trình bày như sự thật đã nhìn thấy.
+    - **transferPromptVi**: Tạo một câu mới theo cấu trúc trên về bối cảnh khác; giữ nguyên ranh giới giữa quan sát và suy đoán.
+  - [4]
+    - **theoryRef**: passive-forms
+    - **title**: Present passive — nhấn mạnh vật thể/trạng thái
+    - **pattern**: S + is/are + past participle
+    - **imageEvidenceRef**:
+      - **type**: authored_model_grounded_in_visible_facts
+    - **example**: An orange life ring is attached to the boat.
+    - **focusText**: is attached
+    - **useInThisPhotoVi**: Thể bị động giúp đưa đồ vật và trạng thái quan sát được lên làm chủ ngữ, khi người thực hiện không quan trọng hoặc không thấy rõ.
+    - **commonErrorVi**: Không nhầm is displayed (bị động) với is displaying (đang trưng bày).
+    - **activeRecall**:
+      - **prompt**: An orange life ring ____ to the boat.
+      - **answer**: is attached
+      - **explanationVi**: Thể bị động giúp đưa đồ vật và trạng thái quan sát được lên làm chủ ngữ, khi người thực hiện không quan trọng hoặc không thấy rõ.
+    - **transferPromptVi**: Mô tả một vật được đặt hoặc trưng bày ở ảnh khác bằng hiện tại bị động.
+- **exam30SecondModel**:
+  - **text**: The picture shows people boarding a ferry. One passenger is walking up a metal ramp, while others are waiting on a wet pier. Some people are holding umbrellas and carrying bags. An orange life ring is attached to the boat. The passengers appear to be boarding for a trip across the water.
+  - **wordCount**: 52
+  - **prepSeconds**: 45
+  - **responseSeconds**: 30
+  - **purpose**: one_possible_response_not_single_correct_answer
+  - **modelDisclosure**: after_first_take_or_explicit_skip
+- **claimSafetyVi**: Không khẳng định điểm đến, giờ khởi hành hoặc trời đang mưa liên tục.
+- **independentSpeakingPlan**:
+  - [1]
+    - **move**: scene
+    - **instructionVi**: Nói 1 câu giới thiệu khung cảnh dựa vào những gì nhìn thấy.
+  - [2]
+    - **move**: main_action
+    - **instructionVi**: Nói 1–2 câu về người/vật và hành động chính bằng hiện tại tiếp diễn.
+  - [3]
+    - **move**: spatial_details
+    - **instructionVi**: Nói 1 câu làm rõ vị trí và một chi tiết phụ.
+  - [4]
+    - **move**: optional_inference
+    - **instructionVi**: Nếu còn thời gian, đưa ra 1 suy đoán dè dặt và không gán ý định chắc chắn.
+- **retrievalPractice**:
+  - **observableVsInference**:
+    - **visible**: Several people are walking towards a ferry beside the water.
+    - **tentative**: The people may be taking a ferry to another place despite the rainy weather.
+    - **questionVi**: Trong hai phát biểu, phát biểu nào chỉ là suy đoán?
+    - **answer**: tentative
+  - **sequenceAnswer**:
+    - scene
+    - main_action
+    - spatial_details
+    - optional_inference
+  - **rebuildPromptVi**: Nhìn lại ảnh 10 giây, sau đó nói mà không đọc bài mẫu.
+- **transfer**:
+  - **taskVi**: Describe another rainy travel scene, focusing on the people, the transport, the weather and how the passengers are moving.
+  - **successCriteriaVi**:
+    - Mô tả đúng chi tiết nhìn thấy
+    - Dùng ít nhất một hành động V-ing
+    - Dùng một cụm chỉ vị trí
+    - Không biến suy đoán thành sự thật
+- **review**:
+  - **semanticTextStatus**: DRAFT_REQUIRES_ITEM_LEVEL_REVIEW
+  - **audioStatus**: BROWSER_TTS_OPTIONAL_NO_REFERENCED_AUDIO_REQUIRED
+  - **photoVisualStatus**: contact_sheet_plus_targeted_fullsize_revision; final_fullsize_item_signoff_pending
+  - **semanticAuditRound**: photo-image-corpus-2026-11-06-evidence-and-grammar-fix
+  - **semanticAuditScope**: 33 images contact-sheet visual cross-check; targeted full-size review for ambiguous claims; authored language anchors reviewed; not a claim of finished independent approval
+  - **semanticGraphSha256**: 0b66896f0ef3a0e1cb64356c20ed9ceb5a192015a1b00b3fb4399d305d7693b8
+  - **visualCrosscheckNote**: 2026-11-06: Compared manually against contact-sheet and relevant full-resolution photo; corrected unsupported scene/title/count claims; photo asset bytes unchanged.

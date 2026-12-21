@@ -1,0 +1,641 @@
+# dp-expand-30-art-mural — Painting a Landscape Mural Together
+
+- **Dạng bài:** Describe a photo
+- **Level:** A2 · **Topic:** school-life · **Status:** draft · **Revision:** 1
+- **Timing (giây):** {'learn': 0, 'practice': 55, 'challenge': 30, 'prep': 45}
+
+![Four people painting a large colourful landscape mural in a bright art studio, with brushes, paint trays and easels.](../photos/dp-expand-30-art-mural.jpg)
+
+## Alt text
+
+Four people painting a large colourful landscape mural in a bright art studio, with brushes, paint trays and easels.
+
+## Observable facts (theo dữ liệu)
+
+- Four people are working beside a large colourful mural in an art studio.
+- A man in a brown shirt is painting the upper blue part of the mural with a brush.
+- A woman in a white sweater is adding details to the middle of the mural.
+- A man in a dark sweatshirt is painting near the bottom of the mural.
+- Another woman is holding an artist's palette while standing to the left of the mural.
+- Paint trays, brushes and containers are spread across a table in the foreground.
+- Large windows, easels and sketches can be seen behind the artists.
+
+## Possible inferences (theo dữ liệu)
+
+- They may be working together on an art class project.
+
+## Prompt
+
+Describe the photograph. Identify the people, their painting actions and the art supplies. Separate visible details from guesses about why they are painting.
+
+## Pedagogy (trong catalog)
+
+- **grammarRefs**:
+  - present-continuous
+  - there-is-are
+  - place-prepositions
+  - possibility-modals
+- **analysisPrompt**: Identify four visible people, their brushes and painting actions, the mural, and paint supplies. Do not assume that they are students or that the work is a class assignment.
+- **sentenceFrames**:
+  - The picture shows ...
+  - A man is painting ...
+  - A woman is ...
+  - In the foreground, ...
+  - They may be ...
+
+## Transfer prompt
+
+Describe another scene of people making art. Use present continuous for the action and a spatial phrase for tools. Do not infer their names or specific assignment.
+
+## Photo teaching (pilotPhotoTeaching)
+
+- **taskId**: dp-expand-30-art-mural
+- **reviewStatus**: draft
+- **descriptionSequence**:
+  - overall
+  - main_subject
+  - visible_actions
+  - spatial_details
+  - secondary_details
+  - cautious_inference
+- **observableFacts**:
+  - Four people are working beside a large colourful mural in an art studio.
+  - A man in a brown shirt is painting the upper blue part of the mural with a brush.
+  - A woman in a white sweater is adding details to the middle of the mural.
+  - A man in a dark sweatshirt is painting near the bottom of the mural.
+  - Another woman is holding an artist's palette while standing to the left of the mural.
+  - Paint trays, brushes and containers are spread across a table in the foreground.
+  - Large windows, easels and sketches can be seen behind the artists.
+- **possibleInferences**:
+  - They may be working together on an art class project.
+- **guidedQuestions**:
+  - Where are the four people, and what makes the setting look like an art studio?
+  - Which part of the mural is the man in the brown shirt painting?
+  - What is the woman in the white sweater doing?
+  - What objects can you see in the foreground and in the background?
+  - What might the group be doing together, and why is that only an inference?
+- **vocabularyTargets**:
+  - paint a mural
+  - add details
+  - artist's palette
+  - paint trays
+  - in the foreground
+- **grammarRefs**:
+  - present-continuous
+  - there-is-are
+  - place-prepositions
+  - possibility-modals
+- **referenceDescription**: Four people are working on a large landscape mural in a bright art studio. The painting includes blue sky, mountains, green fields, water and small buildings. A man in a brown shirt is adding blue paint near the top of the mural. A woman in a white sweater is working around the centre, while a man in a dark sweatshirt paints a lower section. Another woman stands to the left with a palette of mixed colours. Paint trays, brushes and containers are spread across a table in the foreground. Sunlight comes through large windows, and several easels and sketches are visible in the room. They may be working together on an art class project, although the photograph does not tell us their actual assignment.
+- **evidencePolicy**: Describe the mural, people, painting actions and supplies as seen. Do not assert that these adults are enrolled students or that the painting is an official class assignment.
+- **learnerActivities**:
+  - label-observable-facts
+  - order-description-moves
+  - select-language-frames
+  - record-first-take
+  - record-second-take
+  - describe-new-context
+- **transferPrompt**: Describe another scene of people making art. Use present continuous for the action and a spatial phrase for tools. Do not infer their names or specific assignment.
+- **referencePurpose**: One evidence-grounded extended description, not a single required answer for the learner.
+- **observationVsInferenceDrill**:
+  - **visibleClaims**:
+    - Four people are working beside a large colourful mural in an art studio.
+    - A man in a brown shirt is painting the upper blue part of the mural with a brush.
+    - A woman in a white sweater is adding details to the middle of the mural.
+    - A man in a dark sweatshirt is painting near the bottom of the mural.
+    - Another woman is holding an artist's palette while standing to the left of the mural.
+    - Paint trays, brushes and containers are spread across a table in the foreground.
+    - Large windows, easels and sketches can be seen behind the artists.
+  - **tentativeClaims**:
+    - They may be working together on an art class project.
+  - **teachingPointVi**: Có thể thấy mọi người đang vẽ, nhưng không biết họ có đang làm bài tập chính thức của lớp hay không.
+- **languageFunctions**:
+  - locate-the-scene
+  - identify-main-subject
+  - describe-actions
+  - position-and-details
+  - hedge-inference
+- **descriptionRehearsal**:
+  - [1]
+    - **step**: first_take
+    - **prompt**: Describe the scene without looking at any sample answer.
+  - [2]
+    - **step**: analyze
+    - **prompt**: Locate each person and identify the visible painting tools.
+  - [3]
+    - **step**: language
+    - **prompt**: Practise words for painting and one Present Continuous action.
+  - [4]
+    - **step**: build
+    - **prompt**: Build the description: overall scene → actions → location of supplies.
+  - [5]
+    - **step**: second_take
+    - **prompt**: Describe the image again with more precise action and position phrases.
+- **modelDisclosure**: after-independent-first-attempt-or-recorded-skip
+- **wordCountModel**: 124
+- **deepLanguage**:
+  - **version**: 1.0-draft-image-grounded
+  - **assetId**: dp-expand-30-art-mural
+  - **learningObjectiveVi**: Miêu tả hoạt động vẽ tranh theo bằng chứng thị giác: ai đang làm gì, ở đâu, dùng dụng cụ nào; không suy đoán quan hệ hay nhiệm vụ học tập.
+  - **observationChecklist**:
+    - [1]
+      - **factRef**: 0
+      - **claim**: Four people are working beside a large colourful mural in an art studio.
+      - **status**: visible_observation_from_source
+      - **learnerQuestionVi**: Hãy chỉ ra vị trí hoặc đối tượng trong ảnh xác nhận điều này.
+    - [2]
+      - **factRef**: 1
+      - **claim**: A man in a brown shirt is painting the upper blue part of the mural with a brush.
+      - **status**: visible_observation_from_source
+      - **learnerQuestionVi**: Hãy chỉ ra vị trí hoặc đối tượng trong ảnh xác nhận điều này.
+    - [3]
+      - **factRef**: 2
+      - **claim**: A woman in a white sweater is adding details to the middle of the mural.
+      - **status**: visible_observation_from_source
+      - **learnerQuestionVi**: Hãy chỉ ra vị trí hoặc đối tượng trong ảnh xác nhận điều này.
+    - [4]
+      - **factRef**: 3
+      - **claim**: A man in a dark sweatshirt is painting near the bottom of the mural.
+      - **status**: visible_observation_from_source
+      - **learnerQuestionVi**: Hãy chỉ ra vị trí hoặc đối tượng trong ảnh xác nhận điều này.
+    - [5]
+      - **factRef**: 4
+      - **claim**: Another woman is holding an artist's palette while standing to the left of the mural.
+      - **status**: visible_observation_from_source
+      - **learnerQuestionVi**: Hãy chỉ ra vị trí hoặc đối tượng trong ảnh xác nhận điều này.
+    - [6]
+      - **factRef**: 5
+      - **claim**: Paint trays, brushes and containers are spread across a table in the foreground.
+      - **status**: visible_observation_from_source
+      - **learnerQuestionVi**: Hãy chỉ ra vị trí hoặc đối tượng trong ảnh xác nhận điều này.
+    - [7]
+      - **factRef**: 6
+      - **claim**: Large windows, easels and sketches can be seen behind the artists.
+      - **status**: visible_observation_from_source
+      - **learnerQuestionVi**: Hãy chỉ ra vị trí hoặc đối tượng trong ảnh xác nhận điều này.
+  - **cautiousInferenceChecklist**:
+    - [1]
+      - **inferenceRef**: 0
+      - **claim**: They may be working together on an art class project.
+      - **learnerQuestionVi**: Tại sao cần dùng may hoặc might ở đây?
+  - **vocabularyAndCollocations**:
+    - [1]
+      - **id**: dp-expand-30-art-mural:lex:01
+      - **phrase**: paint a mural
+      - **meaningVi**: vẽ bức tranh tường
+      - **kind**: action_chunk
+      - **evidence**:
+        - **type**: observable
+        - **factIndex**: 1
+        - **exactSourceFact**: A man in a brown shirt is painting the upper blue part of the mural with a brush.
+        - **semanticReviewNoteVi**: Cụm diễn đạt được biên soạn theo hình ảnh và có dẫn chứng liên quan; không phải một lời nói được trích nguyên văn từ người trong ảnh.
+      - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+      - **claimClass**: visible
+      - **usageInThisImageVi**: Động từ paint đi với mural mô tả việc dùng cọ và màu để thực hiện một tranh tường lớn; ảnh cho thấy hành động vẽ, không cho biết đây là bài kiểm tra hay đơn đặt hàng.
+      - **groundedExampleSentence**: A man in a brown shirt is painting the upper blue part of the mural with a brush.
+      - **activeRecall**:
+        - **promptVi**: Nhìn ảnh, hãy dùng một cụm tiếng Anh để diễn đạt “vẽ bức tranh tường”.
+        - **answer**: paint a mural
+        - **acceptableVariationPolicy**: Cho phép các cụm thay thế tự nhiên khi bám sát hình; đây không phải đáp án duy nhất.
+      - **transferPromptVi**: Chuyển sang một ảnh khác về hoạt động sáng tạo, chỉ dùng “paint a mural” khi bức ảnh thực sự cho thấy chi tiết phù hợp và tránh khẳng định quá bằng chứng.
+    - [2]
+      - **id**: dp-expand-30-art-mural:lex:02
+      - **phrase**: add details
+      - **meaningVi**: bổ sung các chi tiết
+      - **kind**: collocation
+      - **evidence**:
+        - **type**: observable
+        - **factIndex**: 2
+        - **exactSourceFact**: A woman in a white sweater is adding details to the middle of the mural.
+        - **semanticReviewNoteVi**: Cụm diễn đạt được biên soạn theo hình ảnh và có dẫn chứng liên quan; không phải một lời nói được trích nguyên văn từ người trong ảnh.
+      - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+      - **claimClass**: visible
+      - **usageInThisImageVi**: Add details nhấn mạnh thao tác vẽ thêm các phần nhỏ của bức tranh; phân biệt với paint the whole mural, vốn có phạm vi rộng hơn hành động một người đang làm.
+      - **groundedExampleSentence**: A woman in a white sweater is adding details to the middle of the mural.
+      - **activeRecall**:
+        - **promptVi**: Nhìn ảnh, hãy dùng một cụm tiếng Anh để diễn đạt “bổ sung các chi tiết”.
+        - **answer**: add details
+        - **acceptableVariationPolicy**: Cho phép các cụm thay thế tự nhiên khi bám sát hình; đây không phải đáp án duy nhất.
+      - **transferPromptVi**: Chuyển sang một ảnh khác về hoạt động sáng tạo, chỉ dùng “add details” khi bức ảnh thực sự cho thấy chi tiết phù hợp và tránh khẳng định quá bằng chứng.
+    - [3]
+      - **id**: dp-expand-30-art-mural:lex:03
+      - **phrase**: artist's palette
+      - **meaningVi**: bảng pha màu
+      - **kind**: compound_noun
+      - **evidence**:
+        - **type**: observable
+        - **factIndex**: 4
+        - **exactSourceFact**: Another woman is holding an artist's palette while standing to the left of the mural.
+        - **semanticReviewNoteVi**: Cụm diễn đạt được biên soạn theo hình ảnh và có dẫn chứng liên quan; không phải một lời nói được trích nguyên văn từ người trong ảnh.
+      - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+      - **claimClass**: visible
+      - **usageInThisImageVi**: Paint palette là vật phẳng cầm trên tay để đựng và pha các màu; không nhầm với paint tray là khay màu đặt trên bàn.
+      - **groundedExampleSentence**: Another woman is holding an artist's palette while standing to the left of the mural.
+      - **activeRecall**:
+        - **promptVi**: Nhìn ảnh, hãy dùng một cụm tiếng Anh để diễn đạt “bảng pha màu”.
+        - **answer**: artist's palette
+        - **acceptableVariationPolicy**: Cho phép các cụm thay thế tự nhiên khi bám sát hình; đây không phải đáp án duy nhất.
+      - **transferPromptVi**: Chuyển sang một ảnh khác về hoạt động sáng tạo, chỉ dùng “artist's palette” khi bức ảnh thực sự cho thấy chi tiết phù hợp và tránh khẳng định quá bằng chứng.
+    - [4]
+      - **id**: dp-expand-30-art-mural:lex:04
+      - **phrase**: paint trays
+      - **meaningVi**: các khay đựng màu
+      - **kind**: noun_phrase
+      - **evidence**:
+        - **type**: observable
+        - **factIndex**: 5
+        - **exactSourceFact**: Paint trays, brushes and containers are spread across a table in the foreground.
+        - **semanticReviewNoteVi**: Cụm diễn đạt được biên soạn theo hình ảnh và có dẫn chứng liên quan; không phải một lời nói được trích nguyên văn từ người trong ảnh.
+      - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+      - **claimClass**: visible
+      - **usageInThisImageVi**: Paint trays gọi những khay màu ở tiền cảnh; sử dụng cụm số nhiều cho nhiều khay nhìn thấy, không suy ra số lượng chính xác nếu vật bị che.
+      - **groundedExampleSentence**: Paint trays, brushes and containers are spread across a table in the foreground.
+      - **activeRecall**:
+        - **promptVi**: Nhìn ảnh, hãy dùng một cụm tiếng Anh để diễn đạt “các khay đựng màu”.
+        - **answer**: paint trays
+        - **acceptableVariationPolicy**: Cho phép các cụm thay thế tự nhiên khi bám sát hình; đây không phải đáp án duy nhất.
+      - **transferPromptVi**: Chuyển sang một ảnh khác về hoạt động sáng tạo, chỉ dùng “paint trays” khi bức ảnh thực sự cho thấy chi tiết phù hợp và tránh khẳng định quá bằng chứng.
+    - [5]
+      - **id**: dp-expand-30-art-mural:lex:05
+      - **phrase**: in the foreground
+      - **meaningVi**: ở tiền cảnh
+      - **kind**: spatial_expression
+      - **evidence**:
+        - **type**: observable
+        - **factIndex**: 5
+        - **exactSourceFact**: Paint trays, brushes and containers are spread across a table in the foreground.
+        - **semanticReviewNoteVi**: Cụm diễn đạt được biên soạn theo hình ảnh và có dẫn chứng liên quan; không phải một lời nói được trích nguyên văn từ người trong ảnh.
+      - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+      - **claimClass**: visible
+      - **usageInThisImageVi**: In the foreground xác định phần nằm gần máy ảnh hơn, giúp tổ chức thông tin không gian; trái với in the background.
+      - **groundedExampleSentence**: Paint trays, brushes and containers are spread across a table in the foreground.
+      - **activeRecall**:
+        - **promptVi**: Nhìn ảnh, hãy dùng một cụm tiếng Anh để diễn đạt “ở tiền cảnh”.
+        - **answer**: in the foreground
+        - **acceptableVariationPolicy**: Cho phép các cụm thay thế tự nhiên khi bám sát hình; đây không phải đáp án duy nhất.
+      - **transferPromptVi**: Chuyển sang một ảnh khác về hoạt động sáng tạo, chỉ dùng “in the foreground” khi bức ảnh thực sự cho thấy chi tiết phù hợp và tránh khẳng định quá bằng chứng.
+  - **grammarInContext**:
+    - [1]
+      - **theoryRef**: present-continuous
+      - **title**: Present Continuous – hành động trong ảnh
+      - **pattern**: S + am/is/are + V-ing
+      - **imageEvidenceRef**:
+        - **type**: observable
+        - **index**: 1
+      - **example**: A man in a brown shirt is painting the upper blue part of the mural with a brush.
+      - **focusText**: is painting
+      - **useInThisPhotoVi**: Trong ảnh này, is painting cho biết hành động dùng cọ tô màu đang được ghi lại ở thời điểm chụp; khác với paints thường chỉ thói quen chung.
+      - **commonErrorVi**: Không viết A man painting the mural như một câu độc lập đầy đủ khi thiếu is; cũng không lạm dụng paints để chỉ khoảnh khắc đang diễn ra.
+      - **activeRecall**:
+        - **prompt**: A man in a brown shirt ____ the upper blue part of the mural with a brush.
+        - **answer**: is painting
+        - **explanationVi**: Trong ảnh này, is painting cho biết hành động dùng cọ tô màu đang được ghi lại ở thời điểm chụp; khác với paints thường chỉ thói quen chung.
+      - **transferPromptVi**: Mô tả một người đang vẽ hay nấu ăn trong ảnh khác bằng be + V-ing đầy đủ.
+    - [2]
+      - **theoryRef**: there-is-are
+      - **title**: There is / There are – giới thiệu đồ vật
+      - **pattern**: There are + plural nouns + place
+      - **imageEvidenceRef**:
+        - **type**: authored_model_grounded_in_visible_facts
+      - **example**: There are paint trays and brushes on a table in the foreground.
+      - **focusText**: There are
+      - **useInThisPhotoVi**: There are giới thiệu các đồ vật số nhiều nhìn thấy ở bàn phía trước. Cấu trúc tập trung vào sự hiện diện của vật dụng thay vì hành động của con người.
+      - **commonErrorVi**: Không viết There is paint trays khi danh từ trung tâm là số nhiều; cũng không bỏ there vì đây là kiểu câu giới thiệu sự hiện diện.
+      - **activeRecall**:
+        - **prompt**: ____ paint trays and brushes on a table in the foreground.
+        - **answer**: There are
+        - **explanationVi**: There are giới thiệu các đồ vật số nhiều nhìn thấy ở bàn phía trước. Cấu trúc tập trung vào sự hiện diện của vật dụng thay vì hành động của con người.
+      - **transferPromptVi**: Dùng There is/are để kể đồ vật xuất hiện trong một bức ảnh khác, chọn động từ theo số của danh từ.
+    - [3]
+      - **theoryRef**: place-prepositions
+      - **title**: Giới từ chỉ vị trí – in the foreground
+      - **pattern**: in + the foreground
+      - **imageEvidenceRef**:
+        - **type**: observable
+        - **index**: 5
+      - **example**: Paint trays, brushes and containers are spread across a table in the foreground.
+      - **focusText**: in the foreground
+      - **useInThisPhotoVi**: In the foreground nói rằng bàn và dụng cụ ở phần gần người xem hơn trong bố cục ảnh; không phải vị trí tuyệt đối của mọi món đồ trong phòng.
+      - **commonErrorVi**: Không dùng in the background để chỉ khay màu đặt sát máy ảnh; phân biệt tiền cảnh với hậu cảnh khi triển khai câu miêu tả.
+      - **activeRecall**:
+        - **prompt**: Paint trays, brushes and containers are spread across a table ____.
+        - **answer**: in the foreground
+        - **explanationVi**: In the foreground nói rằng bàn và dụng cụ ở phần gần người xem hơn trong bố cục ảnh; không phải vị trí tuyệt đối của mọi món đồ trong phòng.
+      - **transferPromptVi**: Chọn in the foreground hoặc in the background cho vị trí thật trong một ảnh mới.
+    - [4]
+      - **theoryRef**: possibility-modals
+      - **title**: May – suy đoán có giới hạn
+      - **pattern**: may + base verb / may be + V-ing
+      - **imageEvidenceRef**:
+        - **type**: inference
+        - **index**: 0
+      - **example**: They may be working together on an art class project.
+      - **focusText**: may be working
+      - **useInThisPhotoVi**: May be working báo hiệu suy đoán rằng họ đang cùng làm một dự án lớp học; ảnh chứng minh họ vẽ chung, nhưng không chứng minh danh tính hoặc nhiệm vụ chính thức.
+      - **commonErrorVi**: Tránh khẳng định They are completing a school assignment nếu không có bằng chứng. May dùng với động từ nguyên thể không to; không viết may are.
+      - **activeRecall**:
+        - **prompt**: They ____ together on an art class project.
+        - **answer**: may be working
+        - **explanationVi**: May be working báo hiệu suy đoán rằng họ đang cùng làm một dự án lớp học; ảnh chứng minh họ vẽ chung, nhưng không chứng minh danh tính hoặc nhiệm vụ chính thức.
+      - **transferPromptVi**: Nêu một giả định hợp lý về ảnh khác với may/might và giải thích vì sao không chắc chắn.
+  - **exam30SecondModel**:
+    - **text**: The photograph shows four people painting a colourful mural in an art studio. A man is working near the top, while two others are adding details to the picture. Another woman is holding an artist's palette. There are paint trays and brushes on a table in the foreground. They may be working on a class project.
+    - **wordCount**: 56
+    - **prepSeconds**: 45
+    - **responseSeconds**: 30
+    - **purpose**: one_possible_response_not_single_correct_answer
+    - **modelDisclosure**: after_first_take_or_explicit_skip
+  - **claimSafetyVi**: Không khẳng định bốn người là học viên cùng lớp, họ có quan hệ bạn bè, hoặc đây là bài kiểm tra nghệ thuật; chỉ nêu các hoạt động vẽ, dụng cụ và bố cục nhìn thấy.
+  - **independentSpeakingPlan**:
+    - [1]
+      - **move**: scene
+      - **instructionVi**: Giới thiệu bối cảnh phòng vẽ và bức tranh tường.
+    - [2]
+      - **move**: main_action
+      - **instructionVi**: Dùng is/are + V-ing để mô tả ít nhất hai người đang vẽ.
+    - [3]
+      - **move**: spatial_details
+      - **instructionVi**: Đặt khay màu ở tiền cảnh, giá vẽ và cửa sổ ở hậu cảnh.
+    - [4]
+      - **move**: optional_inference
+      - **instructionVi**: Chỉ nói về dự án học tập khi dùng may/might, không khẳng định vai trò của người trong ảnh.
+  - **retrievalPractice**:
+    - **observableVsInference**:
+      - **visible**: Four people are working beside a large colourful mural in an art studio.
+      - **tentative**: They may be working together on an art class project.
+      - **questionVi**: Câu nào là suy đoán chứ không phải bằng chứng trực tiếp?
+      - **answer**: tentative
+    - **sequenceAnswer**:
+      - scene
+      - main_action
+      - spatial_details
+      - optional_inference
+    - **rebuildPromptVi**: Nhìn ảnh trong 10 giây; đóng câu mẫu và tự mô tả bằng bốn bước.
+  - **transfer**:
+    - **taskVi**: Describe another scene of people making art. Use present continuous for the action and a spatial phrase for tools. Do not infer their names or specific assignment.
+    - **successCriteriaVi**:
+      - Nêu chính xác ít nhất hai hành động nhìn thấy
+      - Dùng be + V-ing đầy đủ cho hoạt động đang diễn ra
+      - Nêu vị trí của dụng cụ ở tiền cảnh hoặc hậu cảnh
+      - Dùng may/might khi suy luận về mục đích chưa thể kiểm chứng
+  - **review**:
+    - **semanticTextStatus**: DRAFT_REQUIRES_ITEM_LEVEL_REVIEW
+    - **audioStatus**: BROWSER_TTS_OPTIONAL_NO_REFERENCED_AUDIO_REQUIRED
+    - **photoVisualStatus**: one_original_full_resolution_checked; further_independent_audit_pending
+    - **semanticAuditRound**: new-image-batch-2026-11-07-art-class
+    - **semanticAuditScope**: Single image visually inspected at supplied original resolution; written observations, grammar, lexical examples and model grounded in pictured details. Not independent semantic approval.
+    - **semanticGraphSha256**: de909590d90c05136dcc7d3420d2f6767ac28d61fea531d91a78a6b4736fc720
+- **taskRevision**: 1
+
+## Deep teaching V56
+
+- **version**: 1.0-draft-image-grounded
+- **assetId**: dp-expand-30-art-mural
+- **learningObjectiveVi**: Miêu tả hoạt động vẽ tranh theo bằng chứng thị giác: ai đang làm gì, ở đâu, dùng dụng cụ nào; không suy đoán quan hệ hay nhiệm vụ học tập.
+- **observationChecklist**:
+  - [1]
+    - **factRef**: 0
+    - **claim**: Four people are working beside a large colourful mural in an art studio.
+    - **status**: visible_observation_from_source
+    - **learnerQuestionVi**: Hãy chỉ ra vị trí hoặc đối tượng trong ảnh xác nhận điều này.
+  - [2]
+    - **factRef**: 1
+    - **claim**: A man in a brown shirt is painting the upper blue part of the mural with a brush.
+    - **status**: visible_observation_from_source
+    - **learnerQuestionVi**: Hãy chỉ ra vị trí hoặc đối tượng trong ảnh xác nhận điều này.
+  - [3]
+    - **factRef**: 2
+    - **claim**: A woman in a white sweater is adding details to the middle of the mural.
+    - **status**: visible_observation_from_source
+    - **learnerQuestionVi**: Hãy chỉ ra vị trí hoặc đối tượng trong ảnh xác nhận điều này.
+  - [4]
+    - **factRef**: 3
+    - **claim**: A man in a dark sweatshirt is painting near the bottom of the mural.
+    - **status**: visible_observation_from_source
+    - **learnerQuestionVi**: Hãy chỉ ra vị trí hoặc đối tượng trong ảnh xác nhận điều này.
+  - [5]
+    - **factRef**: 4
+    - **claim**: Another woman is holding an artist's palette while standing to the left of the mural.
+    - **status**: visible_observation_from_source
+    - **learnerQuestionVi**: Hãy chỉ ra vị trí hoặc đối tượng trong ảnh xác nhận điều này.
+  - [6]
+    - **factRef**: 5
+    - **claim**: Paint trays, brushes and containers are spread across a table in the foreground.
+    - **status**: visible_observation_from_source
+    - **learnerQuestionVi**: Hãy chỉ ra vị trí hoặc đối tượng trong ảnh xác nhận điều này.
+  - [7]
+    - **factRef**: 6
+    - **claim**: Large windows, easels and sketches can be seen behind the artists.
+    - **status**: visible_observation_from_source
+    - **learnerQuestionVi**: Hãy chỉ ra vị trí hoặc đối tượng trong ảnh xác nhận điều này.
+- **cautiousInferenceChecklist**:
+  - [1]
+    - **inferenceRef**: 0
+    - **claim**: They may be working together on an art class project.
+    - **learnerQuestionVi**: Tại sao cần dùng may hoặc might ở đây?
+- **vocabularyAndCollocations**:
+  - [1]
+    - **id**: dp-expand-30-art-mural:lex:01
+    - **phrase**: paint a mural
+    - **meaningVi**: vẽ bức tranh tường
+    - **kind**: action_chunk
+    - **evidence**:
+      - **type**: observable
+      - **factIndex**: 1
+      - **exactSourceFact**: A man in a brown shirt is painting the upper blue part of the mural with a brush.
+      - **semanticReviewNoteVi**: Cụm diễn đạt được biên soạn theo hình ảnh và có dẫn chứng liên quan; không phải một lời nói được trích nguyên văn từ người trong ảnh.
+    - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+    - **claimClass**: visible
+    - **usageInThisImageVi**: Động từ paint đi với mural mô tả việc dùng cọ và màu để thực hiện một tranh tường lớn; ảnh cho thấy hành động vẽ, không cho biết đây là bài kiểm tra hay đơn đặt hàng.
+    - **groundedExampleSentence**: A man in a brown shirt is painting the upper blue part of the mural with a brush.
+    - **activeRecall**:
+      - **promptVi**: Nhìn ảnh, hãy dùng một cụm tiếng Anh để diễn đạt “vẽ bức tranh tường”.
+      - **answer**: paint a mural
+      - **acceptableVariationPolicy**: Cho phép các cụm thay thế tự nhiên khi bám sát hình; đây không phải đáp án duy nhất.
+    - **transferPromptVi**: Chuyển sang một ảnh khác về hoạt động sáng tạo, chỉ dùng “paint a mural” khi bức ảnh thực sự cho thấy chi tiết phù hợp và tránh khẳng định quá bằng chứng.
+  - [2]
+    - **id**: dp-expand-30-art-mural:lex:02
+    - **phrase**: add details
+    - **meaningVi**: bổ sung các chi tiết
+    - **kind**: collocation
+    - **evidence**:
+      - **type**: observable
+      - **factIndex**: 2
+      - **exactSourceFact**: A woman in a white sweater is adding details to the middle of the mural.
+      - **semanticReviewNoteVi**: Cụm diễn đạt được biên soạn theo hình ảnh và có dẫn chứng liên quan; không phải một lời nói được trích nguyên văn từ người trong ảnh.
+    - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+    - **claimClass**: visible
+    - **usageInThisImageVi**: Add details nhấn mạnh thao tác vẽ thêm các phần nhỏ của bức tranh; phân biệt với paint the whole mural, vốn có phạm vi rộng hơn hành động một người đang làm.
+    - **groundedExampleSentence**: A woman in a white sweater is adding details to the middle of the mural.
+    - **activeRecall**:
+      - **promptVi**: Nhìn ảnh, hãy dùng một cụm tiếng Anh để diễn đạt “bổ sung các chi tiết”.
+      - **answer**: add details
+      - **acceptableVariationPolicy**: Cho phép các cụm thay thế tự nhiên khi bám sát hình; đây không phải đáp án duy nhất.
+    - **transferPromptVi**: Chuyển sang một ảnh khác về hoạt động sáng tạo, chỉ dùng “add details” khi bức ảnh thực sự cho thấy chi tiết phù hợp và tránh khẳng định quá bằng chứng.
+  - [3]
+    - **id**: dp-expand-30-art-mural:lex:03
+    - **phrase**: artist's palette
+    - **meaningVi**: bảng pha màu
+    - **kind**: compound_noun
+    - **evidence**:
+      - **type**: observable
+      - **factIndex**: 4
+      - **exactSourceFact**: Another woman is holding an artist's palette while standing to the left of the mural.
+      - **semanticReviewNoteVi**: Cụm diễn đạt được biên soạn theo hình ảnh và có dẫn chứng liên quan; không phải một lời nói được trích nguyên văn từ người trong ảnh.
+    - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+    - **claimClass**: visible
+    - **usageInThisImageVi**: Paint palette là vật phẳng cầm trên tay để đựng và pha các màu; không nhầm với paint tray là khay màu đặt trên bàn.
+    - **groundedExampleSentence**: Another woman is holding an artist's palette while standing to the left of the mural.
+    - **activeRecall**:
+      - **promptVi**: Nhìn ảnh, hãy dùng một cụm tiếng Anh để diễn đạt “bảng pha màu”.
+      - **answer**: artist's palette
+      - **acceptableVariationPolicy**: Cho phép các cụm thay thế tự nhiên khi bám sát hình; đây không phải đáp án duy nhất.
+    - **transferPromptVi**: Chuyển sang một ảnh khác về hoạt động sáng tạo, chỉ dùng “artist's palette” khi bức ảnh thực sự cho thấy chi tiết phù hợp và tránh khẳng định quá bằng chứng.
+  - [4]
+    - **id**: dp-expand-30-art-mural:lex:04
+    - **phrase**: paint trays
+    - **meaningVi**: các khay đựng màu
+    - **kind**: noun_phrase
+    - **evidence**:
+      - **type**: observable
+      - **factIndex**: 5
+      - **exactSourceFact**: Paint trays, brushes and containers are spread across a table in the foreground.
+      - **semanticReviewNoteVi**: Cụm diễn đạt được biên soạn theo hình ảnh và có dẫn chứng liên quan; không phải một lời nói được trích nguyên văn từ người trong ảnh.
+    - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+    - **claimClass**: visible
+    - **usageInThisImageVi**: Paint trays gọi những khay màu ở tiền cảnh; sử dụng cụm số nhiều cho nhiều khay nhìn thấy, không suy ra số lượng chính xác nếu vật bị che.
+    - **groundedExampleSentence**: Paint trays, brushes and containers are spread across a table in the foreground.
+    - **activeRecall**:
+      - **promptVi**: Nhìn ảnh, hãy dùng một cụm tiếng Anh để diễn đạt “các khay đựng màu”.
+      - **answer**: paint trays
+      - **acceptableVariationPolicy**: Cho phép các cụm thay thế tự nhiên khi bám sát hình; đây không phải đáp án duy nhất.
+    - **transferPromptVi**: Chuyển sang một ảnh khác về hoạt động sáng tạo, chỉ dùng “paint trays” khi bức ảnh thực sự cho thấy chi tiết phù hợp và tránh khẳng định quá bằng chứng.
+  - [5]
+    - **id**: dp-expand-30-art-mural:lex:05
+    - **phrase**: in the foreground
+    - **meaningVi**: ở tiền cảnh
+    - **kind**: spatial_expression
+    - **evidence**:
+      - **type**: observable
+      - **factIndex**: 5
+      - **exactSourceFact**: Paint trays, brushes and containers are spread across a table in the foreground.
+      - **semanticReviewNoteVi**: Cụm diễn đạt được biên soạn theo hình ảnh và có dẫn chứng liên quan; không phải một lời nói được trích nguyên văn từ người trong ảnh.
+    - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+    - **claimClass**: visible
+    - **usageInThisImageVi**: In the foreground xác định phần nằm gần máy ảnh hơn, giúp tổ chức thông tin không gian; trái với in the background.
+    - **groundedExampleSentence**: Paint trays, brushes and containers are spread across a table in the foreground.
+    - **activeRecall**:
+      - **promptVi**: Nhìn ảnh, hãy dùng một cụm tiếng Anh để diễn đạt “ở tiền cảnh”.
+      - **answer**: in the foreground
+      - **acceptableVariationPolicy**: Cho phép các cụm thay thế tự nhiên khi bám sát hình; đây không phải đáp án duy nhất.
+    - **transferPromptVi**: Chuyển sang một ảnh khác về hoạt động sáng tạo, chỉ dùng “in the foreground” khi bức ảnh thực sự cho thấy chi tiết phù hợp và tránh khẳng định quá bằng chứng.
+- **grammarInContext**:
+  - [1]
+    - **theoryRef**: present-continuous
+    - **title**: Present Continuous – hành động trong ảnh
+    - **pattern**: S + am/is/are + V-ing
+    - **imageEvidenceRef**:
+      - **type**: observable
+      - **index**: 1
+    - **example**: A man in a brown shirt is painting the upper blue part of the mural with a brush.
+    - **focusText**: is painting
+    - **useInThisPhotoVi**: Trong ảnh này, is painting cho biết hành động dùng cọ tô màu đang được ghi lại ở thời điểm chụp; khác với paints thường chỉ thói quen chung.
+    - **commonErrorVi**: Không viết A man painting the mural như một câu độc lập đầy đủ khi thiếu is; cũng không lạm dụng paints để chỉ khoảnh khắc đang diễn ra.
+    - **activeRecall**:
+      - **prompt**: A man in a brown shirt ____ the upper blue part of the mural with a brush.
+      - **answer**: is painting
+      - **explanationVi**: Trong ảnh này, is painting cho biết hành động dùng cọ tô màu đang được ghi lại ở thời điểm chụp; khác với paints thường chỉ thói quen chung.
+    - **transferPromptVi**: Mô tả một người đang vẽ hay nấu ăn trong ảnh khác bằng be + V-ing đầy đủ.
+  - [2]
+    - **theoryRef**: there-is-are
+    - **title**: There is / There are – giới thiệu đồ vật
+    - **pattern**: There are + plural nouns + place
+    - **imageEvidenceRef**:
+      - **type**: authored_model_grounded_in_visible_facts
+    - **example**: There are paint trays and brushes on a table in the foreground.
+    - **focusText**: There are
+    - **useInThisPhotoVi**: There are giới thiệu các đồ vật số nhiều nhìn thấy ở bàn phía trước. Cấu trúc tập trung vào sự hiện diện của vật dụng thay vì hành động của con người.
+    - **commonErrorVi**: Không viết There is paint trays khi danh từ trung tâm là số nhiều; cũng không bỏ there vì đây là kiểu câu giới thiệu sự hiện diện.
+    - **activeRecall**:
+      - **prompt**: ____ paint trays and brushes on a table in the foreground.
+      - **answer**: There are
+      - **explanationVi**: There are giới thiệu các đồ vật số nhiều nhìn thấy ở bàn phía trước. Cấu trúc tập trung vào sự hiện diện của vật dụng thay vì hành động của con người.
+    - **transferPromptVi**: Dùng There is/are để kể đồ vật xuất hiện trong một bức ảnh khác, chọn động từ theo số của danh từ.
+  - [3]
+    - **theoryRef**: place-prepositions
+    - **title**: Giới từ chỉ vị trí – in the foreground
+    - **pattern**: in + the foreground
+    - **imageEvidenceRef**:
+      - **type**: observable
+      - **index**: 5
+    - **example**: Paint trays, brushes and containers are spread across a table in the foreground.
+    - **focusText**: in the foreground
+    - **useInThisPhotoVi**: In the foreground nói rằng bàn và dụng cụ ở phần gần người xem hơn trong bố cục ảnh; không phải vị trí tuyệt đối của mọi món đồ trong phòng.
+    - **commonErrorVi**: Không dùng in the background để chỉ khay màu đặt sát máy ảnh; phân biệt tiền cảnh với hậu cảnh khi triển khai câu miêu tả.
+    - **activeRecall**:
+      - **prompt**: Paint trays, brushes and containers are spread across a table ____.
+      - **answer**: in the foreground
+      - **explanationVi**: In the foreground nói rằng bàn và dụng cụ ở phần gần người xem hơn trong bố cục ảnh; không phải vị trí tuyệt đối của mọi món đồ trong phòng.
+    - **transferPromptVi**: Chọn in the foreground hoặc in the background cho vị trí thật trong một ảnh mới.
+  - [4]
+    - **theoryRef**: possibility-modals
+    - **title**: May – suy đoán có giới hạn
+    - **pattern**: may + base verb / may be + V-ing
+    - **imageEvidenceRef**:
+      - **type**: inference
+      - **index**: 0
+    - **example**: They may be working together on an art class project.
+    - **focusText**: may be working
+    - **useInThisPhotoVi**: May be working báo hiệu suy đoán rằng họ đang cùng làm một dự án lớp học; ảnh chứng minh họ vẽ chung, nhưng không chứng minh danh tính hoặc nhiệm vụ chính thức.
+    - **commonErrorVi**: Tránh khẳng định They are completing a school assignment nếu không có bằng chứng. May dùng với động từ nguyên thể không to; không viết may are.
+    - **activeRecall**:
+      - **prompt**: They ____ together on an art class project.
+      - **answer**: may be working
+      - **explanationVi**: May be working báo hiệu suy đoán rằng họ đang cùng làm một dự án lớp học; ảnh chứng minh họ vẽ chung, nhưng không chứng minh danh tính hoặc nhiệm vụ chính thức.
+    - **transferPromptVi**: Nêu một giả định hợp lý về ảnh khác với may/might và giải thích vì sao không chắc chắn.
+- **exam30SecondModel**:
+  - **text**: The photograph shows four people painting a colourful mural in an art studio. A man is working near the top, while two others are adding details to the picture. Another woman is holding an artist's palette. There are paint trays and brushes on a table in the foreground. They may be working on a class project.
+  - **wordCount**: 56
+  - **prepSeconds**: 45
+  - **responseSeconds**: 30
+  - **purpose**: one_possible_response_not_single_correct_answer
+  - **modelDisclosure**: after_first_take_or_explicit_skip
+- **claimSafetyVi**: Không khẳng định bốn người là học viên cùng lớp, họ có quan hệ bạn bè, hoặc đây là bài kiểm tra nghệ thuật; chỉ nêu các hoạt động vẽ, dụng cụ và bố cục nhìn thấy.
+- **independentSpeakingPlan**:
+  - [1]
+    - **move**: scene
+    - **instructionVi**: Giới thiệu bối cảnh phòng vẽ và bức tranh tường.
+  - [2]
+    - **move**: main_action
+    - **instructionVi**: Dùng is/are + V-ing để mô tả ít nhất hai người đang vẽ.
+  - [3]
+    - **move**: spatial_details
+    - **instructionVi**: Đặt khay màu ở tiền cảnh, giá vẽ và cửa sổ ở hậu cảnh.
+  - [4]
+    - **move**: optional_inference
+    - **instructionVi**: Chỉ nói về dự án học tập khi dùng may/might, không khẳng định vai trò của người trong ảnh.
+- **retrievalPractice**:
+  - **observableVsInference**:
+    - **visible**: Four people are working beside a large colourful mural in an art studio.
+    - **tentative**: They may be working together on an art class project.
+    - **questionVi**: Câu nào là suy đoán chứ không phải bằng chứng trực tiếp?
+    - **answer**: tentative
+  - **sequenceAnswer**:
+    - scene
+    - main_action
+    - spatial_details
+    - optional_inference
+  - **rebuildPromptVi**: Nhìn ảnh trong 10 giây; đóng câu mẫu và tự mô tả bằng bốn bước.
+- **transfer**:
+  - **taskVi**: Describe another scene of people making art. Use present continuous for the action and a spatial phrase for tools. Do not infer their names or specific assignment.
+  - **successCriteriaVi**:
+    - Nêu chính xác ít nhất hai hành động nhìn thấy
+    - Dùng be + V-ing đầy đủ cho hoạt động đang diễn ra
+    - Nêu vị trí của dụng cụ ở tiền cảnh hoặc hậu cảnh
+    - Dùng may/might khi suy luận về mục đích chưa thể kiểm chứng
+- **review**:
+  - **semanticTextStatus**: DRAFT_REQUIRES_ITEM_LEVEL_REVIEW
+  - **audioStatus**: BROWSER_TTS_OPTIONAL_NO_REFERENCED_AUDIO_REQUIRED
+  - **photoVisualStatus**: one_original_full_resolution_checked; further_independent_audit_pending
+  - **semanticAuditRound**: new-image-batch-2026-11-07-art-class
+  - **semanticAuditScope**: Single image visually inspected at supplied original resolution; written observations, grammar, lexical examples and model grounded in pictured details. Not independent semantic approval.
+  - **semanticGraphSha256**: de909590d90c05136dcc7d3420d2f6767ac28d61fea531d91a78a6b4736fc720

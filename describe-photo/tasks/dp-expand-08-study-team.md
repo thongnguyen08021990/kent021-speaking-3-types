@@ -1,0 +1,582 @@
+# dp-expand-08-study-team — Students Working Together Around a Laptop
+
+- **Dạng bài:** Describe a photo
+- **Level:** B1 · **Topic:** study-habits · **Status:** draft · **Revision:** 4
+- **Timing (giây):** {'learn': 0, 'practice': 55, 'challenge': 30, 'prep': 45}
+
+![Four students are sitting close together around a table. One student is pointing towards a laptop screen.](../photos/dp-expand-08-study-team.jpg)
+
+## Alt text
+
+Four students are sitting close together around a table. One student is pointing towards a laptop screen.
+
+## Observable facts (theo dữ liệu)
+
+- Four students are sitting close together around a table.
+- One student is pointing towards a laptop screen.
+- Another student is writing in a notebook.
+- Several books and notebooks are open on the table.
+- Bookshelves and glass partitions are visible behind the group.
+
+## Possible inferences (theo dữ liệu)
+
+- They may be working together on an assignment.
+
+## Prompt
+
+Describe this photograph. Begin with the overall scene; explain visible actions and positions before making any cautious inference.
+
+## Pedagogy (trong catalog)
+
+- **grammarRefs**:
+  - present-continuous
+  - place-prepositions
+  - possibility-modals
+- **analysisPrompt**: Start with what is clearly visible. Locate the main subjects, describe their actions and positions, and mark uncertain interpretations with may/might/seem.
+- **sentenceFrames**:
+  - The photograph shows ...
+  - In the foreground, ...
+  - On the left/right, ...
+  - In the background, ...
+  - They may be ...
+
+## Transfer prompt
+
+Describe another image with a different setting but the same sequence: overview, subjects, actions, spatial details, then cautious inference.
+
+## Photo teaching (pilotPhotoTeaching)
+
+- **taskId**: dp-expand-08-study-team
+- **reviewStatus**: draft
+- **descriptionSequence**:
+  - overall
+  - main_subject
+  - visible_actions
+  - spatial_details
+  - secondary_details
+  - cautious_inference
+- **observableFacts**:
+  - Four students are sitting close together around a table.
+  - One student is pointing towards a laptop screen.
+  - Another student is writing in a notebook.
+  - Several books and notebooks are open on the table.
+  - Bookshelves and glass partitions are visible behind the group.
+- **possibleInferences**:
+  - They may be working together on an assignment.
+- **guidedQuestions**:
+  - What is the group doing around the table?
+  - Who is pointing towards the laptop?
+  - Where are the other students and their notebooks?
+  - Which details suggest shared work rather than separate study?
+  - Could this be an assignment discussion, and why is that not certain?
+- **vocabularyTargets**:
+  - point at a screen
+  - take notes
+  - spread across the table
+  - group assignment
+- **grammarRefs**:
+  - present-continuous
+  - place-prepositions
+  - possibility-modals
+- **referenceDescription**: The picture shows four students studying around a table. On the left, one student is pointing at a laptop screen, while another is writing in a notebook on the right. Books, papers and a water bottle are spread across the table. The other students appear to be listening and watching the screen. They may be discussing a group assignment.
+- **evidencePolicy**: Keep visible observation distinct from interpretation; never invent names, destinations or private intentions.
+- **learnerActivities**:
+  - label-observable-facts
+  - order-description-moves
+  - select-language-frames
+  - record-first-take
+  - record-second-take
+  - describe-new-context
+- **transferPrompt**: Describe a different group-study scene and identify what suggests cooperation.
+- **referencePurpose**: Illustration of one defensible overall→actions→positions→details→hedged inference sequence; other accurate descriptions are acceptable.
+- **observationVsInferenceDrill**:
+  - **visibleClaims**:
+    - Four students are sitting close together around a table.
+    - One student is pointing towards a laptop screen.
+    - Another student is writing in a notebook.
+    - Several books and notebooks are open on the table.
+    - Bookshelves and glass partitions are visible behind the group.
+  - **tentativeClaims**:
+    - They may be working together on an assignment.
+  - **feedbackRule**: An unsupported conclusion must be reframed with may/might/could, not taught as certain fact.
+- **languageFunctions**:
+  - locate-the-scene
+  - identify-main-subject
+  - describe-actions
+  - position-and-details
+  - hedge-inference
+- **descriptionRehearsal**:
+  - [1]
+    - **step**: overview
+    - **prompt**: State the place or overall scene using only visible evidence.
+  - [2]
+    - **step**: main-action
+    - **prompt**: Use the present continuous for visible ongoing activity.
+  - [3]
+    - **step**: spatial-detail
+    - **prompt**: Add precise foreground/background and place expressions.
+  - [4]
+    - **step**: inference
+    - **prompt**: If useful, include one inference with may, might, could or seems; explain that it is uncertain.
+  - [5]
+    - **step**: independent-take
+    - **prompt**: Describe the photo in your own words without reading the model.
+- **modelDisclosure**: after-independent-first-attempt-or-recorded-skip
+- **wordCountModel**: 59
+- **deepLanguage**:
+  - **version**: 1.0-draft-image-grounded
+  - **assetId**: dp-expand-08-study-team
+  - **learningObjectiveVi**: Từ mô tả quan sát được đến 4–6 câu liên kết; sử dụng ngôn ngữ phù hợp ảnh, không học thuộc bài mẫu.
+  - **observationChecklist**:
+    - [1]
+      - **factRef**: 0
+      - **claim**: Four students are sitting close together around a table.
+      - **status**: visible_observation_from_source
+      - **learnerQuestionVi**: Chỉ vào chi tiết trong ảnh chứng minh phát biểu này.
+    - [2]
+      - **factRef**: 1
+      - **claim**: One student is pointing towards a laptop screen.
+      - **status**: visible_observation_from_source
+      - **learnerQuestionVi**: Chỉ vào chi tiết trong ảnh chứng minh phát biểu này.
+    - [3]
+      - **factRef**: 2
+      - **claim**: Another student is writing in a notebook.
+      - **status**: visible_observation_from_source
+      - **learnerQuestionVi**: Chỉ vào chi tiết trong ảnh chứng minh phát biểu này.
+    - [4]
+      - **factRef**: 3
+      - **claim**: Several books and notebooks are open on the table.
+      - **status**: visible_observation_from_source
+      - **learnerQuestionVi**: Chỉ vào chi tiết trong ảnh chứng minh phát biểu này.
+    - [5]
+      - **factRef**: 4
+      - **claim**: Bookshelves and glass partitions are visible behind the group.
+      - **status**: visible_observation_from_source
+      - **learnerQuestionVi**: Chỉ vào chi tiết trong ảnh chứng minh phát biểu này.
+  - **cautiousInferenceChecklist**:
+    - [1]
+      - **inferenceRef**: 0
+      - **claim**: They may be working together on an assignment.
+      - **learnerQuestionVi**: Thông tin nào chỉ là suy đoán? Hãy dùng may/might/seem.
+  - **vocabularyAndCollocations**:
+    - [1]
+      - **id**: dp-expand-08-study-team:lex:01
+      - **phrase**: point at a screen
+      - **meaningVi**: chỉ vào màn hình
+      - **kind**: action_chunk
+      - **evidence**:
+        - **type**: observable
+        - **factIndex**: 1
+        - **exactSourceFact**: One student is pointing towards a laptop screen.
+        - **semanticReviewNoteVi**: Đã đối chiếu với chi tiết ảnh và nguồn câu; chỉ là cách diễn đạt gợi ý, không khẳng định đây là duy nhất một cách mô tả đúng.
+      - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+      - **claimClass**: visible
+      - **usageInThisImageVi**: Point at chỉ cử chỉ bàn tay hướng về màn hình, không nói chắc nội dung trên đó.
+      - **groundedExampleSentence**: One student is pointing towards a laptop screen.
+      - **activeRecall**:
+        - **promptVi**: Nhìn ảnh, diễn đạt bằng tiếng Anh ý: “chỉ vào màn hình”.
+        - **answer**: point at a screen
+        - **acceptableVariationPolicy**: Đáp án gợi ý, không dùng exact-match để bác bỏ cách diễn đạt đúng khác.
+      - **transferPromptVi**: Áp dụng cụm “point at a screen” vào một ảnh khác có bối cảnh phù hợp; nếu không có chi tiết tương ứng, không được tự bịa.
+    - [2]
+      - **id**: dp-expand-08-study-team:lex:02
+      - **phrase**: take notes
+      - **meaningVi**: ghi chép
+      - **kind**: collocation
+      - **evidence**:
+        - **type**: observable
+        - **factIndex**: 2
+        - **exactSourceFact**: Another student is writing in a notebook.
+        - **semanticReviewNoteVi**: Đã đối chiếu với chi tiết ảnh và nguồn câu; chỉ là cách diễn đạt gợi ý, không khẳng định đây là duy nhất một cách mô tả đúng.
+      - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+      - **claimClass**: visible
+      - **usageInThisImageVi**: Take notes diễn tả hành động của người cầm bút bên phải.
+      - **groundedExampleSentence**: Another student is writing in a notebook.
+      - **activeRecall**:
+        - **promptVi**: Nhìn ảnh, diễn đạt bằng tiếng Anh ý: “ghi chép”.
+        - **answer**: take notes
+        - **acceptableVariationPolicy**: Đáp án gợi ý, không dùng exact-match để bác bỏ cách diễn đạt đúng khác.
+      - **transferPromptVi**: Áp dụng cụm “take notes” vào một ảnh khác có bối cảnh phù hợp; nếu không có chi tiết tương ứng, không được tự bịa.
+    - [3]
+      - **id**: dp-expand-08-study-team:lex:03
+      - **phrase**: open books and notebooks
+      - **meaningVi**: sách và vở đang được mở
+      - **kind**: spatial_expression
+      - **evidence**:
+        - **type**: observable
+        - **factIndex**: 3
+        - **exactSourceFact**: Several books and notebooks are open on the table.
+        - **semanticReviewNoteVi**: Đã đối chiếu với chi tiết ảnh và nguồn câu; chỉ là cách diễn đạt gợi ý, không khẳng định đây là duy nhất một cách mô tả đúng.
+      - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+      - **claimClass**: visible
+      - **usageInThisImageVi**: Câu gốc cho thấy sách và vở đang mở trên bàn, nhưng không mô tả chúng trải khắp mặt bàn. Open books and notebooks là một nhóm danh từ đã được xác nhận, còn spread across the table cần bằng chứng về cách phân bố đồ vật.
+      - **groundedExampleSentence**: Several books and notebooks are open on the table.
+      - **activeRecall**:
+        - **promptVi**: Diễn đạt bằng tiếng Anh: sách và vở đang mở trên mặt bàn, không tự thêm ý trải khắp bàn.
+        - **answer**: open books and notebooks
+        - **acceptableVariationPolicy**: Đáp án gợi ý, không dùng exact-match để bác bỏ cách diễn đạt đúng khác.
+      - **transferPromptVi**: Nhìn một ảnh lớp học khác, dùng open books and notebooks khi nhìn thấy sách vở mở và chỉ dùng spread across khi đồ vật thật sự nằm rải khắp bề mặt.
+    - [4]
+      - **id**: dp-expand-08-study-team:lex:04
+      - **phrase**: group assignment
+      - **meaningVi**: bài tập nhóm
+      - **kind**: noun_phrase
+      - **evidence**:
+        - **type**: inference
+        - **factIndex**: 0
+        - **exactSourceFact**: They may be working together on an assignment.
+        - **semanticReviewNoteVi**: Đây là suy đoán về mục đích/quan hệ; phải dùng may/might/seem, không trình bày như quan sát chắc chắn.
+      - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+      - **claimClass**: tentative
+      - **usageInThisImageVi**: Đây là suy đoán hợp lý về hoạt động, cần kèm may be.
+      - **groundedExampleSentence**: They may be working together on an assignment.
+      - **activeRecall**:
+        - **promptVi**: Nhìn ảnh, diễn đạt bằng tiếng Anh ý: “bài tập nhóm”.
+        - **answer**: group assignment
+        - **acceptableVariationPolicy**: Đáp án gợi ý, không dùng exact-match để bác bỏ cách diễn đạt đúng khác.
+      - **transferPromptVi**: Áp dụng cụm “group assignment” vào một ảnh khác có bối cảnh phù hợp; nếu không có chi tiết tương ứng, không được tự bịa.
+    - [5]
+      - **id**: dp-expand-08-study-team:lex:05
+      - **phrase**: gather around a laptop
+      - **meaningVi**: tụ lại quanh máy tính xách tay
+      - **kind**: action_chunk
+      - **evidence**:
+        - **type**: observable
+        - **factIndex**: 0
+        - **exactSourceFact**: Four students are sitting close together around a table.
+        - **semanticReviewNoteVi**: Đã đối chiếu với chi tiết ảnh và nguồn câu; chỉ là cách diễn đạt gợi ý, không khẳng định đây là duy nhất một cách mô tả đúng.
+      - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+      - **claimClass**: visible
+      - **usageInThisImageVi**: Gather around nhấn mạnh bố cục mọi người hướng về một màn hình.
+      - **groundedExampleSentence**: Four students are sitting close together around a table.
+      - **activeRecall**:
+        - **promptVi**: Nhìn ảnh, diễn đạt bằng tiếng Anh ý: “tụ lại quanh máy tính xách tay”.
+        - **answer**: gather around a laptop
+        - **acceptableVariationPolicy**: Đáp án gợi ý, không dùng exact-match để bác bỏ cách diễn đạt đúng khác.
+      - **transferPromptVi**: Áp dụng cụm “gather around a laptop” vào một ảnh khác có bối cảnh phù hợp; nếu không có chi tiết tương ứng, không được tự bịa.
+  - **grammarInContext**:
+    - [1]
+      - **theoryRef**: present-continuous
+      - **title**: Present Continuous — hoạt động đang diễn ra
+      - **pattern**: S + am/is/are + V-ing
+      - **imageEvidenceRef**:
+        - **type**: observable
+        - **index**: 0
+      - **example**: Four students are sitting close together around a table.
+      - **focusText**: are sitting
+      - **useInThisPhotoVi**: Trong “Four students are sitting close together around a table.”, cụm “are sitting” gồm are + V-ing, dùng để mô tả hành động đang diễn ra tại thời điểm chụp. Học viên phải giữ cả trợ động từ và động từ V-ing; hình ảnh không cho biết người này thường làm việc đó hay không.
+      - **commonErrorVi**: Sai: thay “are sitting” bằng V nguyên mẫu hoặc bỏ are; chủ ngữ và are phải hòa hợp số ít/số nhiều, còn động từ chính giữ dạng V-ing.
+      - **activeRecall**:
+        - **prompt**: Four students ____ close together around a table.
+        - **answer**: are sitting
+        - **explanationVi**: Trong “Four students are sitting close together around a table.”, cụm “are sitting” gồm are + V-ing, dùng để mô tả hành động đang diễn ra tại thời điểm chụp. Học viên phải giữ cả trợ động từ và động từ V-ing; hình ảnh không cho biết người này thường làm việc đó hay không.
+      - **transferPromptVi**: Tạo một câu mới theo cấu trúc trên về bối cảnh khác; giữ nguyên ranh giới giữa quan sát và suy đoán.
+    - [2]
+      - **theoryRef**: place-prepositions
+      - **title**: Spatial prepositions — vị trí trong ảnh
+      - **pattern**: in / on / at / beside / behind / near / across + noun phrase
+      - **imageEvidenceRef**:
+        - **type**: observable
+        - **index**: 4
+      - **example**: Bookshelves and glass partitions are visible behind the group.
+      - **focusText**: behind
+      - **useInThisPhotoVi**: Trong câu nguồn, behind chỉ quan hệ không gian giữa những đối tượng đang hiện diện trong ảnh. Dùng để tạo sơ đồ tiền cảnh, hậu cảnh, trái/phải; giới từ phải phù hợp vật thể thực sự.
+      - **commonErrorVi**: Không hoán đổi on, in, at hoặc beside/behind chỉ để có câu dài hơn.
+      - **activeRecall**:
+        - **prompt**: Bookshelves and glass partitions are visible ____ the group.
+        - **answer**: behind
+        - **explanationVi**: Trong câu nguồn, behind chỉ quan hệ không gian giữa những đối tượng đang hiện diện trong ảnh. Dùng để tạo sơ đồ tiền cảnh, hậu cảnh, trái/phải; giới từ phải phù hợp vật thể thực sự.
+      - **transferPromptVi**: Tạo một câu mới theo cấu trúc trên về bối cảnh khác; giữ nguyên ranh giới giữa quan sát và suy đoán.
+    - [3]
+      - **theoryRef**: possibility-modals
+      - **title**: Cautious inference — suy đoán có điều kiện
+      - **pattern**: S + may/might/could + base verb
+      - **imageEvidenceRef**:
+        - **type**: inference
+        - **index**: 0
+      - **example**: They may be working together on an assignment.
+      - **focusText**: may
+      - **useInThisPhotoVi**: Trong câu nguồn, may đánh dấu mức độ chắc chắn hạn chế: người học không thể nhìn thấy mục đích thật. Đánh dấu suy đoán về mục đích/quan hệ, không trình bày như sự thật đã nhìn thấy.
+      - **commonErrorVi**: Không dùng "may to + verb" hoặc nói chắc điều không thể nhìn thấy.
+      - **activeRecall**:
+        - **prompt**: They ____ be working together on an assignment.
+        - **answer**: may
+        - **explanationVi**: Trong câu nguồn, may đánh dấu mức độ chắc chắn hạn chế: người học không thể nhìn thấy mục đích thật. Đánh dấu suy đoán về mục đích/quan hệ, không trình bày như sự thật đã nhìn thấy.
+      - **transferPromptVi**: Tạo một câu mới theo cấu trúc trên về bối cảnh khác; giữ nguyên ranh giới giữa quan sát và suy đoán.
+  - **exam30SecondModel**:
+    - **text**: This picture shows four young people studying together at a table. One person is pointing towards a laptop screen, while another is writing in a notebook. Several books and papers are spread across the table. The others are looking at the screen and talking. They may be working together on an assignment or reviewing something on the laptop.
+    - **wordCount**: 58
+    - **prepSeconds**: 45
+    - **responseSeconds**: 30
+    - **purpose**: one_possible_response_not_single_correct_answer
+    - **modelDisclosure**: after_first_take_or_explicit_skip
+  - **claimSafetyVi**: Không xác nhận họ là bạn học cùng lớp hoặc nội dung trên màn hình.
+  - **independentSpeakingPlan**:
+    - [1]
+      - **move**: scene
+      - **instructionVi**: Nói 1 câu giới thiệu khung cảnh dựa vào những gì nhìn thấy.
+    - [2]
+      - **move**: main_action
+      - **instructionVi**: Nói 1–2 câu về người/vật và hành động chính bằng hiện tại tiếp diễn.
+    - [3]
+      - **move**: spatial_details
+      - **instructionVi**: Nói 1 câu làm rõ vị trí và một chi tiết phụ.
+    - [4]
+      - **move**: optional_inference
+      - **instructionVi**: Nếu còn thời gian, đưa ra 1 suy đoán dè dặt và không gán ý định chắc chắn.
+  - **retrievalPractice**:
+    - **observableVsInference**:
+      - **visible**: Four students are sitting close together around a table.
+      - **tentative**: They may be working together on an assignment.
+      - **questionVi**: Trong hai phát biểu, phát biểu nào chỉ là suy đoán?
+      - **answer**: tentative
+    - **sequenceAnswer**:
+      - scene
+      - main_action
+      - spatial_details
+      - optional_inference
+    - **rebuildPromptVi**: Nhìn lại ảnh 10 giây, sau đó nói mà không đọc bài mẫu.
+  - **transfer**:
+    - **taskVi**: Describe a different group-study scene and identify what suggests cooperation.
+    - **successCriteriaVi**:
+      - Mô tả đúng chi tiết nhìn thấy
+      - Dùng ít nhất một hành động V-ing
+      - Dùng một cụm chỉ vị trí
+      - Không biến suy đoán thành sự thật
+  - **review**:
+    - **semanticTextStatus**: DRAFT_REQUIRES_ITEM_LEVEL_REVIEW
+    - **audioStatus**: BROWSER_TTS_OPTIONAL_NO_REFERENCED_AUDIO_REQUIRED
+    - **photoVisualStatus**: contact_sheet_plus_targeted_fullsize_revision; final_fullsize_item_signoff_pending
+    - **semanticAuditRound**: 2026-11-07-deep-lexical-and-grammar-regression
+    - **semanticAuditScope**: Targeted semantic corrections verified against exact photo fact sentences, inference dependencies and learning drills; no audio claim and not a final approval.
+    - **semanticGraphSha256**: 5d825bfe49de18da361bddc18446a1630f9ad3d8f476d52da11973414c737231
+- **taskRevision**: 4
+
+## Deep teaching V56
+
+- **version**: 1.0-draft-image-grounded
+- **assetId**: dp-expand-08-study-team
+- **learningObjectiveVi**: Từ mô tả quan sát được đến 4–6 câu liên kết; sử dụng ngôn ngữ phù hợp ảnh, không học thuộc bài mẫu.
+- **observationChecklist**:
+  - [1]
+    - **factRef**: 0
+    - **claim**: Four students are sitting close together around a table.
+    - **status**: visible_observation_from_source
+    - **learnerQuestionVi**: Chỉ vào chi tiết trong ảnh chứng minh phát biểu này.
+  - [2]
+    - **factRef**: 1
+    - **claim**: One student is pointing towards a laptop screen.
+    - **status**: visible_observation_from_source
+    - **learnerQuestionVi**: Chỉ vào chi tiết trong ảnh chứng minh phát biểu này.
+  - [3]
+    - **factRef**: 2
+    - **claim**: Another student is writing in a notebook.
+    - **status**: visible_observation_from_source
+    - **learnerQuestionVi**: Chỉ vào chi tiết trong ảnh chứng minh phát biểu này.
+  - [4]
+    - **factRef**: 3
+    - **claim**: Several books and notebooks are open on the table.
+    - **status**: visible_observation_from_source
+    - **learnerQuestionVi**: Chỉ vào chi tiết trong ảnh chứng minh phát biểu này.
+  - [5]
+    - **factRef**: 4
+    - **claim**: Bookshelves and glass partitions are visible behind the group.
+    - **status**: visible_observation_from_source
+    - **learnerQuestionVi**: Chỉ vào chi tiết trong ảnh chứng minh phát biểu này.
+- **cautiousInferenceChecklist**:
+  - [1]
+    - **inferenceRef**: 0
+    - **claim**: They may be working together on an assignment.
+    - **learnerQuestionVi**: Thông tin nào chỉ là suy đoán? Hãy dùng may/might/seem.
+- **vocabularyAndCollocations**:
+  - [1]
+    - **id**: dp-expand-08-study-team:lex:01
+    - **phrase**: point at a screen
+    - **meaningVi**: chỉ vào màn hình
+    - **kind**: action_chunk
+    - **evidence**:
+      - **type**: observable
+      - **factIndex**: 1
+      - **exactSourceFact**: One student is pointing towards a laptop screen.
+      - **semanticReviewNoteVi**: Đã đối chiếu với chi tiết ảnh và nguồn câu; chỉ là cách diễn đạt gợi ý, không khẳng định đây là duy nhất một cách mô tả đúng.
+    - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+    - **claimClass**: visible
+    - **usageInThisImageVi**: Point at chỉ cử chỉ bàn tay hướng về màn hình, không nói chắc nội dung trên đó.
+    - **groundedExampleSentence**: One student is pointing towards a laptop screen.
+    - **activeRecall**:
+      - **promptVi**: Nhìn ảnh, diễn đạt bằng tiếng Anh ý: “chỉ vào màn hình”.
+      - **answer**: point at a screen
+      - **acceptableVariationPolicy**: Đáp án gợi ý, không dùng exact-match để bác bỏ cách diễn đạt đúng khác.
+    - **transferPromptVi**: Áp dụng cụm “point at a screen” vào một ảnh khác có bối cảnh phù hợp; nếu không có chi tiết tương ứng, không được tự bịa.
+  - [2]
+    - **id**: dp-expand-08-study-team:lex:02
+    - **phrase**: take notes
+    - **meaningVi**: ghi chép
+    - **kind**: collocation
+    - **evidence**:
+      - **type**: observable
+      - **factIndex**: 2
+      - **exactSourceFact**: Another student is writing in a notebook.
+      - **semanticReviewNoteVi**: Đã đối chiếu với chi tiết ảnh và nguồn câu; chỉ là cách diễn đạt gợi ý, không khẳng định đây là duy nhất một cách mô tả đúng.
+    - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+    - **claimClass**: visible
+    - **usageInThisImageVi**: Take notes diễn tả hành động của người cầm bút bên phải.
+    - **groundedExampleSentence**: Another student is writing in a notebook.
+    - **activeRecall**:
+      - **promptVi**: Nhìn ảnh, diễn đạt bằng tiếng Anh ý: “ghi chép”.
+      - **answer**: take notes
+      - **acceptableVariationPolicy**: Đáp án gợi ý, không dùng exact-match để bác bỏ cách diễn đạt đúng khác.
+    - **transferPromptVi**: Áp dụng cụm “take notes” vào một ảnh khác có bối cảnh phù hợp; nếu không có chi tiết tương ứng, không được tự bịa.
+  - [3]
+    - **id**: dp-expand-08-study-team:lex:03
+    - **phrase**: open books and notebooks
+    - **meaningVi**: sách và vở đang được mở
+    - **kind**: spatial_expression
+    - **evidence**:
+      - **type**: observable
+      - **factIndex**: 3
+      - **exactSourceFact**: Several books and notebooks are open on the table.
+      - **semanticReviewNoteVi**: Đã đối chiếu với chi tiết ảnh và nguồn câu; chỉ là cách diễn đạt gợi ý, không khẳng định đây là duy nhất một cách mô tả đúng.
+    - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+    - **claimClass**: visible
+    - **usageInThisImageVi**: Câu gốc cho thấy sách và vở đang mở trên bàn, nhưng không mô tả chúng trải khắp mặt bàn. Open books and notebooks là một nhóm danh từ đã được xác nhận, còn spread across the table cần bằng chứng về cách phân bố đồ vật.
+    - **groundedExampleSentence**: Several books and notebooks are open on the table.
+    - **activeRecall**:
+      - **promptVi**: Diễn đạt bằng tiếng Anh: sách và vở đang mở trên mặt bàn, không tự thêm ý trải khắp bàn.
+      - **answer**: open books and notebooks
+      - **acceptableVariationPolicy**: Đáp án gợi ý, không dùng exact-match để bác bỏ cách diễn đạt đúng khác.
+    - **transferPromptVi**: Nhìn một ảnh lớp học khác, dùng open books and notebooks khi nhìn thấy sách vở mở và chỉ dùng spread across khi đồ vật thật sự nằm rải khắp bề mặt.
+  - [4]
+    - **id**: dp-expand-08-study-team:lex:04
+    - **phrase**: group assignment
+    - **meaningVi**: bài tập nhóm
+    - **kind**: noun_phrase
+    - **evidence**:
+      - **type**: inference
+      - **factIndex**: 0
+      - **exactSourceFact**: They may be working together on an assignment.
+      - **semanticReviewNoteVi**: Đây là suy đoán về mục đích/quan hệ; phải dùng may/might/seem, không trình bày như quan sát chắc chắn.
+    - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+    - **claimClass**: tentative
+    - **usageInThisImageVi**: Đây là suy đoán hợp lý về hoạt động, cần kèm may be.
+    - **groundedExampleSentence**: They may be working together on an assignment.
+    - **activeRecall**:
+      - **promptVi**: Nhìn ảnh, diễn đạt bằng tiếng Anh ý: “bài tập nhóm”.
+      - **answer**: group assignment
+      - **acceptableVariationPolicy**: Đáp án gợi ý, không dùng exact-match để bác bỏ cách diễn đạt đúng khác.
+    - **transferPromptVi**: Áp dụng cụm “group assignment” vào một ảnh khác có bối cảnh phù hợp; nếu không có chi tiết tương ứng, không được tự bịa.
+  - [5]
+    - **id**: dp-expand-08-study-team:lex:05
+    - **phrase**: gather around a laptop
+    - **meaningVi**: tụ lại quanh máy tính xách tay
+    - **kind**: action_chunk
+    - **evidence**:
+      - **type**: observable
+      - **factIndex**: 0
+      - **exactSourceFact**: Four students are sitting close together around a table.
+      - **semanticReviewNoteVi**: Đã đối chiếu với chi tiết ảnh và nguồn câu; chỉ là cách diễn đạt gợi ý, không khẳng định đây là duy nhất một cách mô tả đúng.
+    - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+    - **claimClass**: visible
+    - **usageInThisImageVi**: Gather around nhấn mạnh bố cục mọi người hướng về một màn hình.
+    - **groundedExampleSentence**: Four students are sitting close together around a table.
+    - **activeRecall**:
+      - **promptVi**: Nhìn ảnh, diễn đạt bằng tiếng Anh ý: “tụ lại quanh máy tính xách tay”.
+      - **answer**: gather around a laptop
+      - **acceptableVariationPolicy**: Đáp án gợi ý, không dùng exact-match để bác bỏ cách diễn đạt đúng khác.
+    - **transferPromptVi**: Áp dụng cụm “gather around a laptop” vào một ảnh khác có bối cảnh phù hợp; nếu không có chi tiết tương ứng, không được tự bịa.
+- **grammarInContext**:
+  - [1]
+    - **theoryRef**: present-continuous
+    - **title**: Present Continuous — hoạt động đang diễn ra
+    - **pattern**: S + am/is/are + V-ing
+    - **imageEvidenceRef**:
+      - **type**: observable
+      - **index**: 0
+    - **example**: Four students are sitting close together around a table.
+    - **focusText**: are sitting
+    - **useInThisPhotoVi**: Trong “Four students are sitting close together around a table.”, cụm “are sitting” gồm are + V-ing, dùng để mô tả hành động đang diễn ra tại thời điểm chụp. Học viên phải giữ cả trợ động từ và động từ V-ing; hình ảnh không cho biết người này thường làm việc đó hay không.
+    - **commonErrorVi**: Sai: thay “are sitting” bằng V nguyên mẫu hoặc bỏ are; chủ ngữ và are phải hòa hợp số ít/số nhiều, còn động từ chính giữ dạng V-ing.
+    - **activeRecall**:
+      - **prompt**: Four students ____ close together around a table.
+      - **answer**: are sitting
+      - **explanationVi**: Trong “Four students are sitting close together around a table.”, cụm “are sitting” gồm are + V-ing, dùng để mô tả hành động đang diễn ra tại thời điểm chụp. Học viên phải giữ cả trợ động từ và động từ V-ing; hình ảnh không cho biết người này thường làm việc đó hay không.
+    - **transferPromptVi**: Tạo một câu mới theo cấu trúc trên về bối cảnh khác; giữ nguyên ranh giới giữa quan sát và suy đoán.
+  - [2]
+    - **theoryRef**: place-prepositions
+    - **title**: Spatial prepositions — vị trí trong ảnh
+    - **pattern**: in / on / at / beside / behind / near / across + noun phrase
+    - **imageEvidenceRef**:
+      - **type**: observable
+      - **index**: 4
+    - **example**: Bookshelves and glass partitions are visible behind the group.
+    - **focusText**: behind
+    - **useInThisPhotoVi**: Trong câu nguồn, behind chỉ quan hệ không gian giữa những đối tượng đang hiện diện trong ảnh. Dùng để tạo sơ đồ tiền cảnh, hậu cảnh, trái/phải; giới từ phải phù hợp vật thể thực sự.
+    - **commonErrorVi**: Không hoán đổi on, in, at hoặc beside/behind chỉ để có câu dài hơn.
+    - **activeRecall**:
+      - **prompt**: Bookshelves and glass partitions are visible ____ the group.
+      - **answer**: behind
+      - **explanationVi**: Trong câu nguồn, behind chỉ quan hệ không gian giữa những đối tượng đang hiện diện trong ảnh. Dùng để tạo sơ đồ tiền cảnh, hậu cảnh, trái/phải; giới từ phải phù hợp vật thể thực sự.
+    - **transferPromptVi**: Tạo một câu mới theo cấu trúc trên về bối cảnh khác; giữ nguyên ranh giới giữa quan sát và suy đoán.
+  - [3]
+    - **theoryRef**: possibility-modals
+    - **title**: Cautious inference — suy đoán có điều kiện
+    - **pattern**: S + may/might/could + base verb
+    - **imageEvidenceRef**:
+      - **type**: inference
+      - **index**: 0
+    - **example**: They may be working together on an assignment.
+    - **focusText**: may
+    - **useInThisPhotoVi**: Trong câu nguồn, may đánh dấu mức độ chắc chắn hạn chế: người học không thể nhìn thấy mục đích thật. Đánh dấu suy đoán về mục đích/quan hệ, không trình bày như sự thật đã nhìn thấy.
+    - **commonErrorVi**: Không dùng "may to + verb" hoặc nói chắc điều không thể nhìn thấy.
+    - **activeRecall**:
+      - **prompt**: They ____ be working together on an assignment.
+      - **answer**: may
+      - **explanationVi**: Trong câu nguồn, may đánh dấu mức độ chắc chắn hạn chế: người học không thể nhìn thấy mục đích thật. Đánh dấu suy đoán về mục đích/quan hệ, không trình bày như sự thật đã nhìn thấy.
+    - **transferPromptVi**: Tạo một câu mới theo cấu trúc trên về bối cảnh khác; giữ nguyên ranh giới giữa quan sát và suy đoán.
+- **exam30SecondModel**:
+  - **text**: This picture shows four young people studying together at a table. One person is pointing towards a laptop screen, while another is writing in a notebook. Several books and papers are spread across the table. The others are looking at the screen and talking. They may be working together on an assignment or reviewing something on the laptop.
+  - **wordCount**: 58
+  - **prepSeconds**: 45
+  - **responseSeconds**: 30
+  - **purpose**: one_possible_response_not_single_correct_answer
+  - **modelDisclosure**: after_first_take_or_explicit_skip
+- **claimSafetyVi**: Không xác nhận họ là bạn học cùng lớp hoặc nội dung trên màn hình.
+- **independentSpeakingPlan**:
+  - [1]
+    - **move**: scene
+    - **instructionVi**: Nói 1 câu giới thiệu khung cảnh dựa vào những gì nhìn thấy.
+  - [2]
+    - **move**: main_action
+    - **instructionVi**: Nói 1–2 câu về người/vật và hành động chính bằng hiện tại tiếp diễn.
+  - [3]
+    - **move**: spatial_details
+    - **instructionVi**: Nói 1 câu làm rõ vị trí và một chi tiết phụ.
+  - [4]
+    - **move**: optional_inference
+    - **instructionVi**: Nếu còn thời gian, đưa ra 1 suy đoán dè dặt và không gán ý định chắc chắn.
+- **retrievalPractice**:
+  - **observableVsInference**:
+    - **visible**: Four students are sitting close together around a table.
+    - **tentative**: They may be working together on an assignment.
+    - **questionVi**: Trong hai phát biểu, phát biểu nào chỉ là suy đoán?
+    - **answer**: tentative
+  - **sequenceAnswer**:
+    - scene
+    - main_action
+    - spatial_details
+    - optional_inference
+  - **rebuildPromptVi**: Nhìn lại ảnh 10 giây, sau đó nói mà không đọc bài mẫu.
+- **transfer**:
+  - **taskVi**: Describe a different group-study scene and identify what suggests cooperation.
+  - **successCriteriaVi**:
+    - Mô tả đúng chi tiết nhìn thấy
+    - Dùng ít nhất một hành động V-ing
+    - Dùng một cụm chỉ vị trí
+    - Không biến suy đoán thành sự thật
+- **review**:
+  - **semanticTextStatus**: DRAFT_REQUIRES_ITEM_LEVEL_REVIEW
+  - **audioStatus**: BROWSER_TTS_OPTIONAL_NO_REFERENCED_AUDIO_REQUIRED
+  - **photoVisualStatus**: contact_sheet_plus_targeted_fullsize_revision; final_fullsize_item_signoff_pending
+  - **semanticAuditRound**: 2026-11-07-deep-lexical-and-grammar-regression
+  - **semanticAuditScope**: Targeted semantic corrections verified against exact photo fact sentences, inference dependencies and learning drills; no audio claim and not a final approval.
+  - **semanticGraphSha256**: 5d825bfe49de18da361bddc18446a1630f9ad3d8f476d52da11973414c737231

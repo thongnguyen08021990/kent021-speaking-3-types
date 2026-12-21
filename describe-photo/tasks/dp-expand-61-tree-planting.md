@@ -1,0 +1,639 @@
+# dp-expand-61-tree-planting — Planting Trees in a Neighbourhood Park
+
+- **Dạng bài:** Describe a photo
+- **Level:** A2 · **Topic:** community-events · **Status:** draft · **Revision:** 2
+- **Timing (giây):** {'learn': 0, 'practice': 45, 'challenge': 30, 'prep': 45}
+
+![The photograph shows three people planting a young tree outdoors. Two people are working around a small tree in a patch of soil.](../photos/dp-expand-61-tree-planting.jpg)
+
+## Alt text
+
+The photograph shows three people planting a young tree outdoors. Two people are working around a small tree in a patch of soil.
+
+## Observable facts (theo dữ liệu)
+
+- The photograph shows three people planting a young tree outdoors.
+- Two people are working around a small tree in a patch of soil.
+- A grey bucket is on the ground beside the planting spot.
+- There are gardening tools and loose soil around the tree.
+- A green park with paths and benches is visible behind them.
+
+## Possible inferences (theo dữ liệu)
+
+- The group might be taking part in a community planting activity.
+
+## Prompt
+
+Describe the main subjects, visible actions and spatial details in the photograph. Separate observation from possible interpretations.
+
+## Pedagogy (trong catalog)
+
+- **grammarRefs**:
+  - present-continuous
+  - there-is-are
+  - place-prepositions
+  - possibility-modals
+- **analysisPrompt**: Identify what is actually visible. Do not infer personal relationships, exact jobs, intentions, locations or successful processes from one still photograph.
+- **sentenceFrames**:
+  - The photograph shows ...
+  - The person is ...ing ...
+  - On / beside / near ..., ...
+  - There are ...
+  - The group might be ...
+
+## Transfer prompt
+
+Describe another image that differs from planting trees in a neighbourhood park; explain its foreground, background and visible action without claiming anything you cannot see.
+
+## Photo teaching (pilotPhotoTeaching)
+
+- **taskId**: dp-expand-61-tree-planting
+- **reviewStatus**: draft
+- **descriptionSequence**:
+  - overall
+  - main_subject
+  - visible_actions
+  - spatial_details
+  - secondary_details
+  - cautious_inference
+- **observableFacts**:
+  - The photograph shows three people planting a young tree outdoors.
+  - Two people are working around a small tree in a patch of soil.
+  - A grey bucket is on the ground beside the planting spot.
+  - There are gardening tools and loose soil around the tree.
+  - A green park with paths and benches is visible behind them.
+- **possibleInferences**:
+  - The group might be taking part in a community planting activity.
+- **guidedQuestions**:
+  - What objects in the picture support the overview: “The photograph shows three people planting a young tree outdoors.”?
+  - What is the visible action in this scene? “Two people are working around a small tree in a patch of soil.”
+  - Where is this object located? “A grey bucket is on the ground beside the planting spot.”
+  - Which additional items are present? “There are gardening tools and loose soil around the tree.”
+  - Which part of “The group might be taking part in a community planting activity.” cannot be confirmed from the image?
+- **vocabularyTargets**:
+  - young sapling
+  - planting hole
+  - gardening shovel
+  - in the background
+  - might be
+- **grammarRefs**:
+  - present-continuous
+  - there-is-are
+  - place-prepositions
+  - possibility-modals
+- **referenceDescription**: The photograph shows three people planting a young tree outdoors. Two people are working around a small tree in a patch of soil. A grey bucket is on the ground beside the planting spot. There are gardening tools and loose soil around the tree. A green park with paths and benches is visible behind them. The group might be taking part in a community planting activity.
+- **evidencePolicy**: State observations as observations; hedge plausible but unverifiable purposes, roles, relationships or outcomes.
+- **learnerActivities**:
+  - label-observable-facts
+  - order-description-moves
+  - select-language-frames
+  - record-first-take
+  - record-second-take
+  - describe-new-context
+- **transferPrompt**: Describe another image that differs from planting trees in a neighbourhood park; explain its foreground, background and visible action without claiming anything you cannot see.
+- **referencePurpose**: An illustrative description after an independent attempt; multiple truthful descriptions are valid.
+- **observationVsInferenceDrill**:
+  - **visibleClaims**:
+    - The photograph shows three people planting a young tree outdoors.
+    - Two people are working around a small tree in a patch of soil.
+    - A grey bucket is on the ground beside the planting spot.
+    - There are gardening tools and loose soil around the tree.
+    - A green park with paths and benches is visible behind them.
+  - **tentativeClaims**:
+    - The group might be taking part in a community planting activity.
+  - **feedbackRule**: Over-specific claims unsupported by the photo should be removed or introduced with may/might/could and explicit uncertainty.
+- **languageFunctions**:
+  - locate-the-scene
+  - identify-main-subject
+  - describe-actions
+  - position-and-details
+  - hedge-inference
+- **descriptionRehearsal**:
+  - [1]
+    - **step**: overview
+    - **prompt**: State the overall scene using only identifiable elements in the photo.
+  - [2]
+    - **step**: main-action
+    - **prompt**: Name one visible subject and say what that person is doing.
+  - [3]
+    - **step**: spatial-detail
+    - **prompt**: Use a location phrase and add a relevant object or background detail.
+  - [4]
+    - **step**: inference
+    - **prompt**: If helpful, cautiously suggest a possible purpose using may or might.
+  - [5]
+    - **step**: independent-take
+    - **prompt**: Look at the photo again and describe it without memorising the model.
+- **modelDisclosure**: after-independent-first-attempt-or-recorded-skip
+- **wordCountModel**: 66
+- **deepLanguage**:
+  - **version**: 1.0-draft-image-grounded
+  - **assetId**: dp-expand-61-tree-planting
+  - **learningObjectiveVi**: Tạo một phần mô tả tự nhiên gồm bao quát, hành động, vị trí, chi tiết và suy đoán có kiểm soát từ chính bức ảnh này.
+  - **observationChecklist**:
+    - [1]
+      - **factRef**: 0
+      - **claim**: The photograph shows three people planting a young tree outdoors.
+      - **status**: contact_sheet_screened_not_final_fullsize_verified
+      - **learnerQuestionVi**: Chỉ vào đúng đối tượng hoặc chi tiết trong ảnh chứng minh phát biểu này.
+    - [2]
+      - **factRef**: 1
+      - **claim**: Two people are working around a small tree in a patch of soil.
+      - **status**: contact_sheet_screened_not_final_fullsize_verified
+      - **learnerQuestionVi**: Chỉ vào đúng đối tượng hoặc chi tiết trong ảnh chứng minh phát biểu này.
+    - [3]
+      - **factRef**: 2
+      - **claim**: A grey bucket is on the ground beside the planting spot.
+      - **status**: contact_sheet_screened_not_final_fullsize_verified
+      - **learnerQuestionVi**: Chỉ vào đúng đối tượng hoặc chi tiết trong ảnh chứng minh phát biểu này.
+    - [4]
+      - **factRef**: 3
+      - **claim**: There are gardening tools and loose soil around the tree.
+      - **status**: contact_sheet_screened_not_final_fullsize_verified
+      - **learnerQuestionVi**: Chỉ vào đúng đối tượng hoặc chi tiết trong ảnh chứng minh phát biểu này.
+    - [5]
+      - **factRef**: 4
+      - **claim**: A green park with paths and benches is visible behind them.
+      - **status**: contact_sheet_screened_not_final_fullsize_verified
+      - **learnerQuestionVi**: Chỉ vào đúng đối tượng hoặc chi tiết trong ảnh chứng minh phát biểu này.
+  - **cautiousInferenceChecklist**:
+    - [1]
+      - **inferenceRef**: 0
+      - **claim**: The group might be taking part in a community planting activity.
+      - **learnerQuestionVi**: Phần nào trong câu chỉ là suy đoán? Vì sao không thể kết luận chắc chắn?
+  - **vocabularyAndCollocations**:
+    - [1]
+      - **id**: dp-expand-61-tree-planting:lex:01
+      - **phrase**: young sapling
+      - **meaningVi**: cây non
+      - **kind**: collocation
+      - **evidence**:
+        - **type**: observable
+        - **factIndex**: 0
+        - **exactSourceFact**: The photograph shows three people planting a young tree outdoors.
+        - **semanticReviewNoteVi**: Đã đối chiếu thuật ngữ, câu luyện tập và factRef trên ảnh tổng hợp 56 cảnh; ảnh gốc từng mục và mức độ tự nhiên của diễn đạt vẫn cần kiểm định cuối trước khi Academic APPROVED.
+      - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+      - **claimClass**: visible
+      - **usageInThisImageVi**: “young sapling” diễn đạt cây non trong chính bối cảnh ảnh. Chi tiết làm căn cứ: “The photograph shows three people planting a young tree outdoors.”. Không mở rộng thành nghề nghiệp, động cơ hay kết quả không thể nhìn thấy.
+      - **groundedExampleSentence**: Three people are working around a young sapling in the park.
+      - **activeRecall**:
+        - **promptVi**: Nhìn ảnh, nói cụm tiếng Anh cho “cây non”.
+        - **answer**: young sapling
+        - **acceptableVariationPolicy**: Đây là cụm gợi ý; chấp nhận diễn đạt tương đương đúng, không chấm exact-match.
+      - **transferPromptVi**: Hãy tìm một bức ảnh khác phù hợp để dùng “young sapling”, rồi viết một câu đúng với chi tiết nhìn thấy, không bịa thêm bối cảnh.
+      - **exampleEvidenceMode**: authored_image_grounded_paraphrase_draft
+      - **exampleEvidenceSourceFact**: The photograph shows three people planting a young tree outdoors.
+    - [2]
+      - **id**: dp-expand-61-tree-planting:lex:02
+      - **phrase**: planting hole
+      - **meaningVi**: hố trồng cây
+      - **kind**: noun_phrase
+      - **evidence**:
+        - **type**: observable
+        - **factIndex**: 0
+        - **exactSourceFact**: The photograph shows three people planting a young tree outdoors.
+        - **semanticReviewNoteVi**: Đã đối chiếu thuật ngữ, câu luyện tập và factRef trên ảnh tổng hợp 56 cảnh; ảnh gốc từng mục và mức độ tự nhiên của diễn đạt vẫn cần kiểm định cuối trước khi Academic APPROVED.
+      - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+      - **claimClass**: visible
+      - **usageInThisImageVi**: “planting hole” diễn đạt hố trồng cây trong chính bối cảnh ảnh. Chi tiết làm căn cứ: “The photograph shows three people planting a young tree outdoors.”. Không mở rộng thành nghề nghiệp, động cơ hay kết quả không thể nhìn thấy.
+      - **groundedExampleSentence**: The group is placing a young tree into a planting hole.
+      - **activeRecall**:
+        - **promptVi**: Nhìn ảnh, nói cụm tiếng Anh cho “hố trồng cây”.
+        - **answer**: planting hole
+        - **acceptableVariationPolicy**: Đây là cụm gợi ý; chấp nhận diễn đạt tương đương đúng, không chấm exact-match.
+      - **transferPromptVi**: Hãy tìm một bức ảnh khác phù hợp để dùng “planting hole”, rồi viết một câu đúng với chi tiết nhìn thấy, không bịa thêm bối cảnh.
+      - **exampleEvidenceMode**: authored_image_grounded_paraphrase_draft
+      - **exampleEvidenceSourceFact**: The photograph shows three people planting a young tree outdoors.
+    - [3]
+      - **id**: dp-expand-61-tree-planting:lex:03
+      - **phrase**: gardening shovel
+      - **meaningVi**: xẻng làm vườn
+      - **kind**: noun_phrase
+      - **evidence**:
+        - **type**: observable
+        - **factIndex**: 3
+        - **exactSourceFact**: There are gardening tools and loose soil around the tree.
+        - **semanticReviewNoteVi**: Đã đối chiếu thuật ngữ, câu luyện tập và factRef trên ảnh tổng hợp 56 cảnh; ảnh gốc từng mục và mức độ tự nhiên của diễn đạt vẫn cần kiểm định cuối trước khi Academic APPROVED.
+      - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+      - **claimClass**: visible
+      - **usageInThisImageVi**: “gardening shovel” diễn đạt xẻng làm vườn trong chính bối cảnh ảnh. Chi tiết làm căn cứ: “There are gardening tools and loose soil around the tree.”. Không mở rộng thành nghề nghiệp, động cơ hay kết quả không thể nhìn thấy.
+      - **groundedExampleSentence**: A gardening shovel rests near the soil around the tree.
+      - **activeRecall**:
+        - **promptVi**: Nhìn ảnh, nói cụm tiếng Anh cho “xẻng làm vườn”.
+        - **answer**: gardening shovel
+        - **acceptableVariationPolicy**: Đây là cụm gợi ý; chấp nhận diễn đạt tương đương đúng, không chấm exact-match.
+      - **transferPromptVi**: Hãy tìm một bức ảnh khác phù hợp để dùng “gardening shovel”, rồi viết một câu đúng với chi tiết nhìn thấy, không bịa thêm bối cảnh.
+      - **exampleEvidenceMode**: authored_image_grounded_paraphrase_draft
+      - **exampleEvidenceSourceFact**: There are gardening tools and loose soil around the tree.
+    - [4]
+      - **id**: dp-expand-61-tree-planting:lex:04
+      - **phrase**: in the background
+      - **meaningVi**: ở phía sau khung hình
+      - **kind**: spatial_expression
+      - **evidence**:
+        - **type**: observable
+        - **factIndex**: 4
+        - **exactSourceFact**: A green park with paths and benches is visible behind them.
+        - **semanticReviewNoteVi**: Đã đối chiếu thuật ngữ, câu luyện tập và factRef trên ảnh tổng hợp 56 cảnh; ảnh gốc từng mục và mức độ tự nhiên của diễn đạt vẫn cần kiểm định cuối trước khi Academic APPROVED.
+      - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+      - **claimClass**: visible
+      - **usageInThisImageVi**: Chỉ dùng “in the background” để chỉ chi tiết nằm phía xa người xem; ở ảnh này liên hệ với câu nguồn: “A green park with paths and benches is visible behind them.”. Không dùng cho đồ vật ở tiền cảnh.
+      - **groundedExampleSentence**: In the background, a green park with paths and benches is visible behind them.
+      - **activeRecall**:
+        - **promptVi**: Nhìn ảnh, nói cụm tiếng Anh cho “ở phía sau khung hình”.
+        - **answer**: in the background
+        - **acceptableVariationPolicy**: Đây là cụm gợi ý; chấp nhận diễn đạt tương đương đúng, không chấm exact-match.
+      - **transferPromptVi**: Hãy tìm một bức ảnh khác phù hợp để dùng “in the background”, rồi viết một câu đúng với chi tiết nhìn thấy, không bịa thêm bối cảnh.
+      - **exampleEvidenceMode**: authored_image_grounded_paraphrase_draft
+      - **exampleEvidenceSourceFact**: A green park with paths and benches is visible behind them.
+    - [5]
+      - **id**: dp-expand-61-tree-planting:lex:05
+      - **phrase**: might be
+      - **meaningVi**: có thể đang hoặc có khả năng là
+      - **kind**: phrasal_chunk
+      - **evidence**:
+        - **type**: inference
+        - **factIndex**: 0
+        - **exactSourceFact**: The group might be taking part in a community planting activity.
+        - **semanticReviewNoteVi**: Đã đối chiếu thuật ngữ, câu luyện tập và factRef trên ảnh tổng hợp 56 cảnh; ảnh gốc từng mục và mức độ tự nhiên của diễn đạt vẫn cần kiểm định cuối trước khi Academic APPROVED.
+      - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+      - **claimClass**: tentative
+      - **usageInThisImageVi**: “Might be” diễn tả suy đoán, không phải sự thật đã được ảnh xác nhận. Câu “The group might be taking part in a community planting activity.” là một khả năng; học viên phải phân biệt với năm chi tiết quan sát được.
+      - **groundedExampleSentence**: The group might be taking part in a community planting activity.
+      - **activeRecall**:
+        - **promptVi**: Nhìn ảnh, nói cụm tiếng Anh cho “có thể đang hoặc có khả năng là”.
+        - **answer**: might be
+        - **acceptableVariationPolicy**: Đây là cụm gợi ý; chấp nhận diễn đạt tương đương đúng, không chấm exact-match.
+      - **transferPromptVi**: Hãy tìm một bức ảnh khác phù hợp để dùng “might be”, rồi viết một câu đúng với chi tiết nhìn thấy, không bịa thêm bối cảnh.
+      - **exampleEvidenceMode**: authored_image_grounded_paraphrase_draft
+      - **exampleEvidenceSourceFact**: The group might be taking part in a community planting activity.
+  - **grammarInContext**:
+    - [1]
+      - **theoryRef**: present-continuous
+      - **title**: Present Continuous — hành động trong ảnh
+      - **pattern**: S + am/is/are + V-ing
+      - **imageEvidenceRef**:
+        - **type**: observable
+        - **index**: 1
+      - **example**: Two people are working around a small tree in a patch of soil.
+      - **focusText**: are working
+      - **useInThisPhotoVi**: Trong câu “Two people are working around a small tree in a patch of soil.”, cụm “are working” diễn tả hành động tại khoảnh khắc được chụp, không khẳng định thói quen hoặc mục đích của nhân vật.
+      - **commonErrorVi**: Không bỏ trợ động từ hoặc chia động từ sau trợ động từ về dạng nguyên mẫu; nhớ hòa hợp số ít và số nhiều.
+      - **activeRecall**:
+        - **prompt**: Two people ____ around a small tree in a patch of soil.
+        - **answer**: are working
+        - **explanationVi**: Trong câu “Two people are working around a small tree in a patch of soil.”, cụm “are working” diễn tả hành động tại khoảnh khắc được chụp, không khẳng định thói quen hoặc mục đích của nhân vật.
+      - **transferPromptVi**: Viết một câu mới dùng chính cấu trúc này về ảnh khác; chỉ mô tả chi tiết thực sự quan sát được.
+    - [2]
+      - **theoryRef**: there-is-are
+      - **title**: There is / There are — liệt kê chi tiết
+      - **pattern**: There is/are + danh từ phù hợp
+      - **imageEvidenceRef**:
+        - **type**: observable
+        - **index**: 3
+      - **example**: There are gardening tools and loose soil around the tree.
+      - **focusText**: There are
+      - **useInThisPhotoVi**: Câu “There are gardening tools and loose soil around the tree.” giới thiệu vật thể thật sự có mặt trong khung hình; cần chọn is hoặc are theo số lượng danh từ được nhắc đến.
+      - **commonErrorVi**: Tránh dùng There is với danh từ số nhiều; không biến vật thể có mặt trong ảnh thành hành động chưa được chứng minh.
+      - **activeRecall**:
+        - **prompt**: ____ gardening tools and loose soil around the tree.
+        - **answer**: There are
+        - **explanationVi**: Câu “There are gardening tools and loose soil around the tree.” giới thiệu vật thể thật sự có mặt trong khung hình; cần chọn is hoặc are theo số lượng danh từ được nhắc đến.
+      - **transferPromptVi**: Viết một câu mới dùng chính cấu trúc này về ảnh khác; chỉ mô tả chi tiết thực sự quan sát được.
+    - [3]
+      - **theoryRef**: place-prepositions
+      - **title**: Spatial preposition — vị trí trong ảnh
+      - **pattern**: noun phrase + spatial preposition + place
+      - **imageEvidenceRef**:
+        - **type**: observable
+        - **index**: 2
+      - **example**: A grey bucket is on the ground beside the planting spot.
+      - **focusText**: beside
+      - **useInThisPhotoVi**: Từ “beside” trong câu “A grey bucket is on the ground beside the planting spot.” cho biết vị trí tương đối, giúp người nghe định vị đồ vật mà không suy đoán sự kiện trước khi chụp.
+      - **commonErrorVi**: Đừng dùng giới từ theo phép dịch từng chữ; phải kiểm tra đúng quan hệ vị trí giữa các vật thể trong ảnh.
+      - **activeRecall**:
+        - **prompt**: A grey bucket is on the ground ____ the planting spot.
+        - **answer**: beside
+        - **explanationVi**: Từ “beside” trong câu “A grey bucket is on the ground beside the planting spot.” cho biết vị trí tương đối, giúp người nghe định vị đồ vật mà không suy đoán sự kiện trước khi chụp.
+      - **transferPromptVi**: Viết một câu mới dùng chính cấu trúc này về ảnh khác; chỉ mô tả chi tiết thực sự quan sát được.
+    - [4]
+      - **theoryRef**: possibility-modals
+      - **title**: Might — suy đoán có điều kiện
+      - **pattern**: S + might + be + V-ing / complement
+      - **imageEvidenceRef**:
+        - **type**: inference
+        - **index**: 0
+      - **example**: The group might be taking part in a community planting activity.
+      - **focusText**: might
+      - **useInThisPhotoVi**: Câu “The group might be taking part in a community planting activity.” dùng “might” vì ảnh không xác nhận được ý định, nghề nghiệp, quan hệ hay kết quả; người học phải phân biệt điều thấy với điều phỏng đoán.
+      - **commonErrorVi**: Không đổi might thành definitely hoặc hiện tại đơn khẳng định khi ảnh không cung cấp đủ bằng chứng.
+      - **activeRecall**:
+        - **prompt**: The group ____ be taking part in a community planting activity.
+        - **answer**: might
+        - **explanationVi**: Câu “The group might be taking part in a community planting activity.” dùng “might” vì ảnh không xác nhận được ý định, nghề nghiệp, quan hệ hay kết quả; người học phải phân biệt điều thấy với điều phỏng đoán.
+      - **transferPromptVi**: Viết một câu mới dùng chính cấu trúc này về ảnh khác; chỉ mô tả chi tiết thực sự quan sát được.
+  - **exam30SecondModel**:
+    - **text**: The photograph shows three people planting a young tree outdoors. Two people are working around a small tree in a patch of soil. There are gardening tools and loose soil around the tree. A green park with paths and benches is visible behind them. The group might be taking part in a community planting activity.
+    - **wordCount**: 55
+    - **prepSeconds**: 45
+    - **responseSeconds**: 30
+    - **purpose**: One possible image-grounded response, not a memorisation template or the only acceptable answer.
+    - **modelDisclosure**: after_first_take_or_explicit_skip
+  - **claimSafetyVi**: Không khẳng định tên riêng, thời điểm, công việc chính xác, quan hệ nhân vật, hành động trước/sau ảnh hoặc kết quả chưa quan sát được.
+  - **independentSpeakingPlan**:
+    - [1]
+      - **move**: scene
+      - **instructionVi**: Nói một câu bao quát bối cảnh chỉ dựa trên các vật thể và người nhìn thấy.
+    - [2]
+      - **move**: main_action
+      - **instructionVi**: Mô tả hành động nhìn thấy bằng chủ ngữ phù hợp và am/is/are + V-ing.
+    - [3]
+      - **move**: spatial_details
+      - **instructionVi**: Thêm vị trí vật thể và một chi tiết ở phía trước hoặc phía sau khung hình.
+    - [4]
+      - **move**: optional_inference
+      - **instructionVi**: Chỉ đưa ra suy đoán nếu cần, dùng may/might/could và không biến mục đích thành sự thật.
+  - **retrievalPractice**:
+    - **observableVsInference**:
+      - **visible**: The photograph shows three people planting a young tree outdoors.
+      - **tentative**: The group might be taking part in a community planting activity.
+      - **questionVi**: Phát biểu nào chỉ là suy đoán thay vì quan sát chắc chắn?
+      - **answer**: tentative
+    - **sequenceAnswer**:
+      - scene
+      - main_action
+      - spatial_details
+      - optional_inference
+    - **rebuildPromptVi**: Ẩn toàn bộ câu mẫu và tự mô tả lại ảnh, theo thứ tự cảnh chung → hành động → vị trí/chi tiết → suy đoán nếu cần.
+  - **transfer**:
+    - **taskVi**: Describe another image that differs from planting trees in a neighbourhood park; explain its foreground, background and visible action without claiming anything you cannot see.
+    - **successCriteriaVi**:
+      - Nêu đúng ít nhất ba sự vật hoặc hành động thấy rõ
+      - Sử dụng động từ V-ing cho hành động quan sát được
+      - Dùng ít nhất một cụm chỉ vị trí chính xác
+      - Không biến suy đoán thành sự thật
+  - **review**:
+    - **semanticTextStatus**: DRAFT_REQUIRES_ITEM_LEVEL_REVIEW
+    - **audioStatus**: BROWSER_TTS_OPTIONAL_NO_REFERENCED_AUDIO_REQUIRED
+    - **photoVisualStatus**: contact_sheet_screened_full_size_item_signoff_pending
+    - **semanticAuditRound**: visual-fact-and-contrast-grammar-revision-2026-11-08
+    - **semanticAuditScope**: 49 additional high-resolution scene previews screened individually across 13 audit plates; targeted native-size visual spot-checks on risky scenes; 56 negative distractors grammar-reviewed. DRAFT, no individual owner academic approval, and commercial image rights unverified.
+    - **semanticGraphSha256**: 0236fecbf2453c1d75bffc3185a736470bc30e39d27355ef4f920b166a50415e
+    - **lexicalEvidenceLinkStatus**: REVISED_DRAFT_NOT_APPROVED
+- **taskRevision**: 2
+
+## Deep teaching V56
+
+- **version**: 1.0-draft-image-grounded
+- **assetId**: dp-expand-61-tree-planting
+- **learningObjectiveVi**: Tạo một phần mô tả tự nhiên gồm bao quát, hành động, vị trí, chi tiết và suy đoán có kiểm soát từ chính bức ảnh này.
+- **observationChecklist**:
+  - [1]
+    - **factRef**: 0
+    - **claim**: The photograph shows three people planting a young tree outdoors.
+    - **status**: contact_sheet_screened_not_final_fullsize_verified
+    - **learnerQuestionVi**: Chỉ vào đúng đối tượng hoặc chi tiết trong ảnh chứng minh phát biểu này.
+  - [2]
+    - **factRef**: 1
+    - **claim**: Two people are working around a small tree in a patch of soil.
+    - **status**: contact_sheet_screened_not_final_fullsize_verified
+    - **learnerQuestionVi**: Chỉ vào đúng đối tượng hoặc chi tiết trong ảnh chứng minh phát biểu này.
+  - [3]
+    - **factRef**: 2
+    - **claim**: A grey bucket is on the ground beside the planting spot.
+    - **status**: contact_sheet_screened_not_final_fullsize_verified
+    - **learnerQuestionVi**: Chỉ vào đúng đối tượng hoặc chi tiết trong ảnh chứng minh phát biểu này.
+  - [4]
+    - **factRef**: 3
+    - **claim**: There are gardening tools and loose soil around the tree.
+    - **status**: contact_sheet_screened_not_final_fullsize_verified
+    - **learnerQuestionVi**: Chỉ vào đúng đối tượng hoặc chi tiết trong ảnh chứng minh phát biểu này.
+  - [5]
+    - **factRef**: 4
+    - **claim**: A green park with paths and benches is visible behind them.
+    - **status**: contact_sheet_screened_not_final_fullsize_verified
+    - **learnerQuestionVi**: Chỉ vào đúng đối tượng hoặc chi tiết trong ảnh chứng minh phát biểu này.
+- **cautiousInferenceChecklist**:
+  - [1]
+    - **inferenceRef**: 0
+    - **claim**: The group might be taking part in a community planting activity.
+    - **learnerQuestionVi**: Phần nào trong câu chỉ là suy đoán? Vì sao không thể kết luận chắc chắn?
+- **vocabularyAndCollocations**:
+  - [1]
+    - **id**: dp-expand-61-tree-planting:lex:01
+    - **phrase**: young sapling
+    - **meaningVi**: cây non
+    - **kind**: collocation
+    - **evidence**:
+      - **type**: observable
+      - **factIndex**: 0
+      - **exactSourceFact**: The photograph shows three people planting a young tree outdoors.
+      - **semanticReviewNoteVi**: Đã đối chiếu thuật ngữ, câu luyện tập và factRef trên ảnh tổng hợp 56 cảnh; ảnh gốc từng mục và mức độ tự nhiên của diễn đạt vẫn cần kiểm định cuối trước khi Academic APPROVED.
+    - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+    - **claimClass**: visible
+    - **usageInThisImageVi**: “young sapling” diễn đạt cây non trong chính bối cảnh ảnh. Chi tiết làm căn cứ: “The photograph shows three people planting a young tree outdoors.”. Không mở rộng thành nghề nghiệp, động cơ hay kết quả không thể nhìn thấy.
+    - **groundedExampleSentence**: Three people are working around a young sapling in the park.
+    - **activeRecall**:
+      - **promptVi**: Nhìn ảnh, nói cụm tiếng Anh cho “cây non”.
+      - **answer**: young sapling
+      - **acceptableVariationPolicy**: Đây là cụm gợi ý; chấp nhận diễn đạt tương đương đúng, không chấm exact-match.
+    - **transferPromptVi**: Hãy tìm một bức ảnh khác phù hợp để dùng “young sapling”, rồi viết một câu đúng với chi tiết nhìn thấy, không bịa thêm bối cảnh.
+    - **exampleEvidenceMode**: authored_image_grounded_paraphrase_draft
+    - **exampleEvidenceSourceFact**: The photograph shows three people planting a young tree outdoors.
+  - [2]
+    - **id**: dp-expand-61-tree-planting:lex:02
+    - **phrase**: planting hole
+    - **meaningVi**: hố trồng cây
+    - **kind**: noun_phrase
+    - **evidence**:
+      - **type**: observable
+      - **factIndex**: 0
+      - **exactSourceFact**: The photograph shows three people planting a young tree outdoors.
+      - **semanticReviewNoteVi**: Đã đối chiếu thuật ngữ, câu luyện tập và factRef trên ảnh tổng hợp 56 cảnh; ảnh gốc từng mục và mức độ tự nhiên của diễn đạt vẫn cần kiểm định cuối trước khi Academic APPROVED.
+    - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+    - **claimClass**: visible
+    - **usageInThisImageVi**: “planting hole” diễn đạt hố trồng cây trong chính bối cảnh ảnh. Chi tiết làm căn cứ: “The photograph shows three people planting a young tree outdoors.”. Không mở rộng thành nghề nghiệp, động cơ hay kết quả không thể nhìn thấy.
+    - **groundedExampleSentence**: The group is placing a young tree into a planting hole.
+    - **activeRecall**:
+      - **promptVi**: Nhìn ảnh, nói cụm tiếng Anh cho “hố trồng cây”.
+      - **answer**: planting hole
+      - **acceptableVariationPolicy**: Đây là cụm gợi ý; chấp nhận diễn đạt tương đương đúng, không chấm exact-match.
+    - **transferPromptVi**: Hãy tìm một bức ảnh khác phù hợp để dùng “planting hole”, rồi viết một câu đúng với chi tiết nhìn thấy, không bịa thêm bối cảnh.
+    - **exampleEvidenceMode**: authored_image_grounded_paraphrase_draft
+    - **exampleEvidenceSourceFact**: The photograph shows three people planting a young tree outdoors.
+  - [3]
+    - **id**: dp-expand-61-tree-planting:lex:03
+    - **phrase**: gardening shovel
+    - **meaningVi**: xẻng làm vườn
+    - **kind**: noun_phrase
+    - **evidence**:
+      - **type**: observable
+      - **factIndex**: 3
+      - **exactSourceFact**: There are gardening tools and loose soil around the tree.
+      - **semanticReviewNoteVi**: Đã đối chiếu thuật ngữ, câu luyện tập và factRef trên ảnh tổng hợp 56 cảnh; ảnh gốc từng mục và mức độ tự nhiên của diễn đạt vẫn cần kiểm định cuối trước khi Academic APPROVED.
+    - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+    - **claimClass**: visible
+    - **usageInThisImageVi**: “gardening shovel” diễn đạt xẻng làm vườn trong chính bối cảnh ảnh. Chi tiết làm căn cứ: “There are gardening tools and loose soil around the tree.”. Không mở rộng thành nghề nghiệp, động cơ hay kết quả không thể nhìn thấy.
+    - **groundedExampleSentence**: A gardening shovel rests near the soil around the tree.
+    - **activeRecall**:
+      - **promptVi**: Nhìn ảnh, nói cụm tiếng Anh cho “xẻng làm vườn”.
+      - **answer**: gardening shovel
+      - **acceptableVariationPolicy**: Đây là cụm gợi ý; chấp nhận diễn đạt tương đương đúng, không chấm exact-match.
+    - **transferPromptVi**: Hãy tìm một bức ảnh khác phù hợp để dùng “gardening shovel”, rồi viết một câu đúng với chi tiết nhìn thấy, không bịa thêm bối cảnh.
+    - **exampleEvidenceMode**: authored_image_grounded_paraphrase_draft
+    - **exampleEvidenceSourceFact**: There are gardening tools and loose soil around the tree.
+  - [4]
+    - **id**: dp-expand-61-tree-planting:lex:04
+    - **phrase**: in the background
+    - **meaningVi**: ở phía sau khung hình
+    - **kind**: spatial_expression
+    - **evidence**:
+      - **type**: observable
+      - **factIndex**: 4
+      - **exactSourceFact**: A green park with paths and benches is visible behind them.
+      - **semanticReviewNoteVi**: Đã đối chiếu thuật ngữ, câu luyện tập và factRef trên ảnh tổng hợp 56 cảnh; ảnh gốc từng mục và mức độ tự nhiên của diễn đạt vẫn cần kiểm định cuối trước khi Academic APPROVED.
+    - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+    - **claimClass**: visible
+    - **usageInThisImageVi**: Chỉ dùng “in the background” để chỉ chi tiết nằm phía xa người xem; ở ảnh này liên hệ với câu nguồn: “A green park with paths and benches is visible behind them.”. Không dùng cho đồ vật ở tiền cảnh.
+    - **groundedExampleSentence**: In the background, a green park with paths and benches is visible behind them.
+    - **activeRecall**:
+      - **promptVi**: Nhìn ảnh, nói cụm tiếng Anh cho “ở phía sau khung hình”.
+      - **answer**: in the background
+      - **acceptableVariationPolicy**: Đây là cụm gợi ý; chấp nhận diễn đạt tương đương đúng, không chấm exact-match.
+    - **transferPromptVi**: Hãy tìm một bức ảnh khác phù hợp để dùng “in the background”, rồi viết một câu đúng với chi tiết nhìn thấy, không bịa thêm bối cảnh.
+    - **exampleEvidenceMode**: authored_image_grounded_paraphrase_draft
+    - **exampleEvidenceSourceFact**: A green park with paths and benches is visible behind them.
+  - [5]
+    - **id**: dp-expand-61-tree-planting:lex:05
+    - **phrase**: might be
+    - **meaningVi**: có thể đang hoặc có khả năng là
+    - **kind**: phrasal_chunk
+    - **evidence**:
+      - **type**: inference
+      - **factIndex**: 0
+      - **exactSourceFact**: The group might be taking part in a community planting activity.
+      - **semanticReviewNoteVi**: Đã đối chiếu thuật ngữ, câu luyện tập và factRef trên ảnh tổng hợp 56 cảnh; ảnh gốc từng mục và mức độ tự nhiên của diễn đạt vẫn cần kiểm định cuối trước khi Academic APPROVED.
+    - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+    - **claimClass**: tentative
+    - **usageInThisImageVi**: “Might be” diễn tả suy đoán, không phải sự thật đã được ảnh xác nhận. Câu “The group might be taking part in a community planting activity.” là một khả năng; học viên phải phân biệt với năm chi tiết quan sát được.
+    - **groundedExampleSentence**: The group might be taking part in a community planting activity.
+    - **activeRecall**:
+      - **promptVi**: Nhìn ảnh, nói cụm tiếng Anh cho “có thể đang hoặc có khả năng là”.
+      - **answer**: might be
+      - **acceptableVariationPolicy**: Đây là cụm gợi ý; chấp nhận diễn đạt tương đương đúng, không chấm exact-match.
+    - **transferPromptVi**: Hãy tìm một bức ảnh khác phù hợp để dùng “might be”, rồi viết một câu đúng với chi tiết nhìn thấy, không bịa thêm bối cảnh.
+    - **exampleEvidenceMode**: authored_image_grounded_paraphrase_draft
+    - **exampleEvidenceSourceFact**: The group might be taking part in a community planting activity.
+- **grammarInContext**:
+  - [1]
+    - **theoryRef**: present-continuous
+    - **title**: Present Continuous — hành động trong ảnh
+    - **pattern**: S + am/is/are + V-ing
+    - **imageEvidenceRef**:
+      - **type**: observable
+      - **index**: 1
+    - **example**: Two people are working around a small tree in a patch of soil.
+    - **focusText**: are working
+    - **useInThisPhotoVi**: Trong câu “Two people are working around a small tree in a patch of soil.”, cụm “are working” diễn tả hành động tại khoảnh khắc được chụp, không khẳng định thói quen hoặc mục đích của nhân vật.
+    - **commonErrorVi**: Không bỏ trợ động từ hoặc chia động từ sau trợ động từ về dạng nguyên mẫu; nhớ hòa hợp số ít và số nhiều.
+    - **activeRecall**:
+      - **prompt**: Two people ____ around a small tree in a patch of soil.
+      - **answer**: are working
+      - **explanationVi**: Trong câu “Two people are working around a small tree in a patch of soil.”, cụm “are working” diễn tả hành động tại khoảnh khắc được chụp, không khẳng định thói quen hoặc mục đích của nhân vật.
+    - **transferPromptVi**: Viết một câu mới dùng chính cấu trúc này về ảnh khác; chỉ mô tả chi tiết thực sự quan sát được.
+  - [2]
+    - **theoryRef**: there-is-are
+    - **title**: There is / There are — liệt kê chi tiết
+    - **pattern**: There is/are + danh từ phù hợp
+    - **imageEvidenceRef**:
+      - **type**: observable
+      - **index**: 3
+    - **example**: There are gardening tools and loose soil around the tree.
+    - **focusText**: There are
+    - **useInThisPhotoVi**: Câu “There are gardening tools and loose soil around the tree.” giới thiệu vật thể thật sự có mặt trong khung hình; cần chọn is hoặc are theo số lượng danh từ được nhắc đến.
+    - **commonErrorVi**: Tránh dùng There is với danh từ số nhiều; không biến vật thể có mặt trong ảnh thành hành động chưa được chứng minh.
+    - **activeRecall**:
+      - **prompt**: ____ gardening tools and loose soil around the tree.
+      - **answer**: There are
+      - **explanationVi**: Câu “There are gardening tools and loose soil around the tree.” giới thiệu vật thể thật sự có mặt trong khung hình; cần chọn is hoặc are theo số lượng danh từ được nhắc đến.
+    - **transferPromptVi**: Viết một câu mới dùng chính cấu trúc này về ảnh khác; chỉ mô tả chi tiết thực sự quan sát được.
+  - [3]
+    - **theoryRef**: place-prepositions
+    - **title**: Spatial preposition — vị trí trong ảnh
+    - **pattern**: noun phrase + spatial preposition + place
+    - **imageEvidenceRef**:
+      - **type**: observable
+      - **index**: 2
+    - **example**: A grey bucket is on the ground beside the planting spot.
+    - **focusText**: beside
+    - **useInThisPhotoVi**: Từ “beside” trong câu “A grey bucket is on the ground beside the planting spot.” cho biết vị trí tương đối, giúp người nghe định vị đồ vật mà không suy đoán sự kiện trước khi chụp.
+    - **commonErrorVi**: Đừng dùng giới từ theo phép dịch từng chữ; phải kiểm tra đúng quan hệ vị trí giữa các vật thể trong ảnh.
+    - **activeRecall**:
+      - **prompt**: A grey bucket is on the ground ____ the planting spot.
+      - **answer**: beside
+      - **explanationVi**: Từ “beside” trong câu “A grey bucket is on the ground beside the planting spot.” cho biết vị trí tương đối, giúp người nghe định vị đồ vật mà không suy đoán sự kiện trước khi chụp.
+    - **transferPromptVi**: Viết một câu mới dùng chính cấu trúc này về ảnh khác; chỉ mô tả chi tiết thực sự quan sát được.
+  - [4]
+    - **theoryRef**: possibility-modals
+    - **title**: Might — suy đoán có điều kiện
+    - **pattern**: S + might + be + V-ing / complement
+    - **imageEvidenceRef**:
+      - **type**: inference
+      - **index**: 0
+    - **example**: The group might be taking part in a community planting activity.
+    - **focusText**: might
+    - **useInThisPhotoVi**: Câu “The group might be taking part in a community planting activity.” dùng “might” vì ảnh không xác nhận được ý định, nghề nghiệp, quan hệ hay kết quả; người học phải phân biệt điều thấy với điều phỏng đoán.
+    - **commonErrorVi**: Không đổi might thành definitely hoặc hiện tại đơn khẳng định khi ảnh không cung cấp đủ bằng chứng.
+    - **activeRecall**:
+      - **prompt**: The group ____ be taking part in a community planting activity.
+      - **answer**: might
+      - **explanationVi**: Câu “The group might be taking part in a community planting activity.” dùng “might” vì ảnh không xác nhận được ý định, nghề nghiệp, quan hệ hay kết quả; người học phải phân biệt điều thấy với điều phỏng đoán.
+    - **transferPromptVi**: Viết một câu mới dùng chính cấu trúc này về ảnh khác; chỉ mô tả chi tiết thực sự quan sát được.
+- **exam30SecondModel**:
+  - **text**: The photograph shows three people planting a young tree outdoors. Two people are working around a small tree in a patch of soil. There are gardening tools and loose soil around the tree. A green park with paths and benches is visible behind them. The group might be taking part in a community planting activity.
+  - **wordCount**: 55
+  - **prepSeconds**: 45
+  - **responseSeconds**: 30
+  - **purpose**: One possible image-grounded response, not a memorisation template or the only acceptable answer.
+  - **modelDisclosure**: after_first_take_or_explicit_skip
+- **claimSafetyVi**: Không khẳng định tên riêng, thời điểm, công việc chính xác, quan hệ nhân vật, hành động trước/sau ảnh hoặc kết quả chưa quan sát được.
+- **independentSpeakingPlan**:
+  - [1]
+    - **move**: scene
+    - **instructionVi**: Nói một câu bao quát bối cảnh chỉ dựa trên các vật thể và người nhìn thấy.
+  - [2]
+    - **move**: main_action
+    - **instructionVi**: Mô tả hành động nhìn thấy bằng chủ ngữ phù hợp và am/is/are + V-ing.
+  - [3]
+    - **move**: spatial_details
+    - **instructionVi**: Thêm vị trí vật thể và một chi tiết ở phía trước hoặc phía sau khung hình.
+  - [4]
+    - **move**: optional_inference
+    - **instructionVi**: Chỉ đưa ra suy đoán nếu cần, dùng may/might/could và không biến mục đích thành sự thật.
+- **retrievalPractice**:
+  - **observableVsInference**:
+    - **visible**: The photograph shows three people planting a young tree outdoors.
+    - **tentative**: The group might be taking part in a community planting activity.
+    - **questionVi**: Phát biểu nào chỉ là suy đoán thay vì quan sát chắc chắn?
+    - **answer**: tentative
+  - **sequenceAnswer**:
+    - scene
+    - main_action
+    - spatial_details
+    - optional_inference
+  - **rebuildPromptVi**: Ẩn toàn bộ câu mẫu và tự mô tả lại ảnh, theo thứ tự cảnh chung → hành động → vị trí/chi tiết → suy đoán nếu cần.
+- **transfer**:
+  - **taskVi**: Describe another image that differs from planting trees in a neighbourhood park; explain its foreground, background and visible action without claiming anything you cannot see.
+  - **successCriteriaVi**:
+    - Nêu đúng ít nhất ba sự vật hoặc hành động thấy rõ
+    - Sử dụng động từ V-ing cho hành động quan sát được
+    - Dùng ít nhất một cụm chỉ vị trí chính xác
+    - Không biến suy đoán thành sự thật
+- **review**:
+  - **semanticTextStatus**: DRAFT_REQUIRES_ITEM_LEVEL_REVIEW
+  - **audioStatus**: BROWSER_TTS_OPTIONAL_NO_REFERENCED_AUDIO_REQUIRED
+  - **photoVisualStatus**: contact_sheet_screened_full_size_item_signoff_pending
+  - **semanticAuditRound**: visual-fact-and-contrast-grammar-revision-2026-11-08
+  - **semanticAuditScope**: 49 additional high-resolution scene previews screened individually across 13 audit plates; targeted native-size visual spot-checks on risky scenes; 56 negative distractors grammar-reviewed. DRAFT, no individual owner academic approval, and commercial image rights unverified.
+  - **semanticGraphSha256**: 0236fecbf2453c1d75bffc3185a736470bc30e39d27355ef4f920b166a50415e
+  - **lexicalEvidenceLinkStatus**: REVISED_DRAFT_NOT_APPROVED

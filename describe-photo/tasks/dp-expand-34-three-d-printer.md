@@ -1,0 +1,644 @@
+# dp-expand-34-three-d-printer — Using a 3D Printer in a Workshop
+
+- **Dạng bài:** Describe a photo
+- **Level:** A2 · **Topic:** technology · **Status:** draft · **Revision:** 1
+- **Timing (giây):** {'learn': 0, 'practice': 55, 'challenge': 30, 'prep': 45}
+
+![A man wearing safety glasses touches a 3D printer control panel beside a wooden bench with tools and an orange filament spool.](../photos/dp-expand-34-three-d-printer.jpg)
+
+## Alt text
+
+A man wearing safety glasses touches a 3D printer control panel beside a wooden bench with tools and an orange filament spool.
+
+## Observable facts (theo dữ liệu)
+
+- A man wearing clear safety glasses is beside a 3D printer in a workshop.
+- He is touching the printer's control screen with one finger.
+- There is an orange filament spool above the printer.
+- An orange lattice-shaped object is resting on the printer's build plate.
+- A metal caliper is lying on the wooden workbench.
+- Several hand tools are hanging on a pegboard behind the printer.
+- Large windows and shelves are visible in the background.
+
+## Possible inferences (theo dữ liệu)
+
+- He might be adjusting the printer settings before making another object.
+
+## Prompt
+
+Describe the image by identifying the visible people, their actions, equipment and positions. Separate what you can see from any guesses about jobs, plans or outcomes.
+
+## Pedagogy (trong catalog)
+
+- **grammarRefs**:
+  - present-continuous
+  - there-is-are
+  - place-prepositions
+  - possibility-modals
+- **analysisPrompt**: Identify subjects, visible actions, nearby objects and spatial details. Do not treat unverified goals, professions or future events as facts.
+- **sentenceFrames**:
+  - The picture shows ...
+  - In the foreground, ...
+  - The person is ...
+  - There is/are ...
+  - Behind/above/inside ..., ...
+  - They might be ...
+
+## Transfer prompt
+
+Describe a different workshop photograph and distinguish the equipment, screen actions, and tool locations from guesses about the worker’s job.
+
+## Photo teaching (pilotPhotoTeaching)
+
+- **taskId**: dp-expand-34-three-d-printer
+- **taskRevision**: 1
+- **reviewStatus**: draft
+- **descriptionSequence**:
+  - overall
+  - main_subject
+  - visible_actions
+  - spatial_details
+  - secondary_details
+  - cautious_inference
+- **observableFacts**:
+  - A man wearing clear safety glasses is beside a 3D printer in a workshop.
+  - He is touching the printer's control screen with one finger.
+  - There is an orange filament spool above the printer.
+  - An orange lattice-shaped object is resting on the printer's build plate.
+  - A metal caliper is lying on the wooden workbench.
+  - Several hand tools are hanging on a pegboard behind the printer.
+  - Large windows and shelves are visible in the background.
+- **possibleInferences**:
+  - He might be adjusting the printer settings before making another object.
+- **guidedQuestions**:
+  - Where is the man standing, and what kind of machine is next to him?
+  - What part of the printer is he touching with one finger?
+  - Which orange objects can you identify, and where are they positioned?
+  - What tools can you see on the workbench and behind the printer?
+  - Can the image prove what the man plans to make next? Why not?
+- **vocabularyTargets**:
+  - touch the control screen
+  - an orange filament spool
+  - the printer's build plate
+  - a metal caliper
+  - tools on a pegboard
+- **grammarRefs**:
+  - present-continuous
+  - there-is-are
+  - place-prepositions
+  - possibility-modals
+- **referenceDescription**: The photograph shows a man working beside an enclosed 3D printer in a workshop. He is wearing clear protective glasses and a dark T-shirt. The man is leaning toward the printer and touching a small control screen with one finger. On top of the machine, there is a spool of orange filament. An orange lattice-shaped object is visible inside the printer on its build plate. A metal caliper is lying on the wooden workbench in the foreground, and several hand tools are hanging from a pegboard behind the machine. Large windows and shelves are visible nearby. The photograph captures a moment of operating equipment, but it does not reveal the exact print settings or the next item the man intends to make.
+- **evidencePolicy**: Ảnh không chứng minh nghề nghiệp của người dùng máy, kết quả in đã hoàn thành hay mục đích sản xuất.
+- **learnerActivities**:
+  - label-observable-facts
+  - order-description-moves
+  - select-language-frames
+  - record-first-take
+  - record-second-take
+  - describe-new-context
+- **transferPrompt**: Describe a different workshop photograph and distinguish the equipment, screen actions, and tool locations from guesses about the worker’s job.
+- **referencePurpose**: Longer image-grounded example disclosed after learner first try, not a memorization target.
+- **observationVsInferenceDrill**:
+  - **visibleClaims**:
+    - A man wearing clear safety glasses is beside a 3D printer in a workshop.
+    - He is touching the printer's control screen with one finger.
+    - There is an orange filament spool above the printer.
+    - An orange lattice-shaped object is resting on the printer's build plate.
+    - A metal caliper is lying on the wooden workbench.
+    - Several hand tools are hanging on a pegboard behind the printer.
+    - Large windows and shelves are visible in the background.
+  - **tentativeClaims**:
+    - He might be adjusting the printer settings before making another object.
+  - **teachingPointVi**: Ảnh không chứng minh nghề nghiệp của người dùng máy, kết quả in đã hoàn thành hay mục đích sản xuất.
+- **languageFunctions**:
+  - locate-the-scene
+  - identify-main-subject
+  - describe-actions
+  - position-and-details
+  - hedge-inference
+- **descriptionRehearsal**:
+  - [1]
+    - **step**: first_take
+    - **prompt**: Describe the image on your own before opening any reference.
+  - [2]
+    - **step**: analysis
+    - **prompt**: Identify the visible facts and distinguish them from intentions or guesses.
+  - [3]
+    - **step**: language_lab
+    - **prompt**: Practise the five phrases and four grammar patterns with answer feedback.
+  - [4]
+    - **step**: guided_build
+    - **prompt**: Connect the main actions with accurate scene and position details.
+  - [5]
+    - **step**: second_take
+    - **prompt**: Record a revised 30-second answer then transfer to a new picture.
+- **modelDisclosure**: after-independent-first-attempt-or-recorded-skip
+- **wordCountModel**: 122
+- **deepLanguage**:
+  - **version**: 1.0-draft-image-grounded
+  - **assetId**: dp-expand-34-three-d-printer
+  - **learningObjectiveVi**: Mô tả cảnh using a 3d printer in a workshop bằng từ vựng theo ảnh, ngữ pháp theo chức năng và lời suy đoán có kiểm soát.
+  - **observationChecklist**:
+    - [1]
+      - **factRef**: 0
+      - **claim**: A man wearing clear safety glasses is beside a 3D printer in a workshop.
+      - **status**: visible_observation_from_source
+      - **learnerQuestionVi**: Chỉ nêu chi tiết thật sự nhìn thấy trong ảnh; không tự nhận định nghề nghiệp, mục đích hay kết quả.
+    - [2]
+      - **factRef**: 1
+      - **claim**: He is touching the printer's control screen with one finger.
+      - **status**: visible_observation_from_source
+      - **learnerQuestionVi**: Chỉ nêu chi tiết thật sự nhìn thấy trong ảnh; không tự nhận định nghề nghiệp, mục đích hay kết quả.
+    - [3]
+      - **factRef**: 2
+      - **claim**: There is an orange filament spool above the printer.
+      - **status**: visible_observation_from_source
+      - **learnerQuestionVi**: Chỉ nêu chi tiết thật sự nhìn thấy trong ảnh; không tự nhận định nghề nghiệp, mục đích hay kết quả.
+    - [4]
+      - **factRef**: 3
+      - **claim**: An orange lattice-shaped object is resting on the printer's build plate.
+      - **status**: visible_observation_from_source
+      - **learnerQuestionVi**: Chỉ nêu chi tiết thật sự nhìn thấy trong ảnh; không tự nhận định nghề nghiệp, mục đích hay kết quả.
+    - [5]
+      - **factRef**: 4
+      - **claim**: A metal caliper is lying on the wooden workbench.
+      - **status**: visible_observation_from_source
+      - **learnerQuestionVi**: Chỉ nêu chi tiết thật sự nhìn thấy trong ảnh; không tự nhận định nghề nghiệp, mục đích hay kết quả.
+    - [6]
+      - **factRef**: 5
+      - **claim**: Several hand tools are hanging on a pegboard behind the printer.
+      - **status**: visible_observation_from_source
+      - **learnerQuestionVi**: Chỉ nêu chi tiết thật sự nhìn thấy trong ảnh; không tự nhận định nghề nghiệp, mục đích hay kết quả.
+    - [7]
+      - **factRef**: 6
+      - **claim**: Large windows and shelves are visible in the background.
+      - **status**: visible_observation_from_source
+      - **learnerQuestionVi**: Chỉ nêu chi tiết thật sự nhìn thấy trong ảnh; không tự nhận định nghề nghiệp, mục đích hay kết quả.
+  - **cautiousInferenceChecklist**:
+    - [1]
+      - **inferenceRef**: 0
+      - **claim**: He might be adjusting the printer settings before making another object.
+      - **learnerQuestionVi**: Vì sao câu này phải dùng might thay vì được khẳng định như một sự thật?
+  - **vocabularyAndCollocations**:
+    - [1]
+      - **id**: dp-expand-34-three-d-printer:lex:01
+      - **phrase**: touch the control screen
+      - **meaningVi**: chạm vào màn hình điều khiển
+      - **kind**: action_chunk
+      - **evidence**:
+        - **type**: observable
+        - **factIndex**: 1
+        - **exactSourceFact**: He is touching the printer's control screen with one finger.
+        - **semanticReviewNoteVi**: Cụm từ được viết dựa trên chi tiết nhìn rõ trong ảnh AI đã tạo cho KENT, không phải trích nguyên văn lời nói của nhân vật.
+      - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+      - **claimClass**: visible
+      - **usageInThisImageVi**: Dùng touch cho thao tác ngón tay chạm trực tiếp màn hình; không khẳng định màn hình đã đổi chế độ.
+      - **groundedExampleSentence**: He is touching the printer's control screen with one finger.
+      - **activeRecall**:
+        - **promptVi**: Nhìn ảnh và diễn đạt bằng tiếng Anh: chạm vào màn hình điều khiển.
+        - **answer**: touch the control screen
+        - **acceptableVariationPolicy**: Chấp nhận cách diễn đạt đồng nghĩa tự nhiên và đúng bằng chứng hình ảnh, không ép trùng chuỗi.
+      - **transferPromptVi**: Trong một ảnh máy bán vé, mô tả hành động chạm màn hình khi thật sự thấy tay tiếp xúc.
+    - [2]
+      - **id**: dp-expand-34-three-d-printer:lex:02
+      - **phrase**: an orange filament spool
+      - **meaningVi**: cuộn nhựa in 3D màu cam
+      - **kind**: noun_phrase
+      - **evidence**:
+        - **type**: observable
+        - **factIndex**: 2
+        - **exactSourceFact**: There is an orange filament spool above the printer.
+        - **semanticReviewNoteVi**: Cụm từ được viết dựa trên chi tiết nhìn rõ trong ảnh AI đã tạo cho KENT, không phải trích nguyên văn lời nói của nhân vật.
+      - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+      - **claimClass**: visible
+      - **usageInThisImageVi**: Filament spool gọi đúng cuộn vật liệu nằm phía trên máy in; khác với vật màu cam đang nằm bên trong.
+      - **groundedExampleSentence**: There is an orange filament spool above the printer.
+      - **activeRecall**:
+        - **promptVi**: Nhìn ảnh và diễn đạt bằng tiếng Anh: cuộn nhựa in 3D màu cam.
+        - **answer**: an orange filament spool
+        - **acceptableVariationPolicy**: Chấp nhận cách diễn đạt đồng nghĩa tự nhiên và đúng bằng chứng hình ảnh, không ép trùng chuỗi.
+      - **transferPromptVi**: Trong ảnh xưởng khác, dùng filament spool khi nhìn thấy cuộn vật liệu cấp cho máy.
+    - [3]
+      - **id**: dp-expand-34-three-d-printer:lex:03
+      - **phrase**: the printer's build plate
+      - **meaningVi**: bàn in của máy in 3D
+      - **kind**: noun_phrase
+      - **evidence**:
+        - **type**: observable
+        - **factIndex**: 3
+        - **exactSourceFact**: An orange lattice-shaped object is resting on the printer's build plate.
+        - **semanticReviewNoteVi**: Cụm từ được viết dựa trên chi tiết nhìn rõ trong ảnh AI đã tạo cho KENT, không phải trích nguyên văn lời nói của nhân vật.
+      - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+      - **claimClass**: visible
+      - **usageInThisImageVi**: Build plate chỉ bề mặt phẳng phía dưới vật thể in, không phải màn hình điều khiển ở phía trước.
+      - **groundedExampleSentence**: An orange lattice-shaped object is resting on the printer's build plate.
+      - **activeRecall**:
+        - **promptVi**: Nhìn ảnh và diễn đạt bằng tiếng Anh: bàn in của máy in 3D.
+        - **answer**: the printer's build plate
+        - **acceptableVariationPolicy**: Chấp nhận cách diễn đạt đồng nghĩa tự nhiên và đúng bằng chứng hình ảnh, không ép trùng chuỗi.
+      - **transferPromptVi**: Ở ảnh máy in khác, xác định vị trí của vật trên build plate trước khi miêu tả.
+    - [4]
+      - **id**: dp-expand-34-three-d-printer:lex:04
+      - **phrase**: a metal caliper
+      - **meaningVi**: thước cặp bằng kim loại
+      - **kind**: noun_phrase
+      - **evidence**:
+        - **type**: observable
+        - **factIndex**: 4
+        - **exactSourceFact**: A metal caliper is lying on the wooden workbench.
+        - **semanticReviewNoteVi**: Cụm từ được viết dựa trên chi tiết nhìn rõ trong ảnh AI đã tạo cho KENT, không phải trích nguyên văn lời nói của nhân vật.
+      - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+      - **claimClass**: visible
+      - **usageInThisImageVi**: Caliper là dụng cụ đo chính xác đặt trên bàn; ảnh không chứng minh người đàn ông đang dùng nó.
+      - **groundedExampleSentence**: A metal caliper is lying on the wooden workbench.
+      - **activeRecall**:
+        - **promptVi**: Nhìn ảnh và diễn đạt bằng tiếng Anh: thước cặp bằng kim loại.
+        - **answer**: a metal caliper
+        - **acceptableVariationPolicy**: Chấp nhận cách diễn đạt đồng nghĩa tự nhiên và đúng bằng chứng hình ảnh, không ép trùng chuỗi.
+      - **transferPromptVi**: Nếu thấy thước cặp ở ảnh khác, hãy mô tả vị trí của dụng cụ mà không suy đoán cách dùng.
+    - [5]
+      - **id**: dp-expand-34-three-d-printer:lex:05
+      - **phrase**: tools on a pegboard
+      - **meaningVi**: các dụng cụ trên bảng treo dụng cụ
+      - **kind**: spatial_expression
+      - **evidence**:
+        - **type**: observable
+        - **factIndex**: 5
+        - **exactSourceFact**: Several hand tools are hanging on a pegboard behind the printer.
+        - **semanticReviewNoteVi**: Cụm từ được viết dựa trên chi tiết nhìn rõ trong ảnh AI đã tạo cho KENT, không phải trích nguyên văn lời nói của nhân vật.
+      - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+      - **claimClass**: visible
+      - **usageInThisImageVi**: Pegboard là bảng có lỗ để treo dụng cụ, nhìn thấy phía sau máy chứ không nằm trong máy.
+      - **groundedExampleSentence**: Several hand tools are hanging on a pegboard behind the printer.
+      - **activeRecall**:
+        - **promptVi**: Nhìn ảnh và diễn đạt bằng tiếng Anh: các dụng cụ trên bảng treo dụng cụ.
+        - **answer**: tools on a pegboard
+        - **acceptableVariationPolicy**: Chấp nhận cách diễn đạt đồng nghĩa tự nhiên và đúng bằng chứng hình ảnh, không ép trùng chuỗi.
+      - **transferPromptVi**: Hãy chỉ rõ dụng cụ ở trên bảng treo trong một ảnh xưởng khác, dùng đúng on và behind.
+  - **grammarInContext**:
+    - [1]
+      - **theoryRef**: present-continuous
+      - **title**: Present Continuous — thao tác với màn hình
+      - **pattern**: S + am/is/are + V-ing
+      - **imageEvidenceRef**:
+        - **type**: observable
+        - **index**: 1
+      - **example**: He is touching the printer's control screen with one finger.
+      - **focusText**: is touching
+      - **useInThisPhotoVi**: Is touching nêu hành động ngón tay đang tiếp xúc màn hình trong khoảnh khắc chụp; không nói thao tác này đã hoàn tất.
+      - **commonErrorVi**: Không viết He touching the screen hay He is touch the screen; cần đủ is và touching.
+      - **activeRecall**:
+        - **prompt**: He ____ the printer's control screen with one finger.
+        - **answer**: is touching
+        - **explanationVi**: Is touching nêu hành động ngón tay đang tiếp xúc màn hình trong khoảnh khắc chụp; không nói thao tác này đã hoàn tất.
+      - **transferPromptVi**: Ở ảnh khác về thiết bị, hãy tự tạo câu is/are + V-ing cho thao tác đang nhìn thấy.
+    - [2]
+      - **theoryRef**: there-is-are
+      - **title**: There is — giới thiệu một thiết bị
+      - **pattern**: There is + singular noun + place
+      - **imageEvidenceRef**:
+        - **type**: observable
+        - **index**: 2
+      - **example**: There is an orange filament spool above the printer.
+      - **focusText**: There is
+      - **useInThisPhotoVi**: There is giới thiệu một cuộn vật liệu đơn lẻ nằm phía trên máy in, giúp nói thêm chi tiết mà không liệt kê dài.
+      - **commonErrorVi**: Không viết There are an orange spool vì danh từ spool ở dạng số ít.
+      - **activeRecall**:
+        - **prompt**: ____ an orange filament spool above the printer.
+        - **answer**: There is
+        - **explanationVi**: There is giới thiệu một cuộn vật liệu đơn lẻ nằm phía trên máy in, giúp nói thêm chi tiết mà không liệt kê dài.
+      - **transferPromptVi**: Hãy nói There is với một bộ phận máy và vị trí cụ thể trong ảnh mới.
+    - [3]
+      - **theoryRef**: place-prepositions
+      - **title**: On — chỉ vị trí dụng cụ
+      - **pattern**: S + be + on + surface
+      - **imageEvidenceRef**:
+        - **type**: observable
+        - **index**: 4
+      - **example**: A metal caliper is lying on the wooden workbench.
+      - **focusText**: on the wooden workbench
+      - **useInThisPhotoVi**: On the wooden workbench xác định thước cặp đặt trên mặt bàn; không nói người ấy đang đo bằng dụng cụ.
+      - **commonErrorVi**: Tránh dùng in the workbench khi vật nằm trên bề mặt bàn, không phải bên trong.
+      - **activeRecall**:
+        - **prompt**: A metal caliper is lying ____.
+        - **answer**: on the wooden workbench
+        - **explanationVi**: On the wooden workbench xác định thước cặp đặt trên mặt bàn; không nói người ấy đang đo bằng dụng cụ.
+      - **transferPromptVi**: Trong một ảnh kỹ thuật khác, mô tả hai đồ vật và vị trí của chúng bằng on.
+    - [4]
+      - **theoryRef**: possibility-modals
+      - **title**: Might be — suy đoán chưa xác thực
+      - **pattern**: S + might + be + V-ing
+      - **imageEvidenceRef**:
+        - **type**: inference
+        - **index**: 0
+      - **example**: He might be adjusting the printer settings before making another object.
+      - **focusText**: might be adjusting
+      - **useInThisPhotoVi**: Might be adjusting báo hiệu một phỏng đoán về mục đích chạm màn hình; ảnh tĩnh không cho biết lệnh nào được chọn.
+      - **commonErrorVi**: Không khẳng định He is adjusting the settings nếu ảnh không cho thấy nội dung hoặc kết quả thao tác.
+      - **activeRecall**:
+        - **prompt**: He ____ the printer settings before making another object.
+        - **answer**: might be adjusting
+        - **explanationVi**: Might be adjusting báo hiệu một phỏng đoán về mục đích chạm màn hình; ảnh tĩnh không cho biết lệnh nào được chọn.
+      - **transferPromptVi**: Ở ảnh thiết bị khác, dùng might để nói một khả năng nhưng tách nó khỏi điều chắc chắn nhìn thấy.
+  - **exam30SecondModel**:
+    - **text**: This photo shows a man beside a 3D printer in a workshop. He is wearing safety glasses and touching the control screen. There is an orange filament spool above the machine, and a small orange object is resting inside it. A metal caliper lies on the bench, with several tools hanging on the wall behind him.
+    - **wordCount**: 56
+    - **prepSeconds**: 45
+    - **responseSeconds**: 30
+    - **purpose**: one_possible_response_not_single_correct_answer
+    - **modelDisclosure**: after_first_take_or_explicit_skip
+  - **claimSafetyVi**: Ảnh không chứng minh nghề nghiệp của người dùng máy, kết quả in đã hoàn thành hay mục đích sản xuất.
+  - **independentSpeakingPlan**:
+    - [1]
+      - **move**: scene
+      - **instructionVi**: Giới thiệu bối cảnh và các nhân vật, không thêm địa danh không có chứng cứ.
+    - [2]
+      - **move**: main_action
+      - **instructionVi**: Diễn tả các hành động nhìn thấy bằng is/are + V-ing.
+    - [3]
+      - **move**: spatial_details
+      - **instructionVi**: Nêu vị trí đồ vật và các chi tiết khác theo đúng ảnh.
+    - [4]
+      - **move**: optional_inference
+      - **instructionVi**: Chỉ dùng might khi nói về mục đích hoặc kết quả chưa biết.
+  - **retrievalPractice**:
+    - **observableVsInference**:
+      - **visible**: A man wearing clear safety glasses is beside a 3D printer in a workshop.
+      - **tentative**: He might be adjusting the printer settings before making another object.
+      - **questionVi**: Câu nào là suy đoán không được ảnh xác nhận trực tiếp?
+      - **answer**: tentative
+    - **sequenceAnswer**:
+      - scene
+      - main_action
+      - spatial_details
+      - optional_inference
+    - **rebuildPromptVi**: Ẩn bài mẫu rồi nói lại trong 30 giây: cảnh → hành động → chi tiết, dùng might khi thực sự cần đoán.
+  - **transfer**:
+    - **taskVi**: Describe a different workshop photograph and distinguish the equipment, screen actions, and tool locations from guesses about the worker’s job.
+    - **successCriteriaVi**:
+      - Nêu ít nhất hai sự kiện quan sát trực tiếp đúng với ảnh.
+      - Sử dụng đúng chủ ngữ và cả am/is/are + V-ing.
+      - Dùng từ theo đúng dụng cụ và vị trí nhìn thấy trong ảnh.
+      - Phân biệt sự kiện chắc chắn với suy đoán về ý định, người nhận hoặc kết quả.
+  - **review**:
+    - **semanticTextStatus**: DRAFT_REQUIRES_ITEM_LEVEL_REVIEW
+    - **audioStatus**: BROWSER_TTS_OPTIONAL_NO_REFERENCED_AUDIO_REQUIRED
+    - **photoVisualStatus**: one_source_image_checked_full_resolution;further_independent_audit_pending
+    - **semanticAuditRound**: 2026-11-07-two-new-image-scenes
+    - **semanticAuditScope**: Photo checked full-size: one man wearing goggles touches screen, orange spool, orange lattice object, caliper, pegboard tools; no second student despite original brief.
+    - **semanticGraphSha256**: b7ff1d6b735c3c69ac08f7fe75fea3d69620401272d219f25dd7248d07dedf91
+
+## Deep teaching V56
+
+- **version**: 1.0-draft-image-grounded
+- **assetId**: dp-expand-34-three-d-printer
+- **learningObjectiveVi**: Mô tả cảnh using a 3d printer in a workshop bằng từ vựng theo ảnh, ngữ pháp theo chức năng và lời suy đoán có kiểm soát.
+- **observationChecklist**:
+  - [1]
+    - **factRef**: 0
+    - **claim**: A man wearing clear safety glasses is beside a 3D printer in a workshop.
+    - **status**: visible_observation_from_source
+    - **learnerQuestionVi**: Chỉ nêu chi tiết thật sự nhìn thấy trong ảnh; không tự nhận định nghề nghiệp, mục đích hay kết quả.
+  - [2]
+    - **factRef**: 1
+    - **claim**: He is touching the printer's control screen with one finger.
+    - **status**: visible_observation_from_source
+    - **learnerQuestionVi**: Chỉ nêu chi tiết thật sự nhìn thấy trong ảnh; không tự nhận định nghề nghiệp, mục đích hay kết quả.
+  - [3]
+    - **factRef**: 2
+    - **claim**: There is an orange filament spool above the printer.
+    - **status**: visible_observation_from_source
+    - **learnerQuestionVi**: Chỉ nêu chi tiết thật sự nhìn thấy trong ảnh; không tự nhận định nghề nghiệp, mục đích hay kết quả.
+  - [4]
+    - **factRef**: 3
+    - **claim**: An orange lattice-shaped object is resting on the printer's build plate.
+    - **status**: visible_observation_from_source
+    - **learnerQuestionVi**: Chỉ nêu chi tiết thật sự nhìn thấy trong ảnh; không tự nhận định nghề nghiệp, mục đích hay kết quả.
+  - [5]
+    - **factRef**: 4
+    - **claim**: A metal caliper is lying on the wooden workbench.
+    - **status**: visible_observation_from_source
+    - **learnerQuestionVi**: Chỉ nêu chi tiết thật sự nhìn thấy trong ảnh; không tự nhận định nghề nghiệp, mục đích hay kết quả.
+  - [6]
+    - **factRef**: 5
+    - **claim**: Several hand tools are hanging on a pegboard behind the printer.
+    - **status**: visible_observation_from_source
+    - **learnerQuestionVi**: Chỉ nêu chi tiết thật sự nhìn thấy trong ảnh; không tự nhận định nghề nghiệp, mục đích hay kết quả.
+  - [7]
+    - **factRef**: 6
+    - **claim**: Large windows and shelves are visible in the background.
+    - **status**: visible_observation_from_source
+    - **learnerQuestionVi**: Chỉ nêu chi tiết thật sự nhìn thấy trong ảnh; không tự nhận định nghề nghiệp, mục đích hay kết quả.
+- **cautiousInferenceChecklist**:
+  - [1]
+    - **inferenceRef**: 0
+    - **claim**: He might be adjusting the printer settings before making another object.
+    - **learnerQuestionVi**: Vì sao câu này phải dùng might thay vì được khẳng định như một sự thật?
+- **vocabularyAndCollocations**:
+  - [1]
+    - **id**: dp-expand-34-three-d-printer:lex:01
+    - **phrase**: touch the control screen
+    - **meaningVi**: chạm vào màn hình điều khiển
+    - **kind**: action_chunk
+    - **evidence**:
+      - **type**: observable
+      - **factIndex**: 1
+      - **exactSourceFact**: He is touching the printer's control screen with one finger.
+      - **semanticReviewNoteVi**: Cụm từ được viết dựa trên chi tiết nhìn rõ trong ảnh AI đã tạo cho KENT, không phải trích nguyên văn lời nói của nhân vật.
+    - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+    - **claimClass**: visible
+    - **usageInThisImageVi**: Dùng touch cho thao tác ngón tay chạm trực tiếp màn hình; không khẳng định màn hình đã đổi chế độ.
+    - **groundedExampleSentence**: He is touching the printer's control screen with one finger.
+    - **activeRecall**:
+      - **promptVi**: Nhìn ảnh và diễn đạt bằng tiếng Anh: chạm vào màn hình điều khiển.
+      - **answer**: touch the control screen
+      - **acceptableVariationPolicy**: Chấp nhận cách diễn đạt đồng nghĩa tự nhiên và đúng bằng chứng hình ảnh, không ép trùng chuỗi.
+    - **transferPromptVi**: Trong một ảnh máy bán vé, mô tả hành động chạm màn hình khi thật sự thấy tay tiếp xúc.
+  - [2]
+    - **id**: dp-expand-34-three-d-printer:lex:02
+    - **phrase**: an orange filament spool
+    - **meaningVi**: cuộn nhựa in 3D màu cam
+    - **kind**: noun_phrase
+    - **evidence**:
+      - **type**: observable
+      - **factIndex**: 2
+      - **exactSourceFact**: There is an orange filament spool above the printer.
+      - **semanticReviewNoteVi**: Cụm từ được viết dựa trên chi tiết nhìn rõ trong ảnh AI đã tạo cho KENT, không phải trích nguyên văn lời nói của nhân vật.
+    - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+    - **claimClass**: visible
+    - **usageInThisImageVi**: Filament spool gọi đúng cuộn vật liệu nằm phía trên máy in; khác với vật màu cam đang nằm bên trong.
+    - **groundedExampleSentence**: There is an orange filament spool above the printer.
+    - **activeRecall**:
+      - **promptVi**: Nhìn ảnh và diễn đạt bằng tiếng Anh: cuộn nhựa in 3D màu cam.
+      - **answer**: an orange filament spool
+      - **acceptableVariationPolicy**: Chấp nhận cách diễn đạt đồng nghĩa tự nhiên và đúng bằng chứng hình ảnh, không ép trùng chuỗi.
+    - **transferPromptVi**: Trong ảnh xưởng khác, dùng filament spool khi nhìn thấy cuộn vật liệu cấp cho máy.
+  - [3]
+    - **id**: dp-expand-34-three-d-printer:lex:03
+    - **phrase**: the printer's build plate
+    - **meaningVi**: bàn in của máy in 3D
+    - **kind**: noun_phrase
+    - **evidence**:
+      - **type**: observable
+      - **factIndex**: 3
+      - **exactSourceFact**: An orange lattice-shaped object is resting on the printer's build plate.
+      - **semanticReviewNoteVi**: Cụm từ được viết dựa trên chi tiết nhìn rõ trong ảnh AI đã tạo cho KENT, không phải trích nguyên văn lời nói của nhân vật.
+    - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+    - **claimClass**: visible
+    - **usageInThisImageVi**: Build plate chỉ bề mặt phẳng phía dưới vật thể in, không phải màn hình điều khiển ở phía trước.
+    - **groundedExampleSentence**: An orange lattice-shaped object is resting on the printer's build plate.
+    - **activeRecall**:
+      - **promptVi**: Nhìn ảnh và diễn đạt bằng tiếng Anh: bàn in của máy in 3D.
+      - **answer**: the printer's build plate
+      - **acceptableVariationPolicy**: Chấp nhận cách diễn đạt đồng nghĩa tự nhiên và đúng bằng chứng hình ảnh, không ép trùng chuỗi.
+    - **transferPromptVi**: Ở ảnh máy in khác, xác định vị trí của vật trên build plate trước khi miêu tả.
+  - [4]
+    - **id**: dp-expand-34-three-d-printer:lex:04
+    - **phrase**: a metal caliper
+    - **meaningVi**: thước cặp bằng kim loại
+    - **kind**: noun_phrase
+    - **evidence**:
+      - **type**: observable
+      - **factIndex**: 4
+      - **exactSourceFact**: A metal caliper is lying on the wooden workbench.
+      - **semanticReviewNoteVi**: Cụm từ được viết dựa trên chi tiết nhìn rõ trong ảnh AI đã tạo cho KENT, không phải trích nguyên văn lời nói của nhân vật.
+    - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+    - **claimClass**: visible
+    - **usageInThisImageVi**: Caliper là dụng cụ đo chính xác đặt trên bàn; ảnh không chứng minh người đàn ông đang dùng nó.
+    - **groundedExampleSentence**: A metal caliper is lying on the wooden workbench.
+    - **activeRecall**:
+      - **promptVi**: Nhìn ảnh và diễn đạt bằng tiếng Anh: thước cặp bằng kim loại.
+      - **answer**: a metal caliper
+      - **acceptableVariationPolicy**: Chấp nhận cách diễn đạt đồng nghĩa tự nhiên và đúng bằng chứng hình ảnh, không ép trùng chuỗi.
+    - **transferPromptVi**: Nếu thấy thước cặp ở ảnh khác, hãy mô tả vị trí của dụng cụ mà không suy đoán cách dùng.
+  - [5]
+    - **id**: dp-expand-34-three-d-printer:lex:05
+    - **phrase**: tools on a pegboard
+    - **meaningVi**: các dụng cụ trên bảng treo dụng cụ
+    - **kind**: spatial_expression
+    - **evidence**:
+      - **type**: observable
+      - **factIndex**: 5
+      - **exactSourceFact**: Several hand tools are hanging on a pegboard behind the printer.
+      - **semanticReviewNoteVi**: Cụm từ được viết dựa trên chi tiết nhìn rõ trong ảnh AI đã tạo cho KENT, không phải trích nguyên văn lời nói của nhân vật.
+    - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+    - **claimClass**: visible
+    - **usageInThisImageVi**: Pegboard là bảng có lỗ để treo dụng cụ, nhìn thấy phía sau máy chứ không nằm trong máy.
+    - **groundedExampleSentence**: Several hand tools are hanging on a pegboard behind the printer.
+    - **activeRecall**:
+      - **promptVi**: Nhìn ảnh và diễn đạt bằng tiếng Anh: các dụng cụ trên bảng treo dụng cụ.
+      - **answer**: tools on a pegboard
+      - **acceptableVariationPolicy**: Chấp nhận cách diễn đạt đồng nghĩa tự nhiên và đúng bằng chứng hình ảnh, không ép trùng chuỗi.
+    - **transferPromptVi**: Hãy chỉ rõ dụng cụ ở trên bảng treo trong một ảnh xưởng khác, dùng đúng on và behind.
+- **grammarInContext**:
+  - [1]
+    - **theoryRef**: present-continuous
+    - **title**: Present Continuous — thao tác với màn hình
+    - **pattern**: S + am/is/are + V-ing
+    - **imageEvidenceRef**:
+      - **type**: observable
+      - **index**: 1
+    - **example**: He is touching the printer's control screen with one finger.
+    - **focusText**: is touching
+    - **useInThisPhotoVi**: Is touching nêu hành động ngón tay đang tiếp xúc màn hình trong khoảnh khắc chụp; không nói thao tác này đã hoàn tất.
+    - **commonErrorVi**: Không viết He touching the screen hay He is touch the screen; cần đủ is và touching.
+    - **activeRecall**:
+      - **prompt**: He ____ the printer's control screen with one finger.
+      - **answer**: is touching
+      - **explanationVi**: Is touching nêu hành động ngón tay đang tiếp xúc màn hình trong khoảnh khắc chụp; không nói thao tác này đã hoàn tất.
+    - **transferPromptVi**: Ở ảnh khác về thiết bị, hãy tự tạo câu is/are + V-ing cho thao tác đang nhìn thấy.
+  - [2]
+    - **theoryRef**: there-is-are
+    - **title**: There is — giới thiệu một thiết bị
+    - **pattern**: There is + singular noun + place
+    - **imageEvidenceRef**:
+      - **type**: observable
+      - **index**: 2
+    - **example**: There is an orange filament spool above the printer.
+    - **focusText**: There is
+    - **useInThisPhotoVi**: There is giới thiệu một cuộn vật liệu đơn lẻ nằm phía trên máy in, giúp nói thêm chi tiết mà không liệt kê dài.
+    - **commonErrorVi**: Không viết There are an orange spool vì danh từ spool ở dạng số ít.
+    - **activeRecall**:
+      - **prompt**: ____ an orange filament spool above the printer.
+      - **answer**: There is
+      - **explanationVi**: There is giới thiệu một cuộn vật liệu đơn lẻ nằm phía trên máy in, giúp nói thêm chi tiết mà không liệt kê dài.
+    - **transferPromptVi**: Hãy nói There is với một bộ phận máy và vị trí cụ thể trong ảnh mới.
+  - [3]
+    - **theoryRef**: place-prepositions
+    - **title**: On — chỉ vị trí dụng cụ
+    - **pattern**: S + be + on + surface
+    - **imageEvidenceRef**:
+      - **type**: observable
+      - **index**: 4
+    - **example**: A metal caliper is lying on the wooden workbench.
+    - **focusText**: on the wooden workbench
+    - **useInThisPhotoVi**: On the wooden workbench xác định thước cặp đặt trên mặt bàn; không nói người ấy đang đo bằng dụng cụ.
+    - **commonErrorVi**: Tránh dùng in the workbench khi vật nằm trên bề mặt bàn, không phải bên trong.
+    - **activeRecall**:
+      - **prompt**: A metal caliper is lying ____.
+      - **answer**: on the wooden workbench
+      - **explanationVi**: On the wooden workbench xác định thước cặp đặt trên mặt bàn; không nói người ấy đang đo bằng dụng cụ.
+    - **transferPromptVi**: Trong một ảnh kỹ thuật khác, mô tả hai đồ vật và vị trí của chúng bằng on.
+  - [4]
+    - **theoryRef**: possibility-modals
+    - **title**: Might be — suy đoán chưa xác thực
+    - **pattern**: S + might + be + V-ing
+    - **imageEvidenceRef**:
+      - **type**: inference
+      - **index**: 0
+    - **example**: He might be adjusting the printer settings before making another object.
+    - **focusText**: might be adjusting
+    - **useInThisPhotoVi**: Might be adjusting báo hiệu một phỏng đoán về mục đích chạm màn hình; ảnh tĩnh không cho biết lệnh nào được chọn.
+    - **commonErrorVi**: Không khẳng định He is adjusting the settings nếu ảnh không cho thấy nội dung hoặc kết quả thao tác.
+    - **activeRecall**:
+      - **prompt**: He ____ the printer settings before making another object.
+      - **answer**: might be adjusting
+      - **explanationVi**: Might be adjusting báo hiệu một phỏng đoán về mục đích chạm màn hình; ảnh tĩnh không cho biết lệnh nào được chọn.
+    - **transferPromptVi**: Ở ảnh thiết bị khác, dùng might để nói một khả năng nhưng tách nó khỏi điều chắc chắn nhìn thấy.
+- **exam30SecondModel**:
+  - **text**: This photo shows a man beside a 3D printer in a workshop. He is wearing safety glasses and touching the control screen. There is an orange filament spool above the machine, and a small orange object is resting inside it. A metal caliper lies on the bench, with several tools hanging on the wall behind him.
+  - **wordCount**: 56
+  - **prepSeconds**: 45
+  - **responseSeconds**: 30
+  - **purpose**: one_possible_response_not_single_correct_answer
+  - **modelDisclosure**: after_first_take_or_explicit_skip
+- **claimSafetyVi**: Ảnh không chứng minh nghề nghiệp của người dùng máy, kết quả in đã hoàn thành hay mục đích sản xuất.
+- **independentSpeakingPlan**:
+  - [1]
+    - **move**: scene
+    - **instructionVi**: Giới thiệu bối cảnh và các nhân vật, không thêm địa danh không có chứng cứ.
+  - [2]
+    - **move**: main_action
+    - **instructionVi**: Diễn tả các hành động nhìn thấy bằng is/are + V-ing.
+  - [3]
+    - **move**: spatial_details
+    - **instructionVi**: Nêu vị trí đồ vật và các chi tiết khác theo đúng ảnh.
+  - [4]
+    - **move**: optional_inference
+    - **instructionVi**: Chỉ dùng might khi nói về mục đích hoặc kết quả chưa biết.
+- **retrievalPractice**:
+  - **observableVsInference**:
+    - **visible**: A man wearing clear safety glasses is beside a 3D printer in a workshop.
+    - **tentative**: He might be adjusting the printer settings before making another object.
+    - **questionVi**: Câu nào là suy đoán không được ảnh xác nhận trực tiếp?
+    - **answer**: tentative
+  - **sequenceAnswer**:
+    - scene
+    - main_action
+    - spatial_details
+    - optional_inference
+  - **rebuildPromptVi**: Ẩn bài mẫu rồi nói lại trong 30 giây: cảnh → hành động → chi tiết, dùng might khi thực sự cần đoán.
+- **transfer**:
+  - **taskVi**: Describe a different workshop photograph and distinguish the equipment, screen actions, and tool locations from guesses about the worker’s job.
+  - **successCriteriaVi**:
+    - Nêu ít nhất hai sự kiện quan sát trực tiếp đúng với ảnh.
+    - Sử dụng đúng chủ ngữ và cả am/is/are + V-ing.
+    - Dùng từ theo đúng dụng cụ và vị trí nhìn thấy trong ảnh.
+    - Phân biệt sự kiện chắc chắn với suy đoán về ý định, người nhận hoặc kết quả.
+- **review**:
+  - **semanticTextStatus**: DRAFT_REQUIRES_ITEM_LEVEL_REVIEW
+  - **audioStatus**: BROWSER_TTS_OPTIONAL_NO_REFERENCED_AUDIO_REQUIRED
+  - **photoVisualStatus**: one_source_image_checked_full_resolution;further_independent_audit_pending
+  - **semanticAuditRound**: 2026-11-07-two-new-image-scenes
+  - **semanticAuditScope**: Photo checked full-size: one man wearing goggles touches screen, orange spool, orange lattice object, caliper, pegboard tools; no second student despite original brief.
+  - **semanticGraphSha256**: b7ff1d6b735c3c69ac08f7fe75fea3d69620401272d219f25dd7248d07dedf91

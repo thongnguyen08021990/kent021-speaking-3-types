@@ -1,0 +1,586 @@
+# dp-expand-17-lakeside-camping — Setting Up Camp Beside a Lake
+
+- **Dạng bài:** Describe a photo
+- **Level:** B1 · **Topic:** travel-planning · **Status:** draft · **Revision:** 5
+- **Timing (giây):** {'learn': 0, 'practice': 65, 'challenge': 30, 'prep': 45}
+
+![Three people are at a campsite by a lake: one person adjusts a tent, another handles a bag, and a seated woman holds a cup.](../photos/dp-expand-17-lakeside-camping.jpg)
+
+## Alt text
+
+Three people are at a campsite by a lake: one person adjusts a tent, another handles a bag, and a seated woman holds a cup.
+
+## Observable facts (theo dữ liệu)
+
+- A grey camping tent is standing among trees beside a lake.
+- A man on the left is crouching and adjusting part of the tent near the ground.
+- A person beside the tent is handling a bag and some camping gear.
+- A woman is sitting on a camping chair on the right and holding a cup.
+- A picnic blanket and bags lie in the foreground, with calm water and trees behind the group.
+
+## Possible inferences (theo dữ liệu)
+
+- The group may be settling into a campsite for a relaxing outdoor trip.
+
+## Prompt
+
+Describe this photograph. Start with the overall scene, then explain visible actions and positions. If you make an inference, signal that it is uncertain.
+
+## Pedagogy (trong catalog)
+
+- **grammarRefs**:
+  - present-continuous
+  - place-prepositions
+  - possibility-modals
+- **analysisPrompt**: Identify the overall scene, main people, actions and visible objects; locate details spatially and keep interpretations tentative.
+- **sentenceFrames**:
+  - The picture shows ...
+  - On the left/right, ...
+  - In the foreground, ...
+  - Behind them, ...
+  - They may be ...
+
+## Transfer prompt
+
+Describe a different outdoor leisure scene where people are preparing equipment rather than already taking part in the main activity.
+
+## Photo teaching (pilotPhotoTeaching)
+
+- **taskId**: dp-expand-17-lakeside-camping
+- **reviewStatus**: draft
+- **descriptionSequence**:
+  - overall
+  - main_subject
+  - visible_actions
+  - spatial_details
+  - secondary_details
+  - cautious_inference
+- **observableFacts**:
+  - A grey camping tent is standing among trees beside a lake.
+  - A man on the left is crouching and adjusting part of the tent near the ground.
+  - A person beside the tent is handling a bag and some camping gear.
+  - A woman is sitting on a camping chair on the right and holding a cup.
+  - A picnic blanket and bags lie in the foreground, with calm water and trees behind the group.
+- **possibleInferences**:
+  - The group may be settling into a campsite for a relaxing outdoor trip.
+- **guidedQuestions**:
+  - What clues in the background tell you this is an outdoor camping scene?
+  - What is the man on the left doing beside the tent?
+  - What objects is the person in the centre handling?
+  - Where are the seated woman, picnic blanket and lake in relation to the tent?
+  - What might the group be planning to do next, and why is that uncertain?
+- **vocabularyTargets**:
+  - pitch a tent
+  - camping gear
+  - picnic blanket
+  - folding camping chair
+  - lakeside
+- **grammarRefs**:
+  - present-continuous
+  - place-prepositions
+  - possibility-modals
+- **referenceDescription**: The picture shows a campsite beside a calm lake. On the left, a man is crouching next to a large grey tent and appears to be adjusting it. In the middle, another person is handling a bag and some camping equipment. On the right, a woman is sitting in a folding chair and holding a cup. A picnic blanket and several bags are spread across the grass in the foreground. Trees and water fill the background. The group may be getting ready to spend time outdoors.
+- **evidencePolicy**: Visible observations must be image-grounded; use may/might/could for uncertain intentions, relationships and events.
+- **learnerActivities**:
+  - label-observable-facts
+  - sort-observation-vs-inference
+  - organise-description-moves
+  - build-grammatical-sentences
+  - record-first-take
+  - record-second-take
+  - transfer-new-photo
+- **transferPrompt**: Describe a different outdoor leisure scene where people are preparing equipment rather than already taking part in the main activity.
+- **referencePurpose**: A defensible description sequence is illustrated; learners may describe other accurate details in their own language.
+- **observationVsInferenceDrill**:
+  - **visibleClaims**:
+    - A grey camping tent is standing among trees beside a lake.
+    - A man on the left is crouching and adjusting part of the tent near the ground.
+    - A person beside the tent is handling a bag and some camping gear.
+    - A woman is sitting on a camping chair on the right and holding a cup.
+    - A picnic blanket and bags lie in the foreground, with calm water and trees behind the group.
+  - **tentativeClaims**:
+    - The group may be settling into a campsite for a relaxing outdoor trip.
+  - **feedbackRule**: Avoid assuming private facts such as identities, relationships, motivations or specific events; qualify non-visible claims.
+- **languageFunctions**:
+  - locate-the-scene
+  - identify-main-subject
+  - describe-actions
+  - position-and-details
+  - hedge-inference
+- **descriptionRehearsal**:
+  - [1]
+    - **step**: overview
+    - **prompt**: Name the overall scene using visible evidence.
+  - [2]
+    - **step**: main-action
+    - **prompt**: Identify the people and use appropriate present continuous forms.
+  - [3]
+    - **step**: spatial-detail
+    - **prompt**: Connect two visible details with accurate spatial language.
+  - [4]
+    - **step**: inference
+    - **prompt**: If relevant, offer a cautious interpretation using may or might.
+  - [5]
+    - **step**: independent-take
+    - **prompt**: Give a complete description without reading the reference model.
+- **modelDisclosure**: after-independent-first-attempt-or-recorded-skip
+- **wordCountModel**: 86
+- **deepLanguage**:
+  - **version**: 1.0-draft-image-grounded
+  - **assetId**: dp-expand-17-lakeside-camping
+  - **learningObjectiveVi**: Từ mô tả quan sát được đến 4–6 câu liên kết; sử dụng ngôn ngữ phù hợp ảnh, không học thuộc bài mẫu.
+  - **observationChecklist**:
+    - [1]
+      - **factRef**: 0
+      - **claim**: A grey camping tent is standing among trees beside a lake.
+      - **status**: visible_observation_from_source
+      - **learnerQuestionVi**: Chỉ vào chi tiết trong ảnh chứng minh phát biểu này.
+    - [2]
+      - **factRef**: 1
+      - **claim**: A man on the left is crouching and adjusting part of the tent near the ground.
+      - **status**: visible_observation_from_source
+      - **learnerQuestionVi**: Chỉ vào chi tiết trong ảnh chứng minh phát biểu này.
+    - [3]
+      - **factRef**: 2
+      - **claim**: A person beside the tent is handling a bag and some camping gear.
+      - **status**: visible_observation_from_source
+      - **learnerQuestionVi**: Chỉ vào chi tiết trong ảnh chứng minh phát biểu này.
+    - [4]
+      - **factRef**: 3
+      - **claim**: A woman is sitting on a camping chair on the right and holding a cup.
+      - **status**: visible_observation_from_source
+      - **learnerQuestionVi**: Chỉ vào chi tiết trong ảnh chứng minh phát biểu này.
+    - [5]
+      - **factRef**: 4
+      - **claim**: A picnic blanket and bags lie in the foreground, with calm water and trees behind the group.
+      - **status**: visible_observation_from_source
+      - **learnerQuestionVi**: Chỉ vào chi tiết trong ảnh chứng minh phát biểu này.
+  - **cautiousInferenceChecklist**:
+    - [1]
+      - **inferenceRef**: 0
+      - **claim**: The group may be settling into a campsite for a relaxing outdoor trip.
+      - **learnerQuestionVi**: Thông tin nào chỉ là suy đoán? Hãy dùng may/might/seem.
+  - **vocabularyAndCollocations**:
+    - [1]
+      - **id**: dp-expand-17-lakeside-camping:lex:01
+      - **phrase**: adjust part of a tent
+      - **meaningVi**: chỉnh lại một phần của lều
+      - **kind**: action_chunk
+      - **evidence**:
+        - **type**: observable
+        - **factIndex**: 1
+        - **exactSourceFact**: A man on the left is crouching and adjusting part of the tent near the ground.
+        - **semanticReviewNoteVi**: Đã đối chiếu với chi tiết ảnh và nguồn câu; chỉ là cách diễn đạt gợi ý, không khẳng định đây là duy nhất một cách mô tả đúng.
+      - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+      - **claimClass**: visible
+      - **usageInThisImageVi**: Người đàn ông đang cúi xuống chỉnh bộ phận sát đất của lều; ảnh không chứng minh toàn bộ lều đang được dựng từ đầu.
+      - **groundedExampleSentence**: A man on the left is crouching and adjusting part of the tent near the ground.
+      - **activeRecall**:
+        - **promptVi**: Nhìn ảnh, diễn đạt bằng tiếng Anh ý: “chỉnh lại một phần của lều”.
+        - **answer**: adjust part of a tent
+        - **acceptableVariationPolicy**: Đáp án gợi ý, không dùng exact-match để bác bỏ cách diễn đạt đúng khác.
+      - **transferPromptVi**: Áp dụng cụm “adjust part of a tent” vào một ảnh khác có bối cảnh phù hợp; nếu thiếu bằng chứng, không khẳng định điều không nhìn thấy.
+    - [2]
+      - **id**: dp-expand-17-lakeside-camping:lex:02
+      - **phrase**: beside a lake
+      - **meaningVi**: bên cạnh hồ
+      - **kind**: spatial_expression
+      - **evidence**:
+        - **type**: observable
+        - **factIndex**: 0
+        - **exactSourceFact**: A grey camping tent is standing among trees beside a lake.
+        - **semanticReviewNoteVi**: Đã đối chiếu với chi tiết ảnh và nguồn câu; chỉ là cách diễn đạt gợi ý, không khẳng định đây là duy nhất một cách mô tả đúng.
+      - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+      - **claimClass**: visible
+      - **usageInThisImageVi**: Beside định vị lều so với mặt nước, không phải behind.
+      - **groundedExampleSentence**: A grey camping tent is standing among trees beside a lake.
+      - **activeRecall**:
+        - **promptVi**: Nhìn ảnh, diễn đạt bằng tiếng Anh ý: “bên cạnh hồ”.
+        - **answer**: beside a lake
+        - **acceptableVariationPolicy**: Đáp án gợi ý, không dùng exact-match để bác bỏ cách diễn đạt đúng khác.
+      - **transferPromptVi**: Áp dụng cụm “beside a lake” vào một ảnh khác có bối cảnh phù hợp; nếu không có chi tiết tương ứng, không được tự bịa.
+    - [3]
+      - **id**: dp-expand-17-lakeside-camping:lex:03
+      - **phrase**: folding chair
+      - **meaningVi**: ghế xếp
+      - **kind**: noun_phrase
+      - **evidence**:
+        - **type**: observable
+        - **factIndex**: 3
+        - **exactSourceFact**: A woman is sitting on a camping chair on the right and holding a cup.
+        - **semanticReviewNoteVi**: Đã đối chiếu với chi tiết ảnh và nguồn câu; chỉ là cách diễn đạt gợi ý, không khẳng định đây là duy nhất một cách mô tả đúng.
+      - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+      - **claimClass**: visible
+      - **usageInThisImageVi**: Folding nêu đặc điểm vật thể có thể gấp lại.
+      - **groundedExampleSentence**: A woman is sitting on a camping chair on the right and holding a cup.
+      - **activeRecall**:
+        - **promptVi**: Nhìn ảnh, diễn đạt bằng tiếng Anh ý: “ghế xếp”.
+        - **answer**: folding chair
+        - **acceptableVariationPolicy**: Đáp án gợi ý, không dùng exact-match để bác bỏ cách diễn đạt đúng khác.
+      - **transferPromptVi**: Áp dụng cụm “folding chair” vào một ảnh khác có bối cảnh phù hợp; nếu không có chi tiết tương ứng, không được tự bịa.
+    - [4]
+      - **id**: dp-expand-17-lakeside-camping:lex:04
+      - **phrase**: camping gear
+      - **meaningVi**: đồ dùng cắm trại
+      - **kind**: noun_phrase
+      - **evidence**:
+        - **type**: observable
+        - **factIndex**: 2
+        - **exactSourceFact**: A person beside the tent is handling a bag and some camping gear.
+        - **semanticReviewNoteVi**: Đã đối chiếu với chi tiết ảnh và nguồn câu; chỉ là cách diễn đạt gợi ý, không khẳng định đây là duy nhất một cách mô tả đúng.
+      - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+      - **claimClass**: visible
+      - **usageInThisImageVi**: Gear là danh từ không đếm được, không nói many gears khi nói bộ dụng cụ.
+      - **groundedExampleSentence**: A person beside the tent is handling a bag and some camping gear.
+      - **activeRecall**:
+        - **promptVi**: Nhìn ảnh, diễn đạt bằng tiếng Anh ý: “đồ dùng cắm trại”.
+        - **answer**: camping gear
+        - **acceptableVariationPolicy**: Đáp án gợi ý, không dùng exact-match để bác bỏ cách diễn đạt đúng khác.
+      - **transferPromptVi**: Áp dụng cụm “camping gear” vào một ảnh khác có bối cảnh phù hợp; nếu không có chi tiết tương ứng, không được tự bịa.
+    - [5]
+      - **id**: dp-expand-17-lakeside-camping:lex:05
+      - **phrase**: picnic blanket
+      - **meaningVi**: tấm thảm/chăn dùng khi dã ngoại
+      - **kind**: noun_phrase
+      - **evidence**:
+        - **type**: observable
+        - **factIndex**: 4
+        - **exactSourceFact**: A picnic blanket and bags lie in the foreground, with calm water and trees behind the group.
+        - **semanticReviewNoteVi**: Đã đối chiếu với chi tiết ảnh và nguồn câu; chỉ là cách diễn đạt gợi ý, không khẳng định đây là duy nhất một cách mô tả đúng.
+      - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+      - **claimClass**: visible
+      - **usageInThisImageVi**: Picnic blanket là tấm thảm dùng khi dã ngoại; ảnh chỉ cho thấy tấm thảm nằm trên cỏ, không chứng minh ai đã trải nó.
+      - **groundedExampleSentence**: A picnic blanket and bags lie in the foreground, with calm water and trees behind the group.
+      - **activeRecall**:
+        - **promptVi**: Trong ảnh có một tấm thảm dã ngoại trên cỏ. Hãy gọi đúng tên vật này bằng tiếng Anh.
+        - **answer**: picnic blanket
+        - **acceptableVariationPolicy**: Đáp án gợi ý, không dùng exact-match để bác bỏ cách diễn đạt đúng khác.
+      - **transferPromptVi**: Trong một bức ảnh bãi cỏ khác, hãy dùng “picnic blanket” để mô tả đồ vật nhìn thấy; không tự thêm hành động trải thảm nếu ảnh không cho thấy.
+  - **grammarInContext**:
+    - [1]
+      - **theoryRef**: present-continuous
+      - **title**: Present Continuous — hoạt động đang diễn ra
+      - **pattern**: S + am/is/are + V-ing
+      - **imageEvidenceRef**:
+        - **type**: observable
+        - **index**: 0
+      - **example**: A grey camping tent is standing among trees beside a lake.
+      - **focusText**: is standing
+      - **useInThisPhotoVi**: Trong “A grey camping tent is standing among trees beside a lake.”, cụm “is standing” gồm is + V-ing, dùng để mô tả hành động đang diễn ra tại thời điểm chụp. Học viên phải giữ cả trợ động từ và động từ V-ing; hình ảnh không cho biết người này thường làm việc đó hay không.
+      - **commonErrorVi**: Sai: thay “is standing” bằng V nguyên mẫu hoặc bỏ is; chủ ngữ và is phải hòa hợp số ít/số nhiều, còn động từ chính giữ dạng V-ing.
+      - **activeRecall**:
+        - **prompt**: A grey camping tent ____ among trees beside a lake.
+        - **answer**: is standing
+        - **explanationVi**: Trong “A grey camping tent is standing among trees beside a lake.”, cụm “is standing” gồm is + V-ing, dùng để mô tả hành động đang diễn ra tại thời điểm chụp. Học viên phải giữ cả trợ động từ và động từ V-ing; hình ảnh không cho biết người này thường làm việc đó hay không.
+      - **transferPromptVi**: Tạo một câu mới theo cấu trúc trên về bối cảnh khác; giữ nguyên ranh giới giữa quan sát và suy đoán.
+    - [2]
+      - **theoryRef**: place-prepositions
+      - **title**: Spatial prepositions — vị trí trong ảnh
+      - **pattern**: in / on / at / beside / behind / near / across + noun phrase
+      - **imageEvidenceRef**:
+        - **type**: observable
+        - **index**: 4
+      - **example**: A picnic blanket and bags lie in the foreground, with calm water and trees behind the group.
+      - **focusText**: in
+      - **useInThisPhotoVi**: Trong câu nguồn, in chỉ quan hệ không gian giữa những đối tượng đang hiện diện trong ảnh. Dùng để tạo sơ đồ tiền cảnh, hậu cảnh, trái/phải; giới từ phải phù hợp vật thể thực sự.
+      - **commonErrorVi**: Không hoán đổi on, in, at hoặc beside/behind chỉ để có câu dài hơn.
+      - **activeRecall**:
+        - **prompt**: A picnic blanket and bags lie ____ the foreground, with calm water and trees behind the group.
+        - **answer**: in
+        - **explanationVi**: Trong câu nguồn, in chỉ quan hệ không gian giữa những đối tượng đang hiện diện trong ảnh. Dùng để tạo sơ đồ tiền cảnh, hậu cảnh, trái/phải; giới từ phải phù hợp vật thể thực sự.
+      - **transferPromptVi**: Tạo một câu mới theo cấu trúc trên về bối cảnh khác; giữ nguyên ranh giới giữa quan sát và suy đoán.
+    - [3]
+      - **theoryRef**: possibility-modals
+      - **title**: Cautious inference — suy đoán có điều kiện
+      - **pattern**: S + may/might/could + base verb
+      - **imageEvidenceRef**:
+        - **type**: inference
+        - **index**: 0
+      - **example**: The group may be settling into a campsite for a relaxing outdoor trip.
+      - **focusText**: may
+      - **useInThisPhotoVi**: Trong câu nguồn, may đánh dấu mức độ chắc chắn hạn chế: người học không thể nhìn thấy mục đích thật. Đánh dấu suy đoán về mục đích/quan hệ, không trình bày như sự thật đã nhìn thấy.
+      - **commonErrorVi**: Không dùng "may to + verb" hoặc nói chắc điều không thể nhìn thấy.
+      - **activeRecall**:
+        - **prompt**: The group ____ be settling into a campsite for a relaxing outdoor trip.
+        - **answer**: may
+        - **explanationVi**: Trong câu nguồn, may đánh dấu mức độ chắc chắn hạn chế: người học không thể nhìn thấy mục đích thật. Đánh dấu suy đoán về mục đích/quan hệ, không trình bày như sự thật đã nhìn thấy.
+      - **transferPromptVi**: Tạo một câu mới theo cấu trúc trên về bối cảnh khác; giữ nguyên ranh giới giữa quan sát và suy đoán.
+  - **exam30SecondModel**:
+    - **text**: This picture shows a campsite beside a lake. On the left, a man is crouching by a grey tent and adjusting it. A girl beside him is looking through a bag of camping equipment. On the right, a woman is sitting in a folding chair and holding a cup. A picnic blanket lies on the grass, with trees and water in the background.
+    - **wordCount**: 63
+    - **prepSeconds**: 45
+    - **responseSeconds**: 30
+    - **purpose**: one_possible_response_not_single_correct_answer
+    - **modelDisclosure**: after_first_take_or_explicit_skip
+  - **claimSafetyVi**: Không mô tả người đang đọc sách: ảnh chỉ cho thấy một người đang kiểm tra túi đồ cạnh lều; tránh gán hoạt động không thấy được.
+  - **independentSpeakingPlan**:
+    - [1]
+      - **move**: scene
+      - **instructionVi**: Nói 1 câu giới thiệu khung cảnh dựa vào những gì nhìn thấy.
+    - [2]
+      - **move**: main_action
+      - **instructionVi**: Nói 1–2 câu về người/vật và hành động chính bằng hiện tại tiếp diễn.
+    - [3]
+      - **move**: spatial_details
+      - **instructionVi**: Nói 1 câu làm rõ vị trí và một chi tiết phụ.
+    - [4]
+      - **move**: optional_inference
+      - **instructionVi**: Nếu còn thời gian, đưa ra 1 suy đoán dè dặt và không gán ý định chắc chắn.
+  - **retrievalPractice**:
+    - **observableVsInference**:
+      - **visible**: A grey camping tent is standing among trees beside a lake.
+      - **tentative**: The group may be settling into a campsite for a relaxing outdoor trip.
+      - **questionVi**: Trong hai phát biểu, phát biểu nào chỉ là suy đoán?
+      - **answer**: tentative
+    - **sequenceAnswer**:
+      - scene
+      - main_action
+      - spatial_details
+      - optional_inference
+    - **rebuildPromptVi**: Nhìn lại ảnh 10 giây, sau đó nói mà không đọc bài mẫu.
+  - **transfer**:
+    - **taskVi**: Describe a different outdoor leisure scene where people are preparing equipment rather than already taking part in the main activity.
+    - **successCriteriaVi**:
+      - Mô tả đúng chi tiết nhìn thấy
+      - Dùng ít nhất một hành động V-ing
+      - Dùng một cụm chỉ vị trí
+      - Không biến suy đoán thành sự thật
+  - **review**:
+    - **semanticTextStatus**: DRAFT_REQUIRES_ITEM_LEVEL_REVIEW
+    - **audioStatus**: BROWSER_TTS_OPTIONAL_NO_REFERENCED_AUDIO_REQUIRED
+    - **photoVisualStatus**: contact_sheet_plus_targeted_fullsize_revision; final_fullsize_item_signoff_pending
+    - **semanticAuditRound**: photo-image-corpus-2026-11-06-evidence-and-grammar-fix
+    - **semanticAuditScope**: 33 images contact-sheet visual cross-check; targeted full-size review for ambiguous claims; authored language anchors reviewed; not a claim of finished independent approval
+    - **semanticGraphSha256**: 9c357fde357b697c7cf962af10921e0137584c9be8945e467f9b8a8c7592e2f3
+    - **fullsizeEvidenceReview**: REVIEWED_FULL_IMAGE_THIS_BATCH: photograph-visible anchors; scene-level review is not release approval
+- **taskRevision**: 5
+
+## Deep teaching V56
+
+- **version**: 1.0-draft-image-grounded
+- **assetId**: dp-expand-17-lakeside-camping
+- **learningObjectiveVi**: Từ mô tả quan sát được đến 4–6 câu liên kết; sử dụng ngôn ngữ phù hợp ảnh, không học thuộc bài mẫu.
+- **observationChecklist**:
+  - [1]
+    - **factRef**: 0
+    - **claim**: A grey camping tent is standing among trees beside a lake.
+    - **status**: visible_observation_from_source
+    - **learnerQuestionVi**: Chỉ vào chi tiết trong ảnh chứng minh phát biểu này.
+  - [2]
+    - **factRef**: 1
+    - **claim**: A man on the left is crouching and adjusting part of the tent near the ground.
+    - **status**: visible_observation_from_source
+    - **learnerQuestionVi**: Chỉ vào chi tiết trong ảnh chứng minh phát biểu này.
+  - [3]
+    - **factRef**: 2
+    - **claim**: A person beside the tent is handling a bag and some camping gear.
+    - **status**: visible_observation_from_source
+    - **learnerQuestionVi**: Chỉ vào chi tiết trong ảnh chứng minh phát biểu này.
+  - [4]
+    - **factRef**: 3
+    - **claim**: A woman is sitting on a camping chair on the right and holding a cup.
+    - **status**: visible_observation_from_source
+    - **learnerQuestionVi**: Chỉ vào chi tiết trong ảnh chứng minh phát biểu này.
+  - [5]
+    - **factRef**: 4
+    - **claim**: A picnic blanket and bags lie in the foreground, with calm water and trees behind the group.
+    - **status**: visible_observation_from_source
+    - **learnerQuestionVi**: Chỉ vào chi tiết trong ảnh chứng minh phát biểu này.
+- **cautiousInferenceChecklist**:
+  - [1]
+    - **inferenceRef**: 0
+    - **claim**: The group may be settling into a campsite for a relaxing outdoor trip.
+    - **learnerQuestionVi**: Thông tin nào chỉ là suy đoán? Hãy dùng may/might/seem.
+- **vocabularyAndCollocations**:
+  - [1]
+    - **id**: dp-expand-17-lakeside-camping:lex:01
+    - **phrase**: adjust part of a tent
+    - **meaningVi**: chỉnh lại một phần của lều
+    - **kind**: action_chunk
+    - **evidence**:
+      - **type**: observable
+      - **factIndex**: 1
+      - **exactSourceFact**: A man on the left is crouching and adjusting part of the tent near the ground.
+      - **semanticReviewNoteVi**: Đã đối chiếu với chi tiết ảnh và nguồn câu; chỉ là cách diễn đạt gợi ý, không khẳng định đây là duy nhất một cách mô tả đúng.
+    - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+    - **claimClass**: visible
+    - **usageInThisImageVi**: Người đàn ông đang cúi xuống chỉnh bộ phận sát đất của lều; ảnh không chứng minh toàn bộ lều đang được dựng từ đầu.
+    - **groundedExampleSentence**: A man on the left is crouching and adjusting part of the tent near the ground.
+    - **activeRecall**:
+      - **promptVi**: Nhìn ảnh, diễn đạt bằng tiếng Anh ý: “chỉnh lại một phần của lều”.
+      - **answer**: adjust part of a tent
+      - **acceptableVariationPolicy**: Đáp án gợi ý, không dùng exact-match để bác bỏ cách diễn đạt đúng khác.
+    - **transferPromptVi**: Áp dụng cụm “adjust part of a tent” vào một ảnh khác có bối cảnh phù hợp; nếu thiếu bằng chứng, không khẳng định điều không nhìn thấy.
+  - [2]
+    - **id**: dp-expand-17-lakeside-camping:lex:02
+    - **phrase**: beside a lake
+    - **meaningVi**: bên cạnh hồ
+    - **kind**: spatial_expression
+    - **evidence**:
+      - **type**: observable
+      - **factIndex**: 0
+      - **exactSourceFact**: A grey camping tent is standing among trees beside a lake.
+      - **semanticReviewNoteVi**: Đã đối chiếu với chi tiết ảnh và nguồn câu; chỉ là cách diễn đạt gợi ý, không khẳng định đây là duy nhất một cách mô tả đúng.
+    - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+    - **claimClass**: visible
+    - **usageInThisImageVi**: Beside định vị lều so với mặt nước, không phải behind.
+    - **groundedExampleSentence**: A grey camping tent is standing among trees beside a lake.
+    - **activeRecall**:
+      - **promptVi**: Nhìn ảnh, diễn đạt bằng tiếng Anh ý: “bên cạnh hồ”.
+      - **answer**: beside a lake
+      - **acceptableVariationPolicy**: Đáp án gợi ý, không dùng exact-match để bác bỏ cách diễn đạt đúng khác.
+    - **transferPromptVi**: Áp dụng cụm “beside a lake” vào một ảnh khác có bối cảnh phù hợp; nếu không có chi tiết tương ứng, không được tự bịa.
+  - [3]
+    - **id**: dp-expand-17-lakeside-camping:lex:03
+    - **phrase**: folding chair
+    - **meaningVi**: ghế xếp
+    - **kind**: noun_phrase
+    - **evidence**:
+      - **type**: observable
+      - **factIndex**: 3
+      - **exactSourceFact**: A woman is sitting on a camping chair on the right and holding a cup.
+      - **semanticReviewNoteVi**: Đã đối chiếu với chi tiết ảnh và nguồn câu; chỉ là cách diễn đạt gợi ý, không khẳng định đây là duy nhất một cách mô tả đúng.
+    - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+    - **claimClass**: visible
+    - **usageInThisImageVi**: Folding nêu đặc điểm vật thể có thể gấp lại.
+    - **groundedExampleSentence**: A woman is sitting on a camping chair on the right and holding a cup.
+    - **activeRecall**:
+      - **promptVi**: Nhìn ảnh, diễn đạt bằng tiếng Anh ý: “ghế xếp”.
+      - **answer**: folding chair
+      - **acceptableVariationPolicy**: Đáp án gợi ý, không dùng exact-match để bác bỏ cách diễn đạt đúng khác.
+    - **transferPromptVi**: Áp dụng cụm “folding chair” vào một ảnh khác có bối cảnh phù hợp; nếu không có chi tiết tương ứng, không được tự bịa.
+  - [4]
+    - **id**: dp-expand-17-lakeside-camping:lex:04
+    - **phrase**: camping gear
+    - **meaningVi**: đồ dùng cắm trại
+    - **kind**: noun_phrase
+    - **evidence**:
+      - **type**: observable
+      - **factIndex**: 2
+      - **exactSourceFact**: A person beside the tent is handling a bag and some camping gear.
+      - **semanticReviewNoteVi**: Đã đối chiếu với chi tiết ảnh và nguồn câu; chỉ là cách diễn đạt gợi ý, không khẳng định đây là duy nhất một cách mô tả đúng.
+    - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+    - **claimClass**: visible
+    - **usageInThisImageVi**: Gear là danh từ không đếm được, không nói many gears khi nói bộ dụng cụ.
+    - **groundedExampleSentence**: A person beside the tent is handling a bag and some camping gear.
+    - **activeRecall**:
+      - **promptVi**: Nhìn ảnh, diễn đạt bằng tiếng Anh ý: “đồ dùng cắm trại”.
+      - **answer**: camping gear
+      - **acceptableVariationPolicy**: Đáp án gợi ý, không dùng exact-match để bác bỏ cách diễn đạt đúng khác.
+    - **transferPromptVi**: Áp dụng cụm “camping gear” vào một ảnh khác có bối cảnh phù hợp; nếu không có chi tiết tương ứng, không được tự bịa.
+  - [5]
+    - **id**: dp-expand-17-lakeside-camping:lex:05
+    - **phrase**: picnic blanket
+    - **meaningVi**: tấm thảm/chăn dùng khi dã ngoại
+    - **kind**: noun_phrase
+    - **evidence**:
+      - **type**: observable
+      - **factIndex**: 4
+      - **exactSourceFact**: A picnic blanket and bags lie in the foreground, with calm water and trees behind the group.
+      - **semanticReviewNoteVi**: Đã đối chiếu với chi tiết ảnh và nguồn câu; chỉ là cách diễn đạt gợi ý, không khẳng định đây là duy nhất một cách mô tả đúng.
+    - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+    - **claimClass**: visible
+    - **usageInThisImageVi**: Picnic blanket là tấm thảm dùng khi dã ngoại; ảnh chỉ cho thấy tấm thảm nằm trên cỏ, không chứng minh ai đã trải nó.
+    - **groundedExampleSentence**: A picnic blanket and bags lie in the foreground, with calm water and trees behind the group.
+    - **activeRecall**:
+      - **promptVi**: Trong ảnh có một tấm thảm dã ngoại trên cỏ. Hãy gọi đúng tên vật này bằng tiếng Anh.
+      - **answer**: picnic blanket
+      - **acceptableVariationPolicy**: Đáp án gợi ý, không dùng exact-match để bác bỏ cách diễn đạt đúng khác.
+    - **transferPromptVi**: Trong một bức ảnh bãi cỏ khác, hãy dùng “picnic blanket” để mô tả đồ vật nhìn thấy; không tự thêm hành động trải thảm nếu ảnh không cho thấy.
+- **grammarInContext**:
+  - [1]
+    - **theoryRef**: present-continuous
+    - **title**: Present Continuous — hoạt động đang diễn ra
+    - **pattern**: S + am/is/are + V-ing
+    - **imageEvidenceRef**:
+      - **type**: observable
+      - **index**: 0
+    - **example**: A grey camping tent is standing among trees beside a lake.
+    - **focusText**: is standing
+    - **useInThisPhotoVi**: Trong “A grey camping tent is standing among trees beside a lake.”, cụm “is standing” gồm is + V-ing, dùng để mô tả hành động đang diễn ra tại thời điểm chụp. Học viên phải giữ cả trợ động từ và động từ V-ing; hình ảnh không cho biết người này thường làm việc đó hay không.
+    - **commonErrorVi**: Sai: thay “is standing” bằng V nguyên mẫu hoặc bỏ is; chủ ngữ và is phải hòa hợp số ít/số nhiều, còn động từ chính giữ dạng V-ing.
+    - **activeRecall**:
+      - **prompt**: A grey camping tent ____ among trees beside a lake.
+      - **answer**: is standing
+      - **explanationVi**: Trong “A grey camping tent is standing among trees beside a lake.”, cụm “is standing” gồm is + V-ing, dùng để mô tả hành động đang diễn ra tại thời điểm chụp. Học viên phải giữ cả trợ động từ và động từ V-ing; hình ảnh không cho biết người này thường làm việc đó hay không.
+    - **transferPromptVi**: Tạo một câu mới theo cấu trúc trên về bối cảnh khác; giữ nguyên ranh giới giữa quan sát và suy đoán.
+  - [2]
+    - **theoryRef**: place-prepositions
+    - **title**: Spatial prepositions — vị trí trong ảnh
+    - **pattern**: in / on / at / beside / behind / near / across + noun phrase
+    - **imageEvidenceRef**:
+      - **type**: observable
+      - **index**: 4
+    - **example**: A picnic blanket and bags lie in the foreground, with calm water and trees behind the group.
+    - **focusText**: in
+    - **useInThisPhotoVi**: Trong câu nguồn, in chỉ quan hệ không gian giữa những đối tượng đang hiện diện trong ảnh. Dùng để tạo sơ đồ tiền cảnh, hậu cảnh, trái/phải; giới từ phải phù hợp vật thể thực sự.
+    - **commonErrorVi**: Không hoán đổi on, in, at hoặc beside/behind chỉ để có câu dài hơn.
+    - **activeRecall**:
+      - **prompt**: A picnic blanket and bags lie ____ the foreground, with calm water and trees behind the group.
+      - **answer**: in
+      - **explanationVi**: Trong câu nguồn, in chỉ quan hệ không gian giữa những đối tượng đang hiện diện trong ảnh. Dùng để tạo sơ đồ tiền cảnh, hậu cảnh, trái/phải; giới từ phải phù hợp vật thể thực sự.
+    - **transferPromptVi**: Tạo một câu mới theo cấu trúc trên về bối cảnh khác; giữ nguyên ranh giới giữa quan sát và suy đoán.
+  - [3]
+    - **theoryRef**: possibility-modals
+    - **title**: Cautious inference — suy đoán có điều kiện
+    - **pattern**: S + may/might/could + base verb
+    - **imageEvidenceRef**:
+      - **type**: inference
+      - **index**: 0
+    - **example**: The group may be settling into a campsite for a relaxing outdoor trip.
+    - **focusText**: may
+    - **useInThisPhotoVi**: Trong câu nguồn, may đánh dấu mức độ chắc chắn hạn chế: người học không thể nhìn thấy mục đích thật. Đánh dấu suy đoán về mục đích/quan hệ, không trình bày như sự thật đã nhìn thấy.
+    - **commonErrorVi**: Không dùng "may to + verb" hoặc nói chắc điều không thể nhìn thấy.
+    - **activeRecall**:
+      - **prompt**: The group ____ be settling into a campsite for a relaxing outdoor trip.
+      - **answer**: may
+      - **explanationVi**: Trong câu nguồn, may đánh dấu mức độ chắc chắn hạn chế: người học không thể nhìn thấy mục đích thật. Đánh dấu suy đoán về mục đích/quan hệ, không trình bày như sự thật đã nhìn thấy.
+    - **transferPromptVi**: Tạo một câu mới theo cấu trúc trên về bối cảnh khác; giữ nguyên ranh giới giữa quan sát và suy đoán.
+- **exam30SecondModel**:
+  - **text**: This picture shows a campsite beside a lake. On the left, a man is crouching by a grey tent and adjusting it. A girl beside him is looking through a bag of camping equipment. On the right, a woman is sitting in a folding chair and holding a cup. A picnic blanket lies on the grass, with trees and water in the background.
+  - **wordCount**: 63
+  - **prepSeconds**: 45
+  - **responseSeconds**: 30
+  - **purpose**: one_possible_response_not_single_correct_answer
+  - **modelDisclosure**: after_first_take_or_explicit_skip
+- **claimSafetyVi**: Không mô tả người đang đọc sách: ảnh chỉ cho thấy một người đang kiểm tra túi đồ cạnh lều; tránh gán hoạt động không thấy được.
+- **independentSpeakingPlan**:
+  - [1]
+    - **move**: scene
+    - **instructionVi**: Nói 1 câu giới thiệu khung cảnh dựa vào những gì nhìn thấy.
+  - [2]
+    - **move**: main_action
+    - **instructionVi**: Nói 1–2 câu về người/vật và hành động chính bằng hiện tại tiếp diễn.
+  - [3]
+    - **move**: spatial_details
+    - **instructionVi**: Nói 1 câu làm rõ vị trí và một chi tiết phụ.
+  - [4]
+    - **move**: optional_inference
+    - **instructionVi**: Nếu còn thời gian, đưa ra 1 suy đoán dè dặt và không gán ý định chắc chắn.
+- **retrievalPractice**:
+  - **observableVsInference**:
+    - **visible**: A grey camping tent is standing among trees beside a lake.
+    - **tentative**: The group may be settling into a campsite for a relaxing outdoor trip.
+    - **questionVi**: Trong hai phát biểu, phát biểu nào chỉ là suy đoán?
+    - **answer**: tentative
+  - **sequenceAnswer**:
+    - scene
+    - main_action
+    - spatial_details
+    - optional_inference
+  - **rebuildPromptVi**: Nhìn lại ảnh 10 giây, sau đó nói mà không đọc bài mẫu.
+- **transfer**:
+  - **taskVi**: Describe a different outdoor leisure scene where people are preparing equipment rather than already taking part in the main activity.
+  - **successCriteriaVi**:
+    - Mô tả đúng chi tiết nhìn thấy
+    - Dùng ít nhất một hành động V-ing
+    - Dùng một cụm chỉ vị trí
+    - Không biến suy đoán thành sự thật
+- **review**:
+  - **semanticTextStatus**: DRAFT_REQUIRES_ITEM_LEVEL_REVIEW
+  - **audioStatus**: BROWSER_TTS_OPTIONAL_NO_REFERENCED_AUDIO_REQUIRED
+  - **photoVisualStatus**: contact_sheet_plus_targeted_fullsize_revision; final_fullsize_item_signoff_pending
+  - **semanticAuditRound**: photo-image-corpus-2026-11-06-evidence-and-grammar-fix
+  - **semanticAuditScope**: 33 images contact-sheet visual cross-check; targeted full-size review for ambiguous claims; authored language anchors reviewed; not a claim of finished independent approval
+  - **semanticGraphSha256**: 9c357fde357b697c7cf962af10921e0137584c9be8945e467f9b8a8c7592e2f3
+  - **fullsizeEvidenceReview**: REVIEWED_FULL_IMAGE_THIS_BATCH: photograph-visible anchors; scene-level review is not release approval

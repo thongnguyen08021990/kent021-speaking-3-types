@@ -1,0 +1,612 @@
+# dp-expand-04-family-homework — Helping a Child with Homework
+
+- **Dạng bài:** Describe a photo
+- **Level:** A2 · **Topic:** family · **Status:** draft · **Revision:** 3
+- **Timing (giây):** {'learn': 0, 'practice': 55, 'challenge': 30, 'prep': 45}
+
+![A man is leaning over a low table with a young child. The child is writing in an open notebook.](../photos/dp-expand-04-family-homework.jpg)
+
+## Alt text
+
+A man is leaning over a low table with a young child. The child is writing in an open notebook.
+
+## Observable facts (theo dữ liệu)
+
+- A man is leaning over a low table with a young child.
+- The child is writing in an open notebook.
+- The man is pointing to something on the page.
+- A woman is sitting on the sofa reading a book.
+- Books, pencils and a small plant are on the table.
+
+## Possible inferences (theo dữ liệu)
+
+- The man may be helping the child understand an exercise.
+
+## Prompt
+
+Describe this photograph. Begin with the overall scene; explain visible actions and positions before making any cautious inference.
+
+## Pedagogy (trong catalog)
+
+- **grammarRefs**:
+  - present-continuous
+  - place-prepositions
+  - possibility-modals
+- **analysisPrompt**: Start with what is clearly visible. Locate the main subjects, describe their actions and positions, and mark uncertain interpretations with may/might/seem.
+- **sentenceFrames**:
+  - The photograph shows ...
+  - In the foreground, ...
+  - On the left/right, ...
+  - In the background, ...
+  - They may be ...
+
+## Transfer prompt
+
+Describe another image with a different setting but the same sequence: overview, subjects, actions, spatial details, then cautious inference.
+
+## Photo teaching (pilotPhotoTeaching)
+
+- **taskId**: dp-expand-04-family-homework
+- **reviewStatus**: draft
+- **descriptionSequence**:
+  - overall
+  - main_subject
+  - visible_actions
+  - spatial_details
+  - secondary_details
+  - cautious_inference
+- **observableFacts**:
+  - A man is leaning over a low table with a young child.
+  - The child is writing in an open notebook.
+  - The man is pointing to something on the page.
+  - A woman is sitting on the sofa reading a book.
+  - Books, pencils and a small plant are on the table.
+- **possibleInferences**:
+  - The man may be helping the child understand an exercise.
+- **guidedQuestions**:
+  - What is happening around the table in the living room?
+  - What are the child and the man doing with the notebook?
+  - Where is the woman reading?
+  - Which stationery and books can you see nearby?
+  - Might the man be helping with homework, and what makes this uncertain?
+- **vocabularyTargets**:
+  - help with homework
+  - point at a page
+  - coffee table
+  - reading on the sofa
+- **grammarRefs**:
+  - present-continuous
+  - place-prepositions
+  - possibility-modals
+- **referenceDescription**: This picture shows a comfortable living room. A child is writing in a notebook at a coffee table while a man points at the page. Behind them, a woman is sitting on a sofa and reading a book. There are pencils and several books on the table. The man may be helping the child with schoolwork.
+- **evidencePolicy**: Keep visible observation distinct from interpretation; never invent names, destinations or private intentions.
+- **learnerActivities**:
+  - label-observable-facts
+  - order-description-moves
+  - select-language-frames
+  - record-first-take
+  - record-second-take
+  - describe-new-context
+- **transferPrompt**: Describe a different shared activity at home without assuming relationships between people.
+- **referencePurpose**: Illustration of one defensible overall→actions→positions→details→hedged inference sequence; other accurate descriptions are acceptable.
+- **observationVsInferenceDrill**:
+  - **visibleClaims**:
+    - A man is leaning over a low table with a young child.
+    - The child is writing in an open notebook.
+    - The man is pointing to something on the page.
+    - A woman is sitting on the sofa reading a book.
+    - Books, pencils and a small plant are on the table.
+  - **tentativeClaims**:
+    - The man may be helping the child understand an exercise.
+  - **feedbackRule**: An unsupported conclusion must be reframed with may/might/could, not taught as certain fact.
+- **languageFunctions**:
+  - locate-the-scene
+  - identify-main-subject
+  - describe-actions
+  - position-and-details
+  - hedge-inference
+- **descriptionRehearsal**:
+  - [1]
+    - **step**: overview
+    - **prompt**: State the place or overall scene using only visible evidence.
+  - [2]
+    - **step**: main-action
+    - **prompt**: Use the present continuous for visible ongoing activity.
+  - [3]
+    - **step**: spatial-detail
+    - **prompt**: Add precise foreground/background and place expressions.
+  - [4]
+    - **step**: inference
+    - **prompt**: If useful, include one inference with may, might, could or seems; explain that it is uncertain.
+  - [5]
+    - **step**: independent-take
+    - **prompt**: Describe the photo in your own words without reading the model.
+- **modelDisclosure**: after-independent-first-attempt-or-recorded-skip
+- **wordCountModel**: 56
+- **deepLanguage**:
+  - **version**: 1.0-draft-image-grounded
+  - **assetId**: dp-expand-04-family-homework
+  - **learningObjectiveVi**: Từ mô tả quan sát được đến 4–6 câu liên kết; sử dụng ngôn ngữ phù hợp ảnh, không học thuộc bài mẫu.
+  - **observationChecklist**:
+    - [1]
+      - **factRef**: 0
+      - **claim**: A man is leaning over a low table with a young child.
+      - **status**: visible_observation_from_source
+      - **learnerQuestionVi**: Chỉ vào chi tiết trong ảnh chứng minh phát biểu này.
+    - [2]
+      - **factRef**: 1
+      - **claim**: The child is writing in an open notebook.
+      - **status**: visible_observation_from_source
+      - **learnerQuestionVi**: Chỉ vào chi tiết trong ảnh chứng minh phát biểu này.
+    - [3]
+      - **factRef**: 2
+      - **claim**: The man is pointing to something on the page.
+      - **status**: visible_observation_from_source
+      - **learnerQuestionVi**: Chỉ vào chi tiết trong ảnh chứng minh phát biểu này.
+    - [4]
+      - **factRef**: 3
+      - **claim**: A woman is sitting on the sofa reading a book.
+      - **status**: visible_observation_from_source
+      - **learnerQuestionVi**: Chỉ vào chi tiết trong ảnh chứng minh phát biểu này.
+    - [5]
+      - **factRef**: 4
+      - **claim**: Books, pencils and a small plant are on the table.
+      - **status**: visible_observation_from_source
+      - **learnerQuestionVi**: Chỉ vào chi tiết trong ảnh chứng minh phát biểu này.
+  - **cautiousInferenceChecklist**:
+    - [1]
+      - **inferenceRef**: 0
+      - **claim**: The man may be helping the child understand an exercise.
+      - **learnerQuestionVi**: Thông tin nào chỉ là suy đoán? Hãy dùng may/might/seem.
+  - **vocabularyAndCollocations**:
+    - [1]
+      - **id**: dp-expand-04-family-homework:lex:01
+      - **phrase**: point at the page
+      - **meaningVi**: chỉ vào trang giấy
+      - **kind**: action_chunk
+      - **evidence**:
+        - **type**: observable
+        - **factIndex**: 2
+        - **exactSourceFact**: The man is pointing to something on the page.
+        - **semanticReviewNoteVi**: Đã đối chiếu với chi tiết ảnh và nguồn câu; chỉ là cách diễn đạt gợi ý, không khẳng định đây là duy nhất một cách mô tả đúng.
+      - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+      - **claimClass**: visible
+      - **usageInThisImageVi**: Point at diễn tả cử chỉ hướng vào vị trí cụ thể trên trang.
+      - **groundedExampleSentence**: The man is pointing to something on the page.
+      - **activeRecall**:
+        - **promptVi**: Nhìn ảnh, diễn đạt bằng tiếng Anh ý: “chỉ vào trang giấy”.
+        - **answer**: point at the page
+        - **acceptableVariationPolicy**: Đáp án gợi ý, không dùng exact-match để bác bỏ cách diễn đạt đúng khác.
+      - **transferPromptVi**: Áp dụng cụm “point at the page” vào một ảnh khác có bối cảnh phù hợp; nếu không có chi tiết tương ứng, không được tự bịa.
+    - [2]
+      - **id**: dp-expand-04-family-homework:lex:02
+      - **phrase**: open notebook
+      - **meaningVi**: quyển vở đang mở
+      - **kind**: noun_phrase
+      - **evidence**:
+        - **type**: observable
+        - **factIndex**: 1
+        - **exactSourceFact**: The child is writing in an open notebook.
+        - **semanticReviewNoteVi**: Đã đối chiếu với chi tiết ảnh và nguồn câu; chỉ là cách diễn đạt gợi ý, không khẳng định đây là duy nhất một cách mô tả đúng.
+      - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+      - **claimClass**: visible
+      - **usageInThisImageVi**: Notebook là quyển vở của em bé; tránh nhầm với laptop.
+      - **groundedExampleSentence**: The child is writing in an open notebook.
+      - **activeRecall**:
+        - **promptVi**: Nhìn ảnh, diễn đạt bằng tiếng Anh ý: “quyển vở đang mở”.
+        - **answer**: open notebook
+        - **acceptableVariationPolicy**: Đáp án gợi ý, không dùng exact-match để bác bỏ cách diễn đạt đúng khác.
+      - **transferPromptVi**: Áp dụng cụm “open notebook” vào một ảnh khác có bối cảnh phù hợp; nếu không có chi tiết tương ứng, không được tự bịa.
+    - [3]
+      - **id**: dp-expand-04-family-homework:lex:03
+      - **phrase**: coffee table
+      - **meaningVi**: bàn thấp phòng khách
+      - **kind**: noun_phrase
+      - **evidence**:
+        - **type**: observable
+        - **factIndex**: 0
+        - **exactSourceFact**: A man is leaning over a low table with a young child.
+        - **semanticReviewNoteVi**: Đã đối chiếu với chi tiết ảnh và nguồn câu; chỉ là cách diễn đạt gợi ý, không khẳng định đây là duy nhất một cách mô tả đúng.
+      - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+      - **claimClass**: visible
+      - **usageInThisImageVi**: Dùng cho chiếc bàn thấp trước ghế sofa, dù trên bàn không có cà phê.
+      - **groundedExampleSentence**: A man is leaning over a low table with a young child.
+      - **activeRecall**:
+        - **promptVi**: Nhìn ảnh, diễn đạt bằng tiếng Anh ý: “bàn thấp phòng khách”.
+        - **answer**: coffee table
+        - **acceptableVariationPolicy**: Đáp án gợi ý, không dùng exact-match để bác bỏ cách diễn đạt đúng khác.
+      - **transferPromptVi**: Áp dụng cụm “coffee table” vào một ảnh khác có bối cảnh phù hợp; nếu không có chi tiết tương ứng, không được tự bịa.
+    - [4]
+      - **id**: dp-expand-04-family-homework:lex:04
+      - **phrase**: sit on a sofa
+      - **meaningVi**: ngồi trên ghế sofa
+      - **kind**: action_chunk
+      - **evidence**:
+        - **type**: observable
+        - **factIndex**: 3
+        - **exactSourceFact**: A woman is sitting on the sofa reading a book.
+        - **semanticReviewNoteVi**: Đã đối chiếu với chi tiết ảnh và nguồn câu; chỉ là cách diễn đạt gợi ý, không khẳng định đây là duy nhất một cách mô tả đúng.
+      - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+      - **claimClass**: visible
+      - **usageInThisImageVi**: On a sofa là vị trí ngồi; người phụ nữ đang đọc sách ở ghế phía sau.
+      - **groundedExampleSentence**: A woman is sitting on the sofa reading a book.
+      - **activeRecall**:
+        - **promptVi**: Nhìn ảnh, diễn đạt bằng tiếng Anh ý: “ngồi trên ghế sofa”.
+        - **answer**: sit on a sofa
+        - **acceptableVariationPolicy**: Đáp án gợi ý, không dùng exact-match để bác bỏ cách diễn đạt đúng khác.
+      - **transferPromptVi**: Áp dụng cụm “sit on a sofa” vào một ảnh khác có bối cảnh phù hợp; nếu không có chi tiết tương ứng, không được tự bịa.
+    - [5]
+      - **id**: dp-expand-04-family-homework:lex:05
+      - **phrase**: help with schoolwork
+      - **meaningVi**: giúp làm bài học ở trường
+      - **kind**: collocation
+      - **evidence**:
+        - **type**: inference
+        - **factIndex**: 0
+        - **exactSourceFact**: The man may be helping the child understand an exercise.
+        - **semanticReviewNoteVi**: Đây là suy đoán về mục đích/quan hệ; phải dùng may/might/seem, không trình bày như quan sát chắc chắn.
+      - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+      - **claimClass**: tentative
+      - **usageInThisImageVi**: Help someone with + danh từ; mối quan hệ cha-con không thể xác nhận chỉ bằng ảnh.
+      - **groundedExampleSentence**: The man may be helping the child understand an exercise.
+      - **activeRecall**:
+        - **promptVi**: Nhìn ảnh, diễn đạt bằng tiếng Anh ý: “giúp làm bài học ở trường”.
+        - **answer**: help with schoolwork
+        - **acceptableVariationPolicy**: Đáp án gợi ý, không dùng exact-match để bác bỏ cách diễn đạt đúng khác.
+      - **transferPromptVi**: Áp dụng cụm “help with schoolwork” vào một ảnh khác có bối cảnh phù hợp; nếu không có chi tiết tương ứng, không được tự bịa.
+  - **grammarInContext**:
+    - [1]
+      - **theoryRef**: present-continuous
+      - **title**: Present Continuous — hoạt động đang diễn ra
+      - **pattern**: S + am/is/are + V-ing
+      - **imageEvidenceRef**:
+        - **type**: observable
+        - **index**: 0
+      - **example**: A man is leaning over a low table with a young child.
+      - **focusText**: is leaning
+      - **useInThisPhotoVi**: Trong “A man is leaning over a low table with a young child.”, cụm “is leaning” gồm is + V-ing, dùng để mô tả hành động đang diễn ra tại thời điểm chụp. Học viên phải giữ cả trợ động từ và động từ V-ing; hình ảnh không cho biết người này thường làm việc đó hay không.
+      - **commonErrorVi**: Sai: thay “is leaning” bằng V nguyên mẫu hoặc bỏ is; chủ ngữ và is phải hòa hợp số ít/số nhiều, còn động từ chính giữ dạng V-ing.
+      - **activeRecall**:
+        - **prompt**: A man ____ over a low table with a young child.
+        - **answer**: is leaning
+        - **explanationVi**: Trong “A man is leaning over a low table with a young child.”, cụm “is leaning” gồm is + V-ing, dùng để mô tả hành động đang diễn ra tại thời điểm chụp. Học viên phải giữ cả trợ động từ và động từ V-ing; hình ảnh không cho biết người này thường làm việc đó hay không.
+      - **transferPromptVi**: Tạo một câu mới theo cấu trúc trên về bối cảnh khác; giữ nguyên ranh giới giữa quan sát và suy đoán.
+    - [2]
+      - **theoryRef**: place-prepositions
+      - **title**: Spatial prepositions — vị trí trong ảnh
+      - **pattern**: in / on / at / beside / behind / near / across + noun phrase
+      - **imageEvidenceRef**:
+        - **type**: observable
+        - **index**: 4
+      - **example**: Books, pencils and a small plant are on the table.
+      - **focusText**: on
+      - **useInThisPhotoVi**: Trong câu nguồn, on chỉ quan hệ không gian giữa những đối tượng đang hiện diện trong ảnh. Dùng để tạo sơ đồ tiền cảnh, hậu cảnh, trái/phải; giới từ phải phù hợp vật thể thực sự.
+      - **commonErrorVi**: Không hoán đổi on, in, at hoặc beside/behind chỉ để có câu dài hơn.
+      - **activeRecall**:
+        - **prompt**: Books, pencils and a small plant are ____ the table.
+        - **answer**: on
+        - **explanationVi**: Trong câu nguồn, on chỉ quan hệ không gian giữa những đối tượng đang hiện diện trong ảnh. Dùng để tạo sơ đồ tiền cảnh, hậu cảnh, trái/phải; giới từ phải phù hợp vật thể thực sự.
+      - **transferPromptVi**: Tạo một câu mới theo cấu trúc trên về bối cảnh khác; giữ nguyên ranh giới giữa quan sát và suy đoán.
+    - [3]
+      - **theoryRef**: possibility-modals
+      - **title**: Cautious inference — suy đoán có điều kiện
+      - **pattern**: S + may/might/could + base verb
+      - **imageEvidenceRef**:
+        - **type**: inference
+        - **index**: 0
+      - **example**: The man may be helping the child understand an exercise.
+      - **focusText**: may
+      - **useInThisPhotoVi**: Trong câu nguồn, may đánh dấu mức độ chắc chắn hạn chế: người học không thể nhìn thấy mục đích thật. Đánh dấu suy đoán về mục đích/quan hệ, không trình bày như sự thật đã nhìn thấy.
+      - **commonErrorVi**: Không dùng "may to + verb" hoặc nói chắc điều không thể nhìn thấy.
+      - **activeRecall**:
+        - **prompt**: The man ____ be helping the child understand an exercise.
+        - **answer**: may
+        - **explanationVi**: Trong câu nguồn, may đánh dấu mức độ chắc chắn hạn chế: người học không thể nhìn thấy mục đích thật. Đánh dấu suy đoán về mục đích/quan hệ, không trình bày như sự thật đã nhìn thấy.
+      - **transferPromptVi**: Tạo một câu mới theo cấu trúc trên về bối cảnh khác; giữ nguyên ranh giới giữa quan sát và suy đoán.
+    - [4]
+      - **theoryRef**: there-is-are
+      - **title**: There is/are — liệt kê chi tiết thực sự có trong ảnh
+      - **pattern**: There + is/are + noun phrase (+ place phrase)
+      - **imageEvidenceRef**:
+        - **type**: authored_model_grounded_in_visible_facts
+      - **example**: There are books and pencils on the table.
+      - **focusText**: are
+      - **useInThisPhotoVi**: Dùng There is/are để đưa đối tượng mới vào mô tả. Phải chia is/are theo số ít/số nhiều của danh từ ngay phía sau.
+      - **commonErrorVi**: Không viết There have/There has với nghĩa có một vật ở vị trí nào đó.
+      - **activeRecall**:
+        - **prompt**: There ____ books and pencils on the table.
+        - **answer**: are
+        - **explanationVi**: Dùng There is/are để đưa đối tượng mới vào mô tả. Phải chia is/are theo số ít/số nhiều của danh từ ngay phía sau.
+      - **transferPromptVi**: Tả một ảnh khác bằng câu There is/are có danh từ và vị trí cụ thể.
+  - **exam30SecondModel**:
+    - **text**: The picture shows a living room with three people. A child is writing in an open notebook at a coffee table, while a man is pointing at the page. Behind them, a woman is sitting on the sofa and reading a book. There are books and pencils on the table. The man may be helping the child with schoolwork.
+    - **wordCount**: 59
+    - **prepSeconds**: 45
+    - **responseSeconds**: 30
+    - **purpose**: one_possible_response_not_single_correct_answer
+    - **modelDisclosure**: after_first_take_or_explicit_skip
+  - **claimSafetyVi**: Không khẳng định quan hệ cha mẹ - con hoặc tên môn học.
+  - **independentSpeakingPlan**:
+    - [1]
+      - **move**: scene
+      - **instructionVi**: Nói 1 câu giới thiệu khung cảnh dựa vào những gì nhìn thấy.
+    - [2]
+      - **move**: main_action
+      - **instructionVi**: Nói 1–2 câu về người/vật và hành động chính bằng hiện tại tiếp diễn.
+    - [3]
+      - **move**: spatial_details
+      - **instructionVi**: Nói 1 câu làm rõ vị trí và một chi tiết phụ.
+    - [4]
+      - **move**: optional_inference
+      - **instructionVi**: Nếu còn thời gian, đưa ra 1 suy đoán dè dặt và không gán ý định chắc chắn.
+  - **retrievalPractice**:
+    - **observableVsInference**:
+      - **visible**: A man is leaning over a low table with a young child.
+      - **tentative**: The man may be helping the child understand an exercise.
+      - **questionVi**: Trong hai phát biểu, phát biểu nào chỉ là suy đoán?
+      - **answer**: tentative
+    - **sequenceAnswer**:
+      - scene
+      - main_action
+      - spatial_details
+      - optional_inference
+    - **rebuildPromptVi**: Nhìn lại ảnh 10 giây, sau đó nói mà không đọc bài mẫu.
+  - **transfer**:
+    - **taskVi**: Describe a different shared activity at home without assuming relationships between people.
+    - **successCriteriaVi**:
+      - Mô tả đúng chi tiết nhìn thấy
+      - Dùng ít nhất một hành động V-ing
+      - Dùng một cụm chỉ vị trí
+      - Không biến suy đoán thành sự thật
+  - **review**:
+    - **semanticTextStatus**: DRAFT_REQUIRES_ITEM_LEVEL_REVIEW
+    - **audioStatus**: BROWSER_TTS_OPTIONAL_NO_REFERENCED_AUDIO_REQUIRED
+    - **photoVisualStatus**: contact_sheet_plus_targeted_fullsize_revision; final_fullsize_item_signoff_pending
+    - **semanticAuditRound**: photo-image-corpus-2026-11-06-evidence-and-grammar-fix
+    - **semanticAuditScope**: 33 images contact-sheet visual cross-check; targeted full-size review for ambiguous claims; authored language anchors reviewed; not a claim of finished independent approval
+    - **semanticGraphSha256**: 98397362b9cbf3884800b11b14ea97e4dc5760123ebe4bb48d5d66285e192c3c
+- **taskRevision**: 3
+
+## Deep teaching V56
+
+- **version**: 1.0-draft-image-grounded
+- **assetId**: dp-expand-04-family-homework
+- **learningObjectiveVi**: Từ mô tả quan sát được đến 4–6 câu liên kết; sử dụng ngôn ngữ phù hợp ảnh, không học thuộc bài mẫu.
+- **observationChecklist**:
+  - [1]
+    - **factRef**: 0
+    - **claim**: A man is leaning over a low table with a young child.
+    - **status**: visible_observation_from_source
+    - **learnerQuestionVi**: Chỉ vào chi tiết trong ảnh chứng minh phát biểu này.
+  - [2]
+    - **factRef**: 1
+    - **claim**: The child is writing in an open notebook.
+    - **status**: visible_observation_from_source
+    - **learnerQuestionVi**: Chỉ vào chi tiết trong ảnh chứng minh phát biểu này.
+  - [3]
+    - **factRef**: 2
+    - **claim**: The man is pointing to something on the page.
+    - **status**: visible_observation_from_source
+    - **learnerQuestionVi**: Chỉ vào chi tiết trong ảnh chứng minh phát biểu này.
+  - [4]
+    - **factRef**: 3
+    - **claim**: A woman is sitting on the sofa reading a book.
+    - **status**: visible_observation_from_source
+    - **learnerQuestionVi**: Chỉ vào chi tiết trong ảnh chứng minh phát biểu này.
+  - [5]
+    - **factRef**: 4
+    - **claim**: Books, pencils and a small plant are on the table.
+    - **status**: visible_observation_from_source
+    - **learnerQuestionVi**: Chỉ vào chi tiết trong ảnh chứng minh phát biểu này.
+- **cautiousInferenceChecklist**:
+  - [1]
+    - **inferenceRef**: 0
+    - **claim**: The man may be helping the child understand an exercise.
+    - **learnerQuestionVi**: Thông tin nào chỉ là suy đoán? Hãy dùng may/might/seem.
+- **vocabularyAndCollocations**:
+  - [1]
+    - **id**: dp-expand-04-family-homework:lex:01
+    - **phrase**: point at the page
+    - **meaningVi**: chỉ vào trang giấy
+    - **kind**: action_chunk
+    - **evidence**:
+      - **type**: observable
+      - **factIndex**: 2
+      - **exactSourceFact**: The man is pointing to something on the page.
+      - **semanticReviewNoteVi**: Đã đối chiếu với chi tiết ảnh và nguồn câu; chỉ là cách diễn đạt gợi ý, không khẳng định đây là duy nhất một cách mô tả đúng.
+    - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+    - **claimClass**: visible
+    - **usageInThisImageVi**: Point at diễn tả cử chỉ hướng vào vị trí cụ thể trên trang.
+    - **groundedExampleSentence**: The man is pointing to something on the page.
+    - **activeRecall**:
+      - **promptVi**: Nhìn ảnh, diễn đạt bằng tiếng Anh ý: “chỉ vào trang giấy”.
+      - **answer**: point at the page
+      - **acceptableVariationPolicy**: Đáp án gợi ý, không dùng exact-match để bác bỏ cách diễn đạt đúng khác.
+    - **transferPromptVi**: Áp dụng cụm “point at the page” vào một ảnh khác có bối cảnh phù hợp; nếu không có chi tiết tương ứng, không được tự bịa.
+  - [2]
+    - **id**: dp-expand-04-family-homework:lex:02
+    - **phrase**: open notebook
+    - **meaningVi**: quyển vở đang mở
+    - **kind**: noun_phrase
+    - **evidence**:
+      - **type**: observable
+      - **factIndex**: 1
+      - **exactSourceFact**: The child is writing in an open notebook.
+      - **semanticReviewNoteVi**: Đã đối chiếu với chi tiết ảnh và nguồn câu; chỉ là cách diễn đạt gợi ý, không khẳng định đây là duy nhất một cách mô tả đúng.
+    - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+    - **claimClass**: visible
+    - **usageInThisImageVi**: Notebook là quyển vở của em bé; tránh nhầm với laptop.
+    - **groundedExampleSentence**: The child is writing in an open notebook.
+    - **activeRecall**:
+      - **promptVi**: Nhìn ảnh, diễn đạt bằng tiếng Anh ý: “quyển vở đang mở”.
+      - **answer**: open notebook
+      - **acceptableVariationPolicy**: Đáp án gợi ý, không dùng exact-match để bác bỏ cách diễn đạt đúng khác.
+    - **transferPromptVi**: Áp dụng cụm “open notebook” vào một ảnh khác có bối cảnh phù hợp; nếu không có chi tiết tương ứng, không được tự bịa.
+  - [3]
+    - **id**: dp-expand-04-family-homework:lex:03
+    - **phrase**: coffee table
+    - **meaningVi**: bàn thấp phòng khách
+    - **kind**: noun_phrase
+    - **evidence**:
+      - **type**: observable
+      - **factIndex**: 0
+      - **exactSourceFact**: A man is leaning over a low table with a young child.
+      - **semanticReviewNoteVi**: Đã đối chiếu với chi tiết ảnh và nguồn câu; chỉ là cách diễn đạt gợi ý, không khẳng định đây là duy nhất một cách mô tả đúng.
+    - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+    - **claimClass**: visible
+    - **usageInThisImageVi**: Dùng cho chiếc bàn thấp trước ghế sofa, dù trên bàn không có cà phê.
+    - **groundedExampleSentence**: A man is leaning over a low table with a young child.
+    - **activeRecall**:
+      - **promptVi**: Nhìn ảnh, diễn đạt bằng tiếng Anh ý: “bàn thấp phòng khách”.
+      - **answer**: coffee table
+      - **acceptableVariationPolicy**: Đáp án gợi ý, không dùng exact-match để bác bỏ cách diễn đạt đúng khác.
+    - **transferPromptVi**: Áp dụng cụm “coffee table” vào một ảnh khác có bối cảnh phù hợp; nếu không có chi tiết tương ứng, không được tự bịa.
+  - [4]
+    - **id**: dp-expand-04-family-homework:lex:04
+    - **phrase**: sit on a sofa
+    - **meaningVi**: ngồi trên ghế sofa
+    - **kind**: action_chunk
+    - **evidence**:
+      - **type**: observable
+      - **factIndex**: 3
+      - **exactSourceFact**: A woman is sitting on the sofa reading a book.
+      - **semanticReviewNoteVi**: Đã đối chiếu với chi tiết ảnh và nguồn câu; chỉ là cách diễn đạt gợi ý, không khẳng định đây là duy nhất một cách mô tả đúng.
+    - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+    - **claimClass**: visible
+    - **usageInThisImageVi**: On a sofa là vị trí ngồi; người phụ nữ đang đọc sách ở ghế phía sau.
+    - **groundedExampleSentence**: A woman is sitting on the sofa reading a book.
+    - **activeRecall**:
+      - **promptVi**: Nhìn ảnh, diễn đạt bằng tiếng Anh ý: “ngồi trên ghế sofa”.
+      - **answer**: sit on a sofa
+      - **acceptableVariationPolicy**: Đáp án gợi ý, không dùng exact-match để bác bỏ cách diễn đạt đúng khác.
+    - **transferPromptVi**: Áp dụng cụm “sit on a sofa” vào một ảnh khác có bối cảnh phù hợp; nếu không có chi tiết tương ứng, không được tự bịa.
+  - [5]
+    - **id**: dp-expand-04-family-homework:lex:05
+    - **phrase**: help with schoolwork
+    - **meaningVi**: giúp làm bài học ở trường
+    - **kind**: collocation
+    - **evidence**:
+      - **type**: inference
+      - **factIndex**: 0
+      - **exactSourceFact**: The man may be helping the child understand an exercise.
+      - **semanticReviewNoteVi**: Đây là suy đoán về mục đích/quan hệ; phải dùng may/might/seem, không trình bày như quan sát chắc chắn.
+    - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+    - **claimClass**: tentative
+    - **usageInThisImageVi**: Help someone with + danh từ; mối quan hệ cha-con không thể xác nhận chỉ bằng ảnh.
+    - **groundedExampleSentence**: The man may be helping the child understand an exercise.
+    - **activeRecall**:
+      - **promptVi**: Nhìn ảnh, diễn đạt bằng tiếng Anh ý: “giúp làm bài học ở trường”.
+      - **answer**: help with schoolwork
+      - **acceptableVariationPolicy**: Đáp án gợi ý, không dùng exact-match để bác bỏ cách diễn đạt đúng khác.
+    - **transferPromptVi**: Áp dụng cụm “help with schoolwork” vào một ảnh khác có bối cảnh phù hợp; nếu không có chi tiết tương ứng, không được tự bịa.
+- **grammarInContext**:
+  - [1]
+    - **theoryRef**: present-continuous
+    - **title**: Present Continuous — hoạt động đang diễn ra
+    - **pattern**: S + am/is/are + V-ing
+    - **imageEvidenceRef**:
+      - **type**: observable
+      - **index**: 0
+    - **example**: A man is leaning over a low table with a young child.
+    - **focusText**: is leaning
+    - **useInThisPhotoVi**: Trong “A man is leaning over a low table with a young child.”, cụm “is leaning” gồm is + V-ing, dùng để mô tả hành động đang diễn ra tại thời điểm chụp. Học viên phải giữ cả trợ động từ và động từ V-ing; hình ảnh không cho biết người này thường làm việc đó hay không.
+    - **commonErrorVi**: Sai: thay “is leaning” bằng V nguyên mẫu hoặc bỏ is; chủ ngữ và is phải hòa hợp số ít/số nhiều, còn động từ chính giữ dạng V-ing.
+    - **activeRecall**:
+      - **prompt**: A man ____ over a low table with a young child.
+      - **answer**: is leaning
+      - **explanationVi**: Trong “A man is leaning over a low table with a young child.”, cụm “is leaning” gồm is + V-ing, dùng để mô tả hành động đang diễn ra tại thời điểm chụp. Học viên phải giữ cả trợ động từ và động từ V-ing; hình ảnh không cho biết người này thường làm việc đó hay không.
+    - **transferPromptVi**: Tạo một câu mới theo cấu trúc trên về bối cảnh khác; giữ nguyên ranh giới giữa quan sát và suy đoán.
+  - [2]
+    - **theoryRef**: place-prepositions
+    - **title**: Spatial prepositions — vị trí trong ảnh
+    - **pattern**: in / on / at / beside / behind / near / across + noun phrase
+    - **imageEvidenceRef**:
+      - **type**: observable
+      - **index**: 4
+    - **example**: Books, pencils and a small plant are on the table.
+    - **focusText**: on
+    - **useInThisPhotoVi**: Trong câu nguồn, on chỉ quan hệ không gian giữa những đối tượng đang hiện diện trong ảnh. Dùng để tạo sơ đồ tiền cảnh, hậu cảnh, trái/phải; giới từ phải phù hợp vật thể thực sự.
+    - **commonErrorVi**: Không hoán đổi on, in, at hoặc beside/behind chỉ để có câu dài hơn.
+    - **activeRecall**:
+      - **prompt**: Books, pencils and a small plant are ____ the table.
+      - **answer**: on
+      - **explanationVi**: Trong câu nguồn, on chỉ quan hệ không gian giữa những đối tượng đang hiện diện trong ảnh. Dùng để tạo sơ đồ tiền cảnh, hậu cảnh, trái/phải; giới từ phải phù hợp vật thể thực sự.
+    - **transferPromptVi**: Tạo một câu mới theo cấu trúc trên về bối cảnh khác; giữ nguyên ranh giới giữa quan sát và suy đoán.
+  - [3]
+    - **theoryRef**: possibility-modals
+    - **title**: Cautious inference — suy đoán có điều kiện
+    - **pattern**: S + may/might/could + base verb
+    - **imageEvidenceRef**:
+      - **type**: inference
+      - **index**: 0
+    - **example**: The man may be helping the child understand an exercise.
+    - **focusText**: may
+    - **useInThisPhotoVi**: Trong câu nguồn, may đánh dấu mức độ chắc chắn hạn chế: người học không thể nhìn thấy mục đích thật. Đánh dấu suy đoán về mục đích/quan hệ, không trình bày như sự thật đã nhìn thấy.
+    - **commonErrorVi**: Không dùng "may to + verb" hoặc nói chắc điều không thể nhìn thấy.
+    - **activeRecall**:
+      - **prompt**: The man ____ be helping the child understand an exercise.
+      - **answer**: may
+      - **explanationVi**: Trong câu nguồn, may đánh dấu mức độ chắc chắn hạn chế: người học không thể nhìn thấy mục đích thật. Đánh dấu suy đoán về mục đích/quan hệ, không trình bày như sự thật đã nhìn thấy.
+    - **transferPromptVi**: Tạo một câu mới theo cấu trúc trên về bối cảnh khác; giữ nguyên ranh giới giữa quan sát và suy đoán.
+  - [4]
+    - **theoryRef**: there-is-are
+    - **title**: There is/are — liệt kê chi tiết thực sự có trong ảnh
+    - **pattern**: There + is/are + noun phrase (+ place phrase)
+    - **imageEvidenceRef**:
+      - **type**: authored_model_grounded_in_visible_facts
+    - **example**: There are books and pencils on the table.
+    - **focusText**: are
+    - **useInThisPhotoVi**: Dùng There is/are để đưa đối tượng mới vào mô tả. Phải chia is/are theo số ít/số nhiều của danh từ ngay phía sau.
+    - **commonErrorVi**: Không viết There have/There has với nghĩa có một vật ở vị trí nào đó.
+    - **activeRecall**:
+      - **prompt**: There ____ books and pencils on the table.
+      - **answer**: are
+      - **explanationVi**: Dùng There is/are để đưa đối tượng mới vào mô tả. Phải chia is/are theo số ít/số nhiều của danh từ ngay phía sau.
+    - **transferPromptVi**: Tả một ảnh khác bằng câu There is/are có danh từ và vị trí cụ thể.
+- **exam30SecondModel**:
+  - **text**: The picture shows a living room with three people. A child is writing in an open notebook at a coffee table, while a man is pointing at the page. Behind them, a woman is sitting on the sofa and reading a book. There are books and pencils on the table. The man may be helping the child with schoolwork.
+  - **wordCount**: 59
+  - **prepSeconds**: 45
+  - **responseSeconds**: 30
+  - **purpose**: one_possible_response_not_single_correct_answer
+  - **modelDisclosure**: after_first_take_or_explicit_skip
+- **claimSafetyVi**: Không khẳng định quan hệ cha mẹ - con hoặc tên môn học.
+- **independentSpeakingPlan**:
+  - [1]
+    - **move**: scene
+    - **instructionVi**: Nói 1 câu giới thiệu khung cảnh dựa vào những gì nhìn thấy.
+  - [2]
+    - **move**: main_action
+    - **instructionVi**: Nói 1–2 câu về người/vật và hành động chính bằng hiện tại tiếp diễn.
+  - [3]
+    - **move**: spatial_details
+    - **instructionVi**: Nói 1 câu làm rõ vị trí và một chi tiết phụ.
+  - [4]
+    - **move**: optional_inference
+    - **instructionVi**: Nếu còn thời gian, đưa ra 1 suy đoán dè dặt và không gán ý định chắc chắn.
+- **retrievalPractice**:
+  - **observableVsInference**:
+    - **visible**: A man is leaning over a low table with a young child.
+    - **tentative**: The man may be helping the child understand an exercise.
+    - **questionVi**: Trong hai phát biểu, phát biểu nào chỉ là suy đoán?
+    - **answer**: tentative
+  - **sequenceAnswer**:
+    - scene
+    - main_action
+    - spatial_details
+    - optional_inference
+  - **rebuildPromptVi**: Nhìn lại ảnh 10 giây, sau đó nói mà không đọc bài mẫu.
+- **transfer**:
+  - **taskVi**: Describe a different shared activity at home without assuming relationships between people.
+  - **successCriteriaVi**:
+    - Mô tả đúng chi tiết nhìn thấy
+    - Dùng ít nhất một hành động V-ing
+    - Dùng một cụm chỉ vị trí
+    - Không biến suy đoán thành sự thật
+- **review**:
+  - **semanticTextStatus**: DRAFT_REQUIRES_ITEM_LEVEL_REVIEW
+  - **audioStatus**: BROWSER_TTS_OPTIONAL_NO_REFERENCED_AUDIO_REQUIRED
+  - **photoVisualStatus**: contact_sheet_plus_targeted_fullsize_revision; final_fullsize_item_signoff_pending
+  - **semanticAuditRound**: photo-image-corpus-2026-11-06-evidence-and-grammar-fix
+  - **semanticAuditScope**: 33 images contact-sheet visual cross-check; targeted full-size review for ambiguous claims; authored language anchors reviewed; not a claim of finished independent approval
+  - **semanticGraphSha256**: 98397362b9cbf3884800b11b14ea97e4dc5760123ebe4bb48d5d66285e192c3c

@@ -1,0 +1,614 @@
+# dp-expand-19-chemistry-lab — Students Carrying Out a Chemistry Experiment
+
+- **Dạng bài:** Describe a photo
+- **Level:** A2 · **Topic:** school-life · **Status:** draft · **Revision:** 3
+- **Timing (giây):** {'learn': 0, 'practice': 55, 'challenge': 30, 'prep': 45}
+
+![Four students wearing safety glasses gather around a laboratory table as one carefully pours blue liquid into a glass flask; test tubes stand in front.](../photos/dp-expand-19-chemistry-lab.jpg)
+
+## Alt text
+
+Four students wearing safety glasses gather around a laboratory table as one carefully pours blue liquid into a glass flask; test tubes stand in front.
+
+## Observable facts (theo dữ liệu)
+
+- Four young people are gathered around a laboratory table.
+- The students are wearing clear safety glasses.
+- A student in the middle is pouring blue liquid from a small glass container into a flask.
+- The flask contains purple liquid, and several test tubes are arranged in a rack at the front.
+- The room has glass-fronted cupboards and laboratory equipment in the background.
+
+## Possible inferences (theo dữ liệu)
+
+- The students may be taking part in a practical science lesson.
+
+## Prompt
+
+Describe this photograph. Start with the overall scene, then explain visible actions and positions. If you make an inference, signal that it is uncertain.
+
+## Pedagogy (trong catalog)
+
+- **grammarRefs**:
+  - present-continuous
+  - there-is-are
+  - place-prepositions
+- **analysisPrompt**: Identify the overall scene, main people, actions and visible objects; locate details spatially and keep interpretations tentative.
+- **sentenceFrames**:
+  - The picture shows ...
+  - On the left/right, ...
+  - In the foreground, ...
+  - Behind them, ...
+  - They may be ...
+
+## Transfer prompt
+
+Describe a different classroom photograph in which students work together on a practical task, using simple action verbs and location words.
+
+## Photo teaching (pilotPhotoTeaching)
+
+- **taskId**: dp-expand-19-chemistry-lab
+- **reviewStatus**: draft
+- **descriptionSequence**:
+  - overall
+  - main_subject
+  - visible_actions
+  - spatial_details
+  - secondary_details
+  - cautious_inference
+- **observableFacts**:
+  - Four young people are gathered around a laboratory table.
+  - The students are wearing clear safety glasses.
+  - A student in the middle is pouring blue liquid from a small glass container into a flask.
+  - The flask contains purple liquid, and several test tubes are arranged in a rack at the front.
+  - The room has glass-fronted cupboards and laboratory equipment in the background.
+- **possibleInferences**:
+  - The students may be taking part in a practical science lesson.
+- **guidedQuestions**:
+  - How many people can you see at the laboratory table?
+  - What is the person in the middle pouring?
+  - Which objects and colours can you identify on the table?
+  - What are the people wearing to protect their eyes?
+  - Does the photo prove what chemical experiment they are doing? Explain why not.
+- **vocabularyTargets**:
+  - safety glasses
+  - pour liquid
+  - glass flask
+  - test tube
+  - laboratory table
+- **grammarRefs**:
+  - present-continuous
+  - there-is-are
+  - place-prepositions
+- **referenceDescription**: The photograph shows four students at a table in a science laboratory. They are wearing safety glasses. In the centre, one student is carefully pouring blue liquid into a glass flask. There is also purple liquid in the flask. At the front of the table, we can see some test tubes in a rack. The other students are watching closely. There are cupboards and more equipment behind them. They may be doing an experiment during a science lesson.
+- **evidencePolicy**: Visible observations must be image-grounded; use may/might/could for uncertain intentions, relationships and events.
+- **learnerActivities**:
+  - label-observable-facts
+  - sort-observation-vs-inference
+  - organise-description-moves
+  - build-grammatical-sentences
+  - record-first-take
+  - record-second-take
+  - transfer-new-photo
+- **transferPrompt**: Describe a different classroom photograph in which students work together on a practical task, using simple action verbs and location words.
+- **referencePurpose**: A defensible description sequence is illustrated; learners may describe other accurate details in their own language.
+- **observationVsInferenceDrill**:
+  - **visibleClaims**:
+    - Four young people are gathered around a laboratory table.
+    - The students are wearing clear safety glasses.
+    - A student in the middle is pouring blue liquid from a small glass container into a flask.
+    - The flask contains purple liquid, and several test tubes are arranged in a rack at the front.
+    - The room has glass-fronted cupboards and laboratory equipment in the background.
+  - **tentativeClaims**:
+    - The students may be taking part in a practical science lesson.
+  - **feedbackRule**: Avoid assuming private facts such as identities, relationships, motivations or specific events; qualify non-visible claims.
+- **languageFunctions**:
+  - locate-the-scene
+  - identify-main-subject
+  - describe-actions
+  - position-and-details
+  - hedge-inference
+- **descriptionRehearsal**:
+  - [1]
+    - **step**: overview
+    - **prompt**: Name the overall scene using visible evidence.
+  - [2]
+    - **step**: main-action
+    - **prompt**: Identify the people and use appropriate present continuous forms.
+  - [3]
+    - **step**: spatial-detail
+    - **prompt**: Connect two visible details with accurate spatial language.
+  - [4]
+    - **step**: inference
+    - **prompt**: If relevant, offer a cautious interpretation using may or might.
+  - [5]
+    - **step**: independent-take
+    - **prompt**: Give a complete description without reading the reference model.
+- **modelDisclosure**: after-independent-first-attempt-or-recorded-skip
+- **wordCountModel**: 78
+- **deepLanguage**:
+  - **version**: 1.0-draft-image-grounded
+  - **assetId**: dp-expand-19-chemistry-lab
+  - **learningObjectiveVi**: Từ mô tả quan sát được đến 4–6 câu liên kết; sử dụng ngôn ngữ phù hợp ảnh, không học thuộc bài mẫu.
+  - **observationChecklist**:
+    - [1]
+      - **factRef**: 0
+      - **claim**: Four young people are gathered around a laboratory table.
+      - **status**: visible_observation_from_source
+      - **learnerQuestionVi**: Chỉ vào chi tiết trong ảnh chứng minh phát biểu này.
+    - [2]
+      - **factRef**: 1
+      - **claim**: The students are wearing clear safety glasses.
+      - **status**: visible_observation_from_source
+      - **learnerQuestionVi**: Chỉ vào chi tiết trong ảnh chứng minh phát biểu này.
+    - [3]
+      - **factRef**: 2
+      - **claim**: A student in the middle is pouring blue liquid from a small glass container into a flask.
+      - **status**: visible_observation_from_source
+      - **learnerQuestionVi**: Chỉ vào chi tiết trong ảnh chứng minh phát biểu này.
+    - [4]
+      - **factRef**: 3
+      - **claim**: The flask contains purple liquid, and several test tubes are arranged in a rack at the front.
+      - **status**: visible_observation_from_source
+      - **learnerQuestionVi**: Chỉ vào chi tiết trong ảnh chứng minh phát biểu này.
+    - [5]
+      - **factRef**: 4
+      - **claim**: The room has glass-fronted cupboards and laboratory equipment in the background.
+      - **status**: visible_observation_from_source
+      - **learnerQuestionVi**: Chỉ vào chi tiết trong ảnh chứng minh phát biểu này.
+  - **cautiousInferenceChecklist**:
+    - [1]
+      - **inferenceRef**: 0
+      - **claim**: The students may be taking part in a practical science lesson.
+      - **learnerQuestionVi**: Thông tin nào chỉ là suy đoán? Hãy dùng may/might/seem.
+  - **vocabularyAndCollocations**:
+    - [1]
+      - **id**: dp-expand-19-chemistry-lab:lex:01
+      - **phrase**: wear safety glasses
+      - **meaningVi**: đeo kính bảo hộ
+      - **kind**: collocation
+      - **evidence**:
+        - **type**: observable
+        - **factIndex**: 1
+        - **exactSourceFact**: The students are wearing clear safety glasses.
+        - **semanticReviewNoteVi**: Đã đối chiếu với chi tiết ảnh và nguồn câu; chỉ là cách diễn đạt gợi ý, không khẳng định đây là duy nhất một cách mô tả đúng.
+      - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+      - **claimClass**: visible
+      - **usageInThisImageVi**: Wear nêu trang bị bảo vệ mắt khi làm thí nghiệm.
+      - **groundedExampleSentence**: The students are wearing clear safety glasses.
+      - **activeRecall**:
+        - **promptVi**: Nhìn ảnh, diễn đạt bằng tiếng Anh ý: “đeo kính bảo hộ”.
+        - **answer**: wear safety glasses
+        - **acceptableVariationPolicy**: Đáp án gợi ý, không dùng exact-match để bác bỏ cách diễn đạt đúng khác.
+      - **transferPromptVi**: Áp dụng cụm “wear safety glasses” vào một ảnh khác có bối cảnh phù hợp; nếu không có chi tiết tương ứng, không được tự bịa.
+    - [2]
+      - **id**: dp-expand-19-chemistry-lab:lex:02
+      - **phrase**: pour liquid into a flask
+      - **meaningVi**: rót chất lỏng vào bình thí nghiệm
+      - **kind**: collocation
+      - **evidence**:
+        - **type**: observable
+        - **factIndex**: 2
+        - **exactSourceFact**: A student in the middle is pouring blue liquid from a small glass container into a flask.
+        - **semanticReviewNoteVi**: Đã đối chiếu với chi tiết ảnh và nguồn câu; chỉ là cách diễn đạt gợi ý, không khẳng định đây là duy nhất một cách mô tả đúng.
+      - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+      - **claimClass**: visible
+      - **usageInThisImageVi**: Pour A into B diễn đạt chuyển chất lỏng giữa hai vật chứa.
+      - **groundedExampleSentence**: A student in the middle is pouring blue liquid from a small glass container into a flask.
+      - **activeRecall**:
+        - **promptVi**: Nhìn ảnh, diễn đạt bằng tiếng Anh ý: “rót chất lỏng vào bình thí nghiệm”.
+        - **answer**: pour liquid into a flask
+        - **acceptableVariationPolicy**: Đáp án gợi ý, không dùng exact-match để bác bỏ cách diễn đạt đúng khác.
+      - **transferPromptVi**: Áp dụng cụm “pour liquid into a flask” vào một ảnh khác có bối cảnh phù hợp; nếu không có chi tiết tương ứng, không được tự bịa.
+    - [3]
+      - **id**: dp-expand-19-chemistry-lab:lex:03
+      - **phrase**: test tubes in a rack
+      - **meaningVi**: ống nghiệm trong giá
+      - **kind**: noun_phrase
+      - **evidence**:
+        - **type**: observable
+        - **factIndex**: 3
+        - **exactSourceFact**: The flask contains purple liquid, and several test tubes are arranged in a rack at the front.
+        - **semanticReviewNoteVi**: Đã đối chiếu với chi tiết ảnh và nguồn câu; chỉ là cách diễn đạt gợi ý, không khẳng định đây là duy nhất một cách mô tả đúng.
+      - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+      - **claimClass**: visible
+      - **usageInThisImageVi**: Rack là giá giữ ống nghiệm, không gọi là bookshelf.
+      - **groundedExampleSentence**: The flask contains purple liquid, and several test tubes are arranged in a rack at the front.
+      - **activeRecall**:
+        - **promptVi**: Nhìn ảnh, diễn đạt bằng tiếng Anh ý: “ống nghiệm trong giá”.
+        - **answer**: test tubes in a rack
+        - **acceptableVariationPolicy**: Đáp án gợi ý, không dùng exact-match để bác bỏ cách diễn đạt đúng khác.
+      - **transferPromptVi**: Áp dụng cụm “test tubes in a rack” vào một ảnh khác có bối cảnh phù hợp; nếu không có chi tiết tương ứng, không được tự bịa.
+    - [4]
+      - **id**: dp-expand-19-chemistry-lab:lex:04
+      - **phrase**: laboratory table
+      - **meaningVi**: bàn thí nghiệm
+      - **kind**: noun_phrase
+      - **evidence**:
+        - **type**: observable
+        - **factIndex**: 0
+        - **exactSourceFact**: Four young people are gathered around a laboratory table.
+        - **semanticReviewNoteVi**: Đã đối chiếu với chi tiết ảnh và nguồn câu; chỉ là cách diễn đạt gợi ý, không khẳng định đây là duy nhất một cách mô tả đúng.
+      - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+      - **claimClass**: visible
+      - **usageInThisImageVi**: Vị trí các dụng cụ thủy tinh và bình chứa chất lỏng.
+      - **groundedExampleSentence**: Four young people are gathered around a laboratory table.
+      - **activeRecall**:
+        - **promptVi**: Nhìn ảnh, diễn đạt bằng tiếng Anh ý: “bàn thí nghiệm”.
+        - **answer**: laboratory table
+        - **acceptableVariationPolicy**: Đáp án gợi ý, không dùng exact-match để bác bỏ cách diễn đạt đúng khác.
+      - **transferPromptVi**: Áp dụng cụm “laboratory table” vào một ảnh khác có bối cảnh phù hợp; nếu không có chi tiết tương ứng, không được tự bịa.
+    - [5]
+      - **id**: dp-expand-19-chemistry-lab:lex:05
+      - **phrase**: observe an experiment
+      - **meaningVi**: quan sát thí nghiệm
+      - **kind**: collocation
+      - **evidence**:
+        - **type**: observable
+        - **factIndex**: 0
+        - **exactSourceFact**: Four young people are gathered around a laboratory table.
+        - **semanticReviewNoteVi**: Đã đối chiếu với chi tiết ảnh và nguồn câu; chỉ là cách diễn đạt gợi ý, không khẳng định đây là duy nhất một cách mô tả đúng.
+      - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+      - **claimClass**: visible
+      - **usageInThisImageVi**: Observe nhấn mạnh nhìn theo dõi, không khẳng định học sinh đã biết kết quả.
+      - **groundedExampleSentence**: Four young people are gathered around a laboratory table.
+      - **activeRecall**:
+        - **promptVi**: Nhìn ảnh, diễn đạt bằng tiếng Anh ý: “quan sát thí nghiệm”.
+        - **answer**: observe an experiment
+        - **acceptableVariationPolicy**: Đáp án gợi ý, không dùng exact-match để bác bỏ cách diễn đạt đúng khác.
+      - **transferPromptVi**: Áp dụng cụm “observe an experiment” vào một ảnh khác có bối cảnh phù hợp; nếu không có chi tiết tương ứng, không được tự bịa.
+  - **grammarInContext**:
+    - [1]
+      - **theoryRef**: present-continuous
+      - **title**: Present Continuous — hoạt động đang diễn ra
+      - **pattern**: S + am/is/are + V-ing
+      - **imageEvidenceRef**:
+        - **type**: observable
+        - **index**: 1
+      - **example**: The students are wearing clear safety glasses.
+      - **focusText**: are wearing
+      - **useInThisPhotoVi**: Trong “The students are wearing clear safety glasses.”, cụm “are wearing” gồm are + V-ing, dùng để mô tả hành động đang diễn ra tại thời điểm chụp. Học viên phải giữ cả trợ động từ và động từ V-ing; hình ảnh không cho biết người này thường làm việc đó hay không.
+      - **commonErrorVi**: Sai: thay “are wearing” bằng V nguyên mẫu hoặc bỏ are; chủ ngữ và are phải hòa hợp số ít/số nhiều, còn động từ chính giữ dạng V-ing.
+      - **activeRecall**:
+        - **prompt**: The students ____ clear safety glasses.
+        - **answer**: are wearing
+        - **explanationVi**: Trong “The students are wearing clear safety glasses.”, cụm “are wearing” gồm are + V-ing, dùng để mô tả hành động đang diễn ra tại thời điểm chụp. Học viên phải giữ cả trợ động từ và động từ V-ing; hình ảnh không cho biết người này thường làm việc đó hay không.
+      - **transferPromptVi**: Tạo một câu mới theo cấu trúc trên về bối cảnh khác; giữ nguyên ranh giới giữa quan sát và suy đoán.
+    - [2]
+      - **theoryRef**: place-prepositions
+      - **title**: Spatial prepositions — vị trí trong ảnh
+      - **pattern**: in / on / at / beside / behind / near / across + noun phrase
+      - **imageEvidenceRef**:
+        - **type**: observable
+        - **index**: 4
+      - **example**: The room has glass-fronted cupboards and laboratory equipment in the background.
+      - **focusText**: in
+      - **useInThisPhotoVi**: Trong câu nguồn, in chỉ quan hệ không gian giữa những đối tượng đang hiện diện trong ảnh. Dùng để tạo sơ đồ tiền cảnh, hậu cảnh, trái/phải; giới từ phải phù hợp vật thể thực sự.
+      - **commonErrorVi**: Không hoán đổi on, in, at hoặc beside/behind chỉ để có câu dài hơn.
+      - **activeRecall**:
+        - **prompt**: The room has glass-fronted cupboards and laboratory equipment ____ the background.
+        - **answer**: in
+        - **explanationVi**: Trong câu nguồn, in chỉ quan hệ không gian giữa những đối tượng đang hiện diện trong ảnh. Dùng để tạo sơ đồ tiền cảnh, hậu cảnh, trái/phải; giới từ phải phù hợp vật thể thực sự.
+      - **transferPromptVi**: Tạo một câu mới theo cấu trúc trên về bối cảnh khác; giữ nguyên ranh giới giữa quan sát và suy đoán.
+    - [3]
+      - **theoryRef**: possibility-modals
+      - **title**: Cautious inference — suy đoán có điều kiện
+      - **pattern**: S + may/might/could + base verb
+      - **imageEvidenceRef**:
+        - **type**: inference
+        - **index**: 0
+      - **example**: The students may be taking part in a practical science lesson.
+      - **focusText**: may
+      - **useInThisPhotoVi**: Trong câu nguồn, may đánh dấu mức độ chắc chắn hạn chế: người học không thể nhìn thấy mục đích thật. Đánh dấu suy đoán về mục đích/quan hệ, không trình bày như sự thật đã nhìn thấy.
+      - **commonErrorVi**: Không dùng "may to + verb" hoặc nói chắc điều không thể nhìn thấy.
+      - **activeRecall**:
+        - **prompt**: The students ____ be taking part in a practical science lesson.
+        - **answer**: may
+        - **explanationVi**: Trong câu nguồn, may đánh dấu mức độ chắc chắn hạn chế: người học không thể nhìn thấy mục đích thật. Đánh dấu suy đoán về mục đích/quan hệ, không trình bày như sự thật đã nhìn thấy.
+      - **transferPromptVi**: Tạo một câu mới theo cấu trúc trên về bối cảnh khác; giữ nguyên ranh giới giữa quan sát và suy đoán.
+    - [4]
+      - **theoryRef**: there-is-are
+      - **title**: There is/are — liệt kê chi tiết thực sự có trong ảnh
+      - **pattern**: There + is/are + noun phrase (+ place phrase)
+      - **imageEvidenceRef**:
+        - **type**: authored_model_grounded_in_visible_facts
+      - **example**: There are test tubes and bottles on the table.
+      - **focusText**: are
+      - **useInThisPhotoVi**: Dùng There is/are để đưa đối tượng mới vào mô tả. Phải chia is/are theo số ít/số nhiều của danh từ ngay phía sau.
+      - **commonErrorVi**: Không viết There have/There has với nghĩa có một vật ở vị trí nào đó.
+      - **activeRecall**:
+        - **prompt**: There ____ test tubes and bottles on the table.
+        - **answer**: are
+        - **explanationVi**: Dùng There is/are để đưa đối tượng mới vào mô tả. Phải chia is/are theo số ít/số nhiều của danh từ ngay phía sau.
+      - **transferPromptVi**: Tả một ảnh khác bằng câu There is/are có danh từ và vị trí cụ thể.
+  - **exam30SecondModel**:
+    - **text**: This photo shows students in a science laboratory. They are wearing safety glasses around a table. One student is pouring coloured liquid into a glass flask, while the others are watching. There are test tubes and bottles on the table. They appear to be carrying out an experiment together.
+    - **wordCount**: 49
+    - **prepSeconds**: 45
+    - **responseSeconds**: 30
+    - **purpose**: one_possible_response_not_single_correct_answer
+    - **modelDisclosure**: after_first_take_or_explicit_skip
+  - **claimSafetyVi**: Không khẳng định loại hóa chất, phản ứng hoặc mức độ nguy hiểm.
+  - **independentSpeakingPlan**:
+    - [1]
+      - **move**: scene
+      - **instructionVi**: Nói 1 câu giới thiệu khung cảnh dựa vào những gì nhìn thấy.
+    - [2]
+      - **move**: main_action
+      - **instructionVi**: Nói 1–2 câu về người/vật và hành động chính bằng hiện tại tiếp diễn.
+    - [3]
+      - **move**: spatial_details
+      - **instructionVi**: Nói 1 câu làm rõ vị trí và một chi tiết phụ.
+    - [4]
+      - **move**: optional_inference
+      - **instructionVi**: Nếu còn thời gian, đưa ra 1 suy đoán dè dặt và không gán ý định chắc chắn.
+  - **retrievalPractice**:
+    - **observableVsInference**:
+      - **visible**: Four young people are gathered around a laboratory table.
+      - **tentative**: The students may be taking part in a practical science lesson.
+      - **questionVi**: Trong hai phát biểu, phát biểu nào chỉ là suy đoán?
+      - **answer**: tentative
+    - **sequenceAnswer**:
+      - scene
+      - main_action
+      - spatial_details
+      - optional_inference
+    - **rebuildPromptVi**: Nhìn lại ảnh 10 giây, sau đó nói mà không đọc bài mẫu.
+  - **transfer**:
+    - **taskVi**: Describe a different classroom photograph in which students work together on a practical task, using simple action verbs and location words.
+    - **successCriteriaVi**:
+      - Mô tả đúng chi tiết nhìn thấy
+      - Dùng ít nhất một hành động V-ing
+      - Dùng một cụm chỉ vị trí
+      - Không biến suy đoán thành sự thật
+  - **review**:
+    - **semanticTextStatus**: DRAFT_REQUIRES_ITEM_LEVEL_REVIEW
+    - **audioStatus**: BROWSER_TTS_OPTIONAL_NO_REFERENCED_AUDIO_REQUIRED
+    - **photoVisualStatus**: contact_sheet_plus_targeted_fullsize_revision; final_fullsize_item_signoff_pending
+    - **semanticAuditRound**: photo-image-corpus-2026-11-06-evidence-and-grammar-fix
+    - **semanticAuditScope**: 33 images contact-sheet visual cross-check; targeted full-size review for ambiguous claims; authored language anchors reviewed; not a claim of finished independent approval
+    - **semanticGraphSha256**: c9e086dd4947cc01e2ab4252d7272a4c91b17020f74d0f1e46bcb40a065272cd
+- **taskRevision**: 3
+
+## Deep teaching V56
+
+- **version**: 1.0-draft-image-grounded
+- **assetId**: dp-expand-19-chemistry-lab
+- **learningObjectiveVi**: Từ mô tả quan sát được đến 4–6 câu liên kết; sử dụng ngôn ngữ phù hợp ảnh, không học thuộc bài mẫu.
+- **observationChecklist**:
+  - [1]
+    - **factRef**: 0
+    - **claim**: Four young people are gathered around a laboratory table.
+    - **status**: visible_observation_from_source
+    - **learnerQuestionVi**: Chỉ vào chi tiết trong ảnh chứng minh phát biểu này.
+  - [2]
+    - **factRef**: 1
+    - **claim**: The students are wearing clear safety glasses.
+    - **status**: visible_observation_from_source
+    - **learnerQuestionVi**: Chỉ vào chi tiết trong ảnh chứng minh phát biểu này.
+  - [3]
+    - **factRef**: 2
+    - **claim**: A student in the middle is pouring blue liquid from a small glass container into a flask.
+    - **status**: visible_observation_from_source
+    - **learnerQuestionVi**: Chỉ vào chi tiết trong ảnh chứng minh phát biểu này.
+  - [4]
+    - **factRef**: 3
+    - **claim**: The flask contains purple liquid, and several test tubes are arranged in a rack at the front.
+    - **status**: visible_observation_from_source
+    - **learnerQuestionVi**: Chỉ vào chi tiết trong ảnh chứng minh phát biểu này.
+  - [5]
+    - **factRef**: 4
+    - **claim**: The room has glass-fronted cupboards and laboratory equipment in the background.
+    - **status**: visible_observation_from_source
+    - **learnerQuestionVi**: Chỉ vào chi tiết trong ảnh chứng minh phát biểu này.
+- **cautiousInferenceChecklist**:
+  - [1]
+    - **inferenceRef**: 0
+    - **claim**: The students may be taking part in a practical science lesson.
+    - **learnerQuestionVi**: Thông tin nào chỉ là suy đoán? Hãy dùng may/might/seem.
+- **vocabularyAndCollocations**:
+  - [1]
+    - **id**: dp-expand-19-chemistry-lab:lex:01
+    - **phrase**: wear safety glasses
+    - **meaningVi**: đeo kính bảo hộ
+    - **kind**: collocation
+    - **evidence**:
+      - **type**: observable
+      - **factIndex**: 1
+      - **exactSourceFact**: The students are wearing clear safety glasses.
+      - **semanticReviewNoteVi**: Đã đối chiếu với chi tiết ảnh và nguồn câu; chỉ là cách diễn đạt gợi ý, không khẳng định đây là duy nhất một cách mô tả đúng.
+    - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+    - **claimClass**: visible
+    - **usageInThisImageVi**: Wear nêu trang bị bảo vệ mắt khi làm thí nghiệm.
+    - **groundedExampleSentence**: The students are wearing clear safety glasses.
+    - **activeRecall**:
+      - **promptVi**: Nhìn ảnh, diễn đạt bằng tiếng Anh ý: “đeo kính bảo hộ”.
+      - **answer**: wear safety glasses
+      - **acceptableVariationPolicy**: Đáp án gợi ý, không dùng exact-match để bác bỏ cách diễn đạt đúng khác.
+    - **transferPromptVi**: Áp dụng cụm “wear safety glasses” vào một ảnh khác có bối cảnh phù hợp; nếu không có chi tiết tương ứng, không được tự bịa.
+  - [2]
+    - **id**: dp-expand-19-chemistry-lab:lex:02
+    - **phrase**: pour liquid into a flask
+    - **meaningVi**: rót chất lỏng vào bình thí nghiệm
+    - **kind**: collocation
+    - **evidence**:
+      - **type**: observable
+      - **factIndex**: 2
+      - **exactSourceFact**: A student in the middle is pouring blue liquid from a small glass container into a flask.
+      - **semanticReviewNoteVi**: Đã đối chiếu với chi tiết ảnh và nguồn câu; chỉ là cách diễn đạt gợi ý, không khẳng định đây là duy nhất một cách mô tả đúng.
+    - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+    - **claimClass**: visible
+    - **usageInThisImageVi**: Pour A into B diễn đạt chuyển chất lỏng giữa hai vật chứa.
+    - **groundedExampleSentence**: A student in the middle is pouring blue liquid from a small glass container into a flask.
+    - **activeRecall**:
+      - **promptVi**: Nhìn ảnh, diễn đạt bằng tiếng Anh ý: “rót chất lỏng vào bình thí nghiệm”.
+      - **answer**: pour liquid into a flask
+      - **acceptableVariationPolicy**: Đáp án gợi ý, không dùng exact-match để bác bỏ cách diễn đạt đúng khác.
+    - **transferPromptVi**: Áp dụng cụm “pour liquid into a flask” vào một ảnh khác có bối cảnh phù hợp; nếu không có chi tiết tương ứng, không được tự bịa.
+  - [3]
+    - **id**: dp-expand-19-chemistry-lab:lex:03
+    - **phrase**: test tubes in a rack
+    - **meaningVi**: ống nghiệm trong giá
+    - **kind**: noun_phrase
+    - **evidence**:
+      - **type**: observable
+      - **factIndex**: 3
+      - **exactSourceFact**: The flask contains purple liquid, and several test tubes are arranged in a rack at the front.
+      - **semanticReviewNoteVi**: Đã đối chiếu với chi tiết ảnh và nguồn câu; chỉ là cách diễn đạt gợi ý, không khẳng định đây là duy nhất một cách mô tả đúng.
+    - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+    - **claimClass**: visible
+    - **usageInThisImageVi**: Rack là giá giữ ống nghiệm, không gọi là bookshelf.
+    - **groundedExampleSentence**: The flask contains purple liquid, and several test tubes are arranged in a rack at the front.
+    - **activeRecall**:
+      - **promptVi**: Nhìn ảnh, diễn đạt bằng tiếng Anh ý: “ống nghiệm trong giá”.
+      - **answer**: test tubes in a rack
+      - **acceptableVariationPolicy**: Đáp án gợi ý, không dùng exact-match để bác bỏ cách diễn đạt đúng khác.
+    - **transferPromptVi**: Áp dụng cụm “test tubes in a rack” vào một ảnh khác có bối cảnh phù hợp; nếu không có chi tiết tương ứng, không được tự bịa.
+  - [4]
+    - **id**: dp-expand-19-chemistry-lab:lex:04
+    - **phrase**: laboratory table
+    - **meaningVi**: bàn thí nghiệm
+    - **kind**: noun_phrase
+    - **evidence**:
+      - **type**: observable
+      - **factIndex**: 0
+      - **exactSourceFact**: Four young people are gathered around a laboratory table.
+      - **semanticReviewNoteVi**: Đã đối chiếu với chi tiết ảnh và nguồn câu; chỉ là cách diễn đạt gợi ý, không khẳng định đây là duy nhất một cách mô tả đúng.
+    - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+    - **claimClass**: visible
+    - **usageInThisImageVi**: Vị trí các dụng cụ thủy tinh và bình chứa chất lỏng.
+    - **groundedExampleSentence**: Four young people are gathered around a laboratory table.
+    - **activeRecall**:
+      - **promptVi**: Nhìn ảnh, diễn đạt bằng tiếng Anh ý: “bàn thí nghiệm”.
+      - **answer**: laboratory table
+      - **acceptableVariationPolicy**: Đáp án gợi ý, không dùng exact-match để bác bỏ cách diễn đạt đúng khác.
+    - **transferPromptVi**: Áp dụng cụm “laboratory table” vào một ảnh khác có bối cảnh phù hợp; nếu không có chi tiết tương ứng, không được tự bịa.
+  - [5]
+    - **id**: dp-expand-19-chemistry-lab:lex:05
+    - **phrase**: observe an experiment
+    - **meaningVi**: quan sát thí nghiệm
+    - **kind**: collocation
+    - **evidence**:
+      - **type**: observable
+      - **factIndex**: 0
+      - **exactSourceFact**: Four young people are gathered around a laboratory table.
+      - **semanticReviewNoteVi**: Đã đối chiếu với chi tiết ảnh và nguồn câu; chỉ là cách diễn đạt gợi ý, không khẳng định đây là duy nhất một cách mô tả đúng.
+    - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+    - **claimClass**: visible
+    - **usageInThisImageVi**: Observe nhấn mạnh nhìn theo dõi, không khẳng định học sinh đã biết kết quả.
+    - **groundedExampleSentence**: Four young people are gathered around a laboratory table.
+    - **activeRecall**:
+      - **promptVi**: Nhìn ảnh, diễn đạt bằng tiếng Anh ý: “quan sát thí nghiệm”.
+      - **answer**: observe an experiment
+      - **acceptableVariationPolicy**: Đáp án gợi ý, không dùng exact-match để bác bỏ cách diễn đạt đúng khác.
+    - **transferPromptVi**: Áp dụng cụm “observe an experiment” vào một ảnh khác có bối cảnh phù hợp; nếu không có chi tiết tương ứng, không được tự bịa.
+- **grammarInContext**:
+  - [1]
+    - **theoryRef**: present-continuous
+    - **title**: Present Continuous — hoạt động đang diễn ra
+    - **pattern**: S + am/is/are + V-ing
+    - **imageEvidenceRef**:
+      - **type**: observable
+      - **index**: 1
+    - **example**: The students are wearing clear safety glasses.
+    - **focusText**: are wearing
+    - **useInThisPhotoVi**: Trong “The students are wearing clear safety glasses.”, cụm “are wearing” gồm are + V-ing, dùng để mô tả hành động đang diễn ra tại thời điểm chụp. Học viên phải giữ cả trợ động từ và động từ V-ing; hình ảnh không cho biết người này thường làm việc đó hay không.
+    - **commonErrorVi**: Sai: thay “are wearing” bằng V nguyên mẫu hoặc bỏ are; chủ ngữ và are phải hòa hợp số ít/số nhiều, còn động từ chính giữ dạng V-ing.
+    - **activeRecall**:
+      - **prompt**: The students ____ clear safety glasses.
+      - **answer**: are wearing
+      - **explanationVi**: Trong “The students are wearing clear safety glasses.”, cụm “are wearing” gồm are + V-ing, dùng để mô tả hành động đang diễn ra tại thời điểm chụp. Học viên phải giữ cả trợ động từ và động từ V-ing; hình ảnh không cho biết người này thường làm việc đó hay không.
+    - **transferPromptVi**: Tạo một câu mới theo cấu trúc trên về bối cảnh khác; giữ nguyên ranh giới giữa quan sát và suy đoán.
+  - [2]
+    - **theoryRef**: place-prepositions
+    - **title**: Spatial prepositions — vị trí trong ảnh
+    - **pattern**: in / on / at / beside / behind / near / across + noun phrase
+    - **imageEvidenceRef**:
+      - **type**: observable
+      - **index**: 4
+    - **example**: The room has glass-fronted cupboards and laboratory equipment in the background.
+    - **focusText**: in
+    - **useInThisPhotoVi**: Trong câu nguồn, in chỉ quan hệ không gian giữa những đối tượng đang hiện diện trong ảnh. Dùng để tạo sơ đồ tiền cảnh, hậu cảnh, trái/phải; giới từ phải phù hợp vật thể thực sự.
+    - **commonErrorVi**: Không hoán đổi on, in, at hoặc beside/behind chỉ để có câu dài hơn.
+    - **activeRecall**:
+      - **prompt**: The room has glass-fronted cupboards and laboratory equipment ____ the background.
+      - **answer**: in
+      - **explanationVi**: Trong câu nguồn, in chỉ quan hệ không gian giữa những đối tượng đang hiện diện trong ảnh. Dùng để tạo sơ đồ tiền cảnh, hậu cảnh, trái/phải; giới từ phải phù hợp vật thể thực sự.
+    - **transferPromptVi**: Tạo một câu mới theo cấu trúc trên về bối cảnh khác; giữ nguyên ranh giới giữa quan sát và suy đoán.
+  - [3]
+    - **theoryRef**: possibility-modals
+    - **title**: Cautious inference — suy đoán có điều kiện
+    - **pattern**: S + may/might/could + base verb
+    - **imageEvidenceRef**:
+      - **type**: inference
+      - **index**: 0
+    - **example**: The students may be taking part in a practical science lesson.
+    - **focusText**: may
+    - **useInThisPhotoVi**: Trong câu nguồn, may đánh dấu mức độ chắc chắn hạn chế: người học không thể nhìn thấy mục đích thật. Đánh dấu suy đoán về mục đích/quan hệ, không trình bày như sự thật đã nhìn thấy.
+    - **commonErrorVi**: Không dùng "may to + verb" hoặc nói chắc điều không thể nhìn thấy.
+    - **activeRecall**:
+      - **prompt**: The students ____ be taking part in a practical science lesson.
+      - **answer**: may
+      - **explanationVi**: Trong câu nguồn, may đánh dấu mức độ chắc chắn hạn chế: người học không thể nhìn thấy mục đích thật. Đánh dấu suy đoán về mục đích/quan hệ, không trình bày như sự thật đã nhìn thấy.
+    - **transferPromptVi**: Tạo một câu mới theo cấu trúc trên về bối cảnh khác; giữ nguyên ranh giới giữa quan sát và suy đoán.
+  - [4]
+    - **theoryRef**: there-is-are
+    - **title**: There is/are — liệt kê chi tiết thực sự có trong ảnh
+    - **pattern**: There + is/are + noun phrase (+ place phrase)
+    - **imageEvidenceRef**:
+      - **type**: authored_model_grounded_in_visible_facts
+    - **example**: There are test tubes and bottles on the table.
+    - **focusText**: are
+    - **useInThisPhotoVi**: Dùng There is/are để đưa đối tượng mới vào mô tả. Phải chia is/are theo số ít/số nhiều của danh từ ngay phía sau.
+    - **commonErrorVi**: Không viết There have/There has với nghĩa có một vật ở vị trí nào đó.
+    - **activeRecall**:
+      - **prompt**: There ____ test tubes and bottles on the table.
+      - **answer**: are
+      - **explanationVi**: Dùng There is/are để đưa đối tượng mới vào mô tả. Phải chia is/are theo số ít/số nhiều của danh từ ngay phía sau.
+    - **transferPromptVi**: Tả một ảnh khác bằng câu There is/are có danh từ và vị trí cụ thể.
+- **exam30SecondModel**:
+  - **text**: This photo shows students in a science laboratory. They are wearing safety glasses around a table. One student is pouring coloured liquid into a glass flask, while the others are watching. There are test tubes and bottles on the table. They appear to be carrying out an experiment together.
+  - **wordCount**: 49
+  - **prepSeconds**: 45
+  - **responseSeconds**: 30
+  - **purpose**: one_possible_response_not_single_correct_answer
+  - **modelDisclosure**: after_first_take_or_explicit_skip
+- **claimSafetyVi**: Không khẳng định loại hóa chất, phản ứng hoặc mức độ nguy hiểm.
+- **independentSpeakingPlan**:
+  - [1]
+    - **move**: scene
+    - **instructionVi**: Nói 1 câu giới thiệu khung cảnh dựa vào những gì nhìn thấy.
+  - [2]
+    - **move**: main_action
+    - **instructionVi**: Nói 1–2 câu về người/vật và hành động chính bằng hiện tại tiếp diễn.
+  - [3]
+    - **move**: spatial_details
+    - **instructionVi**: Nói 1 câu làm rõ vị trí và một chi tiết phụ.
+  - [4]
+    - **move**: optional_inference
+    - **instructionVi**: Nếu còn thời gian, đưa ra 1 suy đoán dè dặt và không gán ý định chắc chắn.
+- **retrievalPractice**:
+  - **observableVsInference**:
+    - **visible**: Four young people are gathered around a laboratory table.
+    - **tentative**: The students may be taking part in a practical science lesson.
+    - **questionVi**: Trong hai phát biểu, phát biểu nào chỉ là suy đoán?
+    - **answer**: tentative
+  - **sequenceAnswer**:
+    - scene
+    - main_action
+    - spatial_details
+    - optional_inference
+  - **rebuildPromptVi**: Nhìn lại ảnh 10 giây, sau đó nói mà không đọc bài mẫu.
+- **transfer**:
+  - **taskVi**: Describe a different classroom photograph in which students work together on a practical task, using simple action verbs and location words.
+  - **successCriteriaVi**:
+    - Mô tả đúng chi tiết nhìn thấy
+    - Dùng ít nhất một hành động V-ing
+    - Dùng một cụm chỉ vị trí
+    - Không biến suy đoán thành sự thật
+- **review**:
+  - **semanticTextStatus**: DRAFT_REQUIRES_ITEM_LEVEL_REVIEW
+  - **audioStatus**: BROWSER_TTS_OPTIONAL_NO_REFERENCED_AUDIO_REQUIRED
+  - **photoVisualStatus**: contact_sheet_plus_targeted_fullsize_revision; final_fullsize_item_signoff_pending
+  - **semanticAuditRound**: photo-image-corpus-2026-11-06-evidence-and-grammar-fix
+  - **semanticAuditScope**: 33 images contact-sheet visual cross-check; targeted full-size review for ambiguous claims; authored language anchors reviewed; not a claim of finished independent approval
+  - **semanticGraphSha256**: c9e086dd4947cc01e2ab4252d7272a4c91b17020f74d0f1e46bcb40a065272cd

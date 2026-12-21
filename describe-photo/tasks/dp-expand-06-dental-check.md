@@ -1,0 +1,582 @@
+# dp-expand-06-dental-check — A Dental Examination
+
+- **Dạng bài:** Describe a photo
+- **Level:** B1 · **Topic:** doctor-visits · **Status:** draft · **Revision:** 4
+- **Timing (giây):** {'learn': 0, 'practice': 55, 'challenge': 30, 'prep': 45}
+
+![A patient is reclining in a dental chair with her mouth open. A dentist wearing a mask and blue gloves is examining her teeth.](../photos/dp-expand-06-dental-check.jpg)
+
+## Alt text
+
+A patient is reclining in a dental chair with her mouth open. A dentist wearing a mask and blue gloves is examining her teeth.
+
+## Observable facts (theo dữ liệu)
+
+- A patient is reclining in a dental chair with her mouth open.
+- A dentist wearing a mask and blue gloves is examining her teeth.
+- An assistant in blue scrubs is standing beside the chair.
+- A bright overhead dental light hangs above the patient.
+- Dental instruments and a screen showing an X-ray are visible.
+
+## Possible inferences (theo dữ liệu)
+
+- The patient may be having a dental check-up, although the exact procedure is not clear.
+
+## Prompt
+
+Describe this photograph. Begin with the overall scene; explain visible actions and positions before making any cautious inference.
+
+## Pedagogy (trong catalog)
+
+- **grammarRefs**:
+  - present-continuous
+  - there-is-are
+  - possibility-modals
+- **analysisPrompt**: Start with what is clearly visible. Locate the main subjects, describe their actions and positions, and mark uncertain interpretations with may/might/seem.
+- **sentenceFrames**:
+  - The photograph shows ...
+  - In the foreground, ...
+  - On the left/right, ...
+  - In the background, ...
+  - They may be ...
+
+## Transfer prompt
+
+Describe another image with a different setting but the same sequence: overview, subjects, actions, spatial details, then cautious inference.
+
+## Photo teaching (pilotPhotoTeaching)
+
+- **taskId**: dp-expand-06-dental-check
+- **reviewStatus**: draft
+- **descriptionSequence**:
+  - overall
+  - main_subject
+  - visible_actions
+  - spatial_details
+  - secondary_details
+  - cautious_inference
+- **observableFacts**:
+  - A patient is reclining in a dental chair with her mouth open.
+  - A dentist wearing a mask and blue gloves is examining her teeth.
+  - An assistant in blue scrubs is standing beside the chair.
+  - A bright overhead dental light hangs above the patient.
+  - Dental instruments and a screen showing an X-ray are visible.
+- **possibleInferences**:
+  - The patient may be having a dental check-up, although the exact procedure is not clear.
+- **guidedQuestions**:
+  - What equipment makes this setting recognisable as a dental clinic?
+  - What is the dentist doing while the patient is in the chair?
+  - Where is the assistant standing?
+  - What can you identify on the screen and near the overhead light?
+  - Can you identify the exact medical procedure or diagnosis from this image?
+- **vocabularyTargets**:
+  - dental chair
+  - examine teeth
+  - wear protective gloves
+  - overhead light
+- **grammarRefs**:
+  - present-continuous
+  - there-is-are
+  - possibility-modals
+- **referenceDescription**: This image shows a dental clinic. In the middle, a patient is lying back in a chair while a dentist examines her mouth. An assistant is standing beside them, holding a piece of equipment. There is a bright light above the chair and a dental X-ray on a screen behind it. The patient seems to be receiving dental care, but the exact procedure is not clear.
+- **evidencePolicy**: Keep visible observation distinct from interpretation; never invent names, destinations or private intentions.
+- **learnerActivities**:
+  - label-observable-facts
+  - order-description-moves
+  - select-language-frames
+  - record-first-take
+  - record-second-take
+  - describe-new-context
+- **transferPrompt**: Describe a different service setting using only visible protective equipment and actions, without suggesting a diagnosis.
+- **referencePurpose**: Illustration of one defensible overall→actions→positions→details→hedged inference sequence; other accurate descriptions are acceptable.
+- **observationVsInferenceDrill**:
+  - **visibleClaims**:
+    - A patient is reclining in a dental chair with her mouth open.
+    - A dentist wearing a mask and blue gloves is examining her teeth.
+    - An assistant in blue scrubs is standing beside the chair.
+    - A bright overhead dental light hangs above the patient.
+    - Dental instruments and a screen showing an X-ray are visible.
+  - **tentativeClaims**:
+    - The patient may be having a dental check-up, although the exact procedure is not clear.
+  - **feedbackRule**: An unsupported conclusion must be reframed with may/might/could, not taught as certain fact.
+- **languageFunctions**:
+  - locate-the-scene
+  - identify-main-subject
+  - describe-actions
+  - position-and-details
+  - hedge-inference
+- **descriptionRehearsal**:
+  - [1]
+    - **step**: overview
+    - **prompt**: State the place or overall scene using only visible evidence.
+  - [2]
+    - **step**: main-action
+    - **prompt**: Use the present continuous for visible ongoing activity.
+  - [3]
+    - **step**: spatial-detail
+    - **prompt**: Add precise foreground/background and place expressions.
+  - [4]
+    - **step**: inference
+    - **prompt**: If useful, include one inference with may, might, could or seems; explain that it is uncertain.
+  - [5]
+    - **step**: independent-take
+    - **prompt**: Describe the photo in your own words without reading the model.
+- **modelDisclosure**: after-independent-first-attempt-or-recorded-skip
+- **wordCountModel**: 66
+- **deepLanguage**:
+  - **version**: 1.0-draft-image-grounded
+  - **assetId**: dp-expand-06-dental-check
+  - **learningObjectiveVi**: Từ mô tả quan sát được đến 4–6 câu liên kết; sử dụng ngôn ngữ phù hợp ảnh, không học thuộc bài mẫu.
+  - **observationChecklist**:
+    - [1]
+      - **factRef**: 0
+      - **claim**: A patient is reclining in a dental chair with her mouth open.
+      - **status**: visible_observation_from_source
+      - **learnerQuestionVi**: Chỉ vào chi tiết trong ảnh chứng minh phát biểu này.
+    - [2]
+      - **factRef**: 1
+      - **claim**: A dentist wearing a mask and blue gloves is examining her teeth.
+      - **status**: visible_observation_from_source
+      - **learnerQuestionVi**: Chỉ vào chi tiết trong ảnh chứng minh phát biểu này.
+    - [3]
+      - **factRef**: 2
+      - **claim**: An assistant in blue scrubs is standing beside the chair.
+      - **status**: visible_observation_from_source
+      - **learnerQuestionVi**: Chỉ vào chi tiết trong ảnh chứng minh phát biểu này.
+    - [4]
+      - **factRef**: 3
+      - **claim**: A bright overhead dental light hangs above the patient.
+      - **status**: visible_observation_from_source
+      - **learnerQuestionVi**: Chỉ vào chi tiết trong ảnh chứng minh phát biểu này.
+    - [5]
+      - **factRef**: 4
+      - **claim**: Dental instruments and a screen showing an X-ray are visible.
+      - **status**: visible_observation_from_source
+      - **learnerQuestionVi**: Chỉ vào chi tiết trong ảnh chứng minh phát biểu này.
+  - **cautiousInferenceChecklist**:
+    - [1]
+      - **inferenceRef**: 0
+      - **claim**: The patient may be having a dental check-up, although the exact procedure is not clear.
+      - **learnerQuestionVi**: Thông tin nào chỉ là suy đoán? Hãy dùng may/might/seem.
+  - **vocabularyAndCollocations**:
+    - [1]
+      - **id**: dp-expand-06-dental-check:lex:01
+      - **phrase**: dental chair
+      - **meaningVi**: ghế nha khoa
+      - **kind**: noun_phrase
+      - **evidence**:
+        - **type**: observable
+        - **factIndex**: 0
+        - **exactSourceFact**: A patient is reclining in a dental chair with her mouth open.
+        - **semanticReviewNoteVi**: Đã đối chiếu với chi tiết ảnh và nguồn câu; chỉ là cách diễn đạt gợi ý, không khẳng định đây là duy nhất một cách mô tả đúng.
+      - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+      - **claimClass**: visible
+      - **usageInThisImageVi**: Phân biệt dental chair với ghế thường nhờ tư thế ngả của bệnh nhân.
+      - **groundedExampleSentence**: A patient is reclining in a dental chair with her mouth open.
+      - **activeRecall**:
+        - **promptVi**: Nhìn ảnh, diễn đạt bằng tiếng Anh ý: “ghế nha khoa”.
+        - **answer**: dental chair
+        - **acceptableVariationPolicy**: Đáp án gợi ý, không dùng exact-match để bác bỏ cách diễn đạt đúng khác.
+      - **transferPromptVi**: Áp dụng cụm “dental chair” vào một ảnh khác có bối cảnh phù hợp; nếu không có chi tiết tương ứng, không được tự bịa.
+    - [2]
+      - **id**: dp-expand-06-dental-check:lex:02
+      - **phrase**: examine someone’s teeth
+      - **meaningVi**: kiểm tra răng của ai
+      - **kind**: collocation
+      - **evidence**:
+        - **type**: observable
+        - **factIndex**: 1
+        - **exactSourceFact**: A dentist wearing a mask and blue gloves is examining her teeth.
+        - **semanticReviewNoteVi**: Đã đối chiếu với chi tiết ảnh và nguồn câu; chỉ là cách diễn đạt gợi ý, không khẳng định đây là duy nhất một cách mô tả đúng.
+      - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+      - **claimClass**: visible
+      - **usageInThisImageVi**: Examine mang nghĩa kiểm tra chuyên môn; không suy ra thủ thuật cụ thể.
+      - **groundedExampleSentence**: A dentist wearing a mask and blue gloves is examining her teeth.
+      - **activeRecall**:
+        - **promptVi**: Nhìn ảnh, diễn đạt bằng tiếng Anh ý: “kiểm tra răng của ai”.
+        - **answer**: examine someone’s teeth
+        - **acceptableVariationPolicy**: Đáp án gợi ý, không dùng exact-match để bác bỏ cách diễn đạt đúng khác.
+      - **transferPromptVi**: Áp dụng cụm “examine someone’s teeth” vào một ảnh khác có bối cảnh phù hợp; nếu không có chi tiết tương ứng, không được tự bịa.
+    - [3]
+      - **id**: dp-expand-06-dental-check:lex:03
+      - **phrase**: wear protective gloves
+      - **meaningVi**: đeo găng bảo hộ
+      - **kind**: action_chunk
+      - **evidence**:
+        - **type**: observable
+        - **factIndex**: 1
+        - **exactSourceFact**: A dentist wearing a mask and blue gloves is examining her teeth.
+        - **semanticReviewNoteVi**: Đã đối chiếu với chi tiết ảnh và nguồn câu; chỉ là cách diễn đạt gợi ý, không khẳng định đây là duy nhất một cách mô tả đúng.
+      - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+      - **claimClass**: visible
+      - **usageInThisImageVi**: Wear + đồ bảo hộ, chú ý màu xanh của găng có thể nhìn thấy.
+      - **groundedExampleSentence**: A dentist wearing a mask and blue gloves is examining her teeth.
+      - **activeRecall**:
+        - **promptVi**: Nhìn ảnh, diễn đạt bằng tiếng Anh ý: “đeo găng bảo hộ”.
+        - **answer**: wear protective gloves
+        - **acceptableVariationPolicy**: Đáp án gợi ý, không dùng exact-match để bác bỏ cách diễn đạt đúng khác.
+      - **transferPromptVi**: Áp dụng cụm “wear protective gloves” vào một ảnh khác có bối cảnh phù hợp; nếu không có chi tiết tương ứng, không được tự bịa.
+    - [4]
+      - **id**: dp-expand-06-dental-check:lex:04
+      - **phrase**: overhead light
+      - **meaningVi**: đèn chiếu từ phía trên
+      - **kind**: noun_phrase
+      - **evidence**:
+        - **type**: observable
+        - **factIndex**: 3
+        - **exactSourceFact**: A bright overhead dental light hangs above the patient.
+        - **semanticReviewNoteVi**: Đã đối chiếu với chi tiết ảnh và nguồn câu; chỉ là cách diễn đạt gợi ý, không khẳng định đây là duy nhất một cách mô tả đúng.
+      - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+      - **claimClass**: visible
+      - **usageInThisImageVi**: Overhead xác định vị trí đèn so với ghế khám.
+      - **groundedExampleSentence**: A bright overhead dental light hangs above the patient.
+      - **activeRecall**:
+        - **promptVi**: Nhìn ảnh, diễn đạt bằng tiếng Anh ý: “đèn chiếu từ phía trên”.
+        - **answer**: overhead light
+        - **acceptableVariationPolicy**: Đáp án gợi ý, không dùng exact-match để bác bỏ cách diễn đạt đúng khác.
+      - **transferPromptVi**: Áp dụng cụm “overhead light” vào một ảnh khác có bối cảnh phù hợp; nếu không có chi tiết tương ứng, không được tự bịa.
+    - [5]
+      - **id**: dp-expand-06-dental-check:lex:05
+      - **phrase**: stand beside the chair
+      - **meaningVi**: đứng cạnh ghế
+      - **kind**: spatial_expression
+      - **evidence**:
+        - **type**: observable
+        - **factIndex**: 2
+        - **exactSourceFact**: An assistant in blue scrubs is standing beside the chair.
+        - **semanticReviewNoteVi**: Đã đối chiếu với chi tiết ảnh và nguồn câu; chỉ là cách diễn đạt gợi ý, không khẳng định đây là duy nhất một cách mô tả đúng.
+      - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+      - **claimClass**: visible
+      - **usageInThisImageVi**: Beside không phải behind; xác định vị trí người phụ tá.
+      - **groundedExampleSentence**: An assistant in blue scrubs is standing beside the chair.
+      - **activeRecall**:
+        - **promptVi**: Nhìn ảnh, diễn đạt bằng tiếng Anh ý: “đứng cạnh ghế”.
+        - **answer**: stand beside the chair
+        - **acceptableVariationPolicy**: Đáp án gợi ý, không dùng exact-match để bác bỏ cách diễn đạt đúng khác.
+      - **transferPromptVi**: Áp dụng cụm “stand beside the chair” vào một ảnh khác có bối cảnh phù hợp; nếu không có chi tiết tương ứng, không được tự bịa.
+  - **grammarInContext**:
+    - [1]
+      - **theoryRef**: present-continuous
+      - **title**: Present Continuous — hoạt động đang diễn ra
+      - **pattern**: S + am/is/are + V-ing
+      - **imageEvidenceRef**:
+        - **type**: observable
+        - **index**: 0
+      - **example**: A patient is reclining in a dental chair with her mouth open.
+      - **focusText**: is reclining
+      - **useInThisPhotoVi**: Trong “A patient is reclining in a dental chair with her mouth open.”, cụm “is reclining” gồm is + V-ing, dùng để mô tả hành động đang diễn ra tại thời điểm chụp. Học viên phải giữ cả trợ động từ và động từ V-ing; hình ảnh không cho biết người này thường làm việc đó hay không.
+      - **commonErrorVi**: Sai: thay “is reclining” bằng V nguyên mẫu hoặc bỏ is; chủ ngữ và is phải hòa hợp số ít/số nhiều, còn động từ chính giữ dạng V-ing.
+      - **activeRecall**:
+        - **prompt**: A patient ____ in a dental chair with her mouth open.
+        - **answer**: is reclining
+        - **explanationVi**: Trong “A patient is reclining in a dental chair with her mouth open.”, cụm “is reclining” gồm is + V-ing, dùng để mô tả hành động đang diễn ra tại thời điểm chụp. Học viên phải giữ cả trợ động từ và động từ V-ing; hình ảnh không cho biết người này thường làm việc đó hay không.
+      - **transferPromptVi**: Tạo một câu mới theo cấu trúc trên về bối cảnh khác; giữ nguyên ranh giới giữa quan sát và suy đoán.
+    - [2]
+      - **theoryRef**: place-prepositions
+      - **title**: Spatial prepositions — vị trí trong ảnh
+      - **pattern**: S + be + beside + a noun phrase (location)
+      - **imageEvidenceRef**:
+        - **type**: observable
+        - **index**: 2
+      - **example**: An assistant in blue scrubs is standing beside the chair.
+      - **focusText**: beside
+      - **useInThisPhotoVi**: Trong câu “An assistant in blue scrubs is standing beside the chair.”, beside mô tả vị trí của người phụ tá ở cạnh ghế khám. Cụm in blue scrubs chỉ trang phục đang mặc, KHÔNG phải ví dụ giới từ chỉ vị trí; cần phân biệt hai chức năng.
+      - **commonErrorVi**: Không dùng in blue scrubs để dạy vị trí. Beside the chair nghĩa là cạnh ghế; behind the chair nghĩa là phía sau ghế và không thể thay thế tùy tiện.
+      - **activeRecall**:
+        - **prompt**: An assistant in blue scrubs is standing ____ the chair.
+        - **answer**: beside
+        - **explanationVi**: Beside diễn tả vị trí cạnh ghế; in blue scrubs diễn tả trang phục.
+      - **transferPromptVi**: Mô tả nhân viên trong ảnh phòng khám khác bằng beside/behind/near theo vị trí thật; dùng in + clothing để bổ sung trang phục, không nhầm đó là vị trí.
+    - [3]
+      - **theoryRef**: possibility-modals
+      - **title**: Cautious inference – may/might + verb
+      - **pattern**: S + may/might/could + base verb (or be + V-ing)
+      - **imageEvidenceRef**:
+        - **type**: inference
+        - **index**: 0
+      - **example**: The patient may be having a dental check-up, although the exact procedure is not clear.
+      - **focusText**: may
+      - **useInThisPhotoVi**: Trong “The patient may be having a dental check-up, although the exact procedure is not clear.”, may + be + V-ing diễn đạt khả năng đang diễn ra dựa trên chi tiết nhìn thấy trong ảnh. Không thể biết chắc mục đích hoặc cảm nhận của nhân vật từ một ảnh tĩnh, nên tránh dùng thì khẳng định.
+      - **commonErrorVi**: Không viết may to be hoặc may is; sau modal may dùng động từ nguyên mẫu be. Không bỏ may để biến suy đoán thành sự thật.
+      - **activeRecall**:
+        - **prompt**: The patient ____ be having a dental check-up, although the exact procedure is not clear.
+        - **answer**: may
+        - **explanationVi**: May là động từ khuyết thiếu diễn đạt một khả năng có cơ sở quan sát; sau may dùng động từ nguyên mẫu (may be), không khẳng định kết luận là sự thật.
+      - **transferPromptVi**: Mô tả một ảnh khác bằng may/might + be + V-ing khi không chắc về hoạt động hoặc mục đích, và phân biệt rõ chi tiết quan sát được.
+  - **exam30SecondModel**:
+    - **text**: The photograph shows a patient in a dental clinic. A dentist wearing gloves and a mask is examining the patient's teeth. The patient is lying back in a dental chair, and an assistant is standing beside her. A bright overhead light and some dental equipment are visible. It looks like a dental check-up, although the exact procedure is not visible.
+    - **wordCount**: 60
+    - **prepSeconds**: 45
+    - **responseSeconds**: 30
+    - **purpose**: one_possible_response_not_single_correct_answer
+    - **modelDisclosure**: after_first_take_or_explicit_skip
+  - **claimSafetyVi**: Không kết luận bệnh nhân bị đau răng hoặc đang phẫu thuật.
+  - **independentSpeakingPlan**:
+    - [1]
+      - **move**: scene
+      - **instructionVi**: Nói 1 câu giới thiệu khung cảnh dựa vào những gì nhìn thấy.
+    - [2]
+      - **move**: main_action
+      - **instructionVi**: Nói 1–2 câu về người/vật và hành động chính bằng hiện tại tiếp diễn.
+    - [3]
+      - **move**: spatial_details
+      - **instructionVi**: Nói 1 câu làm rõ vị trí và một chi tiết phụ.
+    - [4]
+      - **move**: optional_inference
+      - **instructionVi**: Nếu còn thời gian, đưa ra 1 suy đoán dè dặt và không gán ý định chắc chắn.
+  - **retrievalPractice**:
+    - **observableVsInference**:
+      - **visible**: A patient is reclining in a dental chair with her mouth open.
+      - **tentative**: The patient may be having a dental check-up, although the exact procedure is not clear.
+      - **questionVi**: Trong hai phát biểu, phát biểu nào chỉ là suy đoán?
+      - **answer**: tentative
+    - **sequenceAnswer**:
+      - scene
+      - main_action
+      - spatial_details
+      - optional_inference
+    - **rebuildPromptVi**: Nhìn lại ảnh 10 giây, sau đó nói mà không đọc bài mẫu.
+  - **transfer**:
+    - **taskVi**: Describe a different service setting using only visible protective equipment and actions, without suggesting a diagnosis.
+    - **successCriteriaVi**:
+      - Mô tả đúng chi tiết nhìn thấy
+      - Dùng ít nhất một hành động V-ing
+      - Dùng một cụm chỉ vị trí
+      - Không biến suy đoán thành sự thật
+  - **review**:
+    - **semanticTextStatus**: DRAFT_REQUIRES_ITEM_LEVEL_REVIEW
+    - **audioStatus**: BROWSER_TTS_OPTIONAL_NO_REFERENCED_AUDIO_REQUIRED
+    - **photoVisualStatus**: contact_sheet_plus_targeted_fullsize_revision; final_fullsize_item_signoff_pending
+    - **semanticAuditRound**: 2026-11-07-deep-lexical-and-grammar-regression
+    - **semanticAuditScope**: Targeted semantic corrections verified against exact photo fact sentences, inference dependencies and learning drills; no audio claim and not a final approval.
+    - **semanticGraphSha256**: 37894c164b9223cfecedcd61140d82d8a198bddbac0a5a38235f23e71173dcb6
+- **taskRevision**: 4
+
+## Deep teaching V56
+
+- **version**: 1.0-draft-image-grounded
+- **assetId**: dp-expand-06-dental-check
+- **learningObjectiveVi**: Từ mô tả quan sát được đến 4–6 câu liên kết; sử dụng ngôn ngữ phù hợp ảnh, không học thuộc bài mẫu.
+- **observationChecklist**:
+  - [1]
+    - **factRef**: 0
+    - **claim**: A patient is reclining in a dental chair with her mouth open.
+    - **status**: visible_observation_from_source
+    - **learnerQuestionVi**: Chỉ vào chi tiết trong ảnh chứng minh phát biểu này.
+  - [2]
+    - **factRef**: 1
+    - **claim**: A dentist wearing a mask and blue gloves is examining her teeth.
+    - **status**: visible_observation_from_source
+    - **learnerQuestionVi**: Chỉ vào chi tiết trong ảnh chứng minh phát biểu này.
+  - [3]
+    - **factRef**: 2
+    - **claim**: An assistant in blue scrubs is standing beside the chair.
+    - **status**: visible_observation_from_source
+    - **learnerQuestionVi**: Chỉ vào chi tiết trong ảnh chứng minh phát biểu này.
+  - [4]
+    - **factRef**: 3
+    - **claim**: A bright overhead dental light hangs above the patient.
+    - **status**: visible_observation_from_source
+    - **learnerQuestionVi**: Chỉ vào chi tiết trong ảnh chứng minh phát biểu này.
+  - [5]
+    - **factRef**: 4
+    - **claim**: Dental instruments and a screen showing an X-ray are visible.
+    - **status**: visible_observation_from_source
+    - **learnerQuestionVi**: Chỉ vào chi tiết trong ảnh chứng minh phát biểu này.
+- **cautiousInferenceChecklist**:
+  - [1]
+    - **inferenceRef**: 0
+    - **claim**: The patient may be having a dental check-up, although the exact procedure is not clear.
+    - **learnerQuestionVi**: Thông tin nào chỉ là suy đoán? Hãy dùng may/might/seem.
+- **vocabularyAndCollocations**:
+  - [1]
+    - **id**: dp-expand-06-dental-check:lex:01
+    - **phrase**: dental chair
+    - **meaningVi**: ghế nha khoa
+    - **kind**: noun_phrase
+    - **evidence**:
+      - **type**: observable
+      - **factIndex**: 0
+      - **exactSourceFact**: A patient is reclining in a dental chair with her mouth open.
+      - **semanticReviewNoteVi**: Đã đối chiếu với chi tiết ảnh và nguồn câu; chỉ là cách diễn đạt gợi ý, không khẳng định đây là duy nhất một cách mô tả đúng.
+    - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+    - **claimClass**: visible
+    - **usageInThisImageVi**: Phân biệt dental chair với ghế thường nhờ tư thế ngả của bệnh nhân.
+    - **groundedExampleSentence**: A patient is reclining in a dental chair with her mouth open.
+    - **activeRecall**:
+      - **promptVi**: Nhìn ảnh, diễn đạt bằng tiếng Anh ý: “ghế nha khoa”.
+      - **answer**: dental chair
+      - **acceptableVariationPolicy**: Đáp án gợi ý, không dùng exact-match để bác bỏ cách diễn đạt đúng khác.
+    - **transferPromptVi**: Áp dụng cụm “dental chair” vào một ảnh khác có bối cảnh phù hợp; nếu không có chi tiết tương ứng, không được tự bịa.
+  - [2]
+    - **id**: dp-expand-06-dental-check:lex:02
+    - **phrase**: examine someone’s teeth
+    - **meaningVi**: kiểm tra răng của ai
+    - **kind**: collocation
+    - **evidence**:
+      - **type**: observable
+      - **factIndex**: 1
+      - **exactSourceFact**: A dentist wearing a mask and blue gloves is examining her teeth.
+      - **semanticReviewNoteVi**: Đã đối chiếu với chi tiết ảnh và nguồn câu; chỉ là cách diễn đạt gợi ý, không khẳng định đây là duy nhất một cách mô tả đúng.
+    - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+    - **claimClass**: visible
+    - **usageInThisImageVi**: Examine mang nghĩa kiểm tra chuyên môn; không suy ra thủ thuật cụ thể.
+    - **groundedExampleSentence**: A dentist wearing a mask and blue gloves is examining her teeth.
+    - **activeRecall**:
+      - **promptVi**: Nhìn ảnh, diễn đạt bằng tiếng Anh ý: “kiểm tra răng của ai”.
+      - **answer**: examine someone’s teeth
+      - **acceptableVariationPolicy**: Đáp án gợi ý, không dùng exact-match để bác bỏ cách diễn đạt đúng khác.
+    - **transferPromptVi**: Áp dụng cụm “examine someone’s teeth” vào một ảnh khác có bối cảnh phù hợp; nếu không có chi tiết tương ứng, không được tự bịa.
+  - [3]
+    - **id**: dp-expand-06-dental-check:lex:03
+    - **phrase**: wear protective gloves
+    - **meaningVi**: đeo găng bảo hộ
+    - **kind**: action_chunk
+    - **evidence**:
+      - **type**: observable
+      - **factIndex**: 1
+      - **exactSourceFact**: A dentist wearing a mask and blue gloves is examining her teeth.
+      - **semanticReviewNoteVi**: Đã đối chiếu với chi tiết ảnh và nguồn câu; chỉ là cách diễn đạt gợi ý, không khẳng định đây là duy nhất một cách mô tả đúng.
+    - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+    - **claimClass**: visible
+    - **usageInThisImageVi**: Wear + đồ bảo hộ, chú ý màu xanh của găng có thể nhìn thấy.
+    - **groundedExampleSentence**: A dentist wearing a mask and blue gloves is examining her teeth.
+    - **activeRecall**:
+      - **promptVi**: Nhìn ảnh, diễn đạt bằng tiếng Anh ý: “đeo găng bảo hộ”.
+      - **answer**: wear protective gloves
+      - **acceptableVariationPolicy**: Đáp án gợi ý, không dùng exact-match để bác bỏ cách diễn đạt đúng khác.
+    - **transferPromptVi**: Áp dụng cụm “wear protective gloves” vào một ảnh khác có bối cảnh phù hợp; nếu không có chi tiết tương ứng, không được tự bịa.
+  - [4]
+    - **id**: dp-expand-06-dental-check:lex:04
+    - **phrase**: overhead light
+    - **meaningVi**: đèn chiếu từ phía trên
+    - **kind**: noun_phrase
+    - **evidence**:
+      - **type**: observable
+      - **factIndex**: 3
+      - **exactSourceFact**: A bright overhead dental light hangs above the patient.
+      - **semanticReviewNoteVi**: Đã đối chiếu với chi tiết ảnh và nguồn câu; chỉ là cách diễn đạt gợi ý, không khẳng định đây là duy nhất một cách mô tả đúng.
+    - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+    - **claimClass**: visible
+    - **usageInThisImageVi**: Overhead xác định vị trí đèn so với ghế khám.
+    - **groundedExampleSentence**: A bright overhead dental light hangs above the patient.
+    - **activeRecall**:
+      - **promptVi**: Nhìn ảnh, diễn đạt bằng tiếng Anh ý: “đèn chiếu từ phía trên”.
+      - **answer**: overhead light
+      - **acceptableVariationPolicy**: Đáp án gợi ý, không dùng exact-match để bác bỏ cách diễn đạt đúng khác.
+    - **transferPromptVi**: Áp dụng cụm “overhead light” vào một ảnh khác có bối cảnh phù hợp; nếu không có chi tiết tương ứng, không được tự bịa.
+  - [5]
+    - **id**: dp-expand-06-dental-check:lex:05
+    - **phrase**: stand beside the chair
+    - **meaningVi**: đứng cạnh ghế
+    - **kind**: spatial_expression
+    - **evidence**:
+      - **type**: observable
+      - **factIndex**: 2
+      - **exactSourceFact**: An assistant in blue scrubs is standing beside the chair.
+      - **semanticReviewNoteVi**: Đã đối chiếu với chi tiết ảnh và nguồn câu; chỉ là cách diễn đạt gợi ý, không khẳng định đây là duy nhất một cách mô tả đúng.
+    - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+    - **claimClass**: visible
+    - **usageInThisImageVi**: Beside không phải behind; xác định vị trí người phụ tá.
+    - **groundedExampleSentence**: An assistant in blue scrubs is standing beside the chair.
+    - **activeRecall**:
+      - **promptVi**: Nhìn ảnh, diễn đạt bằng tiếng Anh ý: “đứng cạnh ghế”.
+      - **answer**: stand beside the chair
+      - **acceptableVariationPolicy**: Đáp án gợi ý, không dùng exact-match để bác bỏ cách diễn đạt đúng khác.
+    - **transferPromptVi**: Áp dụng cụm “stand beside the chair” vào một ảnh khác có bối cảnh phù hợp; nếu không có chi tiết tương ứng, không được tự bịa.
+- **grammarInContext**:
+  - [1]
+    - **theoryRef**: present-continuous
+    - **title**: Present Continuous — hoạt động đang diễn ra
+    - **pattern**: S + am/is/are + V-ing
+    - **imageEvidenceRef**:
+      - **type**: observable
+      - **index**: 0
+    - **example**: A patient is reclining in a dental chair with her mouth open.
+    - **focusText**: is reclining
+    - **useInThisPhotoVi**: Trong “A patient is reclining in a dental chair with her mouth open.”, cụm “is reclining” gồm is + V-ing, dùng để mô tả hành động đang diễn ra tại thời điểm chụp. Học viên phải giữ cả trợ động từ và động từ V-ing; hình ảnh không cho biết người này thường làm việc đó hay không.
+    - **commonErrorVi**: Sai: thay “is reclining” bằng V nguyên mẫu hoặc bỏ is; chủ ngữ và is phải hòa hợp số ít/số nhiều, còn động từ chính giữ dạng V-ing.
+    - **activeRecall**:
+      - **prompt**: A patient ____ in a dental chair with her mouth open.
+      - **answer**: is reclining
+      - **explanationVi**: Trong “A patient is reclining in a dental chair with her mouth open.”, cụm “is reclining” gồm is + V-ing, dùng để mô tả hành động đang diễn ra tại thời điểm chụp. Học viên phải giữ cả trợ động từ và động từ V-ing; hình ảnh không cho biết người này thường làm việc đó hay không.
+    - **transferPromptVi**: Tạo một câu mới theo cấu trúc trên về bối cảnh khác; giữ nguyên ranh giới giữa quan sát và suy đoán.
+  - [2]
+    - **theoryRef**: place-prepositions
+    - **title**: Spatial prepositions — vị trí trong ảnh
+    - **pattern**: S + be + beside + a noun phrase (location)
+    - **imageEvidenceRef**:
+      - **type**: observable
+      - **index**: 2
+    - **example**: An assistant in blue scrubs is standing beside the chair.
+    - **focusText**: beside
+    - **useInThisPhotoVi**: Trong câu “An assistant in blue scrubs is standing beside the chair.”, beside mô tả vị trí của người phụ tá ở cạnh ghế khám. Cụm in blue scrubs chỉ trang phục đang mặc, KHÔNG phải ví dụ giới từ chỉ vị trí; cần phân biệt hai chức năng.
+    - **commonErrorVi**: Không dùng in blue scrubs để dạy vị trí. Beside the chair nghĩa là cạnh ghế; behind the chair nghĩa là phía sau ghế và không thể thay thế tùy tiện.
+    - **activeRecall**:
+      - **prompt**: An assistant in blue scrubs is standing ____ the chair.
+      - **answer**: beside
+      - **explanationVi**: Beside diễn tả vị trí cạnh ghế; in blue scrubs diễn tả trang phục.
+    - **transferPromptVi**: Mô tả nhân viên trong ảnh phòng khám khác bằng beside/behind/near theo vị trí thật; dùng in + clothing để bổ sung trang phục, không nhầm đó là vị trí.
+  - [3]
+    - **theoryRef**: possibility-modals
+    - **title**: Cautious inference – may/might + verb
+    - **pattern**: S + may/might/could + base verb (or be + V-ing)
+    - **imageEvidenceRef**:
+      - **type**: inference
+      - **index**: 0
+    - **example**: The patient may be having a dental check-up, although the exact procedure is not clear.
+    - **focusText**: may
+    - **useInThisPhotoVi**: Trong “The patient may be having a dental check-up, although the exact procedure is not clear.”, may + be + V-ing diễn đạt khả năng đang diễn ra dựa trên chi tiết nhìn thấy trong ảnh. Không thể biết chắc mục đích hoặc cảm nhận của nhân vật từ một ảnh tĩnh, nên tránh dùng thì khẳng định.
+    - **commonErrorVi**: Không viết may to be hoặc may is; sau modal may dùng động từ nguyên mẫu be. Không bỏ may để biến suy đoán thành sự thật.
+    - **activeRecall**:
+      - **prompt**: The patient ____ be having a dental check-up, although the exact procedure is not clear.
+      - **answer**: may
+      - **explanationVi**: May là động từ khuyết thiếu diễn đạt một khả năng có cơ sở quan sát; sau may dùng động từ nguyên mẫu (may be), không khẳng định kết luận là sự thật.
+    - **transferPromptVi**: Mô tả một ảnh khác bằng may/might + be + V-ing khi không chắc về hoạt động hoặc mục đích, và phân biệt rõ chi tiết quan sát được.
+- **exam30SecondModel**:
+  - **text**: The photograph shows a patient in a dental clinic. A dentist wearing gloves and a mask is examining the patient's teeth. The patient is lying back in a dental chair, and an assistant is standing beside her. A bright overhead light and some dental equipment are visible. It looks like a dental check-up, although the exact procedure is not visible.
+  - **wordCount**: 60
+  - **prepSeconds**: 45
+  - **responseSeconds**: 30
+  - **purpose**: one_possible_response_not_single_correct_answer
+  - **modelDisclosure**: after_first_take_or_explicit_skip
+- **claimSafetyVi**: Không kết luận bệnh nhân bị đau răng hoặc đang phẫu thuật.
+- **independentSpeakingPlan**:
+  - [1]
+    - **move**: scene
+    - **instructionVi**: Nói 1 câu giới thiệu khung cảnh dựa vào những gì nhìn thấy.
+  - [2]
+    - **move**: main_action
+    - **instructionVi**: Nói 1–2 câu về người/vật và hành động chính bằng hiện tại tiếp diễn.
+  - [3]
+    - **move**: spatial_details
+    - **instructionVi**: Nói 1 câu làm rõ vị trí và một chi tiết phụ.
+  - [4]
+    - **move**: optional_inference
+    - **instructionVi**: Nếu còn thời gian, đưa ra 1 suy đoán dè dặt và không gán ý định chắc chắn.
+- **retrievalPractice**:
+  - **observableVsInference**:
+    - **visible**: A patient is reclining in a dental chair with her mouth open.
+    - **tentative**: The patient may be having a dental check-up, although the exact procedure is not clear.
+    - **questionVi**: Trong hai phát biểu, phát biểu nào chỉ là suy đoán?
+    - **answer**: tentative
+  - **sequenceAnswer**:
+    - scene
+    - main_action
+    - spatial_details
+    - optional_inference
+  - **rebuildPromptVi**: Nhìn lại ảnh 10 giây, sau đó nói mà không đọc bài mẫu.
+- **transfer**:
+  - **taskVi**: Describe a different service setting using only visible protective equipment and actions, without suggesting a diagnosis.
+  - **successCriteriaVi**:
+    - Mô tả đúng chi tiết nhìn thấy
+    - Dùng ít nhất một hành động V-ing
+    - Dùng một cụm chỉ vị trí
+    - Không biến suy đoán thành sự thật
+- **review**:
+  - **semanticTextStatus**: DRAFT_REQUIRES_ITEM_LEVEL_REVIEW
+  - **audioStatus**: BROWSER_TTS_OPTIONAL_NO_REFERENCED_AUDIO_REQUIRED
+  - **photoVisualStatus**: contact_sheet_plus_targeted_fullsize_revision; final_fullsize_item_signoff_pending
+  - **semanticAuditRound**: 2026-11-07-deep-lexical-and-grammar-regression
+  - **semanticAuditScope**: Targeted semantic corrections verified against exact photo fact sentences, inference dependencies and learning drills; no audio claim and not a final approval.
+  - **semanticGraphSha256**: 37894c164b9223cfecedcd61140d82d8a198bddbac0a5a38235f23e71173dcb6

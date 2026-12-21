@@ -1,0 +1,639 @@
+# dp-expand-46-charging-car — Connecting a Cable beside a Blue Car
+
+- **Dạng bài:** Describe a photo
+- **Level:** B1 · **Topic:** technology · **Status:** draft · **Revision:** 2
+- **Timing (giây):** {'learn': 0, 'practice': 45, 'challenge': 30, 'prep': 45}
+
+![The photograph shows a car beside a long charging cable in a parking area. A man is holding a connector at the side of a blue vehicle.](../photos/dp-expand-46-charging-car.jpg)
+
+## Alt text
+
+The photograph shows a car beside a long charging cable in a parking area. A man is holding a connector at the side of a blue vehicle.
+
+## Observable facts (theo dữ liệu)
+
+- The photograph shows a car beside a long charging cable in a parking area.
+- A man is holding a connector at the side of a blue vehicle.
+- A coiled charging cable is on the ground beside the car.
+- There are marked parking spaces around the vehicle.
+- A row of low buildings and trees is visible beyond the car.
+
+## Possible inferences (theo dữ liệu)
+
+- The man might be connecting the car to a power supply.
+
+## Prompt
+
+Describe the main subjects, visible actions and spatial details in the photograph. Separate observation from possible interpretations.
+
+## Pedagogy (trong catalog)
+
+- **grammarRefs**:
+  - present-continuous
+  - there-is-are
+  - place-prepositions
+  - possibility-modals
+- **analysisPrompt**: Identify what is actually visible. Do not infer personal relationships, exact jobs, intentions, locations or successful processes from one still photograph.
+- **sentenceFrames**:
+  - The photograph shows ...
+  - The person is ...ing ...
+  - On / beside / near ..., ...
+  - There are ...
+  - The group might be ...
+
+## Transfer prompt
+
+Describe another image that differs from connecting a cable beside a blue car; explain its foreground, background and visible action without claiming anything you cannot see.
+
+## Photo teaching (pilotPhotoTeaching)
+
+- **taskId**: dp-expand-46-charging-car
+- **reviewStatus**: draft
+- **descriptionSequence**:
+  - overall
+  - main_subject
+  - visible_actions
+  - spatial_details
+  - secondary_details
+  - cautious_inference
+- **observableFacts**:
+  - The photograph shows a car beside a long charging cable in a parking area.
+  - A man is holding a connector at the side of a blue vehicle.
+  - A coiled charging cable is on the ground beside the car.
+  - There are marked parking spaces around the vehicle.
+  - A row of low buildings and trees is visible beyond the car.
+- **possibleInferences**:
+  - The man might be connecting the car to a power supply.
+- **guidedQuestions**:
+  - What objects in the picture support the overview: “The photograph shows a car beside a long charging cable in a parking area.”?
+  - What is the visible action in this scene? “A man is holding a connector at the side of a blue vehicle.”
+  - Where is this object located? “A coiled charging cable is on the ground beside the car.”
+  - Which additional items are present? “There are marked parking spaces around the vehicle.”
+  - Which part of “The man might be connecting the car to a power supply.” cannot be confirmed from the image?
+- **vocabularyTargets**:
+  - charging connector
+  - coiled cable
+  - parking space
+  - in the background
+  - might be
+- **grammarRefs**:
+  - present-continuous
+  - there-is-are
+  - place-prepositions
+  - possibility-modals
+- **referenceDescription**: The photograph shows a car beside a long charging cable in a parking area. A man is holding a connector at the side of a blue vehicle. A coiled charging cable is on the ground beside the car. There are marked parking spaces around the vehicle. A row of low buildings and trees is visible beyond the car. The man might be connecting the car to a power supply.
+- **evidencePolicy**: State observations as observations; hedge plausible but unverifiable purposes, roles, relationships or outcomes.
+- **learnerActivities**:
+  - label-observable-facts
+  - order-description-moves
+  - select-language-frames
+  - record-first-take
+  - record-second-take
+  - describe-new-context
+- **transferPrompt**: Describe another image that differs from connecting a cable beside a blue car; explain its foreground, background and visible action without claiming anything you cannot see.
+- **referencePurpose**: An illustrative description after an independent attempt; multiple truthful descriptions are valid.
+- **observationVsInferenceDrill**:
+  - **visibleClaims**:
+    - The photograph shows a car beside a long charging cable in a parking area.
+    - A man is holding a connector at the side of a blue vehicle.
+    - A coiled charging cable is on the ground beside the car.
+    - There are marked parking spaces around the vehicle.
+    - A row of low buildings and trees is visible beyond the car.
+  - **tentativeClaims**:
+    - The man might be connecting the car to a power supply.
+  - **feedbackRule**: Over-specific claims unsupported by the photo should be removed or introduced with may/might/could and explicit uncertainty.
+- **languageFunctions**:
+  - locate-the-scene
+  - identify-main-subject
+  - describe-actions
+  - position-and-details
+  - hedge-inference
+- **descriptionRehearsal**:
+  - [1]
+    - **step**: overview
+    - **prompt**: State the overall scene using only identifiable elements in the photo.
+  - [2]
+    - **step**: main-action
+    - **prompt**: Name one visible subject and say what that person is doing.
+  - [3]
+    - **step**: spatial-detail
+    - **prompt**: Use a location phrase and add a relevant object or background detail.
+  - [4]
+    - **step**: inference
+    - **prompt**: If helpful, cautiously suggest a possible purpose using may or might.
+  - [5]
+    - **step**: independent-take
+    - **prompt**: Look at the photo again and describe it without memorising the model.
+- **modelDisclosure**: after-independent-first-attempt-or-recorded-skip
+- **wordCountModel**: 69
+- **deepLanguage**:
+  - **version**: 1.0-draft-image-grounded
+  - **assetId**: dp-expand-46-charging-car
+  - **learningObjectiveVi**: Tạo một phần mô tả tự nhiên gồm bao quát, hành động, vị trí, chi tiết và suy đoán có kiểm soát từ chính bức ảnh này.
+  - **observationChecklist**:
+    - [1]
+      - **factRef**: 0
+      - **claim**: The photograph shows a car beside a long charging cable in a parking area.
+      - **status**: contact_sheet_screened_not_final_fullsize_verified
+      - **learnerQuestionVi**: Chỉ vào đúng đối tượng hoặc chi tiết trong ảnh chứng minh phát biểu này.
+    - [2]
+      - **factRef**: 1
+      - **claim**: A man is holding a connector at the side of a blue vehicle.
+      - **status**: contact_sheet_screened_not_final_fullsize_verified
+      - **learnerQuestionVi**: Chỉ vào đúng đối tượng hoặc chi tiết trong ảnh chứng minh phát biểu này.
+    - [3]
+      - **factRef**: 2
+      - **claim**: A coiled charging cable is on the ground beside the car.
+      - **status**: contact_sheet_screened_not_final_fullsize_verified
+      - **learnerQuestionVi**: Chỉ vào đúng đối tượng hoặc chi tiết trong ảnh chứng minh phát biểu này.
+    - [4]
+      - **factRef**: 3
+      - **claim**: There are marked parking spaces around the vehicle.
+      - **status**: contact_sheet_screened_not_final_fullsize_verified
+      - **learnerQuestionVi**: Chỉ vào đúng đối tượng hoặc chi tiết trong ảnh chứng minh phát biểu này.
+    - [5]
+      - **factRef**: 4
+      - **claim**: A row of low buildings and trees is visible beyond the car.
+      - **status**: contact_sheet_screened_not_final_fullsize_verified
+      - **learnerQuestionVi**: Chỉ vào đúng đối tượng hoặc chi tiết trong ảnh chứng minh phát biểu này.
+  - **cautiousInferenceChecklist**:
+    - [1]
+      - **inferenceRef**: 0
+      - **claim**: The man might be connecting the car to a power supply.
+      - **learnerQuestionVi**: Phần nào trong câu chỉ là suy đoán? Vì sao không thể kết luận chắc chắn?
+  - **vocabularyAndCollocations**:
+    - [1]
+      - **id**: dp-expand-46-charging-car:lex:01
+      - **phrase**: charging connector
+      - **meaningVi**: đầu nối sạc
+      - **kind**: collocation
+      - **evidence**:
+        - **type**: observable
+        - **factIndex**: 0
+        - **exactSourceFact**: The photograph shows a car beside a long charging cable in a parking area.
+        - **semanticReviewNoteVi**: Đã đối chiếu thuật ngữ, câu luyện tập và factRef trên ảnh tổng hợp 56 cảnh; ảnh gốc từng mục và mức độ tự nhiên của diễn đạt vẫn cần kiểm định cuối trước khi Academic APPROVED.
+      - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+      - **claimClass**: visible
+      - **usageInThisImageVi**: “charging connector” diễn đạt đầu nối sạc trong chính bối cảnh ảnh. Chi tiết làm căn cứ: “The photograph shows a car beside a long charging cable in a parking area.”. Không mở rộng thành nghề nghiệp, động cơ hay kết quả không thể nhìn thấy.
+      - **groundedExampleSentence**: The man is holding a charging connector beside the car.
+      - **activeRecall**:
+        - **promptVi**: Nhìn ảnh, nói cụm tiếng Anh cho “đầu nối sạc”.
+        - **answer**: charging connector
+        - **acceptableVariationPolicy**: Đây là cụm gợi ý; chấp nhận diễn đạt tương đương đúng, không chấm exact-match.
+      - **transferPromptVi**: Hãy tìm một bức ảnh khác phù hợp để dùng “charging connector”, rồi viết một câu đúng với chi tiết nhìn thấy, không bịa thêm bối cảnh.
+      - **exampleEvidenceMode**: authored_image_grounded_paraphrase_draft
+      - **exampleEvidenceSourceFact**: The photograph shows a car beside a long charging cable in a parking area.
+    - [2]
+      - **id**: dp-expand-46-charging-car:lex:02
+      - **phrase**: coiled cable
+      - **meaningVi**: dây cáp cuộn tròn
+      - **kind**: noun_phrase
+      - **evidence**:
+        - **type**: observable
+        - **factIndex**: 2
+        - **exactSourceFact**: A coiled charging cable is on the ground beside the car.
+        - **semanticReviewNoteVi**: Đã đối chiếu thuật ngữ, câu luyện tập và factRef trên ảnh tổng hợp 56 cảnh; ảnh gốc từng mục và mức độ tự nhiên của diễn đạt vẫn cần kiểm định cuối trước khi Academic APPROVED.
+      - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+      - **claimClass**: visible
+      - **usageInThisImageVi**: “coiled cable” diễn đạt dây cáp cuộn tròn trong chính bối cảnh ảnh. Chi tiết làm căn cứ: “A coiled charging cable is on the ground beside the car.”. Không mở rộng thành nghề nghiệp, động cơ hay kết quả không thể nhìn thấy.
+      - **groundedExampleSentence**: A long coiled cable lies on the ground near the blue vehicle.
+      - **activeRecall**:
+        - **promptVi**: Nhìn ảnh, nói cụm tiếng Anh cho “dây cáp cuộn tròn”.
+        - **answer**: coiled cable
+        - **acceptableVariationPolicy**: Đây là cụm gợi ý; chấp nhận diễn đạt tương đương đúng, không chấm exact-match.
+      - **transferPromptVi**: Hãy tìm một bức ảnh khác phù hợp để dùng “coiled cable”, rồi viết một câu đúng với chi tiết nhìn thấy, không bịa thêm bối cảnh.
+      - **exampleEvidenceMode**: authored_image_grounded_paraphrase_draft
+      - **exampleEvidenceSourceFact**: A coiled charging cable is on the ground beside the car.
+    - [3]
+      - **id**: dp-expand-46-charging-car:lex:03
+      - **phrase**: parking space
+      - **meaningVi**: chỗ đỗ xe
+      - **kind**: noun_phrase
+      - **evidence**:
+        - **type**: observable
+        - **factIndex**: 0
+        - **exactSourceFact**: The photograph shows a car beside a long charging cable in a parking area.
+        - **semanticReviewNoteVi**: Đã đối chiếu thuật ngữ, câu luyện tập và factRef trên ảnh tổng hợp 56 cảnh; ảnh gốc từng mục và mức độ tự nhiên của diễn đạt vẫn cần kiểm định cuối trước khi Academic APPROVED.
+      - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+      - **claimClass**: visible
+      - **usageInThisImageVi**: “parking space” diễn đạt chỗ đỗ xe trong chính bối cảnh ảnh. Chi tiết làm căn cứ: “The photograph shows a car beside a long charging cable in a parking area.”. Không mở rộng thành nghề nghiệp, động cơ hay kết quả không thể nhìn thấy.
+      - **groundedExampleSentence**: The car is parked in a marked parking space.
+      - **activeRecall**:
+        - **promptVi**: Nhìn ảnh, nói cụm tiếng Anh cho “chỗ đỗ xe”.
+        - **answer**: parking space
+        - **acceptableVariationPolicy**: Đây là cụm gợi ý; chấp nhận diễn đạt tương đương đúng, không chấm exact-match.
+      - **transferPromptVi**: Hãy tìm một bức ảnh khác phù hợp để dùng “parking space”, rồi viết một câu đúng với chi tiết nhìn thấy, không bịa thêm bối cảnh.
+      - **exampleEvidenceMode**: authored_image_grounded_paraphrase_draft
+      - **exampleEvidenceSourceFact**: The photograph shows a car beside a long charging cable in a parking area.
+    - [4]
+      - **id**: dp-expand-46-charging-car:lex:04
+      - **phrase**: in the background
+      - **meaningVi**: ở phía sau khung hình
+      - **kind**: spatial_expression
+      - **evidence**:
+        - **type**: observable
+        - **factIndex**: 4
+        - **exactSourceFact**: A row of low buildings and trees is visible beyond the car.
+        - **semanticReviewNoteVi**: Đã đối chiếu thuật ngữ, câu luyện tập và factRef trên ảnh tổng hợp 56 cảnh; ảnh gốc từng mục và mức độ tự nhiên của diễn đạt vẫn cần kiểm định cuối trước khi Academic APPROVED.
+      - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+      - **claimClass**: visible
+      - **usageInThisImageVi**: Chỉ dùng “in the background” để chỉ chi tiết nằm phía xa người xem; ở ảnh này liên hệ với câu nguồn: “A row of low buildings and trees is visible beyond the car.”. Không dùng cho đồ vật ở tiền cảnh.
+      - **groundedExampleSentence**: In the background, a row of low buildings and trees is visible beyond the car.
+      - **activeRecall**:
+        - **promptVi**: Nhìn ảnh, nói cụm tiếng Anh cho “ở phía sau khung hình”.
+        - **answer**: in the background
+        - **acceptableVariationPolicy**: Đây là cụm gợi ý; chấp nhận diễn đạt tương đương đúng, không chấm exact-match.
+      - **transferPromptVi**: Hãy tìm một bức ảnh khác phù hợp để dùng “in the background”, rồi viết một câu đúng với chi tiết nhìn thấy, không bịa thêm bối cảnh.
+      - **exampleEvidenceMode**: authored_image_grounded_paraphrase_draft
+      - **exampleEvidenceSourceFact**: A row of low buildings and trees is visible beyond the car.
+    - [5]
+      - **id**: dp-expand-46-charging-car:lex:05
+      - **phrase**: might be
+      - **meaningVi**: có thể đang hoặc có khả năng là
+      - **kind**: phrasal_chunk
+      - **evidence**:
+        - **type**: inference
+        - **factIndex**: 0
+        - **exactSourceFact**: The man might be connecting the car to a power supply.
+        - **semanticReviewNoteVi**: Đã đối chiếu thuật ngữ, câu luyện tập và factRef trên ảnh tổng hợp 56 cảnh; ảnh gốc từng mục và mức độ tự nhiên của diễn đạt vẫn cần kiểm định cuối trước khi Academic APPROVED.
+      - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+      - **claimClass**: tentative
+      - **usageInThisImageVi**: “Might be” diễn tả suy đoán, không phải sự thật đã được ảnh xác nhận. Câu “The man might be connecting the car to a power supply.” là một khả năng; học viên phải phân biệt với năm chi tiết quan sát được.
+      - **groundedExampleSentence**: The man might be connecting the car to a power supply.
+      - **activeRecall**:
+        - **promptVi**: Nhìn ảnh, nói cụm tiếng Anh cho “có thể đang hoặc có khả năng là”.
+        - **answer**: might be
+        - **acceptableVariationPolicy**: Đây là cụm gợi ý; chấp nhận diễn đạt tương đương đúng, không chấm exact-match.
+      - **transferPromptVi**: Hãy tìm một bức ảnh khác phù hợp để dùng “might be”, rồi viết một câu đúng với chi tiết nhìn thấy, không bịa thêm bối cảnh.
+      - **exampleEvidenceMode**: authored_image_grounded_paraphrase_draft
+      - **exampleEvidenceSourceFact**: The man might be connecting the car to a power supply.
+  - **grammarInContext**:
+    - [1]
+      - **theoryRef**: present-continuous
+      - **title**: Present Continuous — hành động trong ảnh
+      - **pattern**: S + am/is/are + V-ing
+      - **imageEvidenceRef**:
+        - **type**: observable
+        - **index**: 1
+      - **example**: A man is holding a connector at the side of a blue vehicle.
+      - **focusText**: is holding
+      - **useInThisPhotoVi**: Trong câu “A man is holding a connector at the side of a blue vehicle.”, cụm “is holding” diễn tả hành động tại khoảnh khắc được chụp, không khẳng định thói quen hoặc mục đích của nhân vật.
+      - **commonErrorVi**: Không bỏ trợ động từ hoặc chia động từ sau trợ động từ về dạng nguyên mẫu; nhớ hòa hợp số ít và số nhiều.
+      - **activeRecall**:
+        - **prompt**: A man ____ a connector at the side of a blue vehicle.
+        - **answer**: is holding
+        - **explanationVi**: Trong câu “A man is holding a connector at the side of a blue vehicle.”, cụm “is holding” diễn tả hành động tại khoảnh khắc được chụp, không khẳng định thói quen hoặc mục đích của nhân vật.
+      - **transferPromptVi**: Viết một câu mới dùng chính cấu trúc này về ảnh khác; chỉ mô tả chi tiết thực sự quan sát được.
+    - [2]
+      - **theoryRef**: there-is-are
+      - **title**: There is / There are — liệt kê chi tiết
+      - **pattern**: There is/are + danh từ phù hợp
+      - **imageEvidenceRef**:
+        - **type**: observable
+        - **index**: 3
+      - **example**: There are marked parking spaces around the vehicle.
+      - **focusText**: There are
+      - **useInThisPhotoVi**: Câu “There are marked parking spaces around the vehicle.” giới thiệu vật thể thật sự có mặt trong khung hình; cần chọn is hoặc are theo số lượng danh từ được nhắc đến.
+      - **commonErrorVi**: Tránh dùng There is với danh từ số nhiều; không biến vật thể có mặt trong ảnh thành hành động chưa được chứng minh.
+      - **activeRecall**:
+        - **prompt**: ____ marked parking spaces around the vehicle.
+        - **answer**: There are
+        - **explanationVi**: Câu “There are marked parking spaces around the vehicle.” giới thiệu vật thể thật sự có mặt trong khung hình; cần chọn is hoặc are theo số lượng danh từ được nhắc đến.
+      - **transferPromptVi**: Viết một câu mới dùng chính cấu trúc này về ảnh khác; chỉ mô tả chi tiết thực sự quan sát được.
+    - [3]
+      - **theoryRef**: place-prepositions
+      - **title**: Spatial preposition — vị trí trong ảnh
+      - **pattern**: noun phrase + spatial preposition + place
+      - **imageEvidenceRef**:
+        - **type**: observable
+        - **index**: 2
+      - **example**: A coiled charging cable is on the ground beside the car.
+      - **focusText**: beside
+      - **useInThisPhotoVi**: Từ “beside” trong câu “A coiled charging cable is on the ground beside the car.” cho biết vị trí tương đối, giúp người nghe định vị đồ vật mà không suy đoán sự kiện trước khi chụp.
+      - **commonErrorVi**: Đừng dùng giới từ theo phép dịch từng chữ; phải kiểm tra đúng quan hệ vị trí giữa các vật thể trong ảnh.
+      - **activeRecall**:
+        - **prompt**: A coiled charging cable is on the ground ____ the car.
+        - **answer**: beside
+        - **explanationVi**: Từ “beside” trong câu “A coiled charging cable is on the ground beside the car.” cho biết vị trí tương đối, giúp người nghe định vị đồ vật mà không suy đoán sự kiện trước khi chụp.
+      - **transferPromptVi**: Viết một câu mới dùng chính cấu trúc này về ảnh khác; chỉ mô tả chi tiết thực sự quan sát được.
+    - [4]
+      - **theoryRef**: possibility-modals
+      - **title**: Might — suy đoán có điều kiện
+      - **pattern**: S + might + be + V-ing / complement
+      - **imageEvidenceRef**:
+        - **type**: inference
+        - **index**: 0
+      - **example**: The man might be connecting the car to a power supply.
+      - **focusText**: might
+      - **useInThisPhotoVi**: Câu “The man might be connecting the car to a power supply.” dùng “might” vì ảnh không xác nhận được ý định, nghề nghiệp, quan hệ hay kết quả; người học phải phân biệt điều thấy với điều phỏng đoán.
+      - **commonErrorVi**: Không đổi might thành definitely hoặc hiện tại đơn khẳng định khi ảnh không cung cấp đủ bằng chứng.
+      - **activeRecall**:
+        - **prompt**: The man ____ be connecting the car to a power supply.
+        - **answer**: might
+        - **explanationVi**: Câu “The man might be connecting the car to a power supply.” dùng “might” vì ảnh không xác nhận được ý định, nghề nghiệp, quan hệ hay kết quả; người học phải phân biệt điều thấy với điều phỏng đoán.
+      - **transferPromptVi**: Viết một câu mới dùng chính cấu trúc này về ảnh khác; chỉ mô tả chi tiết thực sự quan sát được.
+  - **exam30SecondModel**:
+    - **text**: The photograph shows a car beside a long charging cable in a parking area. A man is holding a connector at the side of a blue vehicle. There are marked parking spaces around the vehicle. A row of low buildings and trees is visible beyond the car. The man might be connecting the car to a power supply.
+    - **wordCount**: 58
+    - **prepSeconds**: 45
+    - **responseSeconds**: 30
+    - **purpose**: One possible image-grounded response, not a memorisation template or the only acceptable answer.
+    - **modelDisclosure**: after_first_take_or_explicit_skip
+  - **claimSafetyVi**: Không khẳng định tên riêng, thời điểm, công việc chính xác, quan hệ nhân vật, hành động trước/sau ảnh hoặc kết quả chưa quan sát được.
+  - **independentSpeakingPlan**:
+    - [1]
+      - **move**: scene
+      - **instructionVi**: Nói một câu bao quát bối cảnh chỉ dựa trên các vật thể và người nhìn thấy.
+    - [2]
+      - **move**: main_action
+      - **instructionVi**: Mô tả hành động nhìn thấy bằng chủ ngữ phù hợp và am/is/are + V-ing.
+    - [3]
+      - **move**: spatial_details
+      - **instructionVi**: Thêm vị trí vật thể và một chi tiết ở phía trước hoặc phía sau khung hình.
+    - [4]
+      - **move**: optional_inference
+      - **instructionVi**: Chỉ đưa ra suy đoán nếu cần, dùng may/might/could và không biến mục đích thành sự thật.
+  - **retrievalPractice**:
+    - **observableVsInference**:
+      - **visible**: The photograph shows a car beside a long charging cable in a parking area.
+      - **tentative**: The man might be connecting the car to a power supply.
+      - **questionVi**: Phát biểu nào chỉ là suy đoán thay vì quan sát chắc chắn?
+      - **answer**: tentative
+    - **sequenceAnswer**:
+      - scene
+      - main_action
+      - spatial_details
+      - optional_inference
+    - **rebuildPromptVi**: Ẩn toàn bộ câu mẫu và tự mô tả lại ảnh, theo thứ tự cảnh chung → hành động → vị trí/chi tiết → suy đoán nếu cần.
+  - **transfer**:
+    - **taskVi**: Describe another image that differs from connecting a cable beside a blue car; explain its foreground, background and visible action without claiming anything you cannot see.
+    - **successCriteriaVi**:
+      - Nêu đúng ít nhất ba sự vật hoặc hành động thấy rõ
+      - Sử dụng động từ V-ing cho hành động quan sát được
+      - Dùng ít nhất một cụm chỉ vị trí chính xác
+      - Không biến suy đoán thành sự thật
+  - **review**:
+    - **semanticTextStatus**: DRAFT_REQUIRES_ITEM_LEVEL_REVIEW
+    - **audioStatus**: BROWSER_TTS_OPTIONAL_NO_REFERENCED_AUDIO_REQUIRED
+    - **photoVisualStatus**: contact_sheet_screened_full_size_item_signoff_pending
+    - **semanticAuditRound**: visual-fact-and-contrast-grammar-revision-2026-11-08
+    - **semanticAuditScope**: 49 additional high-resolution scene previews screened individually across 13 audit plates; targeted native-size visual spot-checks on risky scenes; 56 negative distractors grammar-reviewed. DRAFT, no individual owner academic approval, and commercial image rights unverified.
+    - **semanticGraphSha256**: d9d4ddf4f4d1a635a049ce75fec2ac72a917a0030bc6bd8308a38ee088b47cc4
+    - **lexicalEvidenceLinkStatus**: REVISED_DRAFT_NOT_APPROVED
+- **taskRevision**: 2
+
+## Deep teaching V56
+
+- **version**: 1.0-draft-image-grounded
+- **assetId**: dp-expand-46-charging-car
+- **learningObjectiveVi**: Tạo một phần mô tả tự nhiên gồm bao quát, hành động, vị trí, chi tiết và suy đoán có kiểm soát từ chính bức ảnh này.
+- **observationChecklist**:
+  - [1]
+    - **factRef**: 0
+    - **claim**: The photograph shows a car beside a long charging cable in a parking area.
+    - **status**: contact_sheet_screened_not_final_fullsize_verified
+    - **learnerQuestionVi**: Chỉ vào đúng đối tượng hoặc chi tiết trong ảnh chứng minh phát biểu này.
+  - [2]
+    - **factRef**: 1
+    - **claim**: A man is holding a connector at the side of a blue vehicle.
+    - **status**: contact_sheet_screened_not_final_fullsize_verified
+    - **learnerQuestionVi**: Chỉ vào đúng đối tượng hoặc chi tiết trong ảnh chứng minh phát biểu này.
+  - [3]
+    - **factRef**: 2
+    - **claim**: A coiled charging cable is on the ground beside the car.
+    - **status**: contact_sheet_screened_not_final_fullsize_verified
+    - **learnerQuestionVi**: Chỉ vào đúng đối tượng hoặc chi tiết trong ảnh chứng minh phát biểu này.
+  - [4]
+    - **factRef**: 3
+    - **claim**: There are marked parking spaces around the vehicle.
+    - **status**: contact_sheet_screened_not_final_fullsize_verified
+    - **learnerQuestionVi**: Chỉ vào đúng đối tượng hoặc chi tiết trong ảnh chứng minh phát biểu này.
+  - [5]
+    - **factRef**: 4
+    - **claim**: A row of low buildings and trees is visible beyond the car.
+    - **status**: contact_sheet_screened_not_final_fullsize_verified
+    - **learnerQuestionVi**: Chỉ vào đúng đối tượng hoặc chi tiết trong ảnh chứng minh phát biểu này.
+- **cautiousInferenceChecklist**:
+  - [1]
+    - **inferenceRef**: 0
+    - **claim**: The man might be connecting the car to a power supply.
+    - **learnerQuestionVi**: Phần nào trong câu chỉ là suy đoán? Vì sao không thể kết luận chắc chắn?
+- **vocabularyAndCollocations**:
+  - [1]
+    - **id**: dp-expand-46-charging-car:lex:01
+    - **phrase**: charging connector
+    - **meaningVi**: đầu nối sạc
+    - **kind**: collocation
+    - **evidence**:
+      - **type**: observable
+      - **factIndex**: 0
+      - **exactSourceFact**: The photograph shows a car beside a long charging cable in a parking area.
+      - **semanticReviewNoteVi**: Đã đối chiếu thuật ngữ, câu luyện tập và factRef trên ảnh tổng hợp 56 cảnh; ảnh gốc từng mục và mức độ tự nhiên của diễn đạt vẫn cần kiểm định cuối trước khi Academic APPROVED.
+    - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+    - **claimClass**: visible
+    - **usageInThisImageVi**: “charging connector” diễn đạt đầu nối sạc trong chính bối cảnh ảnh. Chi tiết làm căn cứ: “The photograph shows a car beside a long charging cable in a parking area.”. Không mở rộng thành nghề nghiệp, động cơ hay kết quả không thể nhìn thấy.
+    - **groundedExampleSentence**: The man is holding a charging connector beside the car.
+    - **activeRecall**:
+      - **promptVi**: Nhìn ảnh, nói cụm tiếng Anh cho “đầu nối sạc”.
+      - **answer**: charging connector
+      - **acceptableVariationPolicy**: Đây là cụm gợi ý; chấp nhận diễn đạt tương đương đúng, không chấm exact-match.
+    - **transferPromptVi**: Hãy tìm một bức ảnh khác phù hợp để dùng “charging connector”, rồi viết một câu đúng với chi tiết nhìn thấy, không bịa thêm bối cảnh.
+    - **exampleEvidenceMode**: authored_image_grounded_paraphrase_draft
+    - **exampleEvidenceSourceFact**: The photograph shows a car beside a long charging cable in a parking area.
+  - [2]
+    - **id**: dp-expand-46-charging-car:lex:02
+    - **phrase**: coiled cable
+    - **meaningVi**: dây cáp cuộn tròn
+    - **kind**: noun_phrase
+    - **evidence**:
+      - **type**: observable
+      - **factIndex**: 2
+      - **exactSourceFact**: A coiled charging cable is on the ground beside the car.
+      - **semanticReviewNoteVi**: Đã đối chiếu thuật ngữ, câu luyện tập và factRef trên ảnh tổng hợp 56 cảnh; ảnh gốc từng mục và mức độ tự nhiên của diễn đạt vẫn cần kiểm định cuối trước khi Academic APPROVED.
+    - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+    - **claimClass**: visible
+    - **usageInThisImageVi**: “coiled cable” diễn đạt dây cáp cuộn tròn trong chính bối cảnh ảnh. Chi tiết làm căn cứ: “A coiled charging cable is on the ground beside the car.”. Không mở rộng thành nghề nghiệp, động cơ hay kết quả không thể nhìn thấy.
+    - **groundedExampleSentence**: A long coiled cable lies on the ground near the blue vehicle.
+    - **activeRecall**:
+      - **promptVi**: Nhìn ảnh, nói cụm tiếng Anh cho “dây cáp cuộn tròn”.
+      - **answer**: coiled cable
+      - **acceptableVariationPolicy**: Đây là cụm gợi ý; chấp nhận diễn đạt tương đương đúng, không chấm exact-match.
+    - **transferPromptVi**: Hãy tìm một bức ảnh khác phù hợp để dùng “coiled cable”, rồi viết một câu đúng với chi tiết nhìn thấy, không bịa thêm bối cảnh.
+    - **exampleEvidenceMode**: authored_image_grounded_paraphrase_draft
+    - **exampleEvidenceSourceFact**: A coiled charging cable is on the ground beside the car.
+  - [3]
+    - **id**: dp-expand-46-charging-car:lex:03
+    - **phrase**: parking space
+    - **meaningVi**: chỗ đỗ xe
+    - **kind**: noun_phrase
+    - **evidence**:
+      - **type**: observable
+      - **factIndex**: 0
+      - **exactSourceFact**: The photograph shows a car beside a long charging cable in a parking area.
+      - **semanticReviewNoteVi**: Đã đối chiếu thuật ngữ, câu luyện tập và factRef trên ảnh tổng hợp 56 cảnh; ảnh gốc từng mục và mức độ tự nhiên của diễn đạt vẫn cần kiểm định cuối trước khi Academic APPROVED.
+    - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+    - **claimClass**: visible
+    - **usageInThisImageVi**: “parking space” diễn đạt chỗ đỗ xe trong chính bối cảnh ảnh. Chi tiết làm căn cứ: “The photograph shows a car beside a long charging cable in a parking area.”. Không mở rộng thành nghề nghiệp, động cơ hay kết quả không thể nhìn thấy.
+    - **groundedExampleSentence**: The car is parked in a marked parking space.
+    - **activeRecall**:
+      - **promptVi**: Nhìn ảnh, nói cụm tiếng Anh cho “chỗ đỗ xe”.
+      - **answer**: parking space
+      - **acceptableVariationPolicy**: Đây là cụm gợi ý; chấp nhận diễn đạt tương đương đúng, không chấm exact-match.
+    - **transferPromptVi**: Hãy tìm một bức ảnh khác phù hợp để dùng “parking space”, rồi viết một câu đúng với chi tiết nhìn thấy, không bịa thêm bối cảnh.
+    - **exampleEvidenceMode**: authored_image_grounded_paraphrase_draft
+    - **exampleEvidenceSourceFact**: The photograph shows a car beside a long charging cable in a parking area.
+  - [4]
+    - **id**: dp-expand-46-charging-car:lex:04
+    - **phrase**: in the background
+    - **meaningVi**: ở phía sau khung hình
+    - **kind**: spatial_expression
+    - **evidence**:
+      - **type**: observable
+      - **factIndex**: 4
+      - **exactSourceFact**: A row of low buildings and trees is visible beyond the car.
+      - **semanticReviewNoteVi**: Đã đối chiếu thuật ngữ, câu luyện tập và factRef trên ảnh tổng hợp 56 cảnh; ảnh gốc từng mục và mức độ tự nhiên của diễn đạt vẫn cần kiểm định cuối trước khi Academic APPROVED.
+    - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+    - **claimClass**: visible
+    - **usageInThisImageVi**: Chỉ dùng “in the background” để chỉ chi tiết nằm phía xa người xem; ở ảnh này liên hệ với câu nguồn: “A row of low buildings and trees is visible beyond the car.”. Không dùng cho đồ vật ở tiền cảnh.
+    - **groundedExampleSentence**: In the background, a row of low buildings and trees is visible beyond the car.
+    - **activeRecall**:
+      - **promptVi**: Nhìn ảnh, nói cụm tiếng Anh cho “ở phía sau khung hình”.
+      - **answer**: in the background
+      - **acceptableVariationPolicy**: Đây là cụm gợi ý; chấp nhận diễn đạt tương đương đúng, không chấm exact-match.
+    - **transferPromptVi**: Hãy tìm một bức ảnh khác phù hợp để dùng “in the background”, rồi viết một câu đúng với chi tiết nhìn thấy, không bịa thêm bối cảnh.
+    - **exampleEvidenceMode**: authored_image_grounded_paraphrase_draft
+    - **exampleEvidenceSourceFact**: A row of low buildings and trees is visible beyond the car.
+  - [5]
+    - **id**: dp-expand-46-charging-car:lex:05
+    - **phrase**: might be
+    - **meaningVi**: có thể đang hoặc có khả năng là
+    - **kind**: phrasal_chunk
+    - **evidence**:
+      - **type**: inference
+      - **factIndex**: 0
+      - **exactSourceFact**: The man might be connecting the car to a power supply.
+      - **semanticReviewNoteVi**: Đã đối chiếu thuật ngữ, câu luyện tập và factRef trên ảnh tổng hợp 56 cảnh; ảnh gốc từng mục và mức độ tự nhiên của diễn đạt vẫn cần kiểm định cuối trước khi Academic APPROVED.
+    - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+    - **claimClass**: tentative
+    - **usageInThisImageVi**: “Might be” diễn tả suy đoán, không phải sự thật đã được ảnh xác nhận. Câu “The man might be connecting the car to a power supply.” là một khả năng; học viên phải phân biệt với năm chi tiết quan sát được.
+    - **groundedExampleSentence**: The man might be connecting the car to a power supply.
+    - **activeRecall**:
+      - **promptVi**: Nhìn ảnh, nói cụm tiếng Anh cho “có thể đang hoặc có khả năng là”.
+      - **answer**: might be
+      - **acceptableVariationPolicy**: Đây là cụm gợi ý; chấp nhận diễn đạt tương đương đúng, không chấm exact-match.
+    - **transferPromptVi**: Hãy tìm một bức ảnh khác phù hợp để dùng “might be”, rồi viết một câu đúng với chi tiết nhìn thấy, không bịa thêm bối cảnh.
+    - **exampleEvidenceMode**: authored_image_grounded_paraphrase_draft
+    - **exampleEvidenceSourceFact**: The man might be connecting the car to a power supply.
+- **grammarInContext**:
+  - [1]
+    - **theoryRef**: present-continuous
+    - **title**: Present Continuous — hành động trong ảnh
+    - **pattern**: S + am/is/are + V-ing
+    - **imageEvidenceRef**:
+      - **type**: observable
+      - **index**: 1
+    - **example**: A man is holding a connector at the side of a blue vehicle.
+    - **focusText**: is holding
+    - **useInThisPhotoVi**: Trong câu “A man is holding a connector at the side of a blue vehicle.”, cụm “is holding” diễn tả hành động tại khoảnh khắc được chụp, không khẳng định thói quen hoặc mục đích của nhân vật.
+    - **commonErrorVi**: Không bỏ trợ động từ hoặc chia động từ sau trợ động từ về dạng nguyên mẫu; nhớ hòa hợp số ít và số nhiều.
+    - **activeRecall**:
+      - **prompt**: A man ____ a connector at the side of a blue vehicle.
+      - **answer**: is holding
+      - **explanationVi**: Trong câu “A man is holding a connector at the side of a blue vehicle.”, cụm “is holding” diễn tả hành động tại khoảnh khắc được chụp, không khẳng định thói quen hoặc mục đích của nhân vật.
+    - **transferPromptVi**: Viết một câu mới dùng chính cấu trúc này về ảnh khác; chỉ mô tả chi tiết thực sự quan sát được.
+  - [2]
+    - **theoryRef**: there-is-are
+    - **title**: There is / There are — liệt kê chi tiết
+    - **pattern**: There is/are + danh từ phù hợp
+    - **imageEvidenceRef**:
+      - **type**: observable
+      - **index**: 3
+    - **example**: There are marked parking spaces around the vehicle.
+    - **focusText**: There are
+    - **useInThisPhotoVi**: Câu “There are marked parking spaces around the vehicle.” giới thiệu vật thể thật sự có mặt trong khung hình; cần chọn is hoặc are theo số lượng danh từ được nhắc đến.
+    - **commonErrorVi**: Tránh dùng There is với danh từ số nhiều; không biến vật thể có mặt trong ảnh thành hành động chưa được chứng minh.
+    - **activeRecall**:
+      - **prompt**: ____ marked parking spaces around the vehicle.
+      - **answer**: There are
+      - **explanationVi**: Câu “There are marked parking spaces around the vehicle.” giới thiệu vật thể thật sự có mặt trong khung hình; cần chọn is hoặc are theo số lượng danh từ được nhắc đến.
+    - **transferPromptVi**: Viết một câu mới dùng chính cấu trúc này về ảnh khác; chỉ mô tả chi tiết thực sự quan sát được.
+  - [3]
+    - **theoryRef**: place-prepositions
+    - **title**: Spatial preposition — vị trí trong ảnh
+    - **pattern**: noun phrase + spatial preposition + place
+    - **imageEvidenceRef**:
+      - **type**: observable
+      - **index**: 2
+    - **example**: A coiled charging cable is on the ground beside the car.
+    - **focusText**: beside
+    - **useInThisPhotoVi**: Từ “beside” trong câu “A coiled charging cable is on the ground beside the car.” cho biết vị trí tương đối, giúp người nghe định vị đồ vật mà không suy đoán sự kiện trước khi chụp.
+    - **commonErrorVi**: Đừng dùng giới từ theo phép dịch từng chữ; phải kiểm tra đúng quan hệ vị trí giữa các vật thể trong ảnh.
+    - **activeRecall**:
+      - **prompt**: A coiled charging cable is on the ground ____ the car.
+      - **answer**: beside
+      - **explanationVi**: Từ “beside” trong câu “A coiled charging cable is on the ground beside the car.” cho biết vị trí tương đối, giúp người nghe định vị đồ vật mà không suy đoán sự kiện trước khi chụp.
+    - **transferPromptVi**: Viết một câu mới dùng chính cấu trúc này về ảnh khác; chỉ mô tả chi tiết thực sự quan sát được.
+  - [4]
+    - **theoryRef**: possibility-modals
+    - **title**: Might — suy đoán có điều kiện
+    - **pattern**: S + might + be + V-ing / complement
+    - **imageEvidenceRef**:
+      - **type**: inference
+      - **index**: 0
+    - **example**: The man might be connecting the car to a power supply.
+    - **focusText**: might
+    - **useInThisPhotoVi**: Câu “The man might be connecting the car to a power supply.” dùng “might” vì ảnh không xác nhận được ý định, nghề nghiệp, quan hệ hay kết quả; người học phải phân biệt điều thấy với điều phỏng đoán.
+    - **commonErrorVi**: Không đổi might thành definitely hoặc hiện tại đơn khẳng định khi ảnh không cung cấp đủ bằng chứng.
+    - **activeRecall**:
+      - **prompt**: The man ____ be connecting the car to a power supply.
+      - **answer**: might
+      - **explanationVi**: Câu “The man might be connecting the car to a power supply.” dùng “might” vì ảnh không xác nhận được ý định, nghề nghiệp, quan hệ hay kết quả; người học phải phân biệt điều thấy với điều phỏng đoán.
+    - **transferPromptVi**: Viết một câu mới dùng chính cấu trúc này về ảnh khác; chỉ mô tả chi tiết thực sự quan sát được.
+- **exam30SecondModel**:
+  - **text**: The photograph shows a car beside a long charging cable in a parking area. A man is holding a connector at the side of a blue vehicle. There are marked parking spaces around the vehicle. A row of low buildings and trees is visible beyond the car. The man might be connecting the car to a power supply.
+  - **wordCount**: 58
+  - **prepSeconds**: 45
+  - **responseSeconds**: 30
+  - **purpose**: One possible image-grounded response, not a memorisation template or the only acceptable answer.
+  - **modelDisclosure**: after_first_take_or_explicit_skip
+- **claimSafetyVi**: Không khẳng định tên riêng, thời điểm, công việc chính xác, quan hệ nhân vật, hành động trước/sau ảnh hoặc kết quả chưa quan sát được.
+- **independentSpeakingPlan**:
+  - [1]
+    - **move**: scene
+    - **instructionVi**: Nói một câu bao quát bối cảnh chỉ dựa trên các vật thể và người nhìn thấy.
+  - [2]
+    - **move**: main_action
+    - **instructionVi**: Mô tả hành động nhìn thấy bằng chủ ngữ phù hợp và am/is/are + V-ing.
+  - [3]
+    - **move**: spatial_details
+    - **instructionVi**: Thêm vị trí vật thể và một chi tiết ở phía trước hoặc phía sau khung hình.
+  - [4]
+    - **move**: optional_inference
+    - **instructionVi**: Chỉ đưa ra suy đoán nếu cần, dùng may/might/could và không biến mục đích thành sự thật.
+- **retrievalPractice**:
+  - **observableVsInference**:
+    - **visible**: The photograph shows a car beside a long charging cable in a parking area.
+    - **tentative**: The man might be connecting the car to a power supply.
+    - **questionVi**: Phát biểu nào chỉ là suy đoán thay vì quan sát chắc chắn?
+    - **answer**: tentative
+  - **sequenceAnswer**:
+    - scene
+    - main_action
+    - spatial_details
+    - optional_inference
+  - **rebuildPromptVi**: Ẩn toàn bộ câu mẫu và tự mô tả lại ảnh, theo thứ tự cảnh chung → hành động → vị trí/chi tiết → suy đoán nếu cần.
+- **transfer**:
+  - **taskVi**: Describe another image that differs from connecting a cable beside a blue car; explain its foreground, background and visible action without claiming anything you cannot see.
+  - **successCriteriaVi**:
+    - Nêu đúng ít nhất ba sự vật hoặc hành động thấy rõ
+    - Sử dụng động từ V-ing cho hành động quan sát được
+    - Dùng ít nhất một cụm chỉ vị trí chính xác
+    - Không biến suy đoán thành sự thật
+- **review**:
+  - **semanticTextStatus**: DRAFT_REQUIRES_ITEM_LEVEL_REVIEW
+  - **audioStatus**: BROWSER_TTS_OPTIONAL_NO_REFERENCED_AUDIO_REQUIRED
+  - **photoVisualStatus**: contact_sheet_screened_full_size_item_signoff_pending
+  - **semanticAuditRound**: visual-fact-and-contrast-grammar-revision-2026-11-08
+  - **semanticAuditScope**: 49 additional high-resolution scene previews screened individually across 13 audit plates; targeted native-size visual spot-checks on risky scenes; 56 negative distractors grammar-reviewed. DRAFT, no individual owner academic approval, and commercial image rights unverified.
+  - **semanticGraphSha256**: d9d4ddf4f4d1a635a049ce75fec2ac72a917a0030bc6bd8308a38ee088b47cc4
+  - **lexicalEvidenceLinkStatus**: REVISED_DRAFT_NOT_APPROVED

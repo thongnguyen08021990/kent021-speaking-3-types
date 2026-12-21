@@ -1,0 +1,639 @@
+# dp-expand-91-community-choir — Singing at a Community Choir Rehearsal
+
+- **Dạng bài:** Describe a photo
+- **Level:** A2 · **Topic:** community-events · **Status:** draft · **Revision:** 2
+- **Timing (giây):** {'learn': 0, 'practice': 45, 'challenge': 30, 'prep': 45}
+
+![The photograph shows a conductor facing a group of singers in a hall. A man at the front is raising both hands towards the choir.](../photos/dp-expand-91-community-choir.jpg)
+
+## Alt text
+
+The photograph shows a conductor facing a group of singers in a hall. A man at the front is raising both hands towards the choir.
+
+## Observable facts (theo dữ liệu)
+
+- The photograph shows a conductor facing a group of singers in a hall.
+- A man at the front is raising both hands towards the choir.
+- Open music folders are in the singers' hands.
+- There are several rows of empty chairs in the room.
+- Large windows and tall walls are visible behind the group.
+
+## Possible inferences (theo dữ liệu)
+
+- The singers might be rehearsing for a future performance.
+
+## Prompt
+
+Describe the main subjects, visible actions and spatial details in the photograph. Separate observation from possible interpretations.
+
+## Pedagogy (trong catalog)
+
+- **grammarRefs**:
+  - present-continuous
+  - there-is-are
+  - place-prepositions
+  - possibility-modals
+- **analysisPrompt**: Identify what is actually visible. Do not infer personal relationships, exact jobs, intentions, locations or successful processes from one still photograph.
+- **sentenceFrames**:
+  - The photograph shows ...
+  - The person is ...ing ...
+  - On / beside / near ..., ...
+  - There are ...
+  - The group might be ...
+
+## Transfer prompt
+
+Describe another image that differs from singing at a community choir rehearsal; explain its foreground, background and visible action without claiming anything you cannot see.
+
+## Photo teaching (pilotPhotoTeaching)
+
+- **taskId**: dp-expand-91-community-choir
+- **reviewStatus**: draft
+- **descriptionSequence**:
+  - overall
+  - main_subject
+  - visible_actions
+  - spatial_details
+  - secondary_details
+  - cautious_inference
+- **observableFacts**:
+  - The photograph shows a conductor facing a group of singers in a hall.
+  - A man at the front is raising both hands towards the choir.
+  - Open music folders are in the singers' hands.
+  - There are several rows of empty chairs in the room.
+  - Large windows and tall walls are visible behind the group.
+- **possibleInferences**:
+  - The singers might be rehearsing for a future performance.
+- **guidedQuestions**:
+  - What objects in the picture support the overview: “The photograph shows a conductor facing a group of singers in a hall.”?
+  - What is the visible action in this scene? “A man at the front is raising both hands towards the choir.”
+  - Where is this object located? “Open music folders are in the singers' hands.”
+  - Which additional items are present? “There are several rows of empty chairs in the room.”
+  - Which part of “The singers might be rehearsing for a future performance.” cannot be confirmed from the image?
+- **vocabularyTargets**:
+  - choir conductor
+  - music folder
+  - choir rehearsal
+  - in the background
+  - might be
+- **grammarRefs**:
+  - present-continuous
+  - there-is-are
+  - place-prepositions
+  - possibility-modals
+- **referenceDescription**: The photograph shows a conductor facing a group of singers in a hall. A man at the front is raising both hands towards the choir. Open music folders are in the singers' hands. There are several rows of empty chairs in the room. Large windows and tall walls are visible behind the group. The singers might be rehearsing for a future performance.
+- **evidencePolicy**: State observations as observations; hedge plausible but unverifiable purposes, roles, relationships or outcomes.
+- **learnerActivities**:
+  - label-observable-facts
+  - order-description-moves
+  - select-language-frames
+  - record-first-take
+  - record-second-take
+  - describe-new-context
+- **transferPrompt**: Describe another image that differs from singing at a community choir rehearsal; explain its foreground, background and visible action without claiming anything you cannot see.
+- **referencePurpose**: An illustrative description after an independent attempt; multiple truthful descriptions are valid.
+- **observationVsInferenceDrill**:
+  - **visibleClaims**:
+    - The photograph shows a conductor facing a group of singers in a hall.
+    - A man at the front is raising both hands towards the choir.
+    - Open music folders are in the singers' hands.
+    - There are several rows of empty chairs in the room.
+    - Large windows and tall walls are visible behind the group.
+  - **tentativeClaims**:
+    - The singers might be rehearsing for a future performance.
+  - **feedbackRule**: Over-specific claims unsupported by the photo should be removed or introduced with may/might/could and explicit uncertainty.
+- **languageFunctions**:
+  - locate-the-scene
+  - identify-main-subject
+  - describe-actions
+  - position-and-details
+  - hedge-inference
+- **descriptionRehearsal**:
+  - [1]
+    - **step**: overview
+    - **prompt**: State the overall scene using only identifiable elements in the photo.
+  - [2]
+    - **step**: main-action
+    - **prompt**: Name one visible subject and say what that person is doing.
+  - [3]
+    - **step**: spatial-detail
+    - **prompt**: Use a location phrase and add a relevant object or background detail.
+  - [4]
+    - **step**: inference
+    - **prompt**: If helpful, cautiously suggest a possible purpose using may or might.
+  - [5]
+    - **step**: independent-take
+    - **prompt**: Look at the photo again and describe it without memorising the model.
+- **modelDisclosure**: after-independent-first-attempt-or-recorded-skip
+- **wordCountModel**: 62
+- **deepLanguage**:
+  - **version**: 1.0-draft-image-grounded
+  - **assetId**: dp-expand-91-community-choir
+  - **learningObjectiveVi**: Tạo một phần mô tả tự nhiên gồm bao quát, hành động, vị trí, chi tiết và suy đoán có kiểm soát từ chính bức ảnh này.
+  - **observationChecklist**:
+    - [1]
+      - **factRef**: 0
+      - **claim**: The photograph shows a conductor facing a group of singers in a hall.
+      - **status**: contact_sheet_screened_not_final_fullsize_verified
+      - **learnerQuestionVi**: Chỉ vào đúng đối tượng hoặc chi tiết trong ảnh chứng minh phát biểu này.
+    - [2]
+      - **factRef**: 1
+      - **claim**: A man at the front is raising both hands towards the choir.
+      - **status**: contact_sheet_screened_not_final_fullsize_verified
+      - **learnerQuestionVi**: Chỉ vào đúng đối tượng hoặc chi tiết trong ảnh chứng minh phát biểu này.
+    - [3]
+      - **factRef**: 2
+      - **claim**: Open music folders are in the singers' hands.
+      - **status**: contact_sheet_screened_not_final_fullsize_verified
+      - **learnerQuestionVi**: Chỉ vào đúng đối tượng hoặc chi tiết trong ảnh chứng minh phát biểu này.
+    - [4]
+      - **factRef**: 3
+      - **claim**: There are several rows of empty chairs in the room.
+      - **status**: contact_sheet_screened_not_final_fullsize_verified
+      - **learnerQuestionVi**: Chỉ vào đúng đối tượng hoặc chi tiết trong ảnh chứng minh phát biểu này.
+    - [5]
+      - **factRef**: 4
+      - **claim**: Large windows and tall walls are visible behind the group.
+      - **status**: contact_sheet_screened_not_final_fullsize_verified
+      - **learnerQuestionVi**: Chỉ vào đúng đối tượng hoặc chi tiết trong ảnh chứng minh phát biểu này.
+  - **cautiousInferenceChecklist**:
+    - [1]
+      - **inferenceRef**: 0
+      - **claim**: The singers might be rehearsing for a future performance.
+      - **learnerQuestionVi**: Phần nào trong câu chỉ là suy đoán? Vì sao không thể kết luận chắc chắn?
+  - **vocabularyAndCollocations**:
+    - [1]
+      - **id**: dp-expand-91-community-choir:lex:01
+      - **phrase**: choir conductor
+      - **meaningVi**: người chỉ huy dàn hợp xướng
+      - **kind**: collocation
+      - **evidence**:
+        - **type**: observable
+        - **factIndex**: 0
+        - **exactSourceFact**: The photograph shows a conductor facing a group of singers in a hall.
+        - **semanticReviewNoteVi**: Đã đối chiếu thuật ngữ, câu luyện tập và factRef trên ảnh tổng hợp 56 cảnh; ảnh gốc từng mục và mức độ tự nhiên của diễn đạt vẫn cần kiểm định cuối trước khi Academic APPROVED.
+      - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+      - **claimClass**: visible
+      - **usageInThisImageVi**: “choir conductor” diễn đạt người chỉ huy dàn hợp xướng trong chính bối cảnh ảnh. Chi tiết làm căn cứ: “The photograph shows a conductor facing a group of singers in a hall.”. Không mở rộng thành nghề nghiệp, động cơ hay kết quả không thể nhìn thấy.
+      - **groundedExampleSentence**: A choir conductor is standing in front of the seated singers.
+      - **activeRecall**:
+        - **promptVi**: Nhìn ảnh, nói cụm tiếng Anh cho “người chỉ huy dàn hợp xướng”.
+        - **answer**: choir conductor
+        - **acceptableVariationPolicy**: Đây là cụm gợi ý; chấp nhận diễn đạt tương đương đúng, không chấm exact-match.
+      - **transferPromptVi**: Hãy tìm một bức ảnh khác phù hợp để dùng “choir conductor”, rồi viết một câu đúng với chi tiết nhìn thấy, không bịa thêm bối cảnh.
+      - **exampleEvidenceMode**: authored_image_grounded_paraphrase_draft
+      - **exampleEvidenceSourceFact**: The photograph shows a conductor facing a group of singers in a hall.
+    - [2]
+      - **id**: dp-expand-91-community-choir:lex:02
+      - **phrase**: music folder
+      - **meaningVi**: bìa đựng bản nhạc
+      - **kind**: noun_phrase
+      - **evidence**:
+        - **type**: observable
+        - **factIndex**: 2
+        - **exactSourceFact**: Open music folders are in the singers' hands.
+        - **semanticReviewNoteVi**: Đã đối chiếu thuật ngữ, câu luyện tập và factRef trên ảnh tổng hợp 56 cảnh; ảnh gốc từng mục và mức độ tự nhiên của diễn đạt vẫn cần kiểm định cuối trước khi Academic APPROVED.
+      - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+      - **claimClass**: visible
+      - **usageInThisImageVi**: “music folder” diễn đạt bìa đựng bản nhạc trong chính bối cảnh ảnh. Chi tiết làm căn cứ: “Open music folders are in the singers' hands.”. Không mở rộng thành nghề nghiệp, động cơ hay kết quả không thể nhìn thấy.
+      - **groundedExampleSentence**: Open music folders are in the singers' hands.
+      - **activeRecall**:
+        - **promptVi**: Nhìn ảnh, nói cụm tiếng Anh cho “bìa đựng bản nhạc”.
+        - **answer**: music folder
+        - **acceptableVariationPolicy**: Đây là cụm gợi ý; chấp nhận diễn đạt tương đương đúng, không chấm exact-match.
+      - **transferPromptVi**: Hãy tìm một bức ảnh khác phù hợp để dùng “music folder”, rồi viết một câu đúng với chi tiết nhìn thấy, không bịa thêm bối cảnh.
+      - **exampleEvidenceMode**: authored_image_grounded_paraphrase_draft
+      - **exampleEvidenceSourceFact**: Open music folders are in the singers' hands.
+    - [3]
+      - **id**: dp-expand-91-community-choir:lex:03
+      - **phrase**: choir rehearsal
+      - **meaningVi**: buổi tập hợp xướng
+      - **kind**: noun_phrase
+      - **evidence**:
+        - **type**: observable
+        - **factIndex**: 0
+        - **exactSourceFact**: The photograph shows a conductor facing a group of singers in a hall.
+        - **semanticReviewNoteVi**: Đã đối chiếu thuật ngữ, câu luyện tập và factRef trên ảnh tổng hợp 56 cảnh; ảnh gốc từng mục và mức độ tự nhiên của diễn đạt vẫn cần kiểm định cuối trước khi Academic APPROVED.
+      - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+      - **claimClass**: visible
+      - **usageInThisImageVi**: “choir rehearsal” diễn đạt buổi tập hợp xướng trong chính bối cảnh ảnh. Chi tiết làm căn cứ: “The photograph shows a conductor facing a group of singers in a hall.”. Không mở rộng thành nghề nghiệp, động cơ hay kết quả không thể nhìn thấy.
+      - **groundedExampleSentence**: The group appears to be participating in a choir rehearsal.
+      - **activeRecall**:
+        - **promptVi**: Nhìn ảnh, nói cụm tiếng Anh cho “buổi tập hợp xướng”.
+        - **answer**: choir rehearsal
+        - **acceptableVariationPolicy**: Đây là cụm gợi ý; chấp nhận diễn đạt tương đương đúng, không chấm exact-match.
+      - **transferPromptVi**: Hãy tìm một bức ảnh khác phù hợp để dùng “choir rehearsal”, rồi viết một câu đúng với chi tiết nhìn thấy, không bịa thêm bối cảnh.
+      - **exampleEvidenceMode**: authored_image_grounded_paraphrase_draft
+      - **exampleEvidenceSourceFact**: The photograph shows a conductor facing a group of singers in a hall.
+    - [4]
+      - **id**: dp-expand-91-community-choir:lex:04
+      - **phrase**: in the background
+      - **meaningVi**: ở phía sau khung hình
+      - **kind**: spatial_expression
+      - **evidence**:
+        - **type**: observable
+        - **factIndex**: 4
+        - **exactSourceFact**: Large windows and tall walls are visible behind the group.
+        - **semanticReviewNoteVi**: Đã đối chiếu thuật ngữ, câu luyện tập và factRef trên ảnh tổng hợp 56 cảnh; ảnh gốc từng mục và mức độ tự nhiên của diễn đạt vẫn cần kiểm định cuối trước khi Academic APPROVED.
+      - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+      - **claimClass**: visible
+      - **usageInThisImageVi**: Chỉ dùng “in the background” để chỉ chi tiết nằm phía xa người xem; ở ảnh này liên hệ với câu nguồn: “Large windows and tall walls are visible behind the group.”. Không dùng cho đồ vật ở tiền cảnh.
+      - **groundedExampleSentence**: In the background, large windows and tall walls are visible behind the group.
+      - **activeRecall**:
+        - **promptVi**: Nhìn ảnh, nói cụm tiếng Anh cho “ở phía sau khung hình”.
+        - **answer**: in the background
+        - **acceptableVariationPolicy**: Đây là cụm gợi ý; chấp nhận diễn đạt tương đương đúng, không chấm exact-match.
+      - **transferPromptVi**: Hãy tìm một bức ảnh khác phù hợp để dùng “in the background”, rồi viết một câu đúng với chi tiết nhìn thấy, không bịa thêm bối cảnh.
+      - **exampleEvidenceMode**: authored_image_grounded_paraphrase_draft
+      - **exampleEvidenceSourceFact**: Large windows and tall walls are visible behind the group.
+    - [5]
+      - **id**: dp-expand-91-community-choir:lex:05
+      - **phrase**: might be
+      - **meaningVi**: có thể đang hoặc có khả năng là
+      - **kind**: phrasal_chunk
+      - **evidence**:
+        - **type**: inference
+        - **factIndex**: 0
+        - **exactSourceFact**: The singers might be rehearsing for a future performance.
+        - **semanticReviewNoteVi**: Đã đối chiếu thuật ngữ, câu luyện tập và factRef trên ảnh tổng hợp 56 cảnh; ảnh gốc từng mục và mức độ tự nhiên của diễn đạt vẫn cần kiểm định cuối trước khi Academic APPROVED.
+      - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+      - **claimClass**: tentative
+      - **usageInThisImageVi**: “Might be” diễn tả suy đoán, không phải sự thật đã được ảnh xác nhận. Câu “The singers might be rehearsing for a future performance.” là một khả năng; học viên phải phân biệt với năm chi tiết quan sát được.
+      - **groundedExampleSentence**: The singers might be rehearsing for a future performance.
+      - **activeRecall**:
+        - **promptVi**: Nhìn ảnh, nói cụm tiếng Anh cho “có thể đang hoặc có khả năng là”.
+        - **answer**: might be
+        - **acceptableVariationPolicy**: Đây là cụm gợi ý; chấp nhận diễn đạt tương đương đúng, không chấm exact-match.
+      - **transferPromptVi**: Hãy tìm một bức ảnh khác phù hợp để dùng “might be”, rồi viết một câu đúng với chi tiết nhìn thấy, không bịa thêm bối cảnh.
+      - **exampleEvidenceMode**: authored_image_grounded_paraphrase_draft
+      - **exampleEvidenceSourceFact**: The singers might be rehearsing for a future performance.
+  - **grammarInContext**:
+    - [1]
+      - **theoryRef**: present-continuous
+      - **title**: Present Continuous — hành động trong ảnh
+      - **pattern**: S + am/is/are + V-ing
+      - **imageEvidenceRef**:
+        - **type**: observable
+        - **index**: 1
+      - **example**: A man at the front is raising both hands towards the choir.
+      - **focusText**: is raising
+      - **useInThisPhotoVi**: Trong câu “A man at the front is raising both hands towards the choir.”, cụm “is raising” diễn tả hành động tại khoảnh khắc được chụp, không khẳng định thói quen hoặc mục đích của nhân vật.
+      - **commonErrorVi**: Không bỏ trợ động từ hoặc chia động từ sau trợ động từ về dạng nguyên mẫu; nhớ hòa hợp số ít và số nhiều.
+      - **activeRecall**:
+        - **prompt**: A man at the front ____ both hands towards the choir.
+        - **answer**: is raising
+        - **explanationVi**: Trong câu “A man at the front is raising both hands towards the choir.”, cụm “is raising” diễn tả hành động tại khoảnh khắc được chụp, không khẳng định thói quen hoặc mục đích của nhân vật.
+      - **transferPromptVi**: Viết một câu mới dùng chính cấu trúc này về ảnh khác; chỉ mô tả chi tiết thực sự quan sát được.
+    - [2]
+      - **theoryRef**: there-is-are
+      - **title**: There is / There are — liệt kê chi tiết
+      - **pattern**: There is/are + danh từ phù hợp
+      - **imageEvidenceRef**:
+        - **type**: observable
+        - **index**: 3
+      - **example**: There are several rows of empty chairs in the room.
+      - **focusText**: There are
+      - **useInThisPhotoVi**: Câu “There are several rows of empty chairs in the room.” giới thiệu vật thể thật sự có mặt trong khung hình; cần chọn is hoặc are theo số lượng danh từ được nhắc đến.
+      - **commonErrorVi**: Tránh dùng There is với danh từ số nhiều; không biến vật thể có mặt trong ảnh thành hành động chưa được chứng minh.
+      - **activeRecall**:
+        - **prompt**: ____ several rows of empty chairs in the room.
+        - **answer**: There are
+        - **explanationVi**: Câu “There are several rows of empty chairs in the room.” giới thiệu vật thể thật sự có mặt trong khung hình; cần chọn is hoặc are theo số lượng danh từ được nhắc đến.
+      - **transferPromptVi**: Viết một câu mới dùng chính cấu trúc này về ảnh khác; chỉ mô tả chi tiết thực sự quan sát được.
+    - [3]
+      - **theoryRef**: place-prepositions
+      - **title**: Spatial preposition — vị trí trong ảnh
+      - **pattern**: noun phrase + spatial preposition + place
+      - **imageEvidenceRef**:
+        - **type**: observable
+        - **index**: 2
+      - **example**: Open music folders are in the singers' hands.
+      - **focusText**: in
+      - **useInThisPhotoVi**: Từ “in” trong câu “Open music folders are in the singers' hands.” cho biết vị trí tương đối, giúp người nghe định vị đồ vật mà không suy đoán sự kiện trước khi chụp.
+      - **commonErrorVi**: Đừng dùng giới từ theo phép dịch từng chữ; phải kiểm tra đúng quan hệ vị trí giữa các vật thể trong ảnh.
+      - **activeRecall**:
+        - **prompt**: Open music folders are ____ the singers' hands.
+        - **answer**: in
+        - **explanationVi**: Từ “in” trong câu “Open music folders are in the singers' hands.” cho biết vị trí tương đối, giúp người nghe định vị đồ vật mà không suy đoán sự kiện trước khi chụp.
+      - **transferPromptVi**: Viết một câu mới dùng chính cấu trúc này về ảnh khác; chỉ mô tả chi tiết thực sự quan sát được.
+    - [4]
+      - **theoryRef**: possibility-modals
+      - **title**: Might — suy đoán có điều kiện
+      - **pattern**: S + might + be + V-ing / complement
+      - **imageEvidenceRef**:
+        - **type**: inference
+        - **index**: 0
+      - **example**: The singers might be rehearsing for a future performance.
+      - **focusText**: might
+      - **useInThisPhotoVi**: Câu “The singers might be rehearsing for a future performance.” dùng “might” vì ảnh không xác nhận được ý định, nghề nghiệp, quan hệ hay kết quả; người học phải phân biệt điều thấy với điều phỏng đoán.
+      - **commonErrorVi**: Không đổi might thành definitely hoặc hiện tại đơn khẳng định khi ảnh không cung cấp đủ bằng chứng.
+      - **activeRecall**:
+        - **prompt**: The singers ____ be rehearsing for a future performance.
+        - **answer**: might
+        - **explanationVi**: Câu “The singers might be rehearsing for a future performance.” dùng “might” vì ảnh không xác nhận được ý định, nghề nghiệp, quan hệ hay kết quả; người học phải phân biệt điều thấy với điều phỏng đoán.
+      - **transferPromptVi**: Viết một câu mới dùng chính cấu trúc này về ảnh khác; chỉ mô tả chi tiết thực sự quan sát được.
+  - **exam30SecondModel**:
+    - **text**: The photograph shows a conductor facing a group of singers in a hall. A man at the front is raising both hands towards the choir. There are several rows of empty chairs in the room. Large windows and tall walls are visible behind the group. The singers might be rehearsing for a future performance.
+    - **wordCount**: 54
+    - **prepSeconds**: 45
+    - **responseSeconds**: 30
+    - **purpose**: One possible image-grounded response, not a memorisation template or the only acceptable answer.
+    - **modelDisclosure**: after_first_take_or_explicit_skip
+  - **claimSafetyVi**: Không khẳng định tên riêng, thời điểm, công việc chính xác, quan hệ nhân vật, hành động trước/sau ảnh hoặc kết quả chưa quan sát được.
+  - **independentSpeakingPlan**:
+    - [1]
+      - **move**: scene
+      - **instructionVi**: Nói một câu bao quát bối cảnh chỉ dựa trên các vật thể và người nhìn thấy.
+    - [2]
+      - **move**: main_action
+      - **instructionVi**: Mô tả hành động nhìn thấy bằng chủ ngữ phù hợp và am/is/are + V-ing.
+    - [3]
+      - **move**: spatial_details
+      - **instructionVi**: Thêm vị trí vật thể và một chi tiết ở phía trước hoặc phía sau khung hình.
+    - [4]
+      - **move**: optional_inference
+      - **instructionVi**: Chỉ đưa ra suy đoán nếu cần, dùng may/might/could và không biến mục đích thành sự thật.
+  - **retrievalPractice**:
+    - **observableVsInference**:
+      - **visible**: The photograph shows a conductor facing a group of singers in a hall.
+      - **tentative**: The singers might be rehearsing for a future performance.
+      - **questionVi**: Phát biểu nào chỉ là suy đoán thay vì quan sát chắc chắn?
+      - **answer**: tentative
+    - **sequenceAnswer**:
+      - scene
+      - main_action
+      - spatial_details
+      - optional_inference
+    - **rebuildPromptVi**: Ẩn toàn bộ câu mẫu và tự mô tả lại ảnh, theo thứ tự cảnh chung → hành động → vị trí/chi tiết → suy đoán nếu cần.
+  - **transfer**:
+    - **taskVi**: Describe another image that differs from singing at a community choir rehearsal; explain its foreground, background and visible action without claiming anything you cannot see.
+    - **successCriteriaVi**:
+      - Nêu đúng ít nhất ba sự vật hoặc hành động thấy rõ
+      - Sử dụng động từ V-ing cho hành động quan sát được
+      - Dùng ít nhất một cụm chỉ vị trí chính xác
+      - Không biến suy đoán thành sự thật
+  - **review**:
+    - **semanticTextStatus**: DRAFT_REQUIRES_ITEM_LEVEL_REVIEW
+    - **audioStatus**: BROWSER_TTS_OPTIONAL_NO_REFERENCED_AUDIO_REQUIRED
+    - **photoVisualStatus**: contact_sheet_screened_full_size_item_signoff_pending
+    - **semanticAuditRound**: visual-fact-and-contrast-grammar-revision-2026-11-08
+    - **semanticAuditScope**: 49 additional high-resolution scene previews screened individually across 13 audit plates; targeted native-size visual spot-checks on risky scenes; 56 negative distractors grammar-reviewed. DRAFT, no individual owner academic approval, and commercial image rights unverified.
+    - **semanticGraphSha256**: 61a4279868d321e6c9a69339f8838c0d1a405359a19c2c4250ae7b55e0ffb91b
+    - **lexicalEvidenceLinkStatus**: REVISED_DRAFT_NOT_APPROVED
+- **taskRevision**: 2
+
+## Deep teaching V56
+
+- **version**: 1.0-draft-image-grounded
+- **assetId**: dp-expand-91-community-choir
+- **learningObjectiveVi**: Tạo một phần mô tả tự nhiên gồm bao quát, hành động, vị trí, chi tiết và suy đoán có kiểm soát từ chính bức ảnh này.
+- **observationChecklist**:
+  - [1]
+    - **factRef**: 0
+    - **claim**: The photograph shows a conductor facing a group of singers in a hall.
+    - **status**: contact_sheet_screened_not_final_fullsize_verified
+    - **learnerQuestionVi**: Chỉ vào đúng đối tượng hoặc chi tiết trong ảnh chứng minh phát biểu này.
+  - [2]
+    - **factRef**: 1
+    - **claim**: A man at the front is raising both hands towards the choir.
+    - **status**: contact_sheet_screened_not_final_fullsize_verified
+    - **learnerQuestionVi**: Chỉ vào đúng đối tượng hoặc chi tiết trong ảnh chứng minh phát biểu này.
+  - [3]
+    - **factRef**: 2
+    - **claim**: Open music folders are in the singers' hands.
+    - **status**: contact_sheet_screened_not_final_fullsize_verified
+    - **learnerQuestionVi**: Chỉ vào đúng đối tượng hoặc chi tiết trong ảnh chứng minh phát biểu này.
+  - [4]
+    - **factRef**: 3
+    - **claim**: There are several rows of empty chairs in the room.
+    - **status**: contact_sheet_screened_not_final_fullsize_verified
+    - **learnerQuestionVi**: Chỉ vào đúng đối tượng hoặc chi tiết trong ảnh chứng minh phát biểu này.
+  - [5]
+    - **factRef**: 4
+    - **claim**: Large windows and tall walls are visible behind the group.
+    - **status**: contact_sheet_screened_not_final_fullsize_verified
+    - **learnerQuestionVi**: Chỉ vào đúng đối tượng hoặc chi tiết trong ảnh chứng minh phát biểu này.
+- **cautiousInferenceChecklist**:
+  - [1]
+    - **inferenceRef**: 0
+    - **claim**: The singers might be rehearsing for a future performance.
+    - **learnerQuestionVi**: Phần nào trong câu chỉ là suy đoán? Vì sao không thể kết luận chắc chắn?
+- **vocabularyAndCollocations**:
+  - [1]
+    - **id**: dp-expand-91-community-choir:lex:01
+    - **phrase**: choir conductor
+    - **meaningVi**: người chỉ huy dàn hợp xướng
+    - **kind**: collocation
+    - **evidence**:
+      - **type**: observable
+      - **factIndex**: 0
+      - **exactSourceFact**: The photograph shows a conductor facing a group of singers in a hall.
+      - **semanticReviewNoteVi**: Đã đối chiếu thuật ngữ, câu luyện tập và factRef trên ảnh tổng hợp 56 cảnh; ảnh gốc từng mục và mức độ tự nhiên của diễn đạt vẫn cần kiểm định cuối trước khi Academic APPROVED.
+    - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+    - **claimClass**: visible
+    - **usageInThisImageVi**: “choir conductor” diễn đạt người chỉ huy dàn hợp xướng trong chính bối cảnh ảnh. Chi tiết làm căn cứ: “The photograph shows a conductor facing a group of singers in a hall.”. Không mở rộng thành nghề nghiệp, động cơ hay kết quả không thể nhìn thấy.
+    - **groundedExampleSentence**: A choir conductor is standing in front of the seated singers.
+    - **activeRecall**:
+      - **promptVi**: Nhìn ảnh, nói cụm tiếng Anh cho “người chỉ huy dàn hợp xướng”.
+      - **answer**: choir conductor
+      - **acceptableVariationPolicy**: Đây là cụm gợi ý; chấp nhận diễn đạt tương đương đúng, không chấm exact-match.
+    - **transferPromptVi**: Hãy tìm một bức ảnh khác phù hợp để dùng “choir conductor”, rồi viết một câu đúng với chi tiết nhìn thấy, không bịa thêm bối cảnh.
+    - **exampleEvidenceMode**: authored_image_grounded_paraphrase_draft
+    - **exampleEvidenceSourceFact**: The photograph shows a conductor facing a group of singers in a hall.
+  - [2]
+    - **id**: dp-expand-91-community-choir:lex:02
+    - **phrase**: music folder
+    - **meaningVi**: bìa đựng bản nhạc
+    - **kind**: noun_phrase
+    - **evidence**:
+      - **type**: observable
+      - **factIndex**: 2
+      - **exactSourceFact**: Open music folders are in the singers' hands.
+      - **semanticReviewNoteVi**: Đã đối chiếu thuật ngữ, câu luyện tập và factRef trên ảnh tổng hợp 56 cảnh; ảnh gốc từng mục và mức độ tự nhiên của diễn đạt vẫn cần kiểm định cuối trước khi Academic APPROVED.
+    - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+    - **claimClass**: visible
+    - **usageInThisImageVi**: “music folder” diễn đạt bìa đựng bản nhạc trong chính bối cảnh ảnh. Chi tiết làm căn cứ: “Open music folders are in the singers' hands.”. Không mở rộng thành nghề nghiệp, động cơ hay kết quả không thể nhìn thấy.
+    - **groundedExampleSentence**: Open music folders are in the singers' hands.
+    - **activeRecall**:
+      - **promptVi**: Nhìn ảnh, nói cụm tiếng Anh cho “bìa đựng bản nhạc”.
+      - **answer**: music folder
+      - **acceptableVariationPolicy**: Đây là cụm gợi ý; chấp nhận diễn đạt tương đương đúng, không chấm exact-match.
+    - **transferPromptVi**: Hãy tìm một bức ảnh khác phù hợp để dùng “music folder”, rồi viết một câu đúng với chi tiết nhìn thấy, không bịa thêm bối cảnh.
+    - **exampleEvidenceMode**: authored_image_grounded_paraphrase_draft
+    - **exampleEvidenceSourceFact**: Open music folders are in the singers' hands.
+  - [3]
+    - **id**: dp-expand-91-community-choir:lex:03
+    - **phrase**: choir rehearsal
+    - **meaningVi**: buổi tập hợp xướng
+    - **kind**: noun_phrase
+    - **evidence**:
+      - **type**: observable
+      - **factIndex**: 0
+      - **exactSourceFact**: The photograph shows a conductor facing a group of singers in a hall.
+      - **semanticReviewNoteVi**: Đã đối chiếu thuật ngữ, câu luyện tập và factRef trên ảnh tổng hợp 56 cảnh; ảnh gốc từng mục và mức độ tự nhiên của diễn đạt vẫn cần kiểm định cuối trước khi Academic APPROVED.
+    - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+    - **claimClass**: visible
+    - **usageInThisImageVi**: “choir rehearsal” diễn đạt buổi tập hợp xướng trong chính bối cảnh ảnh. Chi tiết làm căn cứ: “The photograph shows a conductor facing a group of singers in a hall.”. Không mở rộng thành nghề nghiệp, động cơ hay kết quả không thể nhìn thấy.
+    - **groundedExampleSentence**: The group appears to be participating in a choir rehearsal.
+    - **activeRecall**:
+      - **promptVi**: Nhìn ảnh, nói cụm tiếng Anh cho “buổi tập hợp xướng”.
+      - **answer**: choir rehearsal
+      - **acceptableVariationPolicy**: Đây là cụm gợi ý; chấp nhận diễn đạt tương đương đúng, không chấm exact-match.
+    - **transferPromptVi**: Hãy tìm một bức ảnh khác phù hợp để dùng “choir rehearsal”, rồi viết một câu đúng với chi tiết nhìn thấy, không bịa thêm bối cảnh.
+    - **exampleEvidenceMode**: authored_image_grounded_paraphrase_draft
+    - **exampleEvidenceSourceFact**: The photograph shows a conductor facing a group of singers in a hall.
+  - [4]
+    - **id**: dp-expand-91-community-choir:lex:04
+    - **phrase**: in the background
+    - **meaningVi**: ở phía sau khung hình
+    - **kind**: spatial_expression
+    - **evidence**:
+      - **type**: observable
+      - **factIndex**: 4
+      - **exactSourceFact**: Large windows and tall walls are visible behind the group.
+      - **semanticReviewNoteVi**: Đã đối chiếu thuật ngữ, câu luyện tập và factRef trên ảnh tổng hợp 56 cảnh; ảnh gốc từng mục và mức độ tự nhiên của diễn đạt vẫn cần kiểm định cuối trước khi Academic APPROVED.
+    - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+    - **claimClass**: visible
+    - **usageInThisImageVi**: Chỉ dùng “in the background” để chỉ chi tiết nằm phía xa người xem; ở ảnh này liên hệ với câu nguồn: “Large windows and tall walls are visible behind the group.”. Không dùng cho đồ vật ở tiền cảnh.
+    - **groundedExampleSentence**: In the background, large windows and tall walls are visible behind the group.
+    - **activeRecall**:
+      - **promptVi**: Nhìn ảnh, nói cụm tiếng Anh cho “ở phía sau khung hình”.
+      - **answer**: in the background
+      - **acceptableVariationPolicy**: Đây là cụm gợi ý; chấp nhận diễn đạt tương đương đúng, không chấm exact-match.
+    - **transferPromptVi**: Hãy tìm một bức ảnh khác phù hợp để dùng “in the background”, rồi viết một câu đúng với chi tiết nhìn thấy, không bịa thêm bối cảnh.
+    - **exampleEvidenceMode**: authored_image_grounded_paraphrase_draft
+    - **exampleEvidenceSourceFact**: Large windows and tall walls are visible behind the group.
+  - [5]
+    - **id**: dp-expand-91-community-choir:lex:05
+    - **phrase**: might be
+    - **meaningVi**: có thể đang hoặc có khả năng là
+    - **kind**: phrasal_chunk
+    - **evidence**:
+      - **type**: inference
+      - **factIndex**: 0
+      - **exactSourceFact**: The singers might be rehearsing for a future performance.
+      - **semanticReviewNoteVi**: Đã đối chiếu thuật ngữ, câu luyện tập và factRef trên ảnh tổng hợp 56 cảnh; ảnh gốc từng mục và mức độ tự nhiên của diễn đạt vẫn cần kiểm định cuối trước khi Academic APPROVED.
+    - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+    - **claimClass**: tentative
+    - **usageInThisImageVi**: “Might be” diễn tả suy đoán, không phải sự thật đã được ảnh xác nhận. Câu “The singers might be rehearsing for a future performance.” là một khả năng; học viên phải phân biệt với năm chi tiết quan sát được.
+    - **groundedExampleSentence**: The singers might be rehearsing for a future performance.
+    - **activeRecall**:
+      - **promptVi**: Nhìn ảnh, nói cụm tiếng Anh cho “có thể đang hoặc có khả năng là”.
+      - **answer**: might be
+      - **acceptableVariationPolicy**: Đây là cụm gợi ý; chấp nhận diễn đạt tương đương đúng, không chấm exact-match.
+    - **transferPromptVi**: Hãy tìm một bức ảnh khác phù hợp để dùng “might be”, rồi viết một câu đúng với chi tiết nhìn thấy, không bịa thêm bối cảnh.
+    - **exampleEvidenceMode**: authored_image_grounded_paraphrase_draft
+    - **exampleEvidenceSourceFact**: The singers might be rehearsing for a future performance.
+- **grammarInContext**:
+  - [1]
+    - **theoryRef**: present-continuous
+    - **title**: Present Continuous — hành động trong ảnh
+    - **pattern**: S + am/is/are + V-ing
+    - **imageEvidenceRef**:
+      - **type**: observable
+      - **index**: 1
+    - **example**: A man at the front is raising both hands towards the choir.
+    - **focusText**: is raising
+    - **useInThisPhotoVi**: Trong câu “A man at the front is raising both hands towards the choir.”, cụm “is raising” diễn tả hành động tại khoảnh khắc được chụp, không khẳng định thói quen hoặc mục đích của nhân vật.
+    - **commonErrorVi**: Không bỏ trợ động từ hoặc chia động từ sau trợ động từ về dạng nguyên mẫu; nhớ hòa hợp số ít và số nhiều.
+    - **activeRecall**:
+      - **prompt**: A man at the front ____ both hands towards the choir.
+      - **answer**: is raising
+      - **explanationVi**: Trong câu “A man at the front is raising both hands towards the choir.”, cụm “is raising” diễn tả hành động tại khoảnh khắc được chụp, không khẳng định thói quen hoặc mục đích của nhân vật.
+    - **transferPromptVi**: Viết một câu mới dùng chính cấu trúc này về ảnh khác; chỉ mô tả chi tiết thực sự quan sát được.
+  - [2]
+    - **theoryRef**: there-is-are
+    - **title**: There is / There are — liệt kê chi tiết
+    - **pattern**: There is/are + danh từ phù hợp
+    - **imageEvidenceRef**:
+      - **type**: observable
+      - **index**: 3
+    - **example**: There are several rows of empty chairs in the room.
+    - **focusText**: There are
+    - **useInThisPhotoVi**: Câu “There are several rows of empty chairs in the room.” giới thiệu vật thể thật sự có mặt trong khung hình; cần chọn is hoặc are theo số lượng danh từ được nhắc đến.
+    - **commonErrorVi**: Tránh dùng There is với danh từ số nhiều; không biến vật thể có mặt trong ảnh thành hành động chưa được chứng minh.
+    - **activeRecall**:
+      - **prompt**: ____ several rows of empty chairs in the room.
+      - **answer**: There are
+      - **explanationVi**: Câu “There are several rows of empty chairs in the room.” giới thiệu vật thể thật sự có mặt trong khung hình; cần chọn is hoặc are theo số lượng danh từ được nhắc đến.
+    - **transferPromptVi**: Viết một câu mới dùng chính cấu trúc này về ảnh khác; chỉ mô tả chi tiết thực sự quan sát được.
+  - [3]
+    - **theoryRef**: place-prepositions
+    - **title**: Spatial preposition — vị trí trong ảnh
+    - **pattern**: noun phrase + spatial preposition + place
+    - **imageEvidenceRef**:
+      - **type**: observable
+      - **index**: 2
+    - **example**: Open music folders are in the singers' hands.
+    - **focusText**: in
+    - **useInThisPhotoVi**: Từ “in” trong câu “Open music folders are in the singers' hands.” cho biết vị trí tương đối, giúp người nghe định vị đồ vật mà không suy đoán sự kiện trước khi chụp.
+    - **commonErrorVi**: Đừng dùng giới từ theo phép dịch từng chữ; phải kiểm tra đúng quan hệ vị trí giữa các vật thể trong ảnh.
+    - **activeRecall**:
+      - **prompt**: Open music folders are ____ the singers' hands.
+      - **answer**: in
+      - **explanationVi**: Từ “in” trong câu “Open music folders are in the singers' hands.” cho biết vị trí tương đối, giúp người nghe định vị đồ vật mà không suy đoán sự kiện trước khi chụp.
+    - **transferPromptVi**: Viết một câu mới dùng chính cấu trúc này về ảnh khác; chỉ mô tả chi tiết thực sự quan sát được.
+  - [4]
+    - **theoryRef**: possibility-modals
+    - **title**: Might — suy đoán có điều kiện
+    - **pattern**: S + might + be + V-ing / complement
+    - **imageEvidenceRef**:
+      - **type**: inference
+      - **index**: 0
+    - **example**: The singers might be rehearsing for a future performance.
+    - **focusText**: might
+    - **useInThisPhotoVi**: Câu “The singers might be rehearsing for a future performance.” dùng “might” vì ảnh không xác nhận được ý định, nghề nghiệp, quan hệ hay kết quả; người học phải phân biệt điều thấy với điều phỏng đoán.
+    - **commonErrorVi**: Không đổi might thành definitely hoặc hiện tại đơn khẳng định khi ảnh không cung cấp đủ bằng chứng.
+    - **activeRecall**:
+      - **prompt**: The singers ____ be rehearsing for a future performance.
+      - **answer**: might
+      - **explanationVi**: Câu “The singers might be rehearsing for a future performance.” dùng “might” vì ảnh không xác nhận được ý định, nghề nghiệp, quan hệ hay kết quả; người học phải phân biệt điều thấy với điều phỏng đoán.
+    - **transferPromptVi**: Viết một câu mới dùng chính cấu trúc này về ảnh khác; chỉ mô tả chi tiết thực sự quan sát được.
+- **exam30SecondModel**:
+  - **text**: The photograph shows a conductor facing a group of singers in a hall. A man at the front is raising both hands towards the choir. There are several rows of empty chairs in the room. Large windows and tall walls are visible behind the group. The singers might be rehearsing for a future performance.
+  - **wordCount**: 54
+  - **prepSeconds**: 45
+  - **responseSeconds**: 30
+  - **purpose**: One possible image-grounded response, not a memorisation template or the only acceptable answer.
+  - **modelDisclosure**: after_first_take_or_explicit_skip
+- **claimSafetyVi**: Không khẳng định tên riêng, thời điểm, công việc chính xác, quan hệ nhân vật, hành động trước/sau ảnh hoặc kết quả chưa quan sát được.
+- **independentSpeakingPlan**:
+  - [1]
+    - **move**: scene
+    - **instructionVi**: Nói một câu bao quát bối cảnh chỉ dựa trên các vật thể và người nhìn thấy.
+  - [2]
+    - **move**: main_action
+    - **instructionVi**: Mô tả hành động nhìn thấy bằng chủ ngữ phù hợp và am/is/are + V-ing.
+  - [3]
+    - **move**: spatial_details
+    - **instructionVi**: Thêm vị trí vật thể và một chi tiết ở phía trước hoặc phía sau khung hình.
+  - [4]
+    - **move**: optional_inference
+    - **instructionVi**: Chỉ đưa ra suy đoán nếu cần, dùng may/might/could và không biến mục đích thành sự thật.
+- **retrievalPractice**:
+  - **observableVsInference**:
+    - **visible**: The photograph shows a conductor facing a group of singers in a hall.
+    - **tentative**: The singers might be rehearsing for a future performance.
+    - **questionVi**: Phát biểu nào chỉ là suy đoán thay vì quan sát chắc chắn?
+    - **answer**: tentative
+  - **sequenceAnswer**:
+    - scene
+    - main_action
+    - spatial_details
+    - optional_inference
+  - **rebuildPromptVi**: Ẩn toàn bộ câu mẫu và tự mô tả lại ảnh, theo thứ tự cảnh chung → hành động → vị trí/chi tiết → suy đoán nếu cần.
+- **transfer**:
+  - **taskVi**: Describe another image that differs from singing at a community choir rehearsal; explain its foreground, background and visible action without claiming anything you cannot see.
+  - **successCriteriaVi**:
+    - Nêu đúng ít nhất ba sự vật hoặc hành động thấy rõ
+    - Sử dụng động từ V-ing cho hành động quan sát được
+    - Dùng ít nhất một cụm chỉ vị trí chính xác
+    - Không biến suy đoán thành sự thật
+- **review**:
+  - **semanticTextStatus**: DRAFT_REQUIRES_ITEM_LEVEL_REVIEW
+  - **audioStatus**: BROWSER_TTS_OPTIONAL_NO_REFERENCED_AUDIO_REQUIRED
+  - **photoVisualStatus**: contact_sheet_screened_full_size_item_signoff_pending
+  - **semanticAuditRound**: visual-fact-and-contrast-grammar-revision-2026-11-08
+  - **semanticAuditScope**: 49 additional high-resolution scene previews screened individually across 13 audit plates; targeted native-size visual spot-checks on risky scenes; 56 negative distractors grammar-reviewed. DRAFT, no individual owner academic approval, and commercial image rights unverified.
+  - **semanticGraphSha256**: 61a4279868d321e6c9a69339f8838c0d1a405359a19c2c4250ae7b55e0ffb91b
+  - **lexicalEvidenceLinkStatus**: REVISED_DRAFT_NOT_APPROVED

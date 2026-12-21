@@ -1,0 +1,614 @@
+# dp-expand-28-bakery-cake — Decorating a Strawberry Cake in a Bakery
+
+- **Dạng bài:** Describe a photo
+- **Level:** B2 · **Topic:** restaurants · **Status:** draft · **Revision:** 3
+- **Timing (giây):** {'learn': 0, 'practice': 65, 'challenge': 30, 'prep': 45}
+
+![A baker carefully pipes cream onto a strawberry cake at a stainless steel counter with other decorated cakes nearby.](../photos/dp-expand-28-bakery-cake.jpg)
+
+## Alt text
+
+A baker carefully pipes cream onto a strawberry cake at a stainless steel counter with other decorated cakes nearby.
+
+## Observable facts (theo dữ liệu)
+
+- A baker in a white jacket is decorating a round cake at a metal worktable.
+- She is squeezing a piping bag to add cream on top of the cake.
+- Slices of strawberries are arranged on the white cake.
+- Several other cakes are displayed on the worktable and a nearby stand.
+- Large baking ovens and shelves are visible behind her.
+
+## Possible inferences (theo dữ liệu)
+
+- The cakes may be prepared for customers or a special occasion.
+
+## Prompt
+
+Describe this photograph. Start with the overall scene, then explain visible actions and positions. If you make an inference, signal that it is uncertain.
+
+## Pedagogy (trong catalog)
+
+- **grammarRefs**:
+  - present-continuous
+  - relative-clauses
+  - possibility-modals
+- **analysisPrompt**: Identify the overall scene, main people, visible actions, relative positions and supporting objects. Treat any intention or future event as a cautious inference.
+- **sentenceFrames**:
+  - The photograph shows ...
+  - In the foreground, ...
+  - On the left/right, ...
+  - Behind the main subject, ...
+  - They may be ...
+
+## Transfer prompt
+
+Describe a different skilled worker decorating or finishing a product, using precise action verbs and distinguishing visible details from possible purposes.
+
+## Photo teaching (pilotPhotoTeaching)
+
+- **taskId**: dp-expand-28-bakery-cake
+- **reviewStatus**: draft
+- **descriptionSequence**:
+  - overall
+  - main_subject
+  - visible_actions
+  - spatial_details
+  - secondary_details
+  - cautious_inference
+- **observableFacts**:
+  - A baker in a white jacket is decorating a round cake at a metal worktable.
+  - She is squeezing a piping bag to add cream on top of the cake.
+  - Slices of strawberries are arranged on the white cake.
+  - Several other cakes are displayed on the worktable and a nearby stand.
+  - Large baking ovens and shelves are visible behind her.
+- **possibleInferences**:
+  - The cakes may be prepared for customers or a special occasion.
+- **guidedQuestions**:
+  - What is the baker doing and which tool is she using?
+  - Where are the strawberries and cream positioned?
+  - How many other types of cake can you describe without assuming their flavours?
+  - Which background details suggest a professional bakery?
+  - What might these cakes be for, and why is that uncertain?
+- **vocabularyTargets**:
+  - pipe cream onto a cake
+  - piping bag
+  - decorate a cake
+  - stainless-steel worktop
+  - baked goods
+- **grammarRefs**:
+  - present-continuous
+  - relative-clauses
+  - possibility-modals
+- **referenceDescription**: The picture shows a baker carefully decorating a strawberry cake in a professional kitchen. She is wearing a white jacket and using a piping bag to add small peaks of cream around the top of a round cake. Pieces of strawberry are arranged across the centre. On the stainless-steel counter, there are baking utensils, a mixing bowl and some fresh fruit. Several other cakes are displayed nearby, while large ovens fill the background. The baker appears to be concentrating on the final details. The cakes may be intended for customers, although their exact purpose is unknown.
+- **evidencePolicy**: Only describe what can be seen as certain; qualify unobservable relationships, intentions, events and outcomes with may/might/could.
+- **learnerActivities**:
+  - label-observable-facts
+  - sort-observation-vs-inference
+  - organise-description-moves
+  - build-grammatical-sentences
+  - record-first-take
+  - record-second-take
+  - transfer-new-photo
+- **transferPrompt**: Describe a different skilled worker decorating or finishing a product, using precise action verbs and distinguishing visible details from possible purposes.
+- **referencePurpose**: This is one evidence-grounded route; students may use different accurate observations and natural wording.
+- **observationVsInferenceDrill**:
+  - **visibleClaims**:
+    - A baker in a white jacket is decorating a round cake at a metal worktable.
+    - She is squeezing a piping bag to add cream on top of the cake.
+    - Slices of strawberries are arranged on the white cake.
+    - Several other cakes are displayed on the worktable and a nearby stand.
+    - Large baking ovens and shelves are visible behind her.
+  - **tentativeClaims**:
+    - The cakes may be prepared for customers or a special occasion.
+  - **feedbackRule**: Descriptions must match the visible image. Avoid inferring private facts, identities, relationships, diagnoses or unshown events.
+- **languageFunctions**:
+  - locate-the-scene
+  - identify-main-subject
+  - describe-actions
+  - position-and-details
+  - hedge-inference
+- **descriptionRehearsal**:
+  - [1]
+    - **step**: overview
+    - **prompt**: Summarise the setting with one image-grounded sentence.
+  - [2]
+    - **step**: main-action
+    - **prompt**: Identify the main subject and form a present-continuous sentence.
+  - [3]
+    - **step**: spatial-detail
+    - **prompt**: Connect two visible details using accurate position phrases.
+  - [4]
+    - **step**: inference
+    - **prompt**: Add an optional cautious possibility with may or might.
+  - [5]
+    - **step**: independent-take
+    - **prompt**: Describe the picture without reading the reference answer.
+- **modelDisclosure**: after-independent-first-attempt-or-recorded-skip
+- **wordCountModel**: 96
+- **deepLanguage**:
+  - **version**: 1.0-draft-image-grounded
+  - **assetId**: dp-expand-28-bakery-cake
+  - **learningObjectiveVi**: Từ mô tả quan sát được đến 4–6 câu liên kết; sử dụng ngôn ngữ phù hợp ảnh, không học thuộc bài mẫu.
+  - **observationChecklist**:
+    - [1]
+      - **factRef**: 0
+      - **claim**: A baker in a white jacket is decorating a round cake at a metal worktable.
+      - **status**: visible_observation_from_source
+      - **learnerQuestionVi**: Chỉ vào chi tiết trong ảnh chứng minh phát biểu này.
+    - [2]
+      - **factRef**: 1
+      - **claim**: She is squeezing a piping bag to add cream on top of the cake.
+      - **status**: visible_observation_from_source
+      - **learnerQuestionVi**: Chỉ vào chi tiết trong ảnh chứng minh phát biểu này.
+    - [3]
+      - **factRef**: 2
+      - **claim**: Slices of strawberries are arranged on the white cake.
+      - **status**: visible_observation_from_source
+      - **learnerQuestionVi**: Chỉ vào chi tiết trong ảnh chứng minh phát biểu này.
+    - [4]
+      - **factRef**: 3
+      - **claim**: Several other cakes are displayed on the worktable and a nearby stand.
+      - **status**: visible_observation_from_source
+      - **learnerQuestionVi**: Chỉ vào chi tiết trong ảnh chứng minh phát biểu này.
+    - [5]
+      - **factRef**: 4
+      - **claim**: Large baking ovens and shelves are visible behind her.
+      - **status**: visible_observation_from_source
+      - **learnerQuestionVi**: Chỉ vào chi tiết trong ảnh chứng minh phát biểu này.
+  - **cautiousInferenceChecklist**:
+    - [1]
+      - **inferenceRef**: 0
+      - **claim**: The cakes may be prepared for customers or a special occasion.
+      - **learnerQuestionVi**: Thông tin nào chỉ là suy đoán? Hãy dùng may/might/seem.
+  - **vocabularyAndCollocations**:
+    - [1]
+      - **id**: dp-expand-28-bakery-cake:lex:01
+      - **phrase**: decorate a cake
+      - **meaningVi**: trang trí bánh
+      - **kind**: collocation
+      - **evidence**:
+        - **type**: observable
+        - **factIndex**: 0
+        - **exactSourceFact**: A baker in a white jacket is decorating a round cake at a metal worktable.
+        - **semanticReviewNoteVi**: Đã đối chiếu với chi tiết ảnh và nguồn câu; chỉ là cách diễn đạt gợi ý, không khẳng định đây là duy nhất một cách mô tả đúng.
+      - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+      - **claimClass**: visible
+      - **usageInThisImageVi**: Decorate là khâu hoàn thiện mặt bánh, không phải bake trong lò.
+      - **groundedExampleSentence**: A baker in a white jacket is decorating a round cake at a metal worktable.
+      - **activeRecall**:
+        - **promptVi**: Nhìn ảnh, diễn đạt bằng tiếng Anh ý: “trang trí bánh”.
+        - **answer**: decorate a cake
+        - **acceptableVariationPolicy**: Đáp án gợi ý, không dùng exact-match để bác bỏ cách diễn đạt đúng khác.
+      - **transferPromptVi**: Áp dụng cụm “decorate a cake” vào một ảnh khác có bối cảnh phù hợp; nếu không có chi tiết tương ứng, không được tự bịa.
+    - [2]
+      - **id**: dp-expand-28-bakery-cake:lex:02
+      - **phrase**: piping bag
+      - **meaningVi**: túi bắt kem
+      - **kind**: noun_phrase
+      - **evidence**:
+        - **type**: observable
+        - **factIndex**: 1
+        - **exactSourceFact**: She is squeezing a piping bag to add cream on top of the cake.
+        - **semanticReviewNoteVi**: Đã đối chiếu với chi tiết ảnh và nguồn câu; chỉ là cách diễn đạt gợi ý, không khẳng định đây là duy nhất một cách mô tả đúng.
+      - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+      - **claimClass**: visible
+      - **usageInThisImageVi**: Piping bag là túi có đầu vòi dùng tạo hoa văn kem.
+      - **groundedExampleSentence**: She is squeezing a piping bag to add cream on top of the cake.
+      - **activeRecall**:
+        - **promptVi**: Nhìn ảnh, diễn đạt bằng tiếng Anh ý: “túi bắt kem”.
+        - **answer**: piping bag
+        - **acceptableVariationPolicy**: Đáp án gợi ý, không dùng exact-match để bác bỏ cách diễn đạt đúng khác.
+      - **transferPromptVi**: Áp dụng cụm “piping bag” vào một ảnh khác có bối cảnh phù hợp; nếu không có chi tiết tương ứng, không được tự bịa.
+    - [3]
+      - **id**: dp-expand-28-bakery-cake:lex:03
+      - **phrase**: pipe cream onto a cake
+      - **meaningVi**: bắt kem lên mặt bánh
+      - **kind**: collocation
+      - **evidence**:
+        - **type**: observable
+        - **factIndex**: 1
+        - **exactSourceFact**: She is squeezing a piping bag to add cream on top of the cake.
+        - **semanticReviewNoteVi**: Đã đối chiếu với chi tiết ảnh và nguồn câu; chỉ là cách diễn đạt gợi ý, không khẳng định đây là duy nhất một cách mô tả đúng.
+      - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+      - **claimClass**: visible
+      - **usageInThisImageVi**: Pipe là động từ chuyên ngành dùng túi kem tạo đường/nụ kem.
+      - **groundedExampleSentence**: She is squeezing a piping bag to add cream on top of the cake.
+      - **activeRecall**:
+        - **promptVi**: Nhìn ảnh, diễn đạt bằng tiếng Anh ý: “bắt kem lên mặt bánh”.
+        - **answer**: pipe cream onto a cake
+        - **acceptableVariationPolicy**: Đáp án gợi ý, không dùng exact-match để bác bỏ cách diễn đạt đúng khác.
+      - **transferPromptVi**: Áp dụng cụm “pipe cream onto a cake” vào một ảnh khác có bối cảnh phù hợp; nếu không có chi tiết tương ứng, không được tự bịa.
+    - [4]
+      - **id**: dp-expand-28-bakery-cake:lex:04
+      - **phrase**: stainless-steel worktop
+      - **meaningVi**: bàn thao tác bằng thép không gỉ
+      - **kind**: noun_phrase
+      - **evidence**:
+        - **type**: observable
+        - **factIndex**: 0
+        - **exactSourceFact**: A baker in a white jacket is decorating a round cake at a metal worktable.
+        - **semanticReviewNoteVi**: Đã đối chiếu với chi tiết ảnh và nguồn câu; chỉ là cách diễn đạt gợi ý, không khẳng định đây là duy nhất một cách mô tả đúng.
+      - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+      - **claimClass**: visible
+      - **usageInThisImageVi**: Worktop nêu bề mặt đặt dụng cụ và bánh.
+      - **groundedExampleSentence**: A baker in a white jacket is decorating a round cake at a metal worktable.
+      - **activeRecall**:
+        - **promptVi**: Nhìn ảnh, diễn đạt bằng tiếng Anh ý: “bàn thao tác bằng thép không gỉ”.
+        - **answer**: stainless-steel worktop
+        - **acceptableVariationPolicy**: Đáp án gợi ý, không dùng exact-match để bác bỏ cách diễn đạt đúng khác.
+      - **transferPromptVi**: Áp dụng cụm “stainless-steel worktop” vào một ảnh khác có bối cảnh phù hợp; nếu không có chi tiết tương ứng, không được tự bịa.
+    - [5]
+      - **id**: dp-expand-28-bakery-cake:lex:05
+      - **phrase**: fresh strawberries
+      - **meaningVi**: dâu tây tươi
+      - **kind**: noun_phrase
+      - **evidence**:
+        - **type**: observable
+        - **factIndex**: 2
+        - **exactSourceFact**: Slices of strawberries are arranged on the white cake.
+        - **semanticReviewNoteVi**: Đã đối chiếu với chi tiết ảnh và nguồn câu; chỉ là cách diễn đạt gợi ý, không khẳng định đây là duy nhất một cách mô tả đúng.
+      - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+      - **claimClass**: visible
+      - **usageInThisImageVi**: Tính từ fresh nêu thực phẩm, không suy đoán hương vị hoặc ngày làm bánh.
+      - **groundedExampleSentence**: Slices of strawberries are arranged on the white cake.
+      - **activeRecall**:
+        - **promptVi**: Nhìn ảnh, diễn đạt bằng tiếng Anh ý: “dâu tây tươi”.
+        - **answer**: fresh strawberries
+        - **acceptableVariationPolicy**: Đáp án gợi ý, không dùng exact-match để bác bỏ cách diễn đạt đúng khác.
+      - **transferPromptVi**: Áp dụng cụm “fresh strawberries” vào một ảnh khác có bối cảnh phù hợp; nếu không có chi tiết tương ứng, không được tự bịa.
+  - **grammarInContext**:
+    - [1]
+      - **theoryRef**: present-continuous
+      - **title**: Present Continuous — hoạt động đang diễn ra
+      - **pattern**: S + am/is/are + V-ing
+      - **imageEvidenceRef**:
+        - **type**: observable
+        - **index**: 0
+      - **example**: A baker in a white jacket is decorating a round cake at a metal worktable.
+      - **focusText**: is decorating
+      - **useInThisPhotoVi**: Trong “A baker in a white jacket is decorating a round cake at a metal worktable.”, cụm “is decorating” gồm is + V-ing, dùng để mô tả hành động đang diễn ra tại thời điểm chụp. Học viên phải giữ cả trợ động từ và động từ V-ing; hình ảnh không cho biết người này thường làm việc đó hay không.
+      - **commonErrorVi**: Sai: thay “is decorating” bằng V nguyên mẫu hoặc bỏ is; chủ ngữ và is phải hòa hợp số ít/số nhiều, còn động từ chính giữ dạng V-ing.
+      - **activeRecall**:
+        - **prompt**: A baker in a white jacket ____ a round cake at a metal worktable.
+        - **answer**: is decorating
+        - **explanationVi**: Trong “A baker in a white jacket is decorating a round cake at a metal worktable.”, cụm “is decorating” gồm is + V-ing, dùng để mô tả hành động đang diễn ra tại thời điểm chụp. Học viên phải giữ cả trợ động từ và động từ V-ing; hình ảnh không cho biết người này thường làm việc đó hay không.
+      - **transferPromptVi**: Tạo một câu mới theo cấu trúc trên về bối cảnh khác; giữ nguyên ranh giới giữa quan sát và suy đoán.
+    - [2]
+      - **theoryRef**: place-prepositions
+      - **title**: Spatial prepositions — vị trí trong ảnh
+      - **pattern**: in / on / at / beside / behind / near / across + noun phrase
+      - **imageEvidenceRef**:
+        - **type**: observable
+        - **index**: 3
+      - **example**: Several other cakes are displayed on the worktable and a nearby stand.
+      - **focusText**: on
+      - **useInThisPhotoVi**: Trong câu nguồn, on chỉ quan hệ không gian giữa những đối tượng đang hiện diện trong ảnh. Dùng để tạo sơ đồ tiền cảnh, hậu cảnh, trái/phải; giới từ phải phù hợp vật thể thực sự.
+      - **commonErrorVi**: Không hoán đổi on, in, at hoặc beside/behind chỉ để có câu dài hơn.
+      - **activeRecall**:
+        - **prompt**: Several other cakes are displayed ____ the worktable and a nearby stand.
+        - **answer**: on
+        - **explanationVi**: Trong câu nguồn, on chỉ quan hệ không gian giữa những đối tượng đang hiện diện trong ảnh. Dùng để tạo sơ đồ tiền cảnh, hậu cảnh, trái/phải; giới từ phải phù hợp vật thể thực sự.
+      - **transferPromptVi**: Tạo một câu mới theo cấu trúc trên về bối cảnh khác; giữ nguyên ranh giới giữa quan sát và suy đoán.
+    - [3]
+      - **theoryRef**: possibility-modals
+      - **title**: Cautious inference — suy đoán có điều kiện
+      - **pattern**: S + may/might/could + base verb
+      - **imageEvidenceRef**:
+        - **type**: inference
+        - **index**: 0
+      - **example**: The cakes may be prepared for customers or a special occasion.
+      - **focusText**: may
+      - **useInThisPhotoVi**: Trong câu nguồn, may đánh dấu mức độ chắc chắn hạn chế: người học không thể nhìn thấy mục đích thật. Đánh dấu suy đoán về mục đích/quan hệ, không trình bày như sự thật đã nhìn thấy.
+      - **commonErrorVi**: Không dùng "may to + verb" hoặc nói chắc điều không thể nhìn thấy.
+      - **activeRecall**:
+        - **prompt**: The cakes ____ be prepared for customers or a special occasion.
+        - **answer**: may
+        - **explanationVi**: Trong câu nguồn, may đánh dấu mức độ chắc chắn hạn chế: người học không thể nhìn thấy mục đích thật. Đánh dấu suy đoán về mục đích/quan hệ, không trình bày như sự thật đã nhìn thấy.
+      - **transferPromptVi**: Tạo một câu mới theo cấu trúc trên về bối cảnh khác; giữ nguyên ranh giới giữa quan sát và suy đoán.
+    - [4]
+      - **theoryRef**: there-is-are
+      - **title**: There is/are — liệt kê chi tiết thực sự có trong ảnh
+      - **pattern**: There + is/are + noun phrase (+ place phrase)
+      - **imageEvidenceRef**:
+        - **type**: authored_model_grounded_in_visible_facts
+      - **example**: There are more cakes and baking tools on the worktop, and large ovens can be seen behind her.
+      - **focusText**: are
+      - **useInThisPhotoVi**: Dùng There is/are để đưa đối tượng mới vào mô tả. Phải chia is/are theo số ít/số nhiều của danh từ ngay phía sau.
+      - **commonErrorVi**: Không viết There have/There has với nghĩa có một vật ở vị trí nào đó.
+      - **activeRecall**:
+        - **prompt**: There ____ more cakes and baking tools on the worktop, and large ovens can be seen behind her.
+        - **answer**: are
+        - **explanationVi**: Dùng There is/are để đưa đối tượng mới vào mô tả. Phải chia is/are theo số ít/số nhiều của danh từ ngay phía sau.
+      - **transferPromptVi**: Tả một ảnh khác bằng câu There is/are có danh từ và vị trí cụ thể.
+  - **exam30SecondModel**:
+    - **text**: This photograph shows a baker decorating a strawberry cake in a kitchen. She is using a piping bag to add cream around the top of the cake. Several strawberries are placed on the surface. There are more cakes and baking tools on the worktop, and large ovens can be seen behind her. She seems to be adding the finishing touches to a cake.
+    - **wordCount**: 63
+    - **prepSeconds**: 45
+    - **responseSeconds**: 30
+    - **purpose**: one_possible_response_not_single_correct_answer
+    - **modelDisclosure**: after_first_take_or_explicit_skip
+  - **claimSafetyVi**: Không khẳng định bánh dành cho sinh nhật hoặc đơn hàng cụ thể.
+  - **independentSpeakingPlan**:
+    - [1]
+      - **move**: scene
+      - **instructionVi**: Nói 1 câu giới thiệu khung cảnh dựa vào những gì nhìn thấy.
+    - [2]
+      - **move**: main_action
+      - **instructionVi**: Nói 1–2 câu về người/vật và hành động chính bằng hiện tại tiếp diễn.
+    - [3]
+      - **move**: spatial_details
+      - **instructionVi**: Nói 1 câu làm rõ vị trí và một chi tiết phụ.
+    - [4]
+      - **move**: optional_inference
+      - **instructionVi**: Nếu còn thời gian, đưa ra 1 suy đoán dè dặt và không gán ý định chắc chắn.
+  - **retrievalPractice**:
+    - **observableVsInference**:
+      - **visible**: A baker in a white jacket is decorating a round cake at a metal worktable.
+      - **tentative**: The cakes may be prepared for customers or a special occasion.
+      - **questionVi**: Trong hai phát biểu, phát biểu nào chỉ là suy đoán?
+      - **answer**: tentative
+    - **sequenceAnswer**:
+      - scene
+      - main_action
+      - spatial_details
+      - optional_inference
+    - **rebuildPromptVi**: Nhìn lại ảnh 10 giây, sau đó nói mà không đọc bài mẫu.
+  - **transfer**:
+    - **taskVi**: Describe a different skilled worker decorating or finishing a product, using precise action verbs and distinguishing visible details from possible purposes.
+    - **successCriteriaVi**:
+      - Mô tả đúng chi tiết nhìn thấy
+      - Dùng ít nhất một hành động V-ing
+      - Dùng một cụm chỉ vị trí
+      - Không biến suy đoán thành sự thật
+  - **review**:
+    - **semanticTextStatus**: DRAFT_REQUIRES_ITEM_LEVEL_REVIEW
+    - **audioStatus**: BROWSER_TTS_OPTIONAL_NO_REFERENCED_AUDIO_REQUIRED
+    - **photoVisualStatus**: contact_sheet_plus_targeted_fullsize_revision; final_fullsize_item_signoff_pending
+    - **semanticAuditRound**: photo-image-corpus-2026-11-06-evidence-and-grammar-fix
+    - **semanticAuditScope**: 33 images contact-sheet visual cross-check; targeted full-size review for ambiguous claims; authored language anchors reviewed; not a claim of finished independent approval
+    - **semanticGraphSha256**: 4ab524fa2972935b5425975d2b95d0a06099706f567a60a54ee13bf6a3ff5a13
+- **taskRevision**: 3
+
+## Deep teaching V56
+
+- **version**: 1.0-draft-image-grounded
+- **assetId**: dp-expand-28-bakery-cake
+- **learningObjectiveVi**: Từ mô tả quan sát được đến 4–6 câu liên kết; sử dụng ngôn ngữ phù hợp ảnh, không học thuộc bài mẫu.
+- **observationChecklist**:
+  - [1]
+    - **factRef**: 0
+    - **claim**: A baker in a white jacket is decorating a round cake at a metal worktable.
+    - **status**: visible_observation_from_source
+    - **learnerQuestionVi**: Chỉ vào chi tiết trong ảnh chứng minh phát biểu này.
+  - [2]
+    - **factRef**: 1
+    - **claim**: She is squeezing a piping bag to add cream on top of the cake.
+    - **status**: visible_observation_from_source
+    - **learnerQuestionVi**: Chỉ vào chi tiết trong ảnh chứng minh phát biểu này.
+  - [3]
+    - **factRef**: 2
+    - **claim**: Slices of strawberries are arranged on the white cake.
+    - **status**: visible_observation_from_source
+    - **learnerQuestionVi**: Chỉ vào chi tiết trong ảnh chứng minh phát biểu này.
+  - [4]
+    - **factRef**: 3
+    - **claim**: Several other cakes are displayed on the worktable and a nearby stand.
+    - **status**: visible_observation_from_source
+    - **learnerQuestionVi**: Chỉ vào chi tiết trong ảnh chứng minh phát biểu này.
+  - [5]
+    - **factRef**: 4
+    - **claim**: Large baking ovens and shelves are visible behind her.
+    - **status**: visible_observation_from_source
+    - **learnerQuestionVi**: Chỉ vào chi tiết trong ảnh chứng minh phát biểu này.
+- **cautiousInferenceChecklist**:
+  - [1]
+    - **inferenceRef**: 0
+    - **claim**: The cakes may be prepared for customers or a special occasion.
+    - **learnerQuestionVi**: Thông tin nào chỉ là suy đoán? Hãy dùng may/might/seem.
+- **vocabularyAndCollocations**:
+  - [1]
+    - **id**: dp-expand-28-bakery-cake:lex:01
+    - **phrase**: decorate a cake
+    - **meaningVi**: trang trí bánh
+    - **kind**: collocation
+    - **evidence**:
+      - **type**: observable
+      - **factIndex**: 0
+      - **exactSourceFact**: A baker in a white jacket is decorating a round cake at a metal worktable.
+      - **semanticReviewNoteVi**: Đã đối chiếu với chi tiết ảnh và nguồn câu; chỉ là cách diễn đạt gợi ý, không khẳng định đây là duy nhất một cách mô tả đúng.
+    - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+    - **claimClass**: visible
+    - **usageInThisImageVi**: Decorate là khâu hoàn thiện mặt bánh, không phải bake trong lò.
+    - **groundedExampleSentence**: A baker in a white jacket is decorating a round cake at a metal worktable.
+    - **activeRecall**:
+      - **promptVi**: Nhìn ảnh, diễn đạt bằng tiếng Anh ý: “trang trí bánh”.
+      - **answer**: decorate a cake
+      - **acceptableVariationPolicy**: Đáp án gợi ý, không dùng exact-match để bác bỏ cách diễn đạt đúng khác.
+    - **transferPromptVi**: Áp dụng cụm “decorate a cake” vào một ảnh khác có bối cảnh phù hợp; nếu không có chi tiết tương ứng, không được tự bịa.
+  - [2]
+    - **id**: dp-expand-28-bakery-cake:lex:02
+    - **phrase**: piping bag
+    - **meaningVi**: túi bắt kem
+    - **kind**: noun_phrase
+    - **evidence**:
+      - **type**: observable
+      - **factIndex**: 1
+      - **exactSourceFact**: She is squeezing a piping bag to add cream on top of the cake.
+      - **semanticReviewNoteVi**: Đã đối chiếu với chi tiết ảnh và nguồn câu; chỉ là cách diễn đạt gợi ý, không khẳng định đây là duy nhất một cách mô tả đúng.
+    - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+    - **claimClass**: visible
+    - **usageInThisImageVi**: Piping bag là túi có đầu vòi dùng tạo hoa văn kem.
+    - **groundedExampleSentence**: She is squeezing a piping bag to add cream on top of the cake.
+    - **activeRecall**:
+      - **promptVi**: Nhìn ảnh, diễn đạt bằng tiếng Anh ý: “túi bắt kem”.
+      - **answer**: piping bag
+      - **acceptableVariationPolicy**: Đáp án gợi ý, không dùng exact-match để bác bỏ cách diễn đạt đúng khác.
+    - **transferPromptVi**: Áp dụng cụm “piping bag” vào một ảnh khác có bối cảnh phù hợp; nếu không có chi tiết tương ứng, không được tự bịa.
+  - [3]
+    - **id**: dp-expand-28-bakery-cake:lex:03
+    - **phrase**: pipe cream onto a cake
+    - **meaningVi**: bắt kem lên mặt bánh
+    - **kind**: collocation
+    - **evidence**:
+      - **type**: observable
+      - **factIndex**: 1
+      - **exactSourceFact**: She is squeezing a piping bag to add cream on top of the cake.
+      - **semanticReviewNoteVi**: Đã đối chiếu với chi tiết ảnh và nguồn câu; chỉ là cách diễn đạt gợi ý, không khẳng định đây là duy nhất một cách mô tả đúng.
+    - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+    - **claimClass**: visible
+    - **usageInThisImageVi**: Pipe là động từ chuyên ngành dùng túi kem tạo đường/nụ kem.
+    - **groundedExampleSentence**: She is squeezing a piping bag to add cream on top of the cake.
+    - **activeRecall**:
+      - **promptVi**: Nhìn ảnh, diễn đạt bằng tiếng Anh ý: “bắt kem lên mặt bánh”.
+      - **answer**: pipe cream onto a cake
+      - **acceptableVariationPolicy**: Đáp án gợi ý, không dùng exact-match để bác bỏ cách diễn đạt đúng khác.
+    - **transferPromptVi**: Áp dụng cụm “pipe cream onto a cake” vào một ảnh khác có bối cảnh phù hợp; nếu không có chi tiết tương ứng, không được tự bịa.
+  - [4]
+    - **id**: dp-expand-28-bakery-cake:lex:04
+    - **phrase**: stainless-steel worktop
+    - **meaningVi**: bàn thao tác bằng thép không gỉ
+    - **kind**: noun_phrase
+    - **evidence**:
+      - **type**: observable
+      - **factIndex**: 0
+      - **exactSourceFact**: A baker in a white jacket is decorating a round cake at a metal worktable.
+      - **semanticReviewNoteVi**: Đã đối chiếu với chi tiết ảnh và nguồn câu; chỉ là cách diễn đạt gợi ý, không khẳng định đây là duy nhất một cách mô tả đúng.
+    - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+    - **claimClass**: visible
+    - **usageInThisImageVi**: Worktop nêu bề mặt đặt dụng cụ và bánh.
+    - **groundedExampleSentence**: A baker in a white jacket is decorating a round cake at a metal worktable.
+    - **activeRecall**:
+      - **promptVi**: Nhìn ảnh, diễn đạt bằng tiếng Anh ý: “bàn thao tác bằng thép không gỉ”.
+      - **answer**: stainless-steel worktop
+      - **acceptableVariationPolicy**: Đáp án gợi ý, không dùng exact-match để bác bỏ cách diễn đạt đúng khác.
+    - **transferPromptVi**: Áp dụng cụm “stainless-steel worktop” vào một ảnh khác có bối cảnh phù hợp; nếu không có chi tiết tương ứng, không được tự bịa.
+  - [5]
+    - **id**: dp-expand-28-bakery-cake:lex:05
+    - **phrase**: fresh strawberries
+    - **meaningVi**: dâu tây tươi
+    - **kind**: noun_phrase
+    - **evidence**:
+      - **type**: observable
+      - **factIndex**: 2
+      - **exactSourceFact**: Slices of strawberries are arranged on the white cake.
+      - **semanticReviewNoteVi**: Đã đối chiếu với chi tiết ảnh và nguồn câu; chỉ là cách diễn đạt gợi ý, không khẳng định đây là duy nhất một cách mô tả đúng.
+    - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+    - **claimClass**: visible
+    - **usageInThisImageVi**: Tính từ fresh nêu thực phẩm, không suy đoán hương vị hoặc ngày làm bánh.
+    - **groundedExampleSentence**: Slices of strawberries are arranged on the white cake.
+    - **activeRecall**:
+      - **promptVi**: Nhìn ảnh, diễn đạt bằng tiếng Anh ý: “dâu tây tươi”.
+      - **answer**: fresh strawberries
+      - **acceptableVariationPolicy**: Đáp án gợi ý, không dùng exact-match để bác bỏ cách diễn đạt đúng khác.
+    - **transferPromptVi**: Áp dụng cụm “fresh strawberries” vào một ảnh khác có bối cảnh phù hợp; nếu không có chi tiết tương ứng, không được tự bịa.
+- **grammarInContext**:
+  - [1]
+    - **theoryRef**: present-continuous
+    - **title**: Present Continuous — hoạt động đang diễn ra
+    - **pattern**: S + am/is/are + V-ing
+    - **imageEvidenceRef**:
+      - **type**: observable
+      - **index**: 0
+    - **example**: A baker in a white jacket is decorating a round cake at a metal worktable.
+    - **focusText**: is decorating
+    - **useInThisPhotoVi**: Trong “A baker in a white jacket is decorating a round cake at a metal worktable.”, cụm “is decorating” gồm is + V-ing, dùng để mô tả hành động đang diễn ra tại thời điểm chụp. Học viên phải giữ cả trợ động từ và động từ V-ing; hình ảnh không cho biết người này thường làm việc đó hay không.
+    - **commonErrorVi**: Sai: thay “is decorating” bằng V nguyên mẫu hoặc bỏ is; chủ ngữ và is phải hòa hợp số ít/số nhiều, còn động từ chính giữ dạng V-ing.
+    - **activeRecall**:
+      - **prompt**: A baker in a white jacket ____ a round cake at a metal worktable.
+      - **answer**: is decorating
+      - **explanationVi**: Trong “A baker in a white jacket is decorating a round cake at a metal worktable.”, cụm “is decorating” gồm is + V-ing, dùng để mô tả hành động đang diễn ra tại thời điểm chụp. Học viên phải giữ cả trợ động từ và động từ V-ing; hình ảnh không cho biết người này thường làm việc đó hay không.
+    - **transferPromptVi**: Tạo một câu mới theo cấu trúc trên về bối cảnh khác; giữ nguyên ranh giới giữa quan sát và suy đoán.
+  - [2]
+    - **theoryRef**: place-prepositions
+    - **title**: Spatial prepositions — vị trí trong ảnh
+    - **pattern**: in / on / at / beside / behind / near / across + noun phrase
+    - **imageEvidenceRef**:
+      - **type**: observable
+      - **index**: 3
+    - **example**: Several other cakes are displayed on the worktable and a nearby stand.
+    - **focusText**: on
+    - **useInThisPhotoVi**: Trong câu nguồn, on chỉ quan hệ không gian giữa những đối tượng đang hiện diện trong ảnh. Dùng để tạo sơ đồ tiền cảnh, hậu cảnh, trái/phải; giới từ phải phù hợp vật thể thực sự.
+    - **commonErrorVi**: Không hoán đổi on, in, at hoặc beside/behind chỉ để có câu dài hơn.
+    - **activeRecall**:
+      - **prompt**: Several other cakes are displayed ____ the worktable and a nearby stand.
+      - **answer**: on
+      - **explanationVi**: Trong câu nguồn, on chỉ quan hệ không gian giữa những đối tượng đang hiện diện trong ảnh. Dùng để tạo sơ đồ tiền cảnh, hậu cảnh, trái/phải; giới từ phải phù hợp vật thể thực sự.
+    - **transferPromptVi**: Tạo một câu mới theo cấu trúc trên về bối cảnh khác; giữ nguyên ranh giới giữa quan sát và suy đoán.
+  - [3]
+    - **theoryRef**: possibility-modals
+    - **title**: Cautious inference — suy đoán có điều kiện
+    - **pattern**: S + may/might/could + base verb
+    - **imageEvidenceRef**:
+      - **type**: inference
+      - **index**: 0
+    - **example**: The cakes may be prepared for customers or a special occasion.
+    - **focusText**: may
+    - **useInThisPhotoVi**: Trong câu nguồn, may đánh dấu mức độ chắc chắn hạn chế: người học không thể nhìn thấy mục đích thật. Đánh dấu suy đoán về mục đích/quan hệ, không trình bày như sự thật đã nhìn thấy.
+    - **commonErrorVi**: Không dùng "may to + verb" hoặc nói chắc điều không thể nhìn thấy.
+    - **activeRecall**:
+      - **prompt**: The cakes ____ be prepared for customers or a special occasion.
+      - **answer**: may
+      - **explanationVi**: Trong câu nguồn, may đánh dấu mức độ chắc chắn hạn chế: người học không thể nhìn thấy mục đích thật. Đánh dấu suy đoán về mục đích/quan hệ, không trình bày như sự thật đã nhìn thấy.
+    - **transferPromptVi**: Tạo một câu mới theo cấu trúc trên về bối cảnh khác; giữ nguyên ranh giới giữa quan sát và suy đoán.
+  - [4]
+    - **theoryRef**: there-is-are
+    - **title**: There is/are — liệt kê chi tiết thực sự có trong ảnh
+    - **pattern**: There + is/are + noun phrase (+ place phrase)
+    - **imageEvidenceRef**:
+      - **type**: authored_model_grounded_in_visible_facts
+    - **example**: There are more cakes and baking tools on the worktop, and large ovens can be seen behind her.
+    - **focusText**: are
+    - **useInThisPhotoVi**: Dùng There is/are để đưa đối tượng mới vào mô tả. Phải chia is/are theo số ít/số nhiều của danh từ ngay phía sau.
+    - **commonErrorVi**: Không viết There have/There has với nghĩa có một vật ở vị trí nào đó.
+    - **activeRecall**:
+      - **prompt**: There ____ more cakes and baking tools on the worktop, and large ovens can be seen behind her.
+      - **answer**: are
+      - **explanationVi**: Dùng There is/are để đưa đối tượng mới vào mô tả. Phải chia is/are theo số ít/số nhiều của danh từ ngay phía sau.
+    - **transferPromptVi**: Tả một ảnh khác bằng câu There is/are có danh từ và vị trí cụ thể.
+- **exam30SecondModel**:
+  - **text**: This photograph shows a baker decorating a strawberry cake in a kitchen. She is using a piping bag to add cream around the top of the cake. Several strawberries are placed on the surface. There are more cakes and baking tools on the worktop, and large ovens can be seen behind her. She seems to be adding the finishing touches to a cake.
+  - **wordCount**: 63
+  - **prepSeconds**: 45
+  - **responseSeconds**: 30
+  - **purpose**: one_possible_response_not_single_correct_answer
+  - **modelDisclosure**: after_first_take_or_explicit_skip
+- **claimSafetyVi**: Không khẳng định bánh dành cho sinh nhật hoặc đơn hàng cụ thể.
+- **independentSpeakingPlan**:
+  - [1]
+    - **move**: scene
+    - **instructionVi**: Nói 1 câu giới thiệu khung cảnh dựa vào những gì nhìn thấy.
+  - [2]
+    - **move**: main_action
+    - **instructionVi**: Nói 1–2 câu về người/vật và hành động chính bằng hiện tại tiếp diễn.
+  - [3]
+    - **move**: spatial_details
+    - **instructionVi**: Nói 1 câu làm rõ vị trí và một chi tiết phụ.
+  - [4]
+    - **move**: optional_inference
+    - **instructionVi**: Nếu còn thời gian, đưa ra 1 suy đoán dè dặt và không gán ý định chắc chắn.
+- **retrievalPractice**:
+  - **observableVsInference**:
+    - **visible**: A baker in a white jacket is decorating a round cake at a metal worktable.
+    - **tentative**: The cakes may be prepared for customers or a special occasion.
+    - **questionVi**: Trong hai phát biểu, phát biểu nào chỉ là suy đoán?
+    - **answer**: tentative
+  - **sequenceAnswer**:
+    - scene
+    - main_action
+    - spatial_details
+    - optional_inference
+  - **rebuildPromptVi**: Nhìn lại ảnh 10 giây, sau đó nói mà không đọc bài mẫu.
+- **transfer**:
+  - **taskVi**: Describe a different skilled worker decorating or finishing a product, using precise action verbs and distinguishing visible details from possible purposes.
+  - **successCriteriaVi**:
+    - Mô tả đúng chi tiết nhìn thấy
+    - Dùng ít nhất một hành động V-ing
+    - Dùng một cụm chỉ vị trí
+    - Không biến suy đoán thành sự thật
+- **review**:
+  - **semanticTextStatus**: DRAFT_REQUIRES_ITEM_LEVEL_REVIEW
+  - **audioStatus**: BROWSER_TTS_OPTIONAL_NO_REFERENCED_AUDIO_REQUIRED
+  - **photoVisualStatus**: contact_sheet_plus_targeted_fullsize_revision; final_fullsize_item_signoff_pending
+  - **semanticAuditRound**: photo-image-corpus-2026-11-06-evidence-and-grammar-fix
+  - **semanticAuditScope**: 33 images contact-sheet visual cross-check; targeted full-size review for ambiguous claims; authored language anchors reviewed; not a claim of finished independent approval
+  - **semanticGraphSha256**: 4ab524fa2972935b5425975d2b95d0a06099706f567a60a54ee13bf6a3ff5a13

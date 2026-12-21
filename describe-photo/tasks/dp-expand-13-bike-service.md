@@ -1,0 +1,582 @@
+# dp-expand-13-bike-service — Repairing a Bicycle in a Workshop
+
+- **Dạng bài:** Describe a photo
+- **Level:** B1 · **Topic:** customer-service · **Status:** draft · **Revision:** 3
+- **Timing (giây):** {'learn': 0, 'practice': 55, 'challenge': 30, 'prep': 45}
+
+![A mechanic is kneeling beside a raised bicycle. He is working near the bicycle wheel.](../photos/dp-expand-13-bike-service.jpg)
+
+## Alt text
+
+A mechanic is kneeling beside a raised bicycle. He is working near the bicycle wheel.
+
+## Observable facts (theo dữ liệu)
+
+- A mechanic is kneeling beside a raised bicycle.
+- He is working near the bicycle wheel.
+- A customer is standing nearby and watching.
+- Many tyres and bicycle parts are hanging on the wall.
+- Tools are arranged on a pegboard above a workbench.
+
+## Possible inferences (theo dữ liệu)
+
+- The customer may be waiting for the bicycle to be repaired.
+
+## Prompt
+
+Describe this photograph. Begin with the overall scene; explain visible actions and positions before making any cautious inference.
+
+## Pedagogy (trong catalog)
+
+- **grammarRefs**:
+  - present-continuous
+  - there-is-are
+  - possibility-modals
+- **analysisPrompt**: Start with what is clearly visible. Locate the main subjects, describe their actions and positions, and mark uncertain interpretations with may/might/seem.
+- **sentenceFrames**:
+  - The photograph shows ...
+  - In the foreground, ...
+  - On the left/right, ...
+  - In the background, ...
+  - They may be ...
+
+## Transfer prompt
+
+Describe another image with a different setting but the same sequence: overview, subjects, actions, spatial details, then cautious inference.
+
+## Photo teaching (pilotPhotoTeaching)
+
+- **taskId**: dp-expand-13-bike-service
+- **reviewStatus**: draft
+- **descriptionSequence**:
+  - overall
+  - main_subject
+  - visible_actions
+  - spatial_details
+  - secondary_details
+  - cautious_inference
+- **observableFacts**:
+  - A mechanic is kneeling beside a raised bicycle.
+  - He is working near the bicycle wheel.
+  - A customer is standing nearby and watching.
+  - Many tyres and bicycle parts are hanging on the wall.
+  - Tools are arranged on a pegboard above a workbench.
+- **possibleInferences**:
+  - The customer may be waiting for the bicycle to be repaired.
+- **guidedQuestions**:
+  - What tools and spare parts show that this is a bicycle workshop?
+  - What is the mechanic doing near the wheel?
+  - Where is the customer standing?
+  - How are the bicycles and tyres arranged around the room?
+  - Can you tell what is wrong with the bicycle just from the image?
+- **vocabularyTargets**:
+  - repair shop
+  - work on a wheel
+  - spare tyres
+  - workbench
+- **grammarRefs**:
+  - present-continuous
+  - there-is-are
+  - possibility-modals
+- **referenceDescription**: The picture shows the inside of a bicycle repair shop. A mechanic is kneeling next to a bicycle and working on one of its wheels. A customer is standing beside him and watching. There are spare tyres, tools and other bicycles around the workshop. The customer may be waiting for the repair to be completed.
+- **evidencePolicy**: Keep visible observation distinct from interpretation; never invent names, destinations or private intentions.
+- **learnerActivities**:
+  - label-observable-facts
+  - order-description-moves
+  - select-language-frames
+  - record-first-take
+  - record-second-take
+  - describe-new-context
+- **transferPrompt**: Describe another repair workshop photo using technical object names only when they are visually identifiable.
+- **referencePurpose**: Illustration of one defensible overall→actions→positions→details→hedged inference sequence; other accurate descriptions are acceptable.
+- **observationVsInferenceDrill**:
+  - **visibleClaims**:
+    - A mechanic is kneeling beside a raised bicycle.
+    - He is working near the bicycle wheel.
+    - A customer is standing nearby and watching.
+    - Many tyres and bicycle parts are hanging on the wall.
+    - Tools are arranged on a pegboard above a workbench.
+  - **tentativeClaims**:
+    - The customer may be waiting for the bicycle to be repaired.
+  - **feedbackRule**: An unsupported conclusion must be reframed with may/might/could, not taught as certain fact.
+- **languageFunctions**:
+  - locate-the-scene
+  - identify-main-subject
+  - describe-actions
+  - position-and-details
+  - hedge-inference
+- **descriptionRehearsal**:
+  - [1]
+    - **step**: overview
+    - **prompt**: State the place or overall scene using only visible evidence.
+  - [2]
+    - **step**: main-action
+    - **prompt**: Use the present continuous for visible ongoing activity.
+  - [3]
+    - **step**: spatial-detail
+    - **prompt**: Add precise foreground/background and place expressions.
+  - [4]
+    - **step**: inference
+    - **prompt**: If useful, include one inference with may, might, could or seems; explain that it is uncertain.
+  - [5]
+    - **step**: independent-take
+    - **prompt**: Describe the photo in your own words without reading the model.
+- **modelDisclosure**: after-independent-first-attempt-or-recorded-skip
+- **wordCountModel**: 55
+- **deepLanguage**:
+  - **version**: 1.0-draft-image-grounded
+  - **assetId**: dp-expand-13-bike-service
+  - **learningObjectiveVi**: Từ mô tả quan sát được đến 4–6 câu liên kết; sử dụng ngôn ngữ phù hợp ảnh, không học thuộc bài mẫu.
+  - **observationChecklist**:
+    - [1]
+      - **factRef**: 0
+      - **claim**: A mechanic is kneeling beside a raised bicycle.
+      - **status**: visible_observation_from_source
+      - **learnerQuestionVi**: Chỉ vào chi tiết trong ảnh chứng minh phát biểu này.
+    - [2]
+      - **factRef**: 1
+      - **claim**: He is working near the bicycle wheel.
+      - **status**: visible_observation_from_source
+      - **learnerQuestionVi**: Chỉ vào chi tiết trong ảnh chứng minh phát biểu này.
+    - [3]
+      - **factRef**: 2
+      - **claim**: A customer is standing nearby and watching.
+      - **status**: visible_observation_from_source
+      - **learnerQuestionVi**: Chỉ vào chi tiết trong ảnh chứng minh phát biểu này.
+    - [4]
+      - **factRef**: 3
+      - **claim**: Many tyres and bicycle parts are hanging on the wall.
+      - **status**: visible_observation_from_source
+      - **learnerQuestionVi**: Chỉ vào chi tiết trong ảnh chứng minh phát biểu này.
+    - [5]
+      - **factRef**: 4
+      - **claim**: Tools are arranged on a pegboard above a workbench.
+      - **status**: visible_observation_from_source
+      - **learnerQuestionVi**: Chỉ vào chi tiết trong ảnh chứng minh phát biểu này.
+  - **cautiousInferenceChecklist**:
+    - [1]
+      - **inferenceRef**: 0
+      - **claim**: The customer may be waiting for the bicycle to be repaired.
+      - **learnerQuestionVi**: Thông tin nào chỉ là suy đoán? Hãy dùng may/might/seem.
+  - **vocabularyAndCollocations**:
+    - [1]
+      - **id**: dp-expand-13-bike-service:lex:01
+      - **phrase**: repair a bicycle
+      - **meaningVi**: sửa xe đạp
+      - **kind**: collocation
+      - **evidence**:
+        - **type**: observable
+        - **factIndex**: 0
+        - **exactSourceFact**: A mechanic is kneeling beside a raised bicycle.
+        - **semanticReviewNoteVi**: Đã đối chiếu với chi tiết ảnh và nguồn câu; chỉ là cách diễn đạt gợi ý, không khẳng định đây là duy nhất một cách mô tả đúng.
+      - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+      - **claimClass**: visible
+      - **usageInThisImageVi**: Repair diễn tả việc khắc phục hỏng hóc, khác với clean a bicycle.
+      - **groundedExampleSentence**: A mechanic is kneeling beside a raised bicycle.
+      - **activeRecall**:
+        - **promptVi**: Nhìn ảnh, diễn đạt bằng tiếng Anh ý: “sửa xe đạp”.
+        - **answer**: repair a bicycle
+        - **acceptableVariationPolicy**: Đáp án gợi ý, không dùng exact-match để bác bỏ cách diễn đạt đúng khác.
+      - **transferPromptVi**: Áp dụng cụm “repair a bicycle” vào một ảnh khác có bối cảnh phù hợp; nếu không có chi tiết tương ứng, không được tự bịa.
+    - [2]
+      - **id**: dp-expand-13-bike-service:lex:02
+      - **phrase**: work on a wheel
+      - **meaningVi**: thao tác ở bánh xe
+      - **kind**: action_chunk
+      - **evidence**:
+        - **type**: observable
+        - **factIndex**: 1
+        - **exactSourceFact**: He is working near the bicycle wheel.
+        - **semanticReviewNoteVi**: Đã đối chiếu với chi tiết ảnh và nguồn câu; chỉ là cách diễn đạt gợi ý, không khẳng định đây là duy nhất một cách mô tả đúng.
+      - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+      - **claimClass**: visible
+      - **usageInThisImageVi**: Work on nhấn mạnh khu vực đang sửa mà không suy đoán bộ phận hỏng.
+      - **groundedExampleSentence**: He is working near the bicycle wheel.
+      - **activeRecall**:
+        - **promptVi**: Nhìn ảnh, diễn đạt bằng tiếng Anh ý: “thao tác ở bánh xe”.
+        - **answer**: work on a wheel
+        - **acceptableVariationPolicy**: Đáp án gợi ý, không dùng exact-match để bác bỏ cách diễn đạt đúng khác.
+      - **transferPromptVi**: Áp dụng cụm “work on a wheel” vào một ảnh khác có bối cảnh phù hợp; nếu không có chi tiết tương ứng, không được tự bịa.
+    - [3]
+      - **id**: dp-expand-13-bike-service:lex:03
+      - **phrase**: bike repair stand
+      - **meaningVi**: giá đỡ sửa xe
+      - **kind**: noun_phrase
+      - **evidence**:
+        - **type**: observable
+        - **factIndex**: 0
+        - **exactSourceFact**: A mechanic is kneeling beside a raised bicycle.
+        - **semanticReviewNoteVi**: Đã đối chiếu với chi tiết ảnh và nguồn câu; chỉ là cách diễn đạt gợi ý, không khẳng định đây là duy nhất một cách mô tả đúng.
+      - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+      - **claimClass**: visible
+      - **usageInThisImageVi**: Stand giúp giữ xe nâng lên so với nền.
+      - **groundedExampleSentence**: A mechanic is kneeling beside a raised bicycle.
+      - **activeRecall**:
+        - **promptVi**: Nhìn ảnh, diễn đạt bằng tiếng Anh ý: “giá đỡ sửa xe”.
+        - **answer**: bike repair stand
+        - **acceptableVariationPolicy**: Đáp án gợi ý, không dùng exact-match để bác bỏ cách diễn đạt đúng khác.
+      - **transferPromptVi**: Áp dụng cụm “bike repair stand” vào một ảnh khác có bối cảnh phù hợp; nếu không có chi tiết tương ứng, không được tự bịa.
+    - [4]
+      - **id**: dp-expand-13-bike-service:lex:04
+      - **phrase**: watch the mechanic
+      - **meaningVi**: quan sát người thợ
+      - **kind**: action_chunk
+      - **evidence**:
+        - **type**: observable
+        - **factIndex**: 2
+        - **exactSourceFact**: A customer is standing nearby and watching.
+        - **semanticReviewNoteVi**: Đã đối chiếu với chi tiết ảnh và nguồn câu; chỉ là cách diễn đạt gợi ý, không khẳng định đây là duy nhất một cách mô tả đúng.
+      - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+      - **claimClass**: visible
+      - **usageInThisImageVi**: Watch + tân ngữ trực tiếp; mô tả vị trí người khách đứng bên cạnh.
+      - **groundedExampleSentence**: A customer is standing nearby and watching.
+      - **activeRecall**:
+        - **promptVi**: Nhìn ảnh, diễn đạt bằng tiếng Anh ý: “quan sát người thợ”.
+        - **answer**: watch the mechanic
+        - **acceptableVariationPolicy**: Đáp án gợi ý, không dùng exact-match để bác bỏ cách diễn đạt đúng khác.
+      - **transferPromptVi**: Áp dụng cụm “watch the mechanic” vào một ảnh khác có bối cảnh phù hợp; nếu không có chi tiết tương ứng, không được tự bịa.
+    - [5]
+      - **id**: dp-expand-13-bike-service:lex:05
+      - **phrase**: tools on a pegboard
+      - **meaningVi**: dụng cụ trên bảng treo
+      - **kind**: noun_phrase
+      - **evidence**:
+        - **type**: observable
+        - **factIndex**: 4
+        - **exactSourceFact**: Tools are arranged on a pegboard above a workbench.
+        - **semanticReviewNoteVi**: Đã đối chiếu với chi tiết ảnh và nguồn câu; chỉ là cách diễn đạt gợi ý, không khẳng định đây là duy nhất một cách mô tả đúng.
+      - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+      - **claimClass**: visible
+      - **usageInThisImageVi**: Pegboard là bảng đục lỗ để treo đồ nghề, khác với bookshelf.
+      - **groundedExampleSentence**: Tools are arranged on a pegboard above a workbench.
+      - **activeRecall**:
+        - **promptVi**: Nhìn ảnh, diễn đạt bằng tiếng Anh ý: “dụng cụ trên bảng treo”.
+        - **answer**: tools on a pegboard
+        - **acceptableVariationPolicy**: Đáp án gợi ý, không dùng exact-match để bác bỏ cách diễn đạt đúng khác.
+      - **transferPromptVi**: Áp dụng cụm “tools on a pegboard” vào một ảnh khác có bối cảnh phù hợp; nếu không có chi tiết tương ứng, không được tự bịa.
+  - **grammarInContext**:
+    - [1]
+      - **theoryRef**: present-continuous
+      - **title**: Present Continuous — hoạt động đang diễn ra
+      - **pattern**: S + am/is/are + V-ing
+      - **imageEvidenceRef**:
+        - **type**: observable
+        - **index**: 0
+      - **example**: A mechanic is kneeling beside a raised bicycle.
+      - **focusText**: is kneeling
+      - **useInThisPhotoVi**: Trong “A mechanic is kneeling beside a raised bicycle.”, cụm “is kneeling” gồm is + V-ing, dùng để mô tả hành động đang diễn ra tại thời điểm chụp. Học viên phải giữ cả trợ động từ và động từ V-ing; hình ảnh không cho biết người này thường làm việc đó hay không.
+      - **commonErrorVi**: Sai: thay “is kneeling” bằng V nguyên mẫu hoặc bỏ is; chủ ngữ và is phải hòa hợp số ít/số nhiều, còn động từ chính giữ dạng V-ing.
+      - **activeRecall**:
+        - **prompt**: A mechanic ____ beside a raised bicycle.
+        - **answer**: is kneeling
+        - **explanationVi**: Trong “A mechanic is kneeling beside a raised bicycle.”, cụm “is kneeling” gồm is + V-ing, dùng để mô tả hành động đang diễn ra tại thời điểm chụp. Học viên phải giữ cả trợ động từ và động từ V-ing; hình ảnh không cho biết người này thường làm việc đó hay không.
+      - **transferPromptVi**: Tạo một câu mới theo cấu trúc trên về bối cảnh khác; giữ nguyên ranh giới giữa quan sát và suy đoán.
+    - [2]
+      - **theoryRef**: place-prepositions
+      - **title**: Spatial prepositions — vị trí trong ảnh
+      - **pattern**: in / on / at / beside / behind / near / across + noun phrase
+      - **imageEvidenceRef**:
+        - **type**: observable
+        - **index**: 0
+      - **example**: A mechanic is kneeling beside a raised bicycle.
+      - **focusText**: beside
+      - **useInThisPhotoVi**: Trong câu “A mechanic is kneeling beside a raised bicycle.”, giới từ “beside” tạo ra một quan hệ vị trí cụ thể, không phải mô tả trang phục hoặc một trạng từ đứng riêng. Hãy xác định chính xác hai thực thể mà giới từ liên kết trước khi chuyển sang ảnh khác.
+      - **commonErrorVi**: Không dùng nearby như một giới từ trước danh từ; in a shirt/coat chỉ mô tả trang phục, không chứng minh vị trí không gian.
+      - **activeRecall**:
+        - **prompt**: A mechanic is kneeling ____ a raised bicycle.
+        - **answer**: beside
+        - **explanationVi**: Trong câu “A mechanic is kneeling beside a raised bicycle.”, giới từ “beside” tạo ra một quan hệ vị trí cụ thể, không phải mô tả trang phục hoặc một trạng từ đứng riêng. Hãy xác định chính xác hai thực thể mà giới từ liên kết trước khi chuyển sang ảnh khác.
+      - **transferPromptVi**: Tạo một câu mới theo cấu trúc trên về bối cảnh khác; giữ nguyên ranh giới giữa quan sát và suy đoán.
+    - [3]
+      - **theoryRef**: possibility-modals
+      - **title**: Cautious inference — suy đoán có điều kiện
+      - **pattern**: S + may/might/could + base verb
+      - **imageEvidenceRef**:
+        - **type**: inference
+        - **index**: 0
+      - **example**: The customer may be waiting for the bicycle to be repaired.
+      - **focusText**: may
+      - **useInThisPhotoVi**: Trong câu nguồn, may đánh dấu mức độ chắc chắn hạn chế: người học không thể nhìn thấy mục đích thật. Đánh dấu suy đoán về mục đích/quan hệ, không trình bày như sự thật đã nhìn thấy.
+      - **commonErrorVi**: Không dùng "may to + verb" hoặc nói chắc điều không thể nhìn thấy.
+      - **activeRecall**:
+        - **prompt**: The customer ____ be waiting for the bicycle to be repaired.
+        - **answer**: may
+        - **explanationVi**: Trong câu nguồn, may đánh dấu mức độ chắc chắn hạn chế: người học không thể nhìn thấy mục đích thật. Đánh dấu suy đoán về mục đích/quan hệ, không trình bày như sự thật đã nhìn thấy.
+      - **transferPromptVi**: Tạo một câu mới theo cấu trúc trên về bối cảnh khác; giữ nguyên ranh giới giữa quan sát và suy đoán.
+  - **exam30SecondModel**:
+    - **text**: This photo shows a bicycle repair shop. A mechanic is kneeling beside a bicycle and working near its wheel. A customer is standing nearby and watching. Several tyres, spare parts and tools are hanging on the wall. The mechanic appears to be examining the bicycle wheel while the customer watches.
+    - **wordCount**: 50
+    - **prepSeconds**: 45
+    - **responseSeconds**: 30
+    - **purpose**: one_possible_response_not_single_correct_answer
+    - **modelDisclosure**: after_first_take_or_explicit_skip
+  - **claimSafetyVi**: Không khẳng định bánh xe bị thủng hoặc người khách đã trả tiền sửa chữa.
+  - **independentSpeakingPlan**:
+    - [1]
+      - **move**: scene
+      - **instructionVi**: Nói 1 câu giới thiệu khung cảnh dựa vào những gì nhìn thấy.
+    - [2]
+      - **move**: main_action
+      - **instructionVi**: Nói 1–2 câu về người/vật và hành động chính bằng hiện tại tiếp diễn.
+    - [3]
+      - **move**: spatial_details
+      - **instructionVi**: Nói 1 câu làm rõ vị trí và một chi tiết phụ.
+    - [4]
+      - **move**: optional_inference
+      - **instructionVi**: Nếu còn thời gian, đưa ra 1 suy đoán dè dặt và không gán ý định chắc chắn.
+  - **retrievalPractice**:
+    - **observableVsInference**:
+      - **visible**: A mechanic is kneeling beside a raised bicycle.
+      - **tentative**: The customer may be waiting for the bicycle to be repaired.
+      - **questionVi**: Trong hai phát biểu, phát biểu nào chỉ là suy đoán?
+      - **answer**: tentative
+    - **sequenceAnswer**:
+      - scene
+      - main_action
+      - spatial_details
+      - optional_inference
+    - **rebuildPromptVi**: Nhìn lại ảnh 10 giây, sau đó nói mà không đọc bài mẫu.
+  - **transfer**:
+    - **taskVi**: Describe another repair workshop photo using technical object names only when they are visually identifiable.
+    - **successCriteriaVi**:
+      - Mô tả đúng chi tiết nhìn thấy
+      - Dùng ít nhất một hành động V-ing
+      - Dùng một cụm chỉ vị trí
+      - Không biến suy đoán thành sự thật
+  - **review**:
+    - **semanticTextStatus**: DRAFT_REQUIRES_ITEM_LEVEL_REVIEW
+    - **audioStatus**: BROWSER_TTS_OPTIONAL_NO_REFERENCED_AUDIO_REQUIRED
+    - **photoVisualStatus**: contact_sheet_plus_targeted_fullsize_revision; final_fullsize_item_signoff_pending
+    - **semanticAuditRound**: photo-image-corpus-2026-11-06-evidence-and-grammar-fix
+    - **semanticAuditScope**: 33 images contact-sheet visual cross-check; targeted full-size review for ambiguous claims; authored language anchors reviewed; not a claim of finished independent approval
+    - **semanticGraphSha256**: 0a50563587ed14a5e7fd18045515c84b7619cdd444728b875175a36a6f0f5016
+- **taskRevision**: 3
+
+## Deep teaching V56
+
+- **version**: 1.0-draft-image-grounded
+- **assetId**: dp-expand-13-bike-service
+- **learningObjectiveVi**: Từ mô tả quan sát được đến 4–6 câu liên kết; sử dụng ngôn ngữ phù hợp ảnh, không học thuộc bài mẫu.
+- **observationChecklist**:
+  - [1]
+    - **factRef**: 0
+    - **claim**: A mechanic is kneeling beside a raised bicycle.
+    - **status**: visible_observation_from_source
+    - **learnerQuestionVi**: Chỉ vào chi tiết trong ảnh chứng minh phát biểu này.
+  - [2]
+    - **factRef**: 1
+    - **claim**: He is working near the bicycle wheel.
+    - **status**: visible_observation_from_source
+    - **learnerQuestionVi**: Chỉ vào chi tiết trong ảnh chứng minh phát biểu này.
+  - [3]
+    - **factRef**: 2
+    - **claim**: A customer is standing nearby and watching.
+    - **status**: visible_observation_from_source
+    - **learnerQuestionVi**: Chỉ vào chi tiết trong ảnh chứng minh phát biểu này.
+  - [4]
+    - **factRef**: 3
+    - **claim**: Many tyres and bicycle parts are hanging on the wall.
+    - **status**: visible_observation_from_source
+    - **learnerQuestionVi**: Chỉ vào chi tiết trong ảnh chứng minh phát biểu này.
+  - [5]
+    - **factRef**: 4
+    - **claim**: Tools are arranged on a pegboard above a workbench.
+    - **status**: visible_observation_from_source
+    - **learnerQuestionVi**: Chỉ vào chi tiết trong ảnh chứng minh phát biểu này.
+- **cautiousInferenceChecklist**:
+  - [1]
+    - **inferenceRef**: 0
+    - **claim**: The customer may be waiting for the bicycle to be repaired.
+    - **learnerQuestionVi**: Thông tin nào chỉ là suy đoán? Hãy dùng may/might/seem.
+- **vocabularyAndCollocations**:
+  - [1]
+    - **id**: dp-expand-13-bike-service:lex:01
+    - **phrase**: repair a bicycle
+    - **meaningVi**: sửa xe đạp
+    - **kind**: collocation
+    - **evidence**:
+      - **type**: observable
+      - **factIndex**: 0
+      - **exactSourceFact**: A mechanic is kneeling beside a raised bicycle.
+      - **semanticReviewNoteVi**: Đã đối chiếu với chi tiết ảnh và nguồn câu; chỉ là cách diễn đạt gợi ý, không khẳng định đây là duy nhất một cách mô tả đúng.
+    - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+    - **claimClass**: visible
+    - **usageInThisImageVi**: Repair diễn tả việc khắc phục hỏng hóc, khác với clean a bicycle.
+    - **groundedExampleSentence**: A mechanic is kneeling beside a raised bicycle.
+    - **activeRecall**:
+      - **promptVi**: Nhìn ảnh, diễn đạt bằng tiếng Anh ý: “sửa xe đạp”.
+      - **answer**: repair a bicycle
+      - **acceptableVariationPolicy**: Đáp án gợi ý, không dùng exact-match để bác bỏ cách diễn đạt đúng khác.
+    - **transferPromptVi**: Áp dụng cụm “repair a bicycle” vào một ảnh khác có bối cảnh phù hợp; nếu không có chi tiết tương ứng, không được tự bịa.
+  - [2]
+    - **id**: dp-expand-13-bike-service:lex:02
+    - **phrase**: work on a wheel
+    - **meaningVi**: thao tác ở bánh xe
+    - **kind**: action_chunk
+    - **evidence**:
+      - **type**: observable
+      - **factIndex**: 1
+      - **exactSourceFact**: He is working near the bicycle wheel.
+      - **semanticReviewNoteVi**: Đã đối chiếu với chi tiết ảnh và nguồn câu; chỉ là cách diễn đạt gợi ý, không khẳng định đây là duy nhất một cách mô tả đúng.
+    - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+    - **claimClass**: visible
+    - **usageInThisImageVi**: Work on nhấn mạnh khu vực đang sửa mà không suy đoán bộ phận hỏng.
+    - **groundedExampleSentence**: He is working near the bicycle wheel.
+    - **activeRecall**:
+      - **promptVi**: Nhìn ảnh, diễn đạt bằng tiếng Anh ý: “thao tác ở bánh xe”.
+      - **answer**: work on a wheel
+      - **acceptableVariationPolicy**: Đáp án gợi ý, không dùng exact-match để bác bỏ cách diễn đạt đúng khác.
+    - **transferPromptVi**: Áp dụng cụm “work on a wheel” vào một ảnh khác có bối cảnh phù hợp; nếu không có chi tiết tương ứng, không được tự bịa.
+  - [3]
+    - **id**: dp-expand-13-bike-service:lex:03
+    - **phrase**: bike repair stand
+    - **meaningVi**: giá đỡ sửa xe
+    - **kind**: noun_phrase
+    - **evidence**:
+      - **type**: observable
+      - **factIndex**: 0
+      - **exactSourceFact**: A mechanic is kneeling beside a raised bicycle.
+      - **semanticReviewNoteVi**: Đã đối chiếu với chi tiết ảnh và nguồn câu; chỉ là cách diễn đạt gợi ý, không khẳng định đây là duy nhất một cách mô tả đúng.
+    - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+    - **claimClass**: visible
+    - **usageInThisImageVi**: Stand giúp giữ xe nâng lên so với nền.
+    - **groundedExampleSentence**: A mechanic is kneeling beside a raised bicycle.
+    - **activeRecall**:
+      - **promptVi**: Nhìn ảnh, diễn đạt bằng tiếng Anh ý: “giá đỡ sửa xe”.
+      - **answer**: bike repair stand
+      - **acceptableVariationPolicy**: Đáp án gợi ý, không dùng exact-match để bác bỏ cách diễn đạt đúng khác.
+    - **transferPromptVi**: Áp dụng cụm “bike repair stand” vào một ảnh khác có bối cảnh phù hợp; nếu không có chi tiết tương ứng, không được tự bịa.
+  - [4]
+    - **id**: dp-expand-13-bike-service:lex:04
+    - **phrase**: watch the mechanic
+    - **meaningVi**: quan sát người thợ
+    - **kind**: action_chunk
+    - **evidence**:
+      - **type**: observable
+      - **factIndex**: 2
+      - **exactSourceFact**: A customer is standing nearby and watching.
+      - **semanticReviewNoteVi**: Đã đối chiếu với chi tiết ảnh và nguồn câu; chỉ là cách diễn đạt gợi ý, không khẳng định đây là duy nhất một cách mô tả đúng.
+    - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+    - **claimClass**: visible
+    - **usageInThisImageVi**: Watch + tân ngữ trực tiếp; mô tả vị trí người khách đứng bên cạnh.
+    - **groundedExampleSentence**: A customer is standing nearby and watching.
+    - **activeRecall**:
+      - **promptVi**: Nhìn ảnh, diễn đạt bằng tiếng Anh ý: “quan sát người thợ”.
+      - **answer**: watch the mechanic
+      - **acceptableVariationPolicy**: Đáp án gợi ý, không dùng exact-match để bác bỏ cách diễn đạt đúng khác.
+    - **transferPromptVi**: Áp dụng cụm “watch the mechanic” vào một ảnh khác có bối cảnh phù hợp; nếu không có chi tiết tương ứng, không được tự bịa.
+  - [5]
+    - **id**: dp-expand-13-bike-service:lex:05
+    - **phrase**: tools on a pegboard
+    - **meaningVi**: dụng cụ trên bảng treo
+    - **kind**: noun_phrase
+    - **evidence**:
+      - **type**: observable
+      - **factIndex**: 4
+      - **exactSourceFact**: Tools are arranged on a pegboard above a workbench.
+      - **semanticReviewNoteVi**: Đã đối chiếu với chi tiết ảnh và nguồn câu; chỉ là cách diễn đạt gợi ý, không khẳng định đây là duy nhất một cách mô tả đúng.
+    - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+    - **claimClass**: visible
+    - **usageInThisImageVi**: Pegboard là bảng đục lỗ để treo đồ nghề, khác với bookshelf.
+    - **groundedExampleSentence**: Tools are arranged on a pegboard above a workbench.
+    - **activeRecall**:
+      - **promptVi**: Nhìn ảnh, diễn đạt bằng tiếng Anh ý: “dụng cụ trên bảng treo”.
+      - **answer**: tools on a pegboard
+      - **acceptableVariationPolicy**: Đáp án gợi ý, không dùng exact-match để bác bỏ cách diễn đạt đúng khác.
+    - **transferPromptVi**: Áp dụng cụm “tools on a pegboard” vào một ảnh khác có bối cảnh phù hợp; nếu không có chi tiết tương ứng, không được tự bịa.
+- **grammarInContext**:
+  - [1]
+    - **theoryRef**: present-continuous
+    - **title**: Present Continuous — hoạt động đang diễn ra
+    - **pattern**: S + am/is/are + V-ing
+    - **imageEvidenceRef**:
+      - **type**: observable
+      - **index**: 0
+    - **example**: A mechanic is kneeling beside a raised bicycle.
+    - **focusText**: is kneeling
+    - **useInThisPhotoVi**: Trong “A mechanic is kneeling beside a raised bicycle.”, cụm “is kneeling” gồm is + V-ing, dùng để mô tả hành động đang diễn ra tại thời điểm chụp. Học viên phải giữ cả trợ động từ và động từ V-ing; hình ảnh không cho biết người này thường làm việc đó hay không.
+    - **commonErrorVi**: Sai: thay “is kneeling” bằng V nguyên mẫu hoặc bỏ is; chủ ngữ và is phải hòa hợp số ít/số nhiều, còn động từ chính giữ dạng V-ing.
+    - **activeRecall**:
+      - **prompt**: A mechanic ____ beside a raised bicycle.
+      - **answer**: is kneeling
+      - **explanationVi**: Trong “A mechanic is kneeling beside a raised bicycle.”, cụm “is kneeling” gồm is + V-ing, dùng để mô tả hành động đang diễn ra tại thời điểm chụp. Học viên phải giữ cả trợ động từ và động từ V-ing; hình ảnh không cho biết người này thường làm việc đó hay không.
+    - **transferPromptVi**: Tạo một câu mới theo cấu trúc trên về bối cảnh khác; giữ nguyên ranh giới giữa quan sát và suy đoán.
+  - [2]
+    - **theoryRef**: place-prepositions
+    - **title**: Spatial prepositions — vị trí trong ảnh
+    - **pattern**: in / on / at / beside / behind / near / across + noun phrase
+    - **imageEvidenceRef**:
+      - **type**: observable
+      - **index**: 0
+    - **example**: A mechanic is kneeling beside a raised bicycle.
+    - **focusText**: beside
+    - **useInThisPhotoVi**: Trong câu “A mechanic is kneeling beside a raised bicycle.”, giới từ “beside” tạo ra một quan hệ vị trí cụ thể, không phải mô tả trang phục hoặc một trạng từ đứng riêng. Hãy xác định chính xác hai thực thể mà giới từ liên kết trước khi chuyển sang ảnh khác.
+    - **commonErrorVi**: Không dùng nearby như một giới từ trước danh từ; in a shirt/coat chỉ mô tả trang phục, không chứng minh vị trí không gian.
+    - **activeRecall**:
+      - **prompt**: A mechanic is kneeling ____ a raised bicycle.
+      - **answer**: beside
+      - **explanationVi**: Trong câu “A mechanic is kneeling beside a raised bicycle.”, giới từ “beside” tạo ra một quan hệ vị trí cụ thể, không phải mô tả trang phục hoặc một trạng từ đứng riêng. Hãy xác định chính xác hai thực thể mà giới từ liên kết trước khi chuyển sang ảnh khác.
+    - **transferPromptVi**: Tạo một câu mới theo cấu trúc trên về bối cảnh khác; giữ nguyên ranh giới giữa quan sát và suy đoán.
+  - [3]
+    - **theoryRef**: possibility-modals
+    - **title**: Cautious inference — suy đoán có điều kiện
+    - **pattern**: S + may/might/could + base verb
+    - **imageEvidenceRef**:
+      - **type**: inference
+      - **index**: 0
+    - **example**: The customer may be waiting for the bicycle to be repaired.
+    - **focusText**: may
+    - **useInThisPhotoVi**: Trong câu nguồn, may đánh dấu mức độ chắc chắn hạn chế: người học không thể nhìn thấy mục đích thật. Đánh dấu suy đoán về mục đích/quan hệ, không trình bày như sự thật đã nhìn thấy.
+    - **commonErrorVi**: Không dùng "may to + verb" hoặc nói chắc điều không thể nhìn thấy.
+    - **activeRecall**:
+      - **prompt**: The customer ____ be waiting for the bicycle to be repaired.
+      - **answer**: may
+      - **explanationVi**: Trong câu nguồn, may đánh dấu mức độ chắc chắn hạn chế: người học không thể nhìn thấy mục đích thật. Đánh dấu suy đoán về mục đích/quan hệ, không trình bày như sự thật đã nhìn thấy.
+    - **transferPromptVi**: Tạo một câu mới theo cấu trúc trên về bối cảnh khác; giữ nguyên ranh giới giữa quan sát và suy đoán.
+- **exam30SecondModel**:
+  - **text**: This photo shows a bicycle repair shop. A mechanic is kneeling beside a bicycle and working near its wheel. A customer is standing nearby and watching. Several tyres, spare parts and tools are hanging on the wall. The mechanic appears to be examining the bicycle wheel while the customer watches.
+  - **wordCount**: 50
+  - **prepSeconds**: 45
+  - **responseSeconds**: 30
+  - **purpose**: one_possible_response_not_single_correct_answer
+  - **modelDisclosure**: after_first_take_or_explicit_skip
+- **claimSafetyVi**: Không khẳng định bánh xe bị thủng hoặc người khách đã trả tiền sửa chữa.
+- **independentSpeakingPlan**:
+  - [1]
+    - **move**: scene
+    - **instructionVi**: Nói 1 câu giới thiệu khung cảnh dựa vào những gì nhìn thấy.
+  - [2]
+    - **move**: main_action
+    - **instructionVi**: Nói 1–2 câu về người/vật và hành động chính bằng hiện tại tiếp diễn.
+  - [3]
+    - **move**: spatial_details
+    - **instructionVi**: Nói 1 câu làm rõ vị trí và một chi tiết phụ.
+  - [4]
+    - **move**: optional_inference
+    - **instructionVi**: Nếu còn thời gian, đưa ra 1 suy đoán dè dặt và không gán ý định chắc chắn.
+- **retrievalPractice**:
+  - **observableVsInference**:
+    - **visible**: A mechanic is kneeling beside a raised bicycle.
+    - **tentative**: The customer may be waiting for the bicycle to be repaired.
+    - **questionVi**: Trong hai phát biểu, phát biểu nào chỉ là suy đoán?
+    - **answer**: tentative
+  - **sequenceAnswer**:
+    - scene
+    - main_action
+    - spatial_details
+    - optional_inference
+  - **rebuildPromptVi**: Nhìn lại ảnh 10 giây, sau đó nói mà không đọc bài mẫu.
+- **transfer**:
+  - **taskVi**: Describe another repair workshop photo using technical object names only when they are visually identifiable.
+  - **successCriteriaVi**:
+    - Mô tả đúng chi tiết nhìn thấy
+    - Dùng ít nhất một hành động V-ing
+    - Dùng một cụm chỉ vị trí
+    - Không biến suy đoán thành sự thật
+- **review**:
+  - **semanticTextStatus**: DRAFT_REQUIRES_ITEM_LEVEL_REVIEW
+  - **audioStatus**: BROWSER_TTS_OPTIONAL_NO_REFERENCED_AUDIO_REQUIRED
+  - **photoVisualStatus**: contact_sheet_plus_targeted_fullsize_revision; final_fullsize_item_signoff_pending
+  - **semanticAuditRound**: photo-image-corpus-2026-11-06-evidence-and-grammar-fix
+  - **semanticAuditScope**: 33 images contact-sheet visual cross-check; targeted full-size review for ambiguous claims; authored language anchors reviewed; not a claim of finished independent approval
+  - **semanticGraphSha256**: 0a50563587ed14a5e7fd18045515c84b7619cdd444728b875175a36a6f0f5016

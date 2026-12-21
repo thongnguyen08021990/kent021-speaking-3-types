@@ -1,0 +1,641 @@
+# dp-expand-31-seminar-poster — Discussing Charts at a Presentation Board
+
+- **Dạng bài:** Describe a photo
+- **Level:** B1 · **Topic:** presentations · **Status:** draft · **Revision:** 1
+- **Timing (giây):** {'learn': 0, 'practice': 55, 'challenge': 30, 'prep': 45}
+
+![Three adults discuss charts on a presentation board in a bright room, with a notebook, a laptop and papers nearby.](../photos/dp-expand-31-seminar-poster.jpg)
+
+## Alt text
+
+Three adults discuss charts on a presentation board in a bright room, with a notebook, a laptop and papers nearby.
+
+## Observable facts (theo dữ liệu)
+
+- Three people are standing beside a large presentation board in a bright room.
+- A man in a blue shirt is pointing to a bar chart on the board.
+- A woman in a light sweater is holding an open notebook and a pen.
+- A man wearing glasses is watching the presentation with one hand near his chin.
+- A closed silver laptop and printed sheets are on a wooden table in the foreground.
+- The presentation board contains several coloured charts and graphs.
+- Large windows and green trees can be seen in the background.
+
+## Possible inferences (theo dữ liệu)
+
+- They might be discussing the results of a class project.
+
+## Prompt
+
+Describe the photograph. Explain who is visible, how the presenter is using the board, and what is on the table. Do not invent the topic or findings of the presentation.
+
+## Pedagogy (trong catalog)
+
+- **grammarRefs**:
+  - present-continuous
+  - there-is-are
+  - place-prepositions
+  - possibility-modals
+- **analysisPrompt**: Identify the presenter, the two observers, the visible chart, the notebook, the laptop and the windows; do not claim the upward bars prove any specific result or project.
+- **sentenceFrames**:
+  - The photograph shows ...
+  - A man is pointing to ...
+  - A woman is holding ...
+  - On the table, there are ...
+  - They might be ...
+
+## Transfer prompt
+
+Describe another classroom or workplace presentation. Explain the visible chart type and the participants’ positions, without guessing what the data means.
+
+## Photo teaching (pilotPhotoTeaching)
+
+- **taskId**: dp-expand-31-seminar-poster
+- **reviewStatus**: draft
+- **descriptionSequence**:
+  - overall
+  - main_subject
+  - visible_actions
+  - spatial_details
+  - secondary_details
+  - cautious_inference
+- **observableFacts**:
+  - Three people are standing beside a large presentation board in a bright room.
+  - A man in a blue shirt is pointing to a bar chart on the board.
+  - A woman in a light sweater is holding an open notebook and a pen.
+  - A man wearing glasses is watching the presentation with one hand near his chin.
+  - A closed silver laptop and printed sheets are on a wooden table in the foreground.
+  - The presentation board contains several coloured charts and graphs.
+  - Large windows and green trees can be seen in the background.
+- **possibleInferences**:
+  - They might be discussing the results of a class project.
+- **guidedQuestions**:
+  - How many people are visible, and where are they standing?
+  - What is the man in the blue shirt pointing at on the board?
+  - What are the woman and the man wearing glasses doing?
+  - Which objects are on the table in the foreground?
+  - What do the windows show, and why can we not know the actual topic of the presentation?
+- **vocabularyTargets**:
+  - point to a bar chart
+  - hold an open notebook
+  - presentation board
+  - printed sheets
+  - in the foreground
+- **grammarRefs**:
+  - present-continuous
+  - there-is-are
+  - place-prepositions
+  - possibility-modals
+- **referenceDescription**: Three people are standing beside a large presentation board in a brightly lit room. A man in a blue shirt is pointing to a bar chart on the right-hand side of the board. The display also features other charts, including a pie chart and a line graph. To his left, a woman in a light sweater is holding an open notebook and a pen. A man wearing glasses is looking towards the board with one hand near his chin. On a wooden table in the foreground, there is a closed silver laptop and several printed sheets. Behind the group are tall windows and leafy trees. The people might be discussing a research project, but the photograph does not establish the actual purpose of their meeting.
+- **evidencePolicy**: Distinguish visible speakers, charts, papers, notebooks and windows from claims about academic results, the relationship between people, or what the graph signifies.
+- **learnerActivities**:
+  - label-observable-facts
+  - order-description-moves
+  - select-language-frames
+  - record-first-take
+  - record-second-take
+  - describe-new-context
+- **transferPrompt**: Describe another classroom or workplace presentation. Explain the visible chart type and the participants’ positions, without guessing what the data means.
+- **referencePurpose**: Extended, image-grounded description offered after the learner makes an independent attempt; not a required memorised answer.
+- **observationVsInferenceDrill**:
+  - **visibleClaims**:
+    - Three people are standing beside a large presentation board in a bright room.
+    - A man in a blue shirt is pointing to a bar chart on the board.
+    - A woman in a light sweater is holding an open notebook and a pen.
+    - A man wearing glasses is watching the presentation with one hand near his chin.
+    - A closed silver laptop and printed sheets are on a wooden table in the foreground.
+    - The presentation board contains several coloured charts and graphs.
+    - Large windows and green trees can be seen in the background.
+  - **tentativeClaims**:
+    - They might be discussing the results of a class project.
+  - **teachingPointVi**: Có thể thấy người chỉ biểu đồ và người cầm sổ, nhưng không thể suy ra mục đích dự án hay tính đúng sai của kết quả.
+- **languageFunctions**:
+  - locate-the-scene
+  - identify-main-subject
+  - describe-actions
+  - position-and-details
+  - hedge-inference
+- **descriptionRehearsal**:
+  - [1]
+    - **step**: first_take
+    - **prompt**: Give an independent description without reading any model.
+  - [2]
+    - **step**: analyze
+    - **prompt**: Identify the speaker, listeners, visible charts and table objects.
+  - [3]
+    - **step**: language
+    - **prompt**: Practise the action phrase point to a bar chart and the preposition on.
+  - [4]
+    - **step**: build
+    - **prompt**: Build four moves: scene → pointing action → table and window details → cautious inference.
+  - [5]
+    - **step**: second_take
+    - **prompt**: Describe the image again, accurately and without guessing what the charts prove.
+- **modelDisclosure**: after-independent-first-attempt-or-recorded-skip
+- **wordCountModel**: 125
+- **deepLanguage**:
+  - **version**: 1.0-draft-image-grounded
+  - **assetId**: dp-expand-31-seminar-poster
+  - **learningObjectiveVi**: Miêu tả một buổi trao đổi trước bảng biểu đồ, xác định hành động và vị trí bằng chứng trong ảnh, không suy ra nội dung hay kết luận nghiên cứu.
+  - **observationChecklist**:
+    - [1]
+      - **factRef**: 0
+      - **claim**: Three people are standing beside a large presentation board in a bright room.
+      - **status**: visible_observation_from_source
+      - **learnerQuestionVi**: Chỉ đúng nhân vật hoặc vật thể trong ảnh làm bằng chứng cho phát biểu này.
+    - [2]
+      - **factRef**: 1
+      - **claim**: A man in a blue shirt is pointing to a bar chart on the board.
+      - **status**: visible_observation_from_source
+      - **learnerQuestionVi**: Chỉ đúng nhân vật hoặc vật thể trong ảnh làm bằng chứng cho phát biểu này.
+    - [3]
+      - **factRef**: 2
+      - **claim**: A woman in a light sweater is holding an open notebook and a pen.
+      - **status**: visible_observation_from_source
+      - **learnerQuestionVi**: Chỉ đúng nhân vật hoặc vật thể trong ảnh làm bằng chứng cho phát biểu này.
+    - [4]
+      - **factRef**: 3
+      - **claim**: A man wearing glasses is watching the presentation with one hand near his chin.
+      - **status**: visible_observation_from_source
+      - **learnerQuestionVi**: Chỉ đúng nhân vật hoặc vật thể trong ảnh làm bằng chứng cho phát biểu này.
+    - [5]
+      - **factRef**: 4
+      - **claim**: A closed silver laptop and printed sheets are on a wooden table in the foreground.
+      - **status**: visible_observation_from_source
+      - **learnerQuestionVi**: Chỉ đúng nhân vật hoặc vật thể trong ảnh làm bằng chứng cho phát biểu này.
+    - [6]
+      - **factRef**: 5
+      - **claim**: The presentation board contains several coloured charts and graphs.
+      - **status**: visible_observation_from_source
+      - **learnerQuestionVi**: Chỉ đúng nhân vật hoặc vật thể trong ảnh làm bằng chứng cho phát biểu này.
+    - [7]
+      - **factRef**: 6
+      - **claim**: Large windows and green trees can be seen in the background.
+      - **status**: visible_observation_from_source
+      - **learnerQuestionVi**: Chỉ đúng nhân vật hoặc vật thể trong ảnh làm bằng chứng cho phát biểu này.
+  - **cautiousInferenceChecklist**:
+    - [1]
+      - **inferenceRef**: 0
+      - **claim**: They might be discussing the results of a class project.
+      - **learnerQuestionVi**: Vì sao cần dùng might thay vì khẳng định mục đích của buổi họp?
+  - **vocabularyAndCollocations**:
+    - [1]
+      - **id**: dp-expand-31-seminar-poster:lex:01
+      - **phrase**: point to a bar chart
+      - **meaningVi**: chỉ vào biểu đồ cột
+      - **kind**: action_chunk
+      - **evidence**:
+        - **type**: observable
+        - **factIndex**: 1
+        - **exactSourceFact**: A man in a blue shirt is pointing to a bar chart on the board.
+        - **semanticReviewNoteVi**: Cụm được tác giả xây dựng để mô tả sự việc nhìn thấy; đây không phải lời nói được ghi lại từ người trong ảnh.
+      - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+      - **claimClass**: visible
+      - **usageInThisImageVi**: Point to a bar chart diễn tả cử chỉ hướng ngón tay vào cột trên bảng; ảnh không xác nhận người nói đang giải thích kết quả nào.
+      - **groundedExampleSentence**: A man in a blue shirt is pointing to a bar chart on the board.
+      - **activeRecall**:
+        - **promptVi**: Nhìn vào bức ảnh, diễn đạt bằng tiếng Anh: chỉ vào biểu đồ cột.
+        - **answer**: point to a bar chart
+        - **acceptableVariationPolicy**: Cho phép cách diễn đạt khác nếu tự nhiên, đúng sự việc quan sát được và không thêm suy đoán.
+      - **transferPromptVi**: Hãy dùng cụm point to a bar chart cho một ảnh mới chỉ khi có biểu đồ cột và cử chỉ chỉ vào bảng.
+    - [2]
+      - **id**: dp-expand-31-seminar-poster:lex:02
+      - **phrase**: hold an open notebook
+      - **meaningVi**: cầm một cuốn sổ đang mở
+      - **kind**: action_chunk
+      - **evidence**:
+        - **type**: observable
+        - **factIndex**: 2
+        - **exactSourceFact**: A woman in a light sweater is holding an open notebook and a pen.
+        - **semanticReviewNoteVi**: Cụm được tác giả xây dựng để mô tả sự việc nhìn thấy; đây không phải lời nói được ghi lại từ người trong ảnh.
+      - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+      - **claimClass**: visible
+      - **usageInThisImageVi**: Hold an open notebook chỉ hành động cầm sổ trước mặt; ảnh không chứng minh người phụ nữ đang viết hoặc đã ghi chép.
+      - **groundedExampleSentence**: A woman in a light sweater is holding an open notebook and a pen.
+      - **activeRecall**:
+        - **promptVi**: Nhìn vào bức ảnh, diễn đạt bằng tiếng Anh: cầm một cuốn sổ đang mở.
+        - **answer**: hold an open notebook
+        - **acceptableVariationPolicy**: Cho phép cách diễn đạt khác nếu tự nhiên, đúng sự việc quan sát được và không thêm suy đoán.
+      - **transferPromptVi**: Ở ảnh khác hãy phân biệt hold a notebook với write in a notebook nếu nhìn thấy bút đang viết.
+    - [3]
+      - **id**: dp-expand-31-seminar-poster:lex:03
+      - **phrase**: presentation board
+      - **meaningVi**: bảng dùng để trình bày thông tin
+      - **kind**: compound_noun
+      - **evidence**:
+        - **type**: observable
+        - **factIndex**: 0
+        - **exactSourceFact**: Three people are standing beside a large presentation board in a bright room.
+        - **semanticReviewNoteVi**: Cụm được tác giả xây dựng để mô tả sự việc nhìn thấy; đây không phải lời nói được ghi lại từ người trong ảnh.
+      - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+      - **claimClass**: visible
+      - **usageInThisImageVi**: Presentation board gọi tên bảng lớn chứa thông tin trong phòng; trong ảnh bảng có các biểu đồ, không phải bảng phấn của lớp học.
+      - **groundedExampleSentence**: Three people are standing beside a large presentation board in a bright room.
+      - **activeRecall**:
+        - **promptVi**: Nhìn vào bức ảnh, diễn đạt bằng tiếng Anh: bảng dùng để trình bày thông tin.
+        - **answer**: presentation board
+        - **acceptableVariationPolicy**: Cho phép cách diễn đạt khác nếu tự nhiên, đúng sự việc quan sát được và không thêm suy đoán.
+      - **transferPromptVi**: Dùng presentation board để định vị người trình bày trong một ảnh thuyết trình khác, không suy đoán nội dung.
+    - [4]
+      - **id**: dp-expand-31-seminar-poster:lex:04
+      - **phrase**: printed sheets
+      - **meaningVi**: các tờ tài liệu đã in
+      - **kind**: noun_phrase
+      - **evidence**:
+        - **type**: observable
+        - **factIndex**: 4
+        - **exactSourceFact**: A closed silver laptop and printed sheets are on a wooden table in the foreground.
+        - **semanticReviewNoteVi**: Cụm được tác giả xây dựng để mô tả sự việc nhìn thấy; đây không phải lời nói được ghi lại từ người trong ảnh.
+      - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+      - **claimClass**: visible
+      - **usageInThisImageVi**: Printed sheets là các tờ giấy có nội dung in đặt trên bàn; chỉ nhìn ảnh không thể xác định chúng có phải tài liệu phát tay cho người nghe hay không.
+      - **groundedExampleSentence**: A closed silver laptop and printed sheets are on a wooden table in the foreground.
+      - **activeRecall**:
+        - **promptVi**: Nhìn vào bức ảnh, diễn đạt bằng tiếng Anh: các tờ tài liệu đã in.
+        - **answer**: printed sheets
+        - **acceptableVariationPolicy**: Cho phép cách diễn đạt khác nếu tự nhiên, đúng sự việc quan sát được và không thêm suy đoán.
+      - **transferPromptVi**: Trong một ảnh văn phòng khác, gọi printed sheets khi thấy giấy in; chỉ nói handouts khi có bằng chứng đang phát tài liệu.
+    - [5]
+      - **id**: dp-expand-31-seminar-poster:lex:05
+      - **phrase**: in the foreground
+      - **meaningVi**: ở tiền cảnh, gần người xem
+      - **kind**: spatial_expression
+      - **evidence**:
+        - **type**: observable
+        - **factIndex**: 4
+        - **exactSourceFact**: A closed silver laptop and printed sheets are on a wooden table in the foreground.
+        - **semanticReviewNoteVi**: Cụm được tác giả xây dựng để mô tả sự việc nhìn thấy; đây không phải lời nói được ghi lại từ người trong ảnh.
+      - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+      - **claimClass**: visible
+      - **usageInThisImageVi**: In the foreground giúp xác định vị trí của chiếc laptop và giấy in gần máy ảnh, đối lập với cửa sổ phía sau.
+      - **groundedExampleSentence**: A closed silver laptop and printed sheets are on a wooden table in the foreground.
+      - **activeRecall**:
+        - **promptVi**: Nhìn vào bức ảnh, diễn đạt bằng tiếng Anh: ở tiền cảnh, gần người xem.
+        - **answer**: in the foreground
+        - **acceptableVariationPolicy**: Cho phép cách diễn đạt khác nếu tự nhiên, đúng sự việc quan sát được và không thêm suy đoán.
+      - **transferPromptVi**: Chọn một vật gần máy ảnh trong hình khác và đặt nó in the foreground, rồi nêu vật in the background.
+  - **grammarInContext**:
+    - [1]
+      - **theoryRef**: present-continuous
+      - **title**: Present Continuous – diễn tả động tác đang thấy
+      - **pattern**: S + am/is/are + V-ing
+      - **imageEvidenceRef**:
+        - **type**: observable
+        - **index**: 1
+      - **example**: A man in a blue shirt is pointing to a bar chart on the board.
+      - **focusText**: is pointing
+      - **useInThisPhotoVi**: Is pointing mô tả cử chỉ chỉ vào biểu đồ tại khoảnh khắc chụp; không nói người đó thường xuyên chỉ biểu đồ hay đang chứng minh điều gì từ số liệu.
+      - **commonErrorVi**: Không viết He pointing to the chart nếu cần một câu trọn vẹn; phải có is trước pointing và dùng point to, không phải point at to.
+      - **activeRecall**:
+        - **prompt**: A man in a blue shirt ____ to a bar chart on the board.
+        - **answer**: is pointing
+        - **explanationVi**: Is pointing mô tả cử chỉ chỉ vào biểu đồ tại khoảnh khắc chụp; không nói người đó thường xuyên chỉ biểu đồ hay đang chứng minh điều gì từ số liệu.
+      - **transferPromptVi**: Ở bức ảnh hội họp khác hãy dùng be + V-ing để mô tả người đang chỉ, cầm hoặc đứng trước bảng.
+    - [2]
+      - **theoryRef**: there-is-are
+      - **title**: There are – giới thiệu đồ vật số nhiều
+      - **pattern**: There are + plural noun phrase + place
+      - **imageEvidenceRef**:
+        - **type**: authored_model_grounded_in_visible_facts
+      - **example**: There are printed sheets and a closed laptop on the table.
+      - **focusText**: There are
+      - **useInThisPhotoVi**: There are dùng để giới thiệu hai nhóm đồ vật được nhìn thấy trên bàn; tuy có một laptop số ít, nhóm đầu tiên printed sheets là danh từ số nhiều.
+      - **commonErrorVi**: Đừng nói There is printed sheets trong câu này vì nhóm danh từ đầu tiên là số nhiều; cũng không đảo ngược trật tự thành Are there khi đang khẳng định.
+      - **activeRecall**:
+        - **prompt**: ____ printed sheets and a closed laptop on the table.
+        - **answer**: There are
+        - **explanationVi**: There are dùng để giới thiệu hai nhóm đồ vật được nhìn thấy trên bàn; tuy có một laptop số ít, nhóm đầu tiên printed sheets là danh từ số nhiều.
+      - **transferPromptVi**: Hãy nhìn vào một ảnh khác và dùng There are cùng một nhóm vật thật sự xuất hiện trong ảnh.
+    - [3]
+      - **theoryRef**: place-prepositions
+      - **title**: Prepositions of place – on
+      - **pattern**: S + be + on + surface
+      - **imageEvidenceRef**:
+        - **type**: observable
+        - **index**: 4
+      - **example**: A closed silver laptop and printed sheets are on a wooden table in the foreground.
+      - **focusText**: on a wooden table
+      - **useInThisPhotoVi**: On a wooden table định vị laptop và giấy in tiếp xúc mặt bàn; đây là quan hệ vị trí thực tế chứ không phải giới từ chỉ trang phục.
+      - **commonErrorVi**: Không dùng in a table để nói vật đặt trên mặt bàn; in thường mang nghĩa ở bên trong một không gian hoặc vật chứa.
+      - **activeRecall**:
+        - **prompt**: A closed silver laptop and printed sheets are ____ in the foreground.
+        - **answer**: on a wooden table
+        - **explanationVi**: On a wooden table định vị laptop và giấy in tiếp xúc mặt bàn; đây là quan hệ vị trí thực tế chứ không phải giới từ chỉ trang phục.
+      - **transferPromptVi**: Đặt một thiết bị ở trên mặt bàn trong ảnh khác bằng on a table rồi so sánh với một vật in a bag.
+    - [4]
+      - **theoryRef**: possibility-modals
+      - **title**: Might – nhận định thận trọng về mục đích
+      - **pattern**: S + might + be + V-ing
+      - **imageEvidenceRef**:
+        - **type**: inference
+        - **index**: 0
+      - **example**: They might be discussing the results of a class project.
+      - **focusText**: might be discussing
+      - **useInThisPhotoVi**: Might be discussing đánh dấu việc suy đoán mục đích của cuộc trao đổi từ bối cảnh; biểu đồ không chứng minh rằng đây là dự án lớp học.
+      - **commonErrorVi**: Không viết They are definitely discussing a class project khi ảnh không có bằng chứng; also avoid might discussing vì thiếu be.
+      - **activeRecall**:
+        - **prompt**: They ____ the results of a class project.
+        - **answer**: might be discussing
+        - **explanationVi**: Might be discussing đánh dấu việc suy đoán mục đích của cuộc trao đổi từ bối cảnh; biểu đồ không chứng minh rằng đây là dự án lớp học.
+      - **transferPromptVi**: Với ảnh khác, hãy dùng might be + V-ing cho một hoạt động suy đoán, rồi nêu chi tiết nhìn thấy được làm căn cứ.
+  - **exam30SecondModel**:
+    - **text**: The picture shows three people beside a large presentation board. A man in a blue shirt is pointing to a bar chart. A woman is holding an open notebook, while another man is watching the board. There are printed sheets and a closed laptop on the table. Large windows and trees are visible behind them.
+    - **wordCount**: 55
+    - **prepSeconds**: 45
+    - **responseSeconds**: 30
+    - **purpose**: one_possible_response_not_single_correct_answer
+    - **modelDisclosure**: after_first_take_or_explicit_skip
+  - **claimSafetyVi**: Không khẳng định biểu đồ cho thấy kết quả nghiên cứu thực tế, những người này là bạn cùng lớp hay người đang cầm sổ chắc chắn đã viết ghi chú.
+  - **independentSpeakingPlan**:
+    - [1]
+      - **move**: scene
+      - **instructionVi**: Giới thiệu ba người đang đứng cạnh bảng trình bày có biểu đồ.
+    - [2]
+      - **move**: main_action
+      - **instructionVi**: Dùng is pointing để nói về cử chỉ của người áo xanh; holding để mô tả cuốn sổ.
+    - [3]
+      - **move**: spatial_details
+      - **instructionVi**: Mô tả laptop và giấy ở tiền cảnh, cửa sổ và cây xanh ở hậu cảnh.
+    - [4]
+      - **move**: optional_inference
+      - **instructionVi**: Nếu muốn phỏng đoán chủ đề, chỉ dùng might và không khẳng định đồ thị biểu thị điều gì.
+  - **retrievalPractice**:
+    - **observableVsInference**:
+      - **visible**: Three people are standing beside a large presentation board in a bright room.
+      - **tentative**: They might be discussing the results of a class project.
+      - **questionVi**: Phát biểu nào chỉ là suy luận về mục đích của buổi trao đổi?
+      - **answer**: tentative
+    - **sequenceAnswer**:
+      - scene
+      - main_action
+      - spatial_details
+      - optional_inference
+    - **rebuildPromptVi**: Đóng bài mẫu, quan sát ảnh trong 10 giây và mô tả lại người, cử chỉ, đồ vật theo bốn bước.
+  - **transfer**:
+    - **taskVi**: Describe another classroom or workplace presentation. Explain the visible chart type and the participants’ positions, without guessing what the data means.
+    - **successCriteriaVi**:
+      - Có ít nhất hai chi tiết quan sát được và xác định vị trí trong ảnh
+      - Dùng Present Continuous đầy đủ cho hành động đang chụp lại
+      - Dùng đúng giới từ on để chỉ vật trên bàn hoặc trước bảng
+      - Không khẳng định chủ đề nghiên cứu hoặc dữ liệu khi không thấy rõ
+  - **review**:
+    - **semanticTextStatus**: DRAFT_REQUIRES_ITEM_LEVEL_REVIEW
+    - **audioStatus**: BROWSER_TTS_OPTIONAL_NO_REFERENCED_AUDIO_REQUIRED
+    - **photoVisualStatus**: one_source_image_checked_full_resolution;further_independent_audit_pending
+    - **semanticAuditRound**: new-image-batch-2026-11-07-seminar
+    - **semanticAuditScope**: Image inspected at native size; facts and language written from visible people, board, notebook and table. No independent signoff.
+    - **semanticGraphSha256**: 23cae03d622857410195d102a04ebd773c90a1463ca617ea1d857114f5c1690e
+- **taskRevision**: 1
+
+## Deep teaching V56
+
+- **version**: 1.0-draft-image-grounded
+- **assetId**: dp-expand-31-seminar-poster
+- **learningObjectiveVi**: Miêu tả một buổi trao đổi trước bảng biểu đồ, xác định hành động và vị trí bằng chứng trong ảnh, không suy ra nội dung hay kết luận nghiên cứu.
+- **observationChecklist**:
+  - [1]
+    - **factRef**: 0
+    - **claim**: Three people are standing beside a large presentation board in a bright room.
+    - **status**: visible_observation_from_source
+    - **learnerQuestionVi**: Chỉ đúng nhân vật hoặc vật thể trong ảnh làm bằng chứng cho phát biểu này.
+  - [2]
+    - **factRef**: 1
+    - **claim**: A man in a blue shirt is pointing to a bar chart on the board.
+    - **status**: visible_observation_from_source
+    - **learnerQuestionVi**: Chỉ đúng nhân vật hoặc vật thể trong ảnh làm bằng chứng cho phát biểu này.
+  - [3]
+    - **factRef**: 2
+    - **claim**: A woman in a light sweater is holding an open notebook and a pen.
+    - **status**: visible_observation_from_source
+    - **learnerQuestionVi**: Chỉ đúng nhân vật hoặc vật thể trong ảnh làm bằng chứng cho phát biểu này.
+  - [4]
+    - **factRef**: 3
+    - **claim**: A man wearing glasses is watching the presentation with one hand near his chin.
+    - **status**: visible_observation_from_source
+    - **learnerQuestionVi**: Chỉ đúng nhân vật hoặc vật thể trong ảnh làm bằng chứng cho phát biểu này.
+  - [5]
+    - **factRef**: 4
+    - **claim**: A closed silver laptop and printed sheets are on a wooden table in the foreground.
+    - **status**: visible_observation_from_source
+    - **learnerQuestionVi**: Chỉ đúng nhân vật hoặc vật thể trong ảnh làm bằng chứng cho phát biểu này.
+  - [6]
+    - **factRef**: 5
+    - **claim**: The presentation board contains several coloured charts and graphs.
+    - **status**: visible_observation_from_source
+    - **learnerQuestionVi**: Chỉ đúng nhân vật hoặc vật thể trong ảnh làm bằng chứng cho phát biểu này.
+  - [7]
+    - **factRef**: 6
+    - **claim**: Large windows and green trees can be seen in the background.
+    - **status**: visible_observation_from_source
+    - **learnerQuestionVi**: Chỉ đúng nhân vật hoặc vật thể trong ảnh làm bằng chứng cho phát biểu này.
+- **cautiousInferenceChecklist**:
+  - [1]
+    - **inferenceRef**: 0
+    - **claim**: They might be discussing the results of a class project.
+    - **learnerQuestionVi**: Vì sao cần dùng might thay vì khẳng định mục đích của buổi họp?
+- **vocabularyAndCollocations**:
+  - [1]
+    - **id**: dp-expand-31-seminar-poster:lex:01
+    - **phrase**: point to a bar chart
+    - **meaningVi**: chỉ vào biểu đồ cột
+    - **kind**: action_chunk
+    - **evidence**:
+      - **type**: observable
+      - **factIndex**: 1
+      - **exactSourceFact**: A man in a blue shirt is pointing to a bar chart on the board.
+      - **semanticReviewNoteVi**: Cụm được tác giả xây dựng để mô tả sự việc nhìn thấy; đây không phải lời nói được ghi lại từ người trong ảnh.
+    - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+    - **claimClass**: visible
+    - **usageInThisImageVi**: Point to a bar chart diễn tả cử chỉ hướng ngón tay vào cột trên bảng; ảnh không xác nhận người nói đang giải thích kết quả nào.
+    - **groundedExampleSentence**: A man in a blue shirt is pointing to a bar chart on the board.
+    - **activeRecall**:
+      - **promptVi**: Nhìn vào bức ảnh, diễn đạt bằng tiếng Anh: chỉ vào biểu đồ cột.
+      - **answer**: point to a bar chart
+      - **acceptableVariationPolicy**: Cho phép cách diễn đạt khác nếu tự nhiên, đúng sự việc quan sát được và không thêm suy đoán.
+    - **transferPromptVi**: Hãy dùng cụm point to a bar chart cho một ảnh mới chỉ khi có biểu đồ cột và cử chỉ chỉ vào bảng.
+  - [2]
+    - **id**: dp-expand-31-seminar-poster:lex:02
+    - **phrase**: hold an open notebook
+    - **meaningVi**: cầm một cuốn sổ đang mở
+    - **kind**: action_chunk
+    - **evidence**:
+      - **type**: observable
+      - **factIndex**: 2
+      - **exactSourceFact**: A woman in a light sweater is holding an open notebook and a pen.
+      - **semanticReviewNoteVi**: Cụm được tác giả xây dựng để mô tả sự việc nhìn thấy; đây không phải lời nói được ghi lại từ người trong ảnh.
+    - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+    - **claimClass**: visible
+    - **usageInThisImageVi**: Hold an open notebook chỉ hành động cầm sổ trước mặt; ảnh không chứng minh người phụ nữ đang viết hoặc đã ghi chép.
+    - **groundedExampleSentence**: A woman in a light sweater is holding an open notebook and a pen.
+    - **activeRecall**:
+      - **promptVi**: Nhìn vào bức ảnh, diễn đạt bằng tiếng Anh: cầm một cuốn sổ đang mở.
+      - **answer**: hold an open notebook
+      - **acceptableVariationPolicy**: Cho phép cách diễn đạt khác nếu tự nhiên, đúng sự việc quan sát được và không thêm suy đoán.
+    - **transferPromptVi**: Ở ảnh khác hãy phân biệt hold a notebook với write in a notebook nếu nhìn thấy bút đang viết.
+  - [3]
+    - **id**: dp-expand-31-seminar-poster:lex:03
+    - **phrase**: presentation board
+    - **meaningVi**: bảng dùng để trình bày thông tin
+    - **kind**: compound_noun
+    - **evidence**:
+      - **type**: observable
+      - **factIndex**: 0
+      - **exactSourceFact**: Three people are standing beside a large presentation board in a bright room.
+      - **semanticReviewNoteVi**: Cụm được tác giả xây dựng để mô tả sự việc nhìn thấy; đây không phải lời nói được ghi lại từ người trong ảnh.
+    - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+    - **claimClass**: visible
+    - **usageInThisImageVi**: Presentation board gọi tên bảng lớn chứa thông tin trong phòng; trong ảnh bảng có các biểu đồ, không phải bảng phấn của lớp học.
+    - **groundedExampleSentence**: Three people are standing beside a large presentation board in a bright room.
+    - **activeRecall**:
+      - **promptVi**: Nhìn vào bức ảnh, diễn đạt bằng tiếng Anh: bảng dùng để trình bày thông tin.
+      - **answer**: presentation board
+      - **acceptableVariationPolicy**: Cho phép cách diễn đạt khác nếu tự nhiên, đúng sự việc quan sát được và không thêm suy đoán.
+    - **transferPromptVi**: Dùng presentation board để định vị người trình bày trong một ảnh thuyết trình khác, không suy đoán nội dung.
+  - [4]
+    - **id**: dp-expand-31-seminar-poster:lex:04
+    - **phrase**: printed sheets
+    - **meaningVi**: các tờ tài liệu đã in
+    - **kind**: noun_phrase
+    - **evidence**:
+      - **type**: observable
+      - **factIndex**: 4
+      - **exactSourceFact**: A closed silver laptop and printed sheets are on a wooden table in the foreground.
+      - **semanticReviewNoteVi**: Cụm được tác giả xây dựng để mô tả sự việc nhìn thấy; đây không phải lời nói được ghi lại từ người trong ảnh.
+    - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+    - **claimClass**: visible
+    - **usageInThisImageVi**: Printed sheets là các tờ giấy có nội dung in đặt trên bàn; chỉ nhìn ảnh không thể xác định chúng có phải tài liệu phát tay cho người nghe hay không.
+    - **groundedExampleSentence**: A closed silver laptop and printed sheets are on a wooden table in the foreground.
+    - **activeRecall**:
+      - **promptVi**: Nhìn vào bức ảnh, diễn đạt bằng tiếng Anh: các tờ tài liệu đã in.
+      - **answer**: printed sheets
+      - **acceptableVariationPolicy**: Cho phép cách diễn đạt khác nếu tự nhiên, đúng sự việc quan sát được và không thêm suy đoán.
+    - **transferPromptVi**: Trong một ảnh văn phòng khác, gọi printed sheets khi thấy giấy in; chỉ nói handouts khi có bằng chứng đang phát tài liệu.
+  - [5]
+    - **id**: dp-expand-31-seminar-poster:lex:05
+    - **phrase**: in the foreground
+    - **meaningVi**: ở tiền cảnh, gần người xem
+    - **kind**: spatial_expression
+    - **evidence**:
+      - **type**: observable
+      - **factIndex**: 4
+      - **exactSourceFact**: A closed silver laptop and printed sheets are on a wooden table in the foreground.
+      - **semanticReviewNoteVi**: Cụm được tác giả xây dựng để mô tả sự việc nhìn thấy; đây không phải lời nói được ghi lại từ người trong ảnh.
+    - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+    - **claimClass**: visible
+    - **usageInThisImageVi**: In the foreground giúp xác định vị trí của chiếc laptop và giấy in gần máy ảnh, đối lập với cửa sổ phía sau.
+    - **groundedExampleSentence**: A closed silver laptop and printed sheets are on a wooden table in the foreground.
+    - **activeRecall**:
+      - **promptVi**: Nhìn vào bức ảnh, diễn đạt bằng tiếng Anh: ở tiền cảnh, gần người xem.
+      - **answer**: in the foreground
+      - **acceptableVariationPolicy**: Cho phép cách diễn đạt khác nếu tự nhiên, đúng sự việc quan sát được và không thêm suy đoán.
+    - **transferPromptVi**: Chọn một vật gần máy ảnh trong hình khác và đặt nó in the foreground, rồi nêu vật in the background.
+- **grammarInContext**:
+  - [1]
+    - **theoryRef**: present-continuous
+    - **title**: Present Continuous – diễn tả động tác đang thấy
+    - **pattern**: S + am/is/are + V-ing
+    - **imageEvidenceRef**:
+      - **type**: observable
+      - **index**: 1
+    - **example**: A man in a blue shirt is pointing to a bar chart on the board.
+    - **focusText**: is pointing
+    - **useInThisPhotoVi**: Is pointing mô tả cử chỉ chỉ vào biểu đồ tại khoảnh khắc chụp; không nói người đó thường xuyên chỉ biểu đồ hay đang chứng minh điều gì từ số liệu.
+    - **commonErrorVi**: Không viết He pointing to the chart nếu cần một câu trọn vẹn; phải có is trước pointing và dùng point to, không phải point at to.
+    - **activeRecall**:
+      - **prompt**: A man in a blue shirt ____ to a bar chart on the board.
+      - **answer**: is pointing
+      - **explanationVi**: Is pointing mô tả cử chỉ chỉ vào biểu đồ tại khoảnh khắc chụp; không nói người đó thường xuyên chỉ biểu đồ hay đang chứng minh điều gì từ số liệu.
+    - **transferPromptVi**: Ở bức ảnh hội họp khác hãy dùng be + V-ing để mô tả người đang chỉ, cầm hoặc đứng trước bảng.
+  - [2]
+    - **theoryRef**: there-is-are
+    - **title**: There are – giới thiệu đồ vật số nhiều
+    - **pattern**: There are + plural noun phrase + place
+    - **imageEvidenceRef**:
+      - **type**: authored_model_grounded_in_visible_facts
+    - **example**: There are printed sheets and a closed laptop on the table.
+    - **focusText**: There are
+    - **useInThisPhotoVi**: There are dùng để giới thiệu hai nhóm đồ vật được nhìn thấy trên bàn; tuy có một laptop số ít, nhóm đầu tiên printed sheets là danh từ số nhiều.
+    - **commonErrorVi**: Đừng nói There is printed sheets trong câu này vì nhóm danh từ đầu tiên là số nhiều; cũng không đảo ngược trật tự thành Are there khi đang khẳng định.
+    - **activeRecall**:
+      - **prompt**: ____ printed sheets and a closed laptop on the table.
+      - **answer**: There are
+      - **explanationVi**: There are dùng để giới thiệu hai nhóm đồ vật được nhìn thấy trên bàn; tuy có một laptop số ít, nhóm đầu tiên printed sheets là danh từ số nhiều.
+    - **transferPromptVi**: Hãy nhìn vào một ảnh khác và dùng There are cùng một nhóm vật thật sự xuất hiện trong ảnh.
+  - [3]
+    - **theoryRef**: place-prepositions
+    - **title**: Prepositions of place – on
+    - **pattern**: S + be + on + surface
+    - **imageEvidenceRef**:
+      - **type**: observable
+      - **index**: 4
+    - **example**: A closed silver laptop and printed sheets are on a wooden table in the foreground.
+    - **focusText**: on a wooden table
+    - **useInThisPhotoVi**: On a wooden table định vị laptop và giấy in tiếp xúc mặt bàn; đây là quan hệ vị trí thực tế chứ không phải giới từ chỉ trang phục.
+    - **commonErrorVi**: Không dùng in a table để nói vật đặt trên mặt bàn; in thường mang nghĩa ở bên trong một không gian hoặc vật chứa.
+    - **activeRecall**:
+      - **prompt**: A closed silver laptop and printed sheets are ____ in the foreground.
+      - **answer**: on a wooden table
+      - **explanationVi**: On a wooden table định vị laptop và giấy in tiếp xúc mặt bàn; đây là quan hệ vị trí thực tế chứ không phải giới từ chỉ trang phục.
+    - **transferPromptVi**: Đặt một thiết bị ở trên mặt bàn trong ảnh khác bằng on a table rồi so sánh với một vật in a bag.
+  - [4]
+    - **theoryRef**: possibility-modals
+    - **title**: Might – nhận định thận trọng về mục đích
+    - **pattern**: S + might + be + V-ing
+    - **imageEvidenceRef**:
+      - **type**: inference
+      - **index**: 0
+    - **example**: They might be discussing the results of a class project.
+    - **focusText**: might be discussing
+    - **useInThisPhotoVi**: Might be discussing đánh dấu việc suy đoán mục đích của cuộc trao đổi từ bối cảnh; biểu đồ không chứng minh rằng đây là dự án lớp học.
+    - **commonErrorVi**: Không viết They are definitely discussing a class project khi ảnh không có bằng chứng; also avoid might discussing vì thiếu be.
+    - **activeRecall**:
+      - **prompt**: They ____ the results of a class project.
+      - **answer**: might be discussing
+      - **explanationVi**: Might be discussing đánh dấu việc suy đoán mục đích của cuộc trao đổi từ bối cảnh; biểu đồ không chứng minh rằng đây là dự án lớp học.
+    - **transferPromptVi**: Với ảnh khác, hãy dùng might be + V-ing cho một hoạt động suy đoán, rồi nêu chi tiết nhìn thấy được làm căn cứ.
+- **exam30SecondModel**:
+  - **text**: The picture shows three people beside a large presentation board. A man in a blue shirt is pointing to a bar chart. A woman is holding an open notebook, while another man is watching the board. There are printed sheets and a closed laptop on the table. Large windows and trees are visible behind them.
+  - **wordCount**: 55
+  - **prepSeconds**: 45
+  - **responseSeconds**: 30
+  - **purpose**: one_possible_response_not_single_correct_answer
+  - **modelDisclosure**: after_first_take_or_explicit_skip
+- **claimSafetyVi**: Không khẳng định biểu đồ cho thấy kết quả nghiên cứu thực tế, những người này là bạn cùng lớp hay người đang cầm sổ chắc chắn đã viết ghi chú.
+- **independentSpeakingPlan**:
+  - [1]
+    - **move**: scene
+    - **instructionVi**: Giới thiệu ba người đang đứng cạnh bảng trình bày có biểu đồ.
+  - [2]
+    - **move**: main_action
+    - **instructionVi**: Dùng is pointing để nói về cử chỉ của người áo xanh; holding để mô tả cuốn sổ.
+  - [3]
+    - **move**: spatial_details
+    - **instructionVi**: Mô tả laptop và giấy ở tiền cảnh, cửa sổ và cây xanh ở hậu cảnh.
+  - [4]
+    - **move**: optional_inference
+    - **instructionVi**: Nếu muốn phỏng đoán chủ đề, chỉ dùng might và không khẳng định đồ thị biểu thị điều gì.
+- **retrievalPractice**:
+  - **observableVsInference**:
+    - **visible**: Three people are standing beside a large presentation board in a bright room.
+    - **tentative**: They might be discussing the results of a class project.
+    - **questionVi**: Phát biểu nào chỉ là suy luận về mục đích của buổi trao đổi?
+    - **answer**: tentative
+  - **sequenceAnswer**:
+    - scene
+    - main_action
+    - spatial_details
+    - optional_inference
+  - **rebuildPromptVi**: Đóng bài mẫu, quan sát ảnh trong 10 giây và mô tả lại người, cử chỉ, đồ vật theo bốn bước.
+- **transfer**:
+  - **taskVi**: Describe another classroom or workplace presentation. Explain the visible chart type and the participants’ positions, without guessing what the data means.
+  - **successCriteriaVi**:
+    - Có ít nhất hai chi tiết quan sát được và xác định vị trí trong ảnh
+    - Dùng Present Continuous đầy đủ cho hành động đang chụp lại
+    - Dùng đúng giới từ on để chỉ vật trên bàn hoặc trước bảng
+    - Không khẳng định chủ đề nghiên cứu hoặc dữ liệu khi không thấy rõ
+- **review**:
+  - **semanticTextStatus**: DRAFT_REQUIRES_ITEM_LEVEL_REVIEW
+  - **audioStatus**: BROWSER_TTS_OPTIONAL_NO_REFERENCED_AUDIO_REQUIRED
+  - **photoVisualStatus**: one_source_image_checked_full_resolution;further_independent_audit_pending
+  - **semanticAuditRound**: new-image-batch-2026-11-07-seminar
+  - **semanticAuditScope**: Image inspected at native size; facts and language written from visible people, board, notebook and table. No independent signoff.
+  - **semanticGraphSha256**: 23cae03d622857410195d102a04ebd773c90a1463ca617ea1d857114f5c1690e

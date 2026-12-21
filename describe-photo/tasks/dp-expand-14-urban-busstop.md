@@ -1,0 +1,584 @@
+# dp-expand-14-urban-busstop — Waiting at a City Bus Stop
+
+- **Dạng bài:** Describe a photo
+- **Level:** B1 · **Topic:** transportation · **Status:** draft · **Revision:** 5
+- **Timing (giây):** {'learn': 0, 'practice': 55, 'challenge': 30, 'prep': 45}
+
+![Several people are waiting beside a glass bus shelter. A woman in the foreground is looking at her phone.](../photos/dp-expand-14-urban-busstop.jpg)
+
+## Alt text
+
+Several people are waiting beside a glass bus shelter. A woman in the foreground is looking at her phone.
+
+## Observable facts (theo dữ liệu)
+
+- Several people are waiting beside a glass bus shelter.
+- A woman in the foreground is looking at her phone.
+- Two people are sitting on a bench.
+- A blue bus is on the road near the bus shelter.
+- Trees and tall buildings line the street.
+
+## Possible inferences (theo dữ liệu)
+
+- The passengers may be getting ready to board the blue city bus.
+
+## Prompt
+
+Describe this photograph. Begin with the overall scene; explain visible actions and positions before making any cautious inference.
+
+## Pedagogy (trong catalog)
+
+- **grammarRefs**:
+  - present-continuous
+  - place-prepositions
+  - possibility-modals
+- **analysisPrompt**: Start with what is clearly visible. Locate the main subjects, describe their actions and positions, and mark uncertain interpretations with may/might/seem.
+- **sentenceFrames**:
+  - The photograph shows ...
+  - In the foreground, ...
+  - On the left/right, ...
+  - In the background, ...
+  - They may be ...
+
+## Transfer prompt
+
+Describe another image with a different setting but the same sequence: overview, subjects, actions, spatial details, then cautious inference.
+
+## Photo teaching (pilotPhotoTeaching)
+
+- **taskId**: dp-expand-14-urban-busstop
+- **reviewStatus**: draft
+- **descriptionSequence**:
+  - overall
+  - main_subject
+  - visible_actions
+  - spatial_details
+  - secondary_details
+  - cautious_inference
+- **observableFacts**:
+  - Several people are waiting beside a glass bus shelter.
+  - A woman in the foreground is looking at her phone.
+  - Two people are sitting on a bench.
+  - A blue bus is on the road near the bus shelter.
+  - Trees and tall buildings line the street.
+- **possibleInferences**:
+  - The passengers may be getting ready to board the blue city bus.
+- **guidedQuestions**:
+  - What identifies the location as a bus stop?
+  - What is the person in the foreground doing?
+  - Where are the seated passengers and the blue city bus?
+  - What can you observe about the street and the buildings?
+  - Can you be certain that every person is waiting for that particular bus?
+- **vocabularyTargets**:
+  - bus shelter
+  - approach the stop
+  - wait on a bench
+  - tree-lined street
+- **grammarRefs**:
+  - present-continuous
+  - place-prepositions
+  - possibility-modals
+- **referenceDescription**: The photo shows a city bus stop on a tree-lined street. Some people are waiting under a glass shelter while a woman near the front looks at her phone. Two passengers are sitting on a bench, and a blue bus is visible on the road. The people may be waiting for that bus, although their destinations are not visible.
+- **evidencePolicy**: Keep visible observation distinct from interpretation; never invent names, destinations or private intentions.
+- **learnerActivities**:
+  - label-observable-facts
+  - order-description-moves
+  - select-language-frames
+  - record-first-take
+  - record-second-take
+  - describe-new-context
+- **transferPrompt**: Describe a different public transport stop with a clear foreground–background sequence.
+- **referencePurpose**: Illustration of one defensible overall→actions→positions→details→hedged inference sequence; other accurate descriptions are acceptable.
+- **observationVsInferenceDrill**:
+  - **visibleClaims**:
+    - Several people are waiting beside a glass bus shelter.
+    - A woman in the foreground is looking at her phone.
+    - Two people are sitting on a bench.
+    - A blue bus is on the road near the bus shelter.
+    - Trees and tall buildings line the street.
+  - **tentativeClaims**:
+    - The passengers may be getting ready to board the blue city bus.
+  - **feedbackRule**: An unsupported conclusion must be reframed with may/might/could, not taught as certain fact.
+- **languageFunctions**:
+  - locate-the-scene
+  - identify-main-subject
+  - describe-actions
+  - position-and-details
+  - hedge-inference
+- **descriptionRehearsal**:
+  - [1]
+    - **step**: overview
+    - **prompt**: State the place or overall scene using only visible evidence.
+  - [2]
+    - **step**: main-action
+    - **prompt**: Use the present continuous for visible ongoing activity.
+  - [3]
+    - **step**: spatial-detail
+    - **prompt**: Add precise foreground/background and place expressions.
+  - [4]
+    - **step**: inference
+    - **prompt**: If useful, include one inference with may, might, could or seems; explain that it is uncertain.
+  - [5]
+    - **step**: independent-take
+    - **prompt**: Describe the photo in your own words without reading the model.
+- **modelDisclosure**: after-independent-first-attempt-or-recorded-skip
+- **wordCountModel**: 59
+- **deepLanguage**:
+  - **version**: 1.0-draft-image-grounded
+  - **assetId**: dp-expand-14-urban-busstop
+  - **learningObjectiveVi**: Từ mô tả quan sát được đến 4–6 câu liên kết; sử dụng ngôn ngữ phù hợp ảnh, không học thuộc bài mẫu.
+  - **observationChecklist**:
+    - [1]
+      - **factRef**: 0
+      - **claim**: Several people are waiting beside a glass bus shelter.
+      - **status**: visible_observation_from_source
+      - **learnerQuestionVi**: Chỉ vào chi tiết trong ảnh chứng minh phát biểu này.
+    - [2]
+      - **factRef**: 1
+      - **claim**: A woman in the foreground is looking at her phone.
+      - **status**: visible_observation_from_source
+      - **learnerQuestionVi**: Chỉ vào chi tiết trong ảnh chứng minh phát biểu này.
+    - [3]
+      - **factRef**: 2
+      - **claim**: Two people are sitting on a bench.
+      - **status**: visible_observation_from_source
+      - **learnerQuestionVi**: Chỉ vào chi tiết trong ảnh chứng minh phát biểu này.
+    - [4]
+      - **factRef**: 3
+      - **claim**: A blue bus is on the road near the bus shelter.
+      - **status**: visible_observation_from_source
+      - **learnerQuestionVi**: Chỉ vào chi tiết trong ảnh chứng minh phát biểu này.
+    - [5]
+      - **factRef**: 4
+      - **claim**: Trees and tall buildings line the street.
+      - **status**: visible_observation_from_source
+      - **learnerQuestionVi**: Chỉ vào chi tiết trong ảnh chứng minh phát biểu này.
+  - **cautiousInferenceChecklist**:
+    - [1]
+      - **inferenceRef**: 0
+      - **claim**: The passengers may be getting ready to board the blue city bus.
+      - **learnerQuestionVi**: Thông tin nào chỉ là suy đoán? Hãy dùng may/might/seem.
+  - **vocabularyAndCollocations**:
+    - [1]
+      - **id**: dp-expand-14-urban-busstop:lex:01
+      - **phrase**: bus shelter
+      - **meaningVi**: nhà chờ xe buýt
+      - **kind**: noun_phrase
+      - **evidence**:
+        - **type**: observable
+        - **factIndex**: 0
+        - **exactSourceFact**: Several people are waiting beside a glass bus shelter.
+        - **semanticReviewNoteVi**: Đã đối chiếu với chi tiết ảnh và nguồn câu; chỉ là cách diễn đạt gợi ý, không khẳng định đây là duy nhất một cách mô tả đúng.
+      - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+      - **claimClass**: visible
+      - **usageInThisImageVi**: Shelter là mái che tại điểm dừng xe, không phải cả nhà ga.
+      - **groundedExampleSentence**: Several people are waiting beside a glass bus shelter.
+      - **activeRecall**:
+        - **promptVi**: Nhìn ảnh, diễn đạt bằng tiếng Anh ý: “nhà chờ xe buýt”.
+        - **answer**: bus shelter
+        - **acceptableVariationPolicy**: Đáp án gợi ý, không dùng exact-match để bác bỏ cách diễn đạt đúng khác.
+      - **transferPromptVi**: Áp dụng cụm “bus shelter” vào một ảnh khác có bối cảnh phù hợp; nếu không có chi tiết tương ứng, không được tự bịa.
+    - [2]
+      - **id**: dp-expand-14-urban-busstop:lex:02
+      - **phrase**: wait for a bus
+      - **meaningVi**: đợi xe buýt
+      - **kind**: collocation
+      - **evidence**:
+        - **type**: inference
+        - **factIndex**: 0
+        - **exactSourceFact**: The passengers may be getting ready to board the blue city bus.
+        - **semanticReviewNoteVi**: Đây là suy đoán về mục đích/quan hệ; phải dùng may/might/seem, không trình bày như quan sát chắc chắn.
+      - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+      - **claimClass**: tentative
+      - **usageInThisImageVi**: Wait for + phương tiện, không nói wait a bus.
+      - **groundedExampleSentence**: The passengers may be getting ready to board the blue city bus.
+      - **activeRecall**:
+        - **promptVi**: Nhìn ảnh, diễn đạt bằng tiếng Anh ý: “đợi xe buýt”.
+        - **answer**: wait for a bus
+        - **acceptableVariationPolicy**: Đáp án gợi ý, không dùng exact-match để bác bỏ cách diễn đạt đúng khác.
+      - **transferPromptVi**: Áp dụng cụm “wait for a bus” vào một ảnh khác có bối cảnh phù hợp; nếu không có chi tiết tương ứng, không được tự bịa.
+    - [3]
+      - **id**: dp-expand-14-urban-busstop:lex:03
+      - **phrase**: check a phone
+      - **meaningVi**: xem điện thoại
+      - **kind**: action_chunk
+      - **evidence**:
+        - **type**: observable
+        - **factIndex**: 1
+        - **exactSourceFact**: A woman in the foreground is looking at her phone.
+        - **semanticReviewNoteVi**: Đã đối chiếu với chi tiết ảnh và nguồn câu; chỉ là cách diễn đạt gợi ý, không khẳng định đây là duy nhất một cách mô tả đúng.
+      - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+      - **claimClass**: visible
+      - **usageInThisImageVi**: Check a phone mô tả người phía trước nhìn màn hình; không đoán đang nhắn ai.
+      - **groundedExampleSentence**: A woman in the foreground is looking at her phone.
+      - **activeRecall**:
+        - **promptVi**: Nhìn ảnh, diễn đạt bằng tiếng Anh ý: “xem điện thoại”.
+        - **answer**: check a phone
+        - **acceptableVariationPolicy**: Đáp án gợi ý, không dùng exact-match để bác bỏ cách diễn đạt đúng khác.
+      - **transferPromptVi**: Áp dụng cụm “check a phone” vào một ảnh khác có bối cảnh phù hợp; nếu không có chi tiết tương ứng, không được tự bịa.
+    - [4]
+      - **id**: dp-expand-14-urban-busstop:lex:04
+      - **phrase**: blue city bus
+      - **meaningVi**: xe buýt màu xanh chạy trong thành phố
+      - **kind**: noun_phrase
+      - **evidence**:
+        - **type**: observable
+        - **factIndex**: 3
+        - **exactSourceFact**: A blue bus is on the road near the bus shelter.
+        - **semanticReviewNoteVi**: Đã đối chiếu với chi tiết ảnh và nguồn câu; chỉ là cách diễn đạt gợi ý, không khẳng định đây là duy nhất một cách mô tả đúng.
+      - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+      - **claimClass**: visible
+      - **usageInThisImageVi**: Cụm blue city bus mô tả màu sắc và loại phương tiện; ảnh tĩnh không xác nhận xe đang di chuyển hay tiến lại gần.
+      - **groundedExampleSentence**: A blue bus is on the road near the bus shelter.
+      - **activeRecall**:
+        - **promptVi**: Nhìn ảnh, diễn đạt bằng tiếng Anh ý: “xe buýt màu xanh chạy trong thành phố”.
+        - **answer**: blue city bus
+        - **acceptableVariationPolicy**: Đáp án gợi ý, không dùng exact-match để bác bỏ cách diễn đạt đúng khác.
+      - **transferPromptVi**: Áp dụng cụm “blue city bus” vào một ảnh khác có bối cảnh phù hợp; nếu không có chi tiết tương ứng, không được tự bịa.
+    - [5]
+      - **id**: dp-expand-14-urban-busstop:lex:05
+      - **phrase**: sit on a bench
+      - **meaningVi**: ngồi trên ghế dài
+      - **kind**: collocation
+      - **evidence**:
+        - **type**: observable
+        - **factIndex**: 2
+        - **exactSourceFact**: Two people are sitting on a bench.
+        - **semanticReviewNoteVi**: Đã đối chiếu với chi tiết ảnh và nguồn câu; chỉ là cách diễn đạt gợi ý, không khẳng định đây là duy nhất một cách mô tả đúng.
+      - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+      - **claimClass**: visible
+      - **usageInThisImageVi**: On a bench đúng giới từ vị trí của người chờ ở khu vực có mái che.
+      - **groundedExampleSentence**: Two people are sitting on a bench.
+      - **activeRecall**:
+        - **promptVi**: Nhìn ảnh, diễn đạt bằng tiếng Anh ý: “ngồi trên ghế dài”.
+        - **answer**: sit on a bench
+        - **acceptableVariationPolicy**: Đáp án gợi ý, không dùng exact-match để bác bỏ cách diễn đạt đúng khác.
+      - **transferPromptVi**: Áp dụng cụm “sit on a bench” vào một ảnh khác có bối cảnh phù hợp; nếu không có chi tiết tương ứng, không được tự bịa.
+  - **grammarInContext**:
+    - [1]
+      - **theoryRef**: present-continuous
+      - **title**: Present Continuous — hoạt động đang diễn ra
+      - **pattern**: S + am/is/are + V-ing
+      - **imageEvidenceRef**:
+        - **type**: observable
+        - **index**: 0
+      - **example**: Several people are waiting beside a glass bus shelter.
+      - **focusText**: are waiting
+      - **useInThisPhotoVi**: Trong “Several people are waiting beside a glass bus shelter.”, cụm “are waiting” gồm are + V-ing, dùng để mô tả hành động đang diễn ra tại thời điểm chụp. Học viên phải giữ cả trợ động từ và động từ V-ing; hình ảnh không cho biết người này thường làm việc đó hay không.
+      - **commonErrorVi**: Sai: thay “are waiting” bằng V nguyên mẫu hoặc bỏ are; chủ ngữ và are phải hòa hợp số ít/số nhiều, còn động từ chính giữ dạng V-ing.
+      - **activeRecall**:
+        - **prompt**: Several people ____ beside a glass bus shelter.
+        - **answer**: are waiting
+        - **explanationVi**: Trong “Several people are waiting beside a glass bus shelter.”, cụm “are waiting” gồm are + V-ing, dùng để mô tả hành động đang diễn ra tại thời điểm chụp. Học viên phải giữ cả trợ động từ và động từ V-ing; hình ảnh không cho biết người này thường làm việc đó hay không.
+      - **transferPromptVi**: Tạo một câu mới theo cấu trúc trên về bối cảnh khác; giữ nguyên ranh giới giữa quan sát và suy đoán.
+    - [2]
+      - **theoryRef**: place-prepositions
+      - **title**: Spatial prepositions — vị trí trong ảnh
+      - **pattern**: in / on / at / beside / behind / near / across + noun phrase
+      - **imageEvidenceRef**:
+        - **type**: observable
+        - **index**: 0
+      - **example**: Several people are waiting beside a glass bus shelter.
+      - **focusText**: beside
+      - **useInThisPhotoVi**: Trong câu nguồn, beside chỉ quan hệ không gian giữa những đối tượng đang hiện diện trong ảnh. Dùng để tạo sơ đồ tiền cảnh, hậu cảnh, trái/phải; giới từ phải phù hợp vật thể thực sự.
+      - **commonErrorVi**: Không hoán đổi on, in, at hoặc beside/behind chỉ để có câu dài hơn.
+      - **activeRecall**:
+        - **prompt**: Several people are waiting ____ a glass bus shelter.
+        - **answer**: beside
+        - **explanationVi**: Trong câu nguồn, beside chỉ quan hệ không gian giữa những đối tượng đang hiện diện trong ảnh. Dùng để tạo sơ đồ tiền cảnh, hậu cảnh, trái/phải; giới từ phải phù hợp vật thể thực sự.
+      - **transferPromptVi**: Tạo một câu mới theo cấu trúc trên về bối cảnh khác; giữ nguyên ranh giới giữa quan sát và suy đoán.
+    - [3]
+      - **theoryRef**: possibility-modals
+      - **title**: Cautious inference — suy đoán có điều kiện
+      - **pattern**: S + may/might/could + base verb
+      - **imageEvidenceRef**:
+        - **type**: inference
+        - **index**: 0
+      - **example**: The passengers may be getting ready to board the blue city bus.
+      - **focusText**: may
+      - **useInThisPhotoVi**: Trong câu nguồn, may đánh dấu mức độ chắc chắn hạn chế: người học không thể nhìn thấy mục đích thật. Đánh dấu suy đoán về mục đích/quan hệ, không trình bày như sự thật đã nhìn thấy.
+      - **commonErrorVi**: Không dùng "may to + verb" hoặc nói chắc điều không thể nhìn thấy.
+      - **activeRecall**:
+        - **prompt**: The passengers ____ be getting ready to board the blue city bus.
+        - **answer**: may
+        - **explanationVi**: Trong câu nguồn, may đánh dấu mức độ chắc chắn hạn chế: người học không thể nhìn thấy mục đích thật. Đánh dấu suy đoán về mục đích/quan hệ, không trình bày như sự thật đã nhìn thấy.
+      - **transferPromptVi**: Tạo một câu mới theo cấu trúc trên về bối cảnh khác; giữ nguyên ranh giới giữa quan sát và suy đoán.
+  - **exam30SecondModel**:
+    - **text**: This picture shows a bus stop on a sunny street. In the foreground, a woman is looking at her phone next to a glass shelter. Two people are sitting on a bench, while others are standing nearby. A blue bus is visible on the road. Trees and large buildings line the street behind them.
+    - **wordCount**: 54
+    - **prepSeconds**: 45
+    - **responseSeconds**: 30
+    - **purpose**: one_possible_response_not_single_correct_answer
+    - **modelDisclosure**: after_first_take_or_explicit_skip
+  - **claimSafetyVi**: Không khẳng định số tuyến, lịch trình hay ai sẽ lên xe nào.
+  - **independentSpeakingPlan**:
+    - [1]
+      - **move**: scene
+      - **instructionVi**: Nói 1 câu giới thiệu khung cảnh dựa vào những gì nhìn thấy.
+    - [2]
+      - **move**: main_action
+      - **instructionVi**: Nói 1–2 câu về người/vật và hành động chính bằng hiện tại tiếp diễn.
+    - [3]
+      - **move**: spatial_details
+      - **instructionVi**: Nói 1 câu làm rõ vị trí và một chi tiết phụ.
+    - [4]
+      - **move**: optional_inference
+      - **instructionVi**: Nếu còn thời gian, đưa ra 1 suy đoán dè dặt và không gán ý định chắc chắn.
+  - **retrievalPractice**:
+    - **observableVsInference**:
+      - **visible**: Several people are waiting beside a glass bus shelter.
+      - **tentative**: The passengers may be getting ready to board the blue city bus.
+      - **questionVi**: Trong hai phát biểu, phát biểu nào chỉ là suy đoán?
+      - **answer**: tentative
+    - **sequenceAnswer**:
+      - scene
+      - main_action
+      - spatial_details
+      - optional_inference
+    - **rebuildPromptVi**: Nhìn lại ảnh 10 giây, sau đó nói mà không đọc bài mẫu.
+  - **transfer**:
+    - **taskVi**: Describe a different public transport stop with a clear foreground–background sequence.
+    - **successCriteriaVi**:
+      - Mô tả đúng chi tiết nhìn thấy
+      - Dùng ít nhất một hành động V-ing
+      - Dùng một cụm chỉ vị trí
+      - Không biến suy đoán thành sự thật
+  - **review**:
+    - **semanticTextStatus**: DRAFT_REQUIRES_ITEM_LEVEL_REVIEW
+    - **audioStatus**: BROWSER_TTS_OPTIONAL_NO_REFERENCED_AUDIO_REQUIRED
+    - **photoVisualStatus**: contact_sheet_plus_targeted_fullsize_revision; final_fullsize_item_signoff_pending
+    - **semanticAuditRound**: photo-image-corpus-2026-11-06-evidence-and-grammar-fix
+    - **semanticAuditScope**: 33 images contact-sheet visual cross-check; targeted full-size review for ambiguous claims; authored language anchors reviewed; not a claim of finished independent approval
+    - **semanticGraphSha256**: 6f02fdc350f6e1b5bf43eb646e8c9b1263bd83d646d1e48b752b3494233c0363
+    - **fullsizeEvidenceReview**: REVIEWED_FULL_IMAGE_THIS_BATCH: photograph-visible anchors; scene-level review is not release approval
+- **taskRevision**: 5
+
+## Deep teaching V56
+
+- **version**: 1.0-draft-image-grounded
+- **assetId**: dp-expand-14-urban-busstop
+- **learningObjectiveVi**: Từ mô tả quan sát được đến 4–6 câu liên kết; sử dụng ngôn ngữ phù hợp ảnh, không học thuộc bài mẫu.
+- **observationChecklist**:
+  - [1]
+    - **factRef**: 0
+    - **claim**: Several people are waiting beside a glass bus shelter.
+    - **status**: visible_observation_from_source
+    - **learnerQuestionVi**: Chỉ vào chi tiết trong ảnh chứng minh phát biểu này.
+  - [2]
+    - **factRef**: 1
+    - **claim**: A woman in the foreground is looking at her phone.
+    - **status**: visible_observation_from_source
+    - **learnerQuestionVi**: Chỉ vào chi tiết trong ảnh chứng minh phát biểu này.
+  - [3]
+    - **factRef**: 2
+    - **claim**: Two people are sitting on a bench.
+    - **status**: visible_observation_from_source
+    - **learnerQuestionVi**: Chỉ vào chi tiết trong ảnh chứng minh phát biểu này.
+  - [4]
+    - **factRef**: 3
+    - **claim**: A blue bus is on the road near the bus shelter.
+    - **status**: visible_observation_from_source
+    - **learnerQuestionVi**: Chỉ vào chi tiết trong ảnh chứng minh phát biểu này.
+  - [5]
+    - **factRef**: 4
+    - **claim**: Trees and tall buildings line the street.
+    - **status**: visible_observation_from_source
+    - **learnerQuestionVi**: Chỉ vào chi tiết trong ảnh chứng minh phát biểu này.
+- **cautiousInferenceChecklist**:
+  - [1]
+    - **inferenceRef**: 0
+    - **claim**: The passengers may be getting ready to board the blue city bus.
+    - **learnerQuestionVi**: Thông tin nào chỉ là suy đoán? Hãy dùng may/might/seem.
+- **vocabularyAndCollocations**:
+  - [1]
+    - **id**: dp-expand-14-urban-busstop:lex:01
+    - **phrase**: bus shelter
+    - **meaningVi**: nhà chờ xe buýt
+    - **kind**: noun_phrase
+    - **evidence**:
+      - **type**: observable
+      - **factIndex**: 0
+      - **exactSourceFact**: Several people are waiting beside a glass bus shelter.
+      - **semanticReviewNoteVi**: Đã đối chiếu với chi tiết ảnh và nguồn câu; chỉ là cách diễn đạt gợi ý, không khẳng định đây là duy nhất một cách mô tả đúng.
+    - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+    - **claimClass**: visible
+    - **usageInThisImageVi**: Shelter là mái che tại điểm dừng xe, không phải cả nhà ga.
+    - **groundedExampleSentence**: Several people are waiting beside a glass bus shelter.
+    - **activeRecall**:
+      - **promptVi**: Nhìn ảnh, diễn đạt bằng tiếng Anh ý: “nhà chờ xe buýt”.
+      - **answer**: bus shelter
+      - **acceptableVariationPolicy**: Đáp án gợi ý, không dùng exact-match để bác bỏ cách diễn đạt đúng khác.
+    - **transferPromptVi**: Áp dụng cụm “bus shelter” vào một ảnh khác có bối cảnh phù hợp; nếu không có chi tiết tương ứng, không được tự bịa.
+  - [2]
+    - **id**: dp-expand-14-urban-busstop:lex:02
+    - **phrase**: wait for a bus
+    - **meaningVi**: đợi xe buýt
+    - **kind**: collocation
+    - **evidence**:
+      - **type**: inference
+      - **factIndex**: 0
+      - **exactSourceFact**: The passengers may be getting ready to board the blue city bus.
+      - **semanticReviewNoteVi**: Đây là suy đoán về mục đích/quan hệ; phải dùng may/might/seem, không trình bày như quan sát chắc chắn.
+    - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+    - **claimClass**: tentative
+    - **usageInThisImageVi**: Wait for + phương tiện, không nói wait a bus.
+    - **groundedExampleSentence**: The passengers may be getting ready to board the blue city bus.
+    - **activeRecall**:
+      - **promptVi**: Nhìn ảnh, diễn đạt bằng tiếng Anh ý: “đợi xe buýt”.
+      - **answer**: wait for a bus
+      - **acceptableVariationPolicy**: Đáp án gợi ý, không dùng exact-match để bác bỏ cách diễn đạt đúng khác.
+    - **transferPromptVi**: Áp dụng cụm “wait for a bus” vào một ảnh khác có bối cảnh phù hợp; nếu không có chi tiết tương ứng, không được tự bịa.
+  - [3]
+    - **id**: dp-expand-14-urban-busstop:lex:03
+    - **phrase**: check a phone
+    - **meaningVi**: xem điện thoại
+    - **kind**: action_chunk
+    - **evidence**:
+      - **type**: observable
+      - **factIndex**: 1
+      - **exactSourceFact**: A woman in the foreground is looking at her phone.
+      - **semanticReviewNoteVi**: Đã đối chiếu với chi tiết ảnh và nguồn câu; chỉ là cách diễn đạt gợi ý, không khẳng định đây là duy nhất một cách mô tả đúng.
+    - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+    - **claimClass**: visible
+    - **usageInThisImageVi**: Check a phone mô tả người phía trước nhìn màn hình; không đoán đang nhắn ai.
+    - **groundedExampleSentence**: A woman in the foreground is looking at her phone.
+    - **activeRecall**:
+      - **promptVi**: Nhìn ảnh, diễn đạt bằng tiếng Anh ý: “xem điện thoại”.
+      - **answer**: check a phone
+      - **acceptableVariationPolicy**: Đáp án gợi ý, không dùng exact-match để bác bỏ cách diễn đạt đúng khác.
+    - **transferPromptVi**: Áp dụng cụm “check a phone” vào một ảnh khác có bối cảnh phù hợp; nếu không có chi tiết tương ứng, không được tự bịa.
+  - [4]
+    - **id**: dp-expand-14-urban-busstop:lex:04
+    - **phrase**: blue city bus
+    - **meaningVi**: xe buýt màu xanh chạy trong thành phố
+    - **kind**: noun_phrase
+    - **evidence**:
+      - **type**: observable
+      - **factIndex**: 3
+      - **exactSourceFact**: A blue bus is on the road near the bus shelter.
+      - **semanticReviewNoteVi**: Đã đối chiếu với chi tiết ảnh và nguồn câu; chỉ là cách diễn đạt gợi ý, không khẳng định đây là duy nhất một cách mô tả đúng.
+    - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+    - **claimClass**: visible
+    - **usageInThisImageVi**: Cụm blue city bus mô tả màu sắc và loại phương tiện; ảnh tĩnh không xác nhận xe đang di chuyển hay tiến lại gần.
+    - **groundedExampleSentence**: A blue bus is on the road near the bus shelter.
+    - **activeRecall**:
+      - **promptVi**: Nhìn ảnh, diễn đạt bằng tiếng Anh ý: “xe buýt màu xanh chạy trong thành phố”.
+      - **answer**: blue city bus
+      - **acceptableVariationPolicy**: Đáp án gợi ý, không dùng exact-match để bác bỏ cách diễn đạt đúng khác.
+    - **transferPromptVi**: Áp dụng cụm “blue city bus” vào một ảnh khác có bối cảnh phù hợp; nếu không có chi tiết tương ứng, không được tự bịa.
+  - [5]
+    - **id**: dp-expand-14-urban-busstop:lex:05
+    - **phrase**: sit on a bench
+    - **meaningVi**: ngồi trên ghế dài
+    - **kind**: collocation
+    - **evidence**:
+      - **type**: observable
+      - **factIndex**: 2
+      - **exactSourceFact**: Two people are sitting on a bench.
+      - **semanticReviewNoteVi**: Đã đối chiếu với chi tiết ảnh và nguồn câu; chỉ là cách diễn đạt gợi ý, không khẳng định đây là duy nhất một cách mô tả đúng.
+    - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+    - **claimClass**: visible
+    - **usageInThisImageVi**: On a bench đúng giới từ vị trí của người chờ ở khu vực có mái che.
+    - **groundedExampleSentence**: Two people are sitting on a bench.
+    - **activeRecall**:
+      - **promptVi**: Nhìn ảnh, diễn đạt bằng tiếng Anh ý: “ngồi trên ghế dài”.
+      - **answer**: sit on a bench
+      - **acceptableVariationPolicy**: Đáp án gợi ý, không dùng exact-match để bác bỏ cách diễn đạt đúng khác.
+    - **transferPromptVi**: Áp dụng cụm “sit on a bench” vào một ảnh khác có bối cảnh phù hợp; nếu không có chi tiết tương ứng, không được tự bịa.
+- **grammarInContext**:
+  - [1]
+    - **theoryRef**: present-continuous
+    - **title**: Present Continuous — hoạt động đang diễn ra
+    - **pattern**: S + am/is/are + V-ing
+    - **imageEvidenceRef**:
+      - **type**: observable
+      - **index**: 0
+    - **example**: Several people are waiting beside a glass bus shelter.
+    - **focusText**: are waiting
+    - **useInThisPhotoVi**: Trong “Several people are waiting beside a glass bus shelter.”, cụm “are waiting” gồm are + V-ing, dùng để mô tả hành động đang diễn ra tại thời điểm chụp. Học viên phải giữ cả trợ động từ và động từ V-ing; hình ảnh không cho biết người này thường làm việc đó hay không.
+    - **commonErrorVi**: Sai: thay “are waiting” bằng V nguyên mẫu hoặc bỏ are; chủ ngữ và are phải hòa hợp số ít/số nhiều, còn động từ chính giữ dạng V-ing.
+    - **activeRecall**:
+      - **prompt**: Several people ____ beside a glass bus shelter.
+      - **answer**: are waiting
+      - **explanationVi**: Trong “Several people are waiting beside a glass bus shelter.”, cụm “are waiting” gồm are + V-ing, dùng để mô tả hành động đang diễn ra tại thời điểm chụp. Học viên phải giữ cả trợ động từ và động từ V-ing; hình ảnh không cho biết người này thường làm việc đó hay không.
+    - **transferPromptVi**: Tạo một câu mới theo cấu trúc trên về bối cảnh khác; giữ nguyên ranh giới giữa quan sát và suy đoán.
+  - [2]
+    - **theoryRef**: place-prepositions
+    - **title**: Spatial prepositions — vị trí trong ảnh
+    - **pattern**: in / on / at / beside / behind / near / across + noun phrase
+    - **imageEvidenceRef**:
+      - **type**: observable
+      - **index**: 0
+    - **example**: Several people are waiting beside a glass bus shelter.
+    - **focusText**: beside
+    - **useInThisPhotoVi**: Trong câu nguồn, beside chỉ quan hệ không gian giữa những đối tượng đang hiện diện trong ảnh. Dùng để tạo sơ đồ tiền cảnh, hậu cảnh, trái/phải; giới từ phải phù hợp vật thể thực sự.
+    - **commonErrorVi**: Không hoán đổi on, in, at hoặc beside/behind chỉ để có câu dài hơn.
+    - **activeRecall**:
+      - **prompt**: Several people are waiting ____ a glass bus shelter.
+      - **answer**: beside
+      - **explanationVi**: Trong câu nguồn, beside chỉ quan hệ không gian giữa những đối tượng đang hiện diện trong ảnh. Dùng để tạo sơ đồ tiền cảnh, hậu cảnh, trái/phải; giới từ phải phù hợp vật thể thực sự.
+    - **transferPromptVi**: Tạo một câu mới theo cấu trúc trên về bối cảnh khác; giữ nguyên ranh giới giữa quan sát và suy đoán.
+  - [3]
+    - **theoryRef**: possibility-modals
+    - **title**: Cautious inference — suy đoán có điều kiện
+    - **pattern**: S + may/might/could + base verb
+    - **imageEvidenceRef**:
+      - **type**: inference
+      - **index**: 0
+    - **example**: The passengers may be getting ready to board the blue city bus.
+    - **focusText**: may
+    - **useInThisPhotoVi**: Trong câu nguồn, may đánh dấu mức độ chắc chắn hạn chế: người học không thể nhìn thấy mục đích thật. Đánh dấu suy đoán về mục đích/quan hệ, không trình bày như sự thật đã nhìn thấy.
+    - **commonErrorVi**: Không dùng "may to + verb" hoặc nói chắc điều không thể nhìn thấy.
+    - **activeRecall**:
+      - **prompt**: The passengers ____ be getting ready to board the blue city bus.
+      - **answer**: may
+      - **explanationVi**: Trong câu nguồn, may đánh dấu mức độ chắc chắn hạn chế: người học không thể nhìn thấy mục đích thật. Đánh dấu suy đoán về mục đích/quan hệ, không trình bày như sự thật đã nhìn thấy.
+    - **transferPromptVi**: Tạo một câu mới theo cấu trúc trên về bối cảnh khác; giữ nguyên ranh giới giữa quan sát và suy đoán.
+- **exam30SecondModel**:
+  - **text**: This picture shows a bus stop on a sunny street. In the foreground, a woman is looking at her phone next to a glass shelter. Two people are sitting on a bench, while others are standing nearby. A blue bus is visible on the road. Trees and large buildings line the street behind them.
+  - **wordCount**: 54
+  - **prepSeconds**: 45
+  - **responseSeconds**: 30
+  - **purpose**: one_possible_response_not_single_correct_answer
+  - **modelDisclosure**: after_first_take_or_explicit_skip
+- **claimSafetyVi**: Không khẳng định số tuyến, lịch trình hay ai sẽ lên xe nào.
+- **independentSpeakingPlan**:
+  - [1]
+    - **move**: scene
+    - **instructionVi**: Nói 1 câu giới thiệu khung cảnh dựa vào những gì nhìn thấy.
+  - [2]
+    - **move**: main_action
+    - **instructionVi**: Nói 1–2 câu về người/vật và hành động chính bằng hiện tại tiếp diễn.
+  - [3]
+    - **move**: spatial_details
+    - **instructionVi**: Nói 1 câu làm rõ vị trí và một chi tiết phụ.
+  - [4]
+    - **move**: optional_inference
+    - **instructionVi**: Nếu còn thời gian, đưa ra 1 suy đoán dè dặt và không gán ý định chắc chắn.
+- **retrievalPractice**:
+  - **observableVsInference**:
+    - **visible**: Several people are waiting beside a glass bus shelter.
+    - **tentative**: The passengers may be getting ready to board the blue city bus.
+    - **questionVi**: Trong hai phát biểu, phát biểu nào chỉ là suy đoán?
+    - **answer**: tentative
+  - **sequenceAnswer**:
+    - scene
+    - main_action
+    - spatial_details
+    - optional_inference
+  - **rebuildPromptVi**: Nhìn lại ảnh 10 giây, sau đó nói mà không đọc bài mẫu.
+- **transfer**:
+  - **taskVi**: Describe a different public transport stop with a clear foreground–background sequence.
+  - **successCriteriaVi**:
+    - Mô tả đúng chi tiết nhìn thấy
+    - Dùng ít nhất một hành động V-ing
+    - Dùng một cụm chỉ vị trí
+    - Không biến suy đoán thành sự thật
+- **review**:
+  - **semanticTextStatus**: DRAFT_REQUIRES_ITEM_LEVEL_REVIEW
+  - **audioStatus**: BROWSER_TTS_OPTIONAL_NO_REFERENCED_AUDIO_REQUIRED
+  - **photoVisualStatus**: contact_sheet_plus_targeted_fullsize_revision; final_fullsize_item_signoff_pending
+  - **semanticAuditRound**: photo-image-corpus-2026-11-06-evidence-and-grammar-fix
+  - **semanticAuditScope**: 33 images contact-sheet visual cross-check; targeted full-size review for ambiguous claims; authored language anchors reviewed; not a claim of finished independent approval
+  - **semanticGraphSha256**: 6f02fdc350f6e1b5bf43eb646e8c9b1263bd83d646d1e48b752b3494233c0363
+  - **fullsizeEvidenceReview**: REVIEWED_FULL_IMAGE_THIS_BATCH: photograph-visible anchors; scene-level review is not release approval

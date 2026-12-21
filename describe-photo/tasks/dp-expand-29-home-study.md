@@ -1,0 +1,628 @@
+# dp-expand-29-home-study — Taking Notes at a Home Study Desk
+
+- **Dạng bài:** Describe a photo
+- **Level:** B2 · **Topic:** courses · **Status:** draft · **Revision:** 1
+- **Timing (giây):** {'learn': 0, 'practice': 55, 'challenge': 30, 'prep': 45}
+
+![A woman in a striped sweater writes in a spiral notebook at a home desk beside a laptop and a lit desk lamp.](../photos/dp-expand-29-home-study.jpg)
+
+## Alt text
+
+A woman in a striped sweater writes in a spiral notebook at a home desk beside a laptop and a lit desk lamp.
+
+## Observable facts (theo dữ liệu)
+
+- A woman wearing a striped sweater is sitting at a wooden desk.
+- She is writing in an open spiral notebook while looking towards a laptop.
+- An open laptop is positioned in front of her on the desk.
+- A clear glass of water and two books are on the desktop.
+- A large black desk lamp is switched on above the laptop.
+- Plants, shelves with books, curtains and a window can be seen behind her.
+
+## Possible inferences (theo dữ liệu)
+
+- She may be studying or taking part in an online lesson.
+
+## Prompt
+
+Describe the photograph. Start with the overall scene, then identify observable actions and objects. If you guess why the person is using her laptop, mark that as an inference.
+
+## Pedagogy (trong catalog)
+
+- **grammarRefs**:
+  - present-continuous
+  - there-is-are
+  - place-prepositions
+  - possibility-modals
+- **analysisPrompt**: Locate verifiable people, actions, objects and spatial relationships. Describe the screen activity only tentatively because the laptop display cannot establish what lesson, if any, she is taking.
+- **sentenceFrames**:
+  - The picture shows ...
+  - She is ... while ...
+  - On the desk, there is ...
+  - In the background, ...
+  - She may be ...
+
+## Transfer prompt
+
+Describe a different home-workspace photo. Compare objects in the foreground with the background and distinguish actual actions from unverified reasons for studying.
+
+## Photo teaching (pilotPhotoTeaching)
+
+- **taskId**: dp-expand-29-home-study
+- **reviewStatus**: draft
+- **descriptionSequence**:
+  - overall
+  - main_subject
+  - visible_actions
+  - spatial_details
+  - secondary_details
+  - cautious_inference
+- **observableFacts**:
+  - A woman wearing a striped sweater is sitting at a wooden desk.
+  - She is writing in an open spiral notebook while looking towards a laptop.
+  - An open laptop is positioned in front of her on the desk.
+  - A clear glass of water and two books are on the desktop.
+  - A large black desk lamp is switched on above the laptop.
+  - Plants, shelves with books, curtains and a window can be seen behind her.
+- **possibleInferences**:
+  - She may be studying or taking part in an online lesson.
+- **guidedQuestions**:
+  - Where does the scene appear to be taking place? Which visible objects support your answer?
+  - What is the woman writing, and what can you tell about her clothing?
+  - Where are the laptop and the desk lamp positioned?
+  - Which objects are in the foreground, and what is visible in the background?
+  - What might the woman be using her laptop for? Why is that an inference rather than an observed fact?
+- **vocabularyTargets**:
+  - take notes
+  - striped sweater
+  - spiral notebook
+  - desk lamp
+  - on the desk
+- **grammarRefs**:
+  - present-continuous
+  - there-is-are
+  - place-prepositions
+  - possibility-modals
+- **referenceDescription**: This photograph shows a woman sitting at a wooden table in a furnished room. She is wearing a cream sweater with dark horizontal stripes and is writing in a spiral notebook while looking towards an open laptop. The computer is positioned in front of her, and a large black desk lamp is switched on above it. A clear glass of water and two books are also visible on the desk. In the background, there are shelves with books, green plants, pale curtains and a window. The scene appears comfortable and organised, although the photograph does not show exactly what is on the laptop screen or why she is taking notes.
+- **evidencePolicy**: What is depicted is not proof of the type of course, specific online application, academic status or reason for writing notes.
+- **learnerActivities**:
+  - label-observable-facts
+  - order-description-moves
+  - select-language-frames
+  - record-first-take
+  - record-second-take
+  - describe-new-context
+- **transferPrompt**: Describe a different home-workspace photo. Compare objects in the foreground with the background and distinguish actual actions from unverified reasons for studying.
+- **referencePurpose**: One evidence-grounded extended description, not a single required answer for the learner.
+- **observationVsInferenceDrill**:
+  - **visibleClaims**:
+    - A woman wearing a striped sweater is sitting at a wooden desk.
+    - She is writing in an open spiral notebook while looking towards a laptop.
+    - An open laptop is positioned in front of her on the desk.
+    - A clear glass of water and two books are on the desktop.
+    - A large black desk lamp is switched on above the laptop.
+    - Plants, shelves with books, curtains and a window can be seen behind her.
+  - **tentativeClaims**:
+    - She may be studying or taking part in an online lesson.
+  - **feedbackRule**: Hedge any claim about a class or course using may/might unless the screen actually confirms it.
+- **languageFunctions**:
+  - locate-the-scene
+  - identify-main-subject
+  - describe-actions
+  - position-and-details
+  - hedge-inference
+- **descriptionRehearsal**:
+  - [1]
+    - **step**: overview
+    - **prompt**: State the indoor scene.
+  - [2]
+    - **step**: main-action
+    - **prompt**: Describe writing in the notebook.
+  - [3]
+    - **step**: spatial-detail
+    - **prompt**: Locate the lamp, laptop and books.
+  - [4]
+    - **step**: inference
+    - **prompt**: If relevant, hedge the reason for using the laptop.
+  - [5]
+    - **step**: independent-take
+    - **prompt**: Speak from the photo without looking at the model.
+- **modelDisclosure**: after-independent-first-attempt-or-recorded-skip
+- **wordCountModel**: 110
+- **deepLanguage**:
+  - **version**: 1.0-draft-image-grounded
+  - **assetId**: dp-expand-29-home-study
+  - **learningObjectiveVi**: Diễn đạt cảnh học tại nhà bằng quan sát cụ thể, vị trí và hành động; phân biệt mục đích học chưa được chứng minh.
+  - **observationChecklist**:
+    - [1]
+      - **factRef**: 0
+      - **claim**: A woman wearing a striped sweater is sitting at a wooden desk.
+      - **status**: visible_observation_from_source
+      - **learnerQuestionVi**: Chỉ ra chi tiết trong ảnh có thể chứng minh câu này.
+    - [2]
+      - **factRef**: 1
+      - **claim**: She is writing in an open spiral notebook while looking towards a laptop.
+      - **status**: visible_observation_from_source
+      - **learnerQuestionVi**: Chỉ ra chi tiết trong ảnh có thể chứng minh câu này.
+    - [3]
+      - **factRef**: 2
+      - **claim**: An open laptop is positioned in front of her on the desk.
+      - **status**: visible_observation_from_source
+      - **learnerQuestionVi**: Chỉ ra chi tiết trong ảnh có thể chứng minh câu này.
+    - [4]
+      - **factRef**: 3
+      - **claim**: A clear glass of water and two books are on the desktop.
+      - **status**: visible_observation_from_source
+      - **learnerQuestionVi**: Chỉ ra chi tiết trong ảnh có thể chứng minh câu này.
+    - [5]
+      - **factRef**: 4
+      - **claim**: A large black desk lamp is switched on above the laptop.
+      - **status**: visible_observation_from_source
+      - **learnerQuestionVi**: Chỉ ra chi tiết trong ảnh có thể chứng minh câu này.
+    - [6]
+      - **factRef**: 5
+      - **claim**: Plants, shelves with books, curtains and a window can be seen behind her.
+      - **status**: visible_observation_from_source
+      - **learnerQuestionVi**: Chỉ ra chi tiết trong ảnh có thể chứng minh câu này.
+  - **cautiousInferenceChecklist**:
+    - [1]
+      - **inferenceRef**: 0
+      - **claim**: She may be studying or taking part in an online lesson.
+      - **learnerQuestionVi**: Đây là suy luận nào chưa chắc chắn? Vì sao cần may hoặc might?
+  - **vocabularyAndCollocations**:
+    - [1]
+      - **id**: dp-expand-29-home-study:lex:01
+      - **phrase**: take notes
+      - **meaningVi**: ghi chép
+      - **kind**: collocation
+      - **evidence**:
+        - **type**: observable
+        - **factIndex**: 1
+        - **exactSourceFact**: She is writing in an open spiral notebook while looking towards a laptop.
+        - **semanticReviewNoteVi**: Cụm được tác giả viết để diễn đạt chi tiết nhìn thấy trong ảnh; không phải một trích dẫn nguyên văn hay khẳng định chỉ có một cách mô tả đúng.
+      - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+      - **claimClass**: visible
+      - **usageInThisImageVi**: Take notes là cụm động từ thường dùng khi ghi lại ý chính. Trong ảnh, cuốn sổ mở và cây bút trên tay chứng minh hành động ghi chép; không biết nội dung ghi chép.
+      - **groundedExampleSentence**: She is writing in an open spiral notebook while looking towards a laptop.
+      - **activeRecall**:
+        - **promptVi**: Quan sát ảnh, dùng một cụm tiếng Anh diễn đạt ý “ghi chép”.
+        - **answer**: take notes
+        - **acceptableVariationPolicy**: Đáp án gợi ý; các cách diễn đạt tự nhiên và đúng bằng chứng vẫn được chấp nhận.
+      - **transferPromptVi**: Nhìn ảnh học tập khác, dùng “take notes” khi có bằng chứng phù hợp; không gán đồ vật hoặc hành động không xuất hiện.
+    - [2]
+      - **id**: dp-expand-29-home-study:lex:02
+      - **phrase**: striped sweater
+      - **meaningVi**: áo len có sọc
+      - **kind**: noun_phrase
+      - **evidence**:
+        - **type**: observable
+        - **factIndex**: 0
+        - **exactSourceFact**: A woman wearing a striped sweater is sitting at a wooden desk.
+        - **semanticReviewNoteVi**: Cụm được tác giả viết để diễn đạt chi tiết nhìn thấy trong ảnh; không phải một trích dẫn nguyên văn hay khẳng định chỉ có một cách mô tả đúng.
+      - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+      - **claimClass**: visible
+      - **usageInThisImageVi**: Striped bổ nghĩa cho sweater và mô tả hoa văn có thể nhìn thấy trên trang phục. Không suy ra nhãn hiệu, chất liệu chính xác hay mục đích mặc áo.
+      - **groundedExampleSentence**: A woman wearing a striped sweater is sitting at a wooden desk.
+      - **activeRecall**:
+        - **promptVi**: Quan sát ảnh, dùng một cụm tiếng Anh diễn đạt ý “áo len có sọc”.
+        - **answer**: striped sweater
+        - **acceptableVariationPolicy**: Đáp án gợi ý; các cách diễn đạt tự nhiên và đúng bằng chứng vẫn được chấp nhận.
+      - **transferPromptVi**: Nhìn ảnh học tập khác, dùng “striped sweater” khi có bằng chứng phù hợp; không gán đồ vật hoặc hành động không xuất hiện.
+    - [3]
+      - **id**: dp-expand-29-home-study:lex:03
+      - **phrase**: spiral notebook
+      - **meaningVi**: sổ lò xo
+      - **kind**: compound_noun
+      - **evidence**:
+        - **type**: observable
+        - **factIndex**: 1
+        - **exactSourceFact**: She is writing in an open spiral notebook while looking towards a laptop.
+        - **semanticReviewNoteVi**: Cụm được tác giả viết để diễn đạt chi tiết nhìn thấy trong ảnh; không phải một trích dẫn nguyên văn hay khẳng định chỉ có một cách mô tả đúng.
+      - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+      - **claimClass**: visible
+      - **usageInThisImageVi**: Spiral notebook gọi cuốn sổ đóng gáy xoắn đang mở trước mặt người phụ nữ, phù hợp để miêu tả vật dụng cụ thể thay vì nói chung chung là paper.
+      - **groundedExampleSentence**: She is writing in an open spiral notebook while looking towards a laptop.
+      - **activeRecall**:
+        - **promptVi**: Quan sát ảnh, dùng một cụm tiếng Anh diễn đạt ý “sổ lò xo”.
+        - **answer**: spiral notebook
+        - **acceptableVariationPolicy**: Đáp án gợi ý; các cách diễn đạt tự nhiên và đúng bằng chứng vẫn được chấp nhận.
+      - **transferPromptVi**: Nhìn ảnh học tập khác, dùng “spiral notebook” khi có bằng chứng phù hợp; không gán đồ vật hoặc hành động không xuất hiện.
+    - [4]
+      - **id**: dp-expand-29-home-study:lex:04
+      - **phrase**: desk lamp
+      - **meaningVi**: đèn bàn
+      - **kind**: compound_noun
+      - **evidence**:
+        - **type**: observable
+        - **factIndex**: 4
+        - **exactSourceFact**: A large black desk lamp is switched on above the laptop.
+        - **semanticReviewNoteVi**: Cụm được tác giả viết để diễn đạt chi tiết nhìn thấy trong ảnh; không phải một trích dẫn nguyên văn hay khẳng định chỉ có một cách mô tả đúng.
+      - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+      - **claimClass**: visible
+      - **usageInThisImageVi**: Desk lamp là loại đèn dùng trên bàn; ảnh cho thấy bóng đèn đang sáng bên cạnh máy tính, nhưng không chứng minh đó là nguồn sáng duy nhất trong phòng.
+      - **groundedExampleSentence**: A large black desk lamp is switched on above the laptop.
+      - **activeRecall**:
+        - **promptVi**: Quan sát ảnh, dùng một cụm tiếng Anh diễn đạt ý “đèn bàn”.
+        - **answer**: desk lamp
+        - **acceptableVariationPolicy**: Đáp án gợi ý; các cách diễn đạt tự nhiên và đúng bằng chứng vẫn được chấp nhận.
+      - **transferPromptVi**: Nhìn ảnh học tập khác, dùng “desk lamp” khi có bằng chứng phù hợp; không gán đồ vật hoặc hành động không xuất hiện.
+    - [5]
+      - **id**: dp-expand-29-home-study:lex:05
+      - **phrase**: on the desk
+      - **meaningVi**: trên mặt bàn
+      - **kind**: spatial_expression
+      - **evidence**:
+        - **type**: observable
+        - **factIndex**: 3
+        - **exactSourceFact**: A clear glass of water and two books are on the desktop.
+        - **semanticReviewNoteVi**: Cụm được tác giả viết để diễn đạt chi tiết nhìn thấy trong ảnh; không phải một trích dẫn nguyên văn hay khẳng định chỉ có một cách mô tả đúng.
+      - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+      - **claimClass**: visible
+      - **usageInThisImageVi**: On the desk xác định vị trí của đồ vật nằm trên bề mặt bàn; dùng để giới thiệu cốc nước và sách trước khi nhắc đến chi tiết ở hậu cảnh.
+      - **groundedExampleSentence**: A clear glass of water and two books are on the desktop.
+      - **activeRecall**:
+        - **promptVi**: Quan sát ảnh, dùng một cụm tiếng Anh diễn đạt ý “trên mặt bàn”.
+        - **answer**: on the desk
+        - **acceptableVariationPolicy**: Đáp án gợi ý; các cách diễn đạt tự nhiên và đúng bằng chứng vẫn được chấp nhận.
+      - **transferPromptVi**: Nhìn ảnh học tập khác, dùng “on the desk” khi có bằng chứng phù hợp; không gán đồ vật hoặc hành động không xuất hiện.
+  - **grammarInContext**:
+    - [1]
+      - **theoryRef**: present-continuous
+      - **title**: Present Continuous – hành động hiện tại
+      - **pattern**: S + am/is/are + V-ing
+      - **imageEvidenceRef**:
+        - **type**: observable
+        - **index**: 1
+      - **example**: She is writing in an open spiral notebook while looking towards a laptop.
+      - **focusText**: is writing
+      - **useInThisPhotoVi**: Trong câu “She is writing in an open spiral notebook while looking towards a laptop.”, is writing là hành động được bắt gặp trong khoảnh khắc của bức ảnh. Khi dùng while looking, cả hai hoạt động được nối trong một câu mà không cần lặp lại chủ ngữ.
+      - **commonErrorVi**: Đừng viết She writing hoặc She writes nếu mục tiêu là miêu tả khoảnh khắc này; phải có is trước writing.
+      - **activeRecall**:
+        - **prompt**: She ____ in an open spiral notebook while looking towards a laptop.
+        - **answer**: is writing
+        - **explanationVi**: Trong câu “She is writing in an open spiral notebook while looking towards a laptop.”, is writing là hành động được bắt gặp trong khoảnh khắc của bức ảnh. Khi dùng while looking, cả hai hoạt động được nối trong một câu mà không cần lặp lại chủ ngữ.
+      - **transferPromptVi**: Tạo một câu mới về ảnh học tập khác có bằng chứng trực tiếp cho cấu trúc này; không suy đoán khi chưa có dữ kiện.
+    - [2]
+      - **theoryRef**: there-is-are
+      - **title**: There is/are – giới thiệu sự hiện diện
+      - **pattern**: There are + plural noun phrase (+ place)
+      - **imageEvidenceRef**:
+        - **type**: authored_model_grounded_in_visible_facts
+      - **example**: There are plants, shelves and curtains behind her.
+      - **focusText**: There are
+      - **useInThisPhotoVi**: Trong câu mẫu “There are plants, shelves and curtains behind her.”, There are giới thiệu những đồ vật số nhiều ở hậu cảnh mà ảnh có thể xác nhận. Đây là câu người học có thể tự xây từ các quan sát, không phải một trích dẫn nguyên văn từ ảnh.
+      - **commonErrorVi**: Không nói There is plants khi chủ ngữ thực chất là danh sách đồ vật số nhiều; phải dùng are.
+      - **activeRecall**:
+        - **prompt**: ____ plants, shelves and curtains behind her.
+        - **answer**: There are
+        - **explanationVi**: Trong câu mẫu “There are plants, shelves and curtains behind her.”, There are giới thiệu những đồ vật số nhiều ở hậu cảnh mà ảnh có thể xác nhận. Đây là câu người học có thể tự xây từ các quan sát, không phải một trích dẫn nguyên văn từ ảnh.
+      - **transferPromptVi**: Tạo một câu mới về ảnh học tập khác có bằng chứng trực tiếp cho cấu trúc này; không suy đoán khi chưa có dữ kiện.
+    - [3]
+      - **theoryRef**: place-prepositions
+      - **title**: Place prepositions – quan hệ không gian
+      - **pattern**: on / above / beside / behind + noun phrase
+      - **imageEvidenceRef**:
+        - **type**: observable
+        - **index**: 4
+      - **example**: A large black desk lamp is switched on above the laptop.
+      - **focusText**: above
+      - **useInThisPhotoVi**: Trong câu “A large black desk lamp is switched on above the laptop.”, above mô tả vị trí không gian của đèn so với màn hình máy tính. Nó không nói đèn ở trên bề mặt máy tính hay đang chạm vào máy.
+      - **commonErrorVi**: Không dùng on the laptop để thay above the laptop; on tạo quan hệ tiếp xúc mà ảnh không thể hiện.
+      - **activeRecall**:
+        - **prompt**: A large black desk lamp is switched on ____ the laptop.
+        - **answer**: above
+        - **explanationVi**: Trong câu “A large black desk lamp is switched on above the laptop.”, above mô tả vị trí không gian của đèn so với màn hình máy tính. Nó không nói đèn ở trên bề mặt máy tính hay đang chạm vào máy.
+      - **transferPromptVi**: Tạo một câu mới về ảnh học tập khác có bằng chứng trực tiếp cho cấu trúc này; không suy đoán khi chưa có dữ kiện.
+    - [4]
+      - **theoryRef**: possibility-modals
+      - **title**: Possibility – suy đoán có đánh dấu
+      - **pattern**: may/might/could + base verb
+      - **imageEvidenceRef**:
+        - **type**: inference
+        - **index**: 0
+      - **example**: She may be studying or taking part in an online lesson.
+      - **focusText**: may
+      - **useInThisPhotoVi**: Trong câu “She may be studying or taking part in an online lesson.”, may đánh dấu giả thuyết dựa vào laptop và cuốn sổ, chứ không xác nhận ứng dụng hay mục tiêu học tập đang mở trên máy.
+      - **commonErrorVi**: Đừng khẳng định She is attending an online course như một sự thật nếu màn hình không xác nhận nội dung buổi học.
+      - **activeRecall**:
+        - **prompt**: She ____ be studying or taking part in an online lesson.
+        - **answer**: may
+        - **explanationVi**: Trong câu “She may be studying or taking part in an online lesson.”, may đánh dấu giả thuyết dựa vào laptop và cuốn sổ, chứ không xác nhận ứng dụng hay mục tiêu học tập đang mở trên máy.
+      - **transferPromptVi**: Tạo một câu mới về ảnh học tập khác có bằng chứng trực tiếp cho cấu trúc này; không suy đoán khi chưa có dữ kiện.
+  - **exam30SecondModel**:
+    - **text**: The picture shows a woman sitting at a wooden desk in a comfortable room. She is wearing a striped sweater and writing in a notebook beside an open laptop. A glass of water, some books and a desk lamp are on the table. There are plants, shelves and curtains behind her. She may be taking an online lesson.
+    - **wordCount**: 58
+    - **prepSeconds**: 45
+    - **responseSeconds**: 30
+    - **purpose**: one_possible_response_not_single_correct_answer
+    - **modelDisclosure**: after_first_take_or_explicit_skip
+  - **claimSafetyVi**: Không khẳng định khóa học cụ thể, nội dung trên màn hình, nghề nghiệp hoặc thời điểm chính xác; chỉ suy đoán học online khi có may/might.
+  - **independentSpeakingPlan**:
+    - [1]
+      - **move**: scene
+      - **instructionVi**: Nói một câu giới thiệu khung cảnh trong ảnh.
+    - [2]
+      - **move**: main_action
+      - **instructionVi**: Diễn đạt hành động chính bằng is/are + V-ing.
+    - [3]
+      - **move**: spatial_details
+      - **instructionVi**: Nêu vị trí của đồ vật chính trước khi bổ sung hậu cảnh.
+    - [4]
+      - **move**: optional_inference
+      - **instructionVi**: Chỉ suy đoán việc học online khi dùng may/might và không gán khóa học cụ thể.
+  - **retrievalPractice**:
+    - **observableVsInference**:
+      - **visible**: A woman wearing a striped sweater is sitting at a wooden desk.
+      - **tentative**: She may be studying or taking part in an online lesson.
+      - **questionVi**: Trong hai phát biểu, câu nào chỉ là suy đoán?
+      - **answer**: tentative
+    - **sequenceAnswer**:
+      - scene
+      - main_action
+      - spatial_details
+      - optional_inference
+    - **rebuildPromptVi**: Nhìn ảnh 10 giây, sau đó mô tả mà không đọc bài mẫu.
+  - **transfer**:
+    - **taskVi**: Describe a different home-workspace photo. Compare objects in the foreground with the background and distinguish actual actions from unverified reasons for studying.
+    - **successCriteriaVi**:
+      - Mô tả đúng hành động đang nhìn thấy
+      - Sử dụng ít nhất một câu hiện tại tiếp diễn
+      - Đặt một vật vào vị trí không gian chính xác
+      - Dùng may hoặc might khi nói về mục đích học chưa biết
+  - **review**:
+    - **semanticTextStatus**: DRAFT_REQUIRES_ITEM_LEVEL_REVIEW
+    - **audioStatus**: BROWSER_TTS_OPTIONAL_NO_REFERENCED_AUDIO_REQUIRED
+    - **photoVisualStatus**: one_original_full_resolution_checked; further_independent_audit_pending
+    - **semanticAuditRound**: photo-new-original-asset-2026-11-06-batch01
+    - **semanticAuditScope**: One original single-scene image visually reviewed at supplied resolution against the stated six facts; draft model and language links reviewed; no claim of full independent signoff
+    - **semanticGraphSha256**: f55562b345c1c4621c0746fd36e49d88dfbdee64ecd0f903ac905d032ac4e3a6
+- **taskRevision**: 1
+
+## Deep teaching V56
+
+- **version**: 1.0-draft-image-grounded
+- **assetId**: dp-expand-29-home-study
+- **learningObjectiveVi**: Diễn đạt cảnh học tại nhà bằng quan sát cụ thể, vị trí và hành động; phân biệt mục đích học chưa được chứng minh.
+- **observationChecklist**:
+  - [1]
+    - **factRef**: 0
+    - **claim**: A woman wearing a striped sweater is sitting at a wooden desk.
+    - **status**: visible_observation_from_source
+    - **learnerQuestionVi**: Chỉ ra chi tiết trong ảnh có thể chứng minh câu này.
+  - [2]
+    - **factRef**: 1
+    - **claim**: She is writing in an open spiral notebook while looking towards a laptop.
+    - **status**: visible_observation_from_source
+    - **learnerQuestionVi**: Chỉ ra chi tiết trong ảnh có thể chứng minh câu này.
+  - [3]
+    - **factRef**: 2
+    - **claim**: An open laptop is positioned in front of her on the desk.
+    - **status**: visible_observation_from_source
+    - **learnerQuestionVi**: Chỉ ra chi tiết trong ảnh có thể chứng minh câu này.
+  - [4]
+    - **factRef**: 3
+    - **claim**: A clear glass of water and two books are on the desktop.
+    - **status**: visible_observation_from_source
+    - **learnerQuestionVi**: Chỉ ra chi tiết trong ảnh có thể chứng minh câu này.
+  - [5]
+    - **factRef**: 4
+    - **claim**: A large black desk lamp is switched on above the laptop.
+    - **status**: visible_observation_from_source
+    - **learnerQuestionVi**: Chỉ ra chi tiết trong ảnh có thể chứng minh câu này.
+  - [6]
+    - **factRef**: 5
+    - **claim**: Plants, shelves with books, curtains and a window can be seen behind her.
+    - **status**: visible_observation_from_source
+    - **learnerQuestionVi**: Chỉ ra chi tiết trong ảnh có thể chứng minh câu này.
+- **cautiousInferenceChecklist**:
+  - [1]
+    - **inferenceRef**: 0
+    - **claim**: She may be studying or taking part in an online lesson.
+    - **learnerQuestionVi**: Đây là suy luận nào chưa chắc chắn? Vì sao cần may hoặc might?
+- **vocabularyAndCollocations**:
+  - [1]
+    - **id**: dp-expand-29-home-study:lex:01
+    - **phrase**: take notes
+    - **meaningVi**: ghi chép
+    - **kind**: collocation
+    - **evidence**:
+      - **type**: observable
+      - **factIndex**: 1
+      - **exactSourceFact**: She is writing in an open spiral notebook while looking towards a laptop.
+      - **semanticReviewNoteVi**: Cụm được tác giả viết để diễn đạt chi tiết nhìn thấy trong ảnh; không phải một trích dẫn nguyên văn hay khẳng định chỉ có một cách mô tả đúng.
+    - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+    - **claimClass**: visible
+    - **usageInThisImageVi**: Take notes là cụm động từ thường dùng khi ghi lại ý chính. Trong ảnh, cuốn sổ mở và cây bút trên tay chứng minh hành động ghi chép; không biết nội dung ghi chép.
+    - **groundedExampleSentence**: She is writing in an open spiral notebook while looking towards a laptop.
+    - **activeRecall**:
+      - **promptVi**: Quan sát ảnh, dùng một cụm tiếng Anh diễn đạt ý “ghi chép”.
+      - **answer**: take notes
+      - **acceptableVariationPolicy**: Đáp án gợi ý; các cách diễn đạt tự nhiên và đúng bằng chứng vẫn được chấp nhận.
+    - **transferPromptVi**: Nhìn ảnh học tập khác, dùng “take notes” khi có bằng chứng phù hợp; không gán đồ vật hoặc hành động không xuất hiện.
+  - [2]
+    - **id**: dp-expand-29-home-study:lex:02
+    - **phrase**: striped sweater
+    - **meaningVi**: áo len có sọc
+    - **kind**: noun_phrase
+    - **evidence**:
+      - **type**: observable
+      - **factIndex**: 0
+      - **exactSourceFact**: A woman wearing a striped sweater is sitting at a wooden desk.
+      - **semanticReviewNoteVi**: Cụm được tác giả viết để diễn đạt chi tiết nhìn thấy trong ảnh; không phải một trích dẫn nguyên văn hay khẳng định chỉ có một cách mô tả đúng.
+    - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+    - **claimClass**: visible
+    - **usageInThisImageVi**: Striped bổ nghĩa cho sweater và mô tả hoa văn có thể nhìn thấy trên trang phục. Không suy ra nhãn hiệu, chất liệu chính xác hay mục đích mặc áo.
+    - **groundedExampleSentence**: A woman wearing a striped sweater is sitting at a wooden desk.
+    - **activeRecall**:
+      - **promptVi**: Quan sát ảnh, dùng một cụm tiếng Anh diễn đạt ý “áo len có sọc”.
+      - **answer**: striped sweater
+      - **acceptableVariationPolicy**: Đáp án gợi ý; các cách diễn đạt tự nhiên và đúng bằng chứng vẫn được chấp nhận.
+    - **transferPromptVi**: Nhìn ảnh học tập khác, dùng “striped sweater” khi có bằng chứng phù hợp; không gán đồ vật hoặc hành động không xuất hiện.
+  - [3]
+    - **id**: dp-expand-29-home-study:lex:03
+    - **phrase**: spiral notebook
+    - **meaningVi**: sổ lò xo
+    - **kind**: compound_noun
+    - **evidence**:
+      - **type**: observable
+      - **factIndex**: 1
+      - **exactSourceFact**: She is writing in an open spiral notebook while looking towards a laptop.
+      - **semanticReviewNoteVi**: Cụm được tác giả viết để diễn đạt chi tiết nhìn thấy trong ảnh; không phải một trích dẫn nguyên văn hay khẳng định chỉ có một cách mô tả đúng.
+    - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+    - **claimClass**: visible
+    - **usageInThisImageVi**: Spiral notebook gọi cuốn sổ đóng gáy xoắn đang mở trước mặt người phụ nữ, phù hợp để miêu tả vật dụng cụ thể thay vì nói chung chung là paper.
+    - **groundedExampleSentence**: She is writing in an open spiral notebook while looking towards a laptop.
+    - **activeRecall**:
+      - **promptVi**: Quan sát ảnh, dùng một cụm tiếng Anh diễn đạt ý “sổ lò xo”.
+      - **answer**: spiral notebook
+      - **acceptableVariationPolicy**: Đáp án gợi ý; các cách diễn đạt tự nhiên và đúng bằng chứng vẫn được chấp nhận.
+    - **transferPromptVi**: Nhìn ảnh học tập khác, dùng “spiral notebook” khi có bằng chứng phù hợp; không gán đồ vật hoặc hành động không xuất hiện.
+  - [4]
+    - **id**: dp-expand-29-home-study:lex:04
+    - **phrase**: desk lamp
+    - **meaningVi**: đèn bàn
+    - **kind**: compound_noun
+    - **evidence**:
+      - **type**: observable
+      - **factIndex**: 4
+      - **exactSourceFact**: A large black desk lamp is switched on above the laptop.
+      - **semanticReviewNoteVi**: Cụm được tác giả viết để diễn đạt chi tiết nhìn thấy trong ảnh; không phải một trích dẫn nguyên văn hay khẳng định chỉ có một cách mô tả đúng.
+    - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+    - **claimClass**: visible
+    - **usageInThisImageVi**: Desk lamp là loại đèn dùng trên bàn; ảnh cho thấy bóng đèn đang sáng bên cạnh máy tính, nhưng không chứng minh đó là nguồn sáng duy nhất trong phòng.
+    - **groundedExampleSentence**: A large black desk lamp is switched on above the laptop.
+    - **activeRecall**:
+      - **promptVi**: Quan sát ảnh, dùng một cụm tiếng Anh diễn đạt ý “đèn bàn”.
+      - **answer**: desk lamp
+      - **acceptableVariationPolicy**: Đáp án gợi ý; các cách diễn đạt tự nhiên và đúng bằng chứng vẫn được chấp nhận.
+    - **transferPromptVi**: Nhìn ảnh học tập khác, dùng “desk lamp” khi có bằng chứng phù hợp; không gán đồ vật hoặc hành động không xuất hiện.
+  - [5]
+    - **id**: dp-expand-29-home-study:lex:05
+    - **phrase**: on the desk
+    - **meaningVi**: trên mặt bàn
+    - **kind**: spatial_expression
+    - **evidence**:
+      - **type**: observable
+      - **factIndex**: 3
+      - **exactSourceFact**: A clear glass of water and two books are on the desktop.
+      - **semanticReviewNoteVi**: Cụm được tác giả viết để diễn đạt chi tiết nhìn thấy trong ảnh; không phải một trích dẫn nguyên văn hay khẳng định chỉ có một cách mô tả đúng.
+    - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+    - **claimClass**: visible
+    - **usageInThisImageVi**: On the desk xác định vị trí của đồ vật nằm trên bề mặt bàn; dùng để giới thiệu cốc nước và sách trước khi nhắc đến chi tiết ở hậu cảnh.
+    - **groundedExampleSentence**: A clear glass of water and two books are on the desktop.
+    - **activeRecall**:
+      - **promptVi**: Quan sát ảnh, dùng một cụm tiếng Anh diễn đạt ý “trên mặt bàn”.
+      - **answer**: on the desk
+      - **acceptableVariationPolicy**: Đáp án gợi ý; các cách diễn đạt tự nhiên và đúng bằng chứng vẫn được chấp nhận.
+    - **transferPromptVi**: Nhìn ảnh học tập khác, dùng “on the desk” khi có bằng chứng phù hợp; không gán đồ vật hoặc hành động không xuất hiện.
+- **grammarInContext**:
+  - [1]
+    - **theoryRef**: present-continuous
+    - **title**: Present Continuous – hành động hiện tại
+    - **pattern**: S + am/is/are + V-ing
+    - **imageEvidenceRef**:
+      - **type**: observable
+      - **index**: 1
+    - **example**: She is writing in an open spiral notebook while looking towards a laptop.
+    - **focusText**: is writing
+    - **useInThisPhotoVi**: Trong câu “She is writing in an open spiral notebook while looking towards a laptop.”, is writing là hành động được bắt gặp trong khoảnh khắc của bức ảnh. Khi dùng while looking, cả hai hoạt động được nối trong một câu mà không cần lặp lại chủ ngữ.
+    - **commonErrorVi**: Đừng viết She writing hoặc She writes nếu mục tiêu là miêu tả khoảnh khắc này; phải có is trước writing.
+    - **activeRecall**:
+      - **prompt**: She ____ in an open spiral notebook while looking towards a laptop.
+      - **answer**: is writing
+      - **explanationVi**: Trong câu “She is writing in an open spiral notebook while looking towards a laptop.”, is writing là hành động được bắt gặp trong khoảnh khắc của bức ảnh. Khi dùng while looking, cả hai hoạt động được nối trong một câu mà không cần lặp lại chủ ngữ.
+    - **transferPromptVi**: Tạo một câu mới về ảnh học tập khác có bằng chứng trực tiếp cho cấu trúc này; không suy đoán khi chưa có dữ kiện.
+  - [2]
+    - **theoryRef**: there-is-are
+    - **title**: There is/are – giới thiệu sự hiện diện
+    - **pattern**: There are + plural noun phrase (+ place)
+    - **imageEvidenceRef**:
+      - **type**: authored_model_grounded_in_visible_facts
+    - **example**: There are plants, shelves and curtains behind her.
+    - **focusText**: There are
+    - **useInThisPhotoVi**: Trong câu mẫu “There are plants, shelves and curtains behind her.”, There are giới thiệu những đồ vật số nhiều ở hậu cảnh mà ảnh có thể xác nhận. Đây là câu người học có thể tự xây từ các quan sát, không phải một trích dẫn nguyên văn từ ảnh.
+    - **commonErrorVi**: Không nói There is plants khi chủ ngữ thực chất là danh sách đồ vật số nhiều; phải dùng are.
+    - **activeRecall**:
+      - **prompt**: ____ plants, shelves and curtains behind her.
+      - **answer**: There are
+      - **explanationVi**: Trong câu mẫu “There are plants, shelves and curtains behind her.”, There are giới thiệu những đồ vật số nhiều ở hậu cảnh mà ảnh có thể xác nhận. Đây là câu người học có thể tự xây từ các quan sát, không phải một trích dẫn nguyên văn từ ảnh.
+    - **transferPromptVi**: Tạo một câu mới về ảnh học tập khác có bằng chứng trực tiếp cho cấu trúc này; không suy đoán khi chưa có dữ kiện.
+  - [3]
+    - **theoryRef**: place-prepositions
+    - **title**: Place prepositions – quan hệ không gian
+    - **pattern**: on / above / beside / behind + noun phrase
+    - **imageEvidenceRef**:
+      - **type**: observable
+      - **index**: 4
+    - **example**: A large black desk lamp is switched on above the laptop.
+    - **focusText**: above
+    - **useInThisPhotoVi**: Trong câu “A large black desk lamp is switched on above the laptop.”, above mô tả vị trí không gian của đèn so với màn hình máy tính. Nó không nói đèn ở trên bề mặt máy tính hay đang chạm vào máy.
+    - **commonErrorVi**: Không dùng on the laptop để thay above the laptop; on tạo quan hệ tiếp xúc mà ảnh không thể hiện.
+    - **activeRecall**:
+      - **prompt**: A large black desk lamp is switched on ____ the laptop.
+      - **answer**: above
+      - **explanationVi**: Trong câu “A large black desk lamp is switched on above the laptop.”, above mô tả vị trí không gian của đèn so với màn hình máy tính. Nó không nói đèn ở trên bề mặt máy tính hay đang chạm vào máy.
+    - **transferPromptVi**: Tạo một câu mới về ảnh học tập khác có bằng chứng trực tiếp cho cấu trúc này; không suy đoán khi chưa có dữ kiện.
+  - [4]
+    - **theoryRef**: possibility-modals
+    - **title**: Possibility – suy đoán có đánh dấu
+    - **pattern**: may/might/could + base verb
+    - **imageEvidenceRef**:
+      - **type**: inference
+      - **index**: 0
+    - **example**: She may be studying or taking part in an online lesson.
+    - **focusText**: may
+    - **useInThisPhotoVi**: Trong câu “She may be studying or taking part in an online lesson.”, may đánh dấu giả thuyết dựa vào laptop và cuốn sổ, chứ không xác nhận ứng dụng hay mục tiêu học tập đang mở trên máy.
+    - **commonErrorVi**: Đừng khẳng định She is attending an online course như một sự thật nếu màn hình không xác nhận nội dung buổi học.
+    - **activeRecall**:
+      - **prompt**: She ____ be studying or taking part in an online lesson.
+      - **answer**: may
+      - **explanationVi**: Trong câu “She may be studying or taking part in an online lesson.”, may đánh dấu giả thuyết dựa vào laptop và cuốn sổ, chứ không xác nhận ứng dụng hay mục tiêu học tập đang mở trên máy.
+    - **transferPromptVi**: Tạo một câu mới về ảnh học tập khác có bằng chứng trực tiếp cho cấu trúc này; không suy đoán khi chưa có dữ kiện.
+- **exam30SecondModel**:
+  - **text**: The picture shows a woman sitting at a wooden desk in a comfortable room. She is wearing a striped sweater and writing in a notebook beside an open laptop. A glass of water, some books and a desk lamp are on the table. There are plants, shelves and curtains behind her. She may be taking an online lesson.
+  - **wordCount**: 58
+  - **prepSeconds**: 45
+  - **responseSeconds**: 30
+  - **purpose**: one_possible_response_not_single_correct_answer
+  - **modelDisclosure**: after_first_take_or_explicit_skip
+- **claimSafetyVi**: Không khẳng định khóa học cụ thể, nội dung trên màn hình, nghề nghiệp hoặc thời điểm chính xác; chỉ suy đoán học online khi có may/might.
+- **independentSpeakingPlan**:
+  - [1]
+    - **move**: scene
+    - **instructionVi**: Nói một câu giới thiệu khung cảnh trong ảnh.
+  - [2]
+    - **move**: main_action
+    - **instructionVi**: Diễn đạt hành động chính bằng is/are + V-ing.
+  - [3]
+    - **move**: spatial_details
+    - **instructionVi**: Nêu vị trí của đồ vật chính trước khi bổ sung hậu cảnh.
+  - [4]
+    - **move**: optional_inference
+    - **instructionVi**: Chỉ suy đoán việc học online khi dùng may/might và không gán khóa học cụ thể.
+- **retrievalPractice**:
+  - **observableVsInference**:
+    - **visible**: A woman wearing a striped sweater is sitting at a wooden desk.
+    - **tentative**: She may be studying or taking part in an online lesson.
+    - **questionVi**: Trong hai phát biểu, câu nào chỉ là suy đoán?
+    - **answer**: tentative
+  - **sequenceAnswer**:
+    - scene
+    - main_action
+    - spatial_details
+    - optional_inference
+  - **rebuildPromptVi**: Nhìn ảnh 10 giây, sau đó mô tả mà không đọc bài mẫu.
+- **transfer**:
+  - **taskVi**: Describe a different home-workspace photo. Compare objects in the foreground with the background and distinguish actual actions from unverified reasons for studying.
+  - **successCriteriaVi**:
+    - Mô tả đúng hành động đang nhìn thấy
+    - Sử dụng ít nhất một câu hiện tại tiếp diễn
+    - Đặt một vật vào vị trí không gian chính xác
+    - Dùng may hoặc might khi nói về mục đích học chưa biết
+- **review**:
+  - **semanticTextStatus**: DRAFT_REQUIRES_ITEM_LEVEL_REVIEW
+  - **audioStatus**: BROWSER_TTS_OPTIONAL_NO_REFERENCED_AUDIO_REQUIRED
+  - **photoVisualStatus**: one_original_full_resolution_checked; further_independent_audit_pending
+  - **semanticAuditRound**: photo-new-original-asset-2026-11-06-batch01
+  - **semanticAuditScope**: One original single-scene image visually reviewed at supplied resolution against the stated six facts; draft model and language links reviewed; no claim of full independent signoff
+  - **semanticGraphSha256**: f55562b345c1c4621c0746fd36e49d88dfbdee64ecd0f903ac905d032ac4e3a6

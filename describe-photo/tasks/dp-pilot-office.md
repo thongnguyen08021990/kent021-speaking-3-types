@@ -1,0 +1,629 @@
+# dp-pilot-office — Giving a Presentation at Work
+
+- **Dạng bài:** Describe a photo
+- **Level:** B1 · **Topic:** presentations · **Status:** draft · **Revision:** 4
+- **Timing (giây):** {'learn': 0, 'practice': 90, 'challenge': 30, 'prep': 45}
+
+![A man is speaking beside a large screen with charts while three colleagues listen around a conference table.](../photos/dp-pilot-office.jpg)
+
+## Alt text
+
+A man is speaking beside a large screen with charts while three colleagues listen around a conference table.
+
+## Observable facts (theo dữ liệu)
+
+- A man is standing near a large screen displaying charts.
+- He is gesturing with one hand.
+- Three people are sitting around a long table.
+- Two people have pens or notebooks in front of them.
+- There are laptops, cups and a potted plant on the table.
+
+## Possible inferences (theo dữ liệu)
+
+- The presenter may be explaining company results.
+- The meeting appears fairly informal.
+
+## Prompt
+
+Describe the office meeting. Mention the presenter, the audience and the equipment.
+
+## Pedagogy (trong catalog)
+
+- **grammarRefs**:
+  - present-continuous
+  - relative-clauses
+  - place-prepositions
+- **analysisPrompt**: Describe the whole scene first, then people, observable actions, positions and details. Do not state assumptions as facts.
+- **sentenceFrames**:
+  - A man who is standing beside the screen ...
+  - Several colleagues are ...
+  - On the table, there are ...
+- **vocabulary**:
+  - presentation
+  - display charts
+  - gesture towards
+  - take notes
+  - conference table
+
+## Transfer prompt
+
+Describe a classroom presentation instead of a workplace presentation, including who is speaking and who is listening.
+
+## Photo teaching (pilotPhotoTeaching)
+
+- **taskId**: dp-pilot-office
+- **referenceDescription**: The photograph shows a meeting in a bright office. A man is standing beside a large screen and appears to be presenting some charts. Three colleagues are sitting around a wooden table, listening and taking notes. There are laptops and cups on the table. The discussion seems professional but relaxed.
+- **descriptionSequence**:
+  - overall
+  - main_subject
+  - actions
+  - spatial_details
+  - secondary_details
+  - cautious_inference
+- **guidedQuestions**:
+  - What is displayed on the large screen?
+  - What is the standing person doing with one hand?
+  - Where are the seated colleagues and their laptops?
+  - Which objects suggest a workplace presentation?
+  - Can you state the subject of the meeting as a fact?
+- **observableFacts**:
+  - A man is standing near a large screen displaying charts.
+  - He is gesturing with one hand.
+  - Three people are sitting around a long table.
+  - Two people have pens or notebooks in front of them.
+  - There are laptops, cups and a potted plant on the table.
+- **possibleInferences**:
+  - The presenter may be explaining company results.
+  - The meeting appears fairly informal.
+- **reviewStatus**: draft
+- **grammarRefs**:
+  - present-continuous
+  - relative-clauses
+  - place-prepositions
+- **vocabularyTargets**:
+  - presentation
+  - display charts
+  - gesture towards
+  - take notes
+  - conference table
+- **learnerActivities**:
+  - label-observable-facts
+  - sort-observation-vs-inference
+  - organise-description-moves
+  - build-grammatical-sentences
+  - record-first-take
+  - record-second-take
+  - transfer-new-photo
+- **evidencePolicy**: Model and ideas must not be presented as the learner’s own experience; distinguish evidence from possible inference.
+- **transferPrompt**: Describe a different meeting photograph and distinguish visible charts from claims about business performance.
+- **referencePurpose**: Illustration of one defensible overall→actions→positions→details→hedged inference sequence; other accurate descriptions are acceptable.
+- **observationVsInferenceDrill**:
+  - **visibleClaims**:
+    - A man is standing near a large screen displaying charts.
+    - He is gesturing with one hand.
+    - Three people are sitting around a long table.
+    - Two people have pens or notebooks in front of them.
+    - There are laptops, cups and a potted plant on the table.
+  - **tentativeClaims**:
+    - The presenter may be explaining company results.
+    - The meeting appears fairly informal.
+  - **feedbackRule**: An unsupported conclusion must be reframed with may/might/could, not taught as certain fact.
+- **languageFunctions**:
+  - locate-the-scene
+  - identify-main-subject
+  - describe-actions
+  - position-and-details
+  - hedge-inference
+- **descriptionRehearsal**:
+  - [1]
+    - **step**: overview
+    - **prompt**: State the place or overall scene using only visible evidence.
+  - [2]
+    - **step**: main-action
+    - **prompt**: Use the present continuous for visible ongoing activity.
+  - [3]
+    - **step**: spatial-detail
+    - **prompt**: Add precise foreground/background and place expressions.
+  - [4]
+    - **step**: inference
+    - **prompt**: If useful, include one inference with may, might, could or seems; explain that it is uncertain.
+  - [5]
+    - **step**: independent-take
+    - **prompt**: Describe the photo in your own words without reading the model.
+- **modelDisclosure**: after-independent-first-attempt-or-recorded-skip
+- **wordCountModel**: 50
+- **deepLanguage**:
+  - **version**: 1.0-draft-image-grounded
+  - **assetId**: dp-pilot-office
+  - **learningObjectiveVi**: Từ mô tả quan sát được đến 4–6 câu liên kết; sử dụng ngôn ngữ phù hợp ảnh, không học thuộc bài mẫu.
+  - **observationChecklist**:
+    - [1]
+      - **factRef**: 0
+      - **claim**: A man is standing near a large screen displaying charts.
+      - **status**: visible_observation_from_source
+      - **learnerQuestionVi**: Chỉ vào chi tiết trong ảnh chứng minh phát biểu này.
+    - [2]
+      - **factRef**: 1
+      - **claim**: He is gesturing with one hand.
+      - **status**: visible_observation_from_source
+      - **learnerQuestionVi**: Chỉ vào chi tiết trong ảnh chứng minh phát biểu này.
+    - [3]
+      - **factRef**: 2
+      - **claim**: Three people are sitting around a long table.
+      - **status**: visible_observation_from_source
+      - **learnerQuestionVi**: Chỉ vào chi tiết trong ảnh chứng minh phát biểu này.
+    - [4]
+      - **factRef**: 3
+      - **claim**: Two people have pens or notebooks in front of them.
+      - **status**: visible_observation_from_source
+      - **learnerQuestionVi**: Chỉ vào chi tiết trong ảnh chứng minh phát biểu này.
+    - [5]
+      - **factRef**: 4
+      - **claim**: There are laptops, cups and a potted plant on the table.
+      - **status**: visible_observation_from_source
+      - **learnerQuestionVi**: Chỉ vào chi tiết trong ảnh chứng minh phát biểu này.
+  - **cautiousInferenceChecklist**:
+    - [1]
+      - **inferenceRef**: 0
+      - **claim**: The presenter may be explaining company results.
+      - **learnerQuestionVi**: Thông tin nào chỉ là suy đoán? Hãy dùng may/might/seem.
+    - [2]
+      - **inferenceRef**: 1
+      - **claim**: The meeting appears fairly informal.
+      - **learnerQuestionVi**: Thông tin nào chỉ là suy đoán? Hãy dùng may/might/seem.
+  - **vocabularyAndCollocations**:
+    - [1]
+      - **id**: dp-pilot-office:lex:01
+      - **phrase**: give a presentation
+      - **meaningVi**: thuyết trình
+      - **kind**: collocation
+      - **evidence**:
+        - **type**: observable
+        - **factIndex**: 0
+        - **exactSourceFact**: A man is standing near a large screen displaying charts.
+        - **semanticReviewNoteVi**: Đã đối chiếu với chi tiết ảnh và nguồn câu; chỉ là cách diễn đạt gợi ý, không khẳng định đây là duy nhất một cách mô tả đúng.
+      - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+      - **claimClass**: visible
+      - **usageInThisImageVi**: Give a presentation dùng cho người đứng trình bày, không nói make a presentation trong ngữ cảnh trình bày trực tiếp.
+      - **groundedExampleSentence**: A man is standing near a large screen displaying charts.
+      - **activeRecall**:
+        - **promptVi**: Nhìn ảnh, diễn đạt bằng tiếng Anh ý: “thuyết trình”.
+        - **answer**: give a presentation
+        - **acceptableVariationPolicy**: Đáp án gợi ý, không dùng exact-match để bác bỏ cách diễn đạt đúng khác.
+      - **transferPromptVi**: Áp dụng cụm “give a presentation” vào một ảnh khác có bối cảnh phù hợp; nếu không có chi tiết tương ứng, không được tự bịa.
+    - [2]
+      - **id**: dp-pilot-office:lex:02
+      - **phrase**: gesture towards a chart
+      - **meaningVi**: ra hiệu hướng về biểu đồ
+      - **kind**: action_chunk
+      - **evidence**:
+        - **type**: observable
+        - **factIndex**: 1
+        - **exactSourceFact**: He is gesturing with one hand.
+        - **semanticReviewNoteVi**: Đã đối chiếu với chi tiết ảnh và nguồn câu; chỉ là cách diễn đạt gợi ý, không khẳng định đây là duy nhất một cách mô tả đúng.
+      - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+      - **claimClass**: visible
+      - **usageInThisImageVi**: Gesture towards diễn tả tay hướng tới biểu đồ mà không suy diễn số liệu.
+      - **groundedExampleSentence**: He is gesturing with one hand.
+      - **activeRecall**:
+        - **promptVi**: Nhìn ảnh, diễn đạt bằng tiếng Anh ý: “ra hiệu hướng về biểu đồ”.
+        - **answer**: gesture towards a chart
+        - **acceptableVariationPolicy**: Đáp án gợi ý, không dùng exact-match để bác bỏ cách diễn đạt đúng khác.
+      - **transferPromptVi**: Áp dụng cụm “gesture towards a chart” vào một ảnh khác có bối cảnh phù hợp; nếu không có chi tiết tương ứng, không được tự bịa.
+    - [3]
+      - **id**: dp-pilot-office:lex:03
+      - **phrase**: display charts
+      - **meaningVi**: hiển thị biểu đồ
+      - **kind**: collocation
+      - **evidence**:
+        - **type**: observable
+        - **factIndex**: 0
+        - **exactSourceFact**: A man is standing near a large screen displaying charts.
+        - **semanticReviewNoteVi**: Đã đối chiếu với chi tiết ảnh và nguồn câu; chỉ là cách diễn đạt gợi ý, không khẳng định đây là duy nhất một cách mô tả đúng.
+      - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+      - **claimClass**: visible
+      - **usageInThisImageVi**: Display + charts nói màn hình có các biểu đồ, không cần khẳng định kết quả kinh doanh.
+      - **groundedExampleSentence**: A man is standing near a large screen displaying charts.
+      - **activeRecall**:
+        - **promptVi**: Nhìn ảnh, diễn đạt bằng tiếng Anh ý: “hiển thị biểu đồ”.
+        - **answer**: display charts
+        - **acceptableVariationPolicy**: Đáp án gợi ý, không dùng exact-match để bác bỏ cách diễn đạt đúng khác.
+      - **transferPromptVi**: Áp dụng cụm “display charts” vào một ảnh khác có bối cảnh phù hợp; nếu không có chi tiết tương ứng, không được tự bịa.
+    - [4]
+      - **id**: dp-pilot-office:lex:04
+      - **phrase**: conference table
+      - **meaningVi**: bàn họp
+      - **kind**: noun_phrase
+      - **evidence**:
+        - **type**: observable
+        - **factIndex**: 4
+        - **exactSourceFact**: There are laptops, cups and a potted plant on the table.
+        - **semanticReviewNoteVi**: Đã đối chiếu với chi tiết ảnh và nguồn câu; chỉ là cách diễn đạt gợi ý, không khẳng định đây là duy nhất một cách mô tả đúng.
+      - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+      - **claimClass**: visible
+      - **usageInThisImageVi**: Dùng trong bối cảnh phòng họp có nhiều người đang theo dõi.
+      - **groundedExampleSentence**: There are laptops, cups and a potted plant on the table.
+      - **activeRecall**:
+        - **promptVi**: Nhìn ảnh, diễn đạt bằng tiếng Anh ý: “bàn họp”.
+        - **answer**: conference table
+        - **acceptableVariationPolicy**: Đáp án gợi ý, không dùng exact-match để bác bỏ cách diễn đạt đúng khác.
+      - **transferPromptVi**: Áp dụng cụm “conference table” vào một ảnh khác có bối cảnh phù hợp; nếu không có chi tiết tương ứng, không được tự bịa.
+    - [5]
+      - **id**: dp-pilot-office:lex:05
+      - **phrase**: pens and notebooks
+      - **meaningVi**: bút và sổ ghi chép
+      - **kind**: noun_phrase
+      - **evidence**:
+        - **type**: observable
+        - **factIndex**: 3
+        - **exactSourceFact**: Two people have pens or notebooks in front of them.
+        - **semanticReviewNoteVi**: Đã đối chiếu với chi tiết ảnh và nguồn câu; chỉ là cách diễn đạt gợi ý, không khẳng định đây là duy nhất một cách mô tả đúng.
+      - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+      - **claimClass**: visible
+      - **usageInThisImageVi**: Có bút và sổ trên bàn, nhưng ảnh không chứng minh người nào đang ghi chép; tránh nói chắc họ are taking notes.
+      - **groundedExampleSentence**: Two people have pens or notebooks in front of them.
+      - **activeRecall**:
+        - **promptVi**: Nhìn ảnh, diễn đạt bằng tiếng Anh ý: “bút và sổ ghi chép”.
+        - **answer**: pens and notebooks
+        - **acceptableVariationPolicy**: Đáp án gợi ý, không dùng exact-match để bác bỏ cách diễn đạt đúng khác.
+      - **transferPromptVi**: Áp dụng cụm “pens and notebooks” vào một ảnh khác có bối cảnh phù hợp; nếu thiếu bằng chứng, không khẳng định điều không nhìn thấy.
+  - **grammarInContext**:
+    - [1]
+      - **theoryRef**: present-continuous
+      - **title**: Present Continuous — hoạt động đang diễn ra
+      - **pattern**: S + am/is/are + V-ing
+      - **imageEvidenceRef**:
+        - **type**: observable
+        - **index**: 0
+      - **example**: A man is standing near a large screen displaying charts.
+      - **focusText**: is standing
+      - **useInThisPhotoVi**: Trong “A man is standing near a large screen displaying charts.”, cụm “is standing” gồm is + V-ing, dùng để mô tả hành động đang diễn ra tại thời điểm chụp. Học viên phải giữ cả trợ động từ và động từ V-ing; hình ảnh không cho biết người này thường làm việc đó hay không.
+      - **commonErrorVi**: Sai: thay “is standing” bằng V nguyên mẫu hoặc bỏ is; chủ ngữ và is phải hòa hợp số ít/số nhiều, còn động từ chính giữ dạng V-ing.
+      - **activeRecall**:
+        - **prompt**: A man ____ near a large screen displaying charts.
+        - **answer**: is standing
+        - **explanationVi**: Trong “A man is standing near a large screen displaying charts.”, cụm “is standing” gồm is + V-ing, dùng để mô tả hành động đang diễn ra tại thời điểm chụp. Học viên phải giữ cả trợ động từ và động từ V-ing; hình ảnh không cho biết người này thường làm việc đó hay không.
+      - **transferPromptVi**: Tạo một câu mới theo cấu trúc trên về bối cảnh khác; giữ nguyên ranh giới giữa quan sát và suy đoán.
+    - [2]
+      - **theoryRef**: place-prepositions
+      - **title**: Spatial prepositions — vị trí trong ảnh
+      - **pattern**: in / on / at / beside / behind / near / across + noun phrase
+      - **imageEvidenceRef**:
+        - **type**: observable
+        - **index**: 0
+      - **example**: A man is standing near a large screen displaying charts.
+      - **focusText**: near
+      - **useInThisPhotoVi**: Trong câu nguồn, near chỉ quan hệ không gian giữa những đối tượng đang hiện diện trong ảnh. Dùng để tạo sơ đồ tiền cảnh, hậu cảnh, trái/phải; giới từ phải phù hợp vật thể thực sự.
+      - **commonErrorVi**: Không hoán đổi on, in, at hoặc beside/behind chỉ để có câu dài hơn.
+      - **activeRecall**:
+        - **prompt**: A man is standing ____ a large screen displaying charts.
+        - **answer**: near
+        - **explanationVi**: Trong câu nguồn, near chỉ quan hệ không gian giữa những đối tượng đang hiện diện trong ảnh. Dùng để tạo sơ đồ tiền cảnh, hậu cảnh, trái/phải; giới từ phải phù hợp vật thể thực sự.
+      - **transferPromptVi**: Tạo một câu mới theo cấu trúc trên về bối cảnh khác; giữ nguyên ranh giới giữa quan sát và suy đoán.
+    - [3]
+      - **theoryRef**: possibility-modals
+      - **title**: Cautious inference — suy đoán có điều kiện
+      - **pattern**: S + may/might/could + base verb
+      - **imageEvidenceRef**:
+        - **type**: inference
+        - **index**: 0
+      - **example**: The presenter may be explaining company results.
+      - **focusText**: may
+      - **useInThisPhotoVi**: Trong câu nguồn, may đánh dấu mức độ chắc chắn hạn chế: người học không thể nhìn thấy mục đích thật. Đánh dấu suy đoán về mục đích/quan hệ, không trình bày như sự thật đã nhìn thấy.
+      - **commonErrorVi**: Không dùng "may to + verb" hoặc nói chắc điều không thể nhìn thấy.
+      - **activeRecall**:
+        - **prompt**: The presenter ____ be explaining company results.
+        - **answer**: may
+        - **explanationVi**: Trong câu nguồn, may đánh dấu mức độ chắc chắn hạn chế: người học không thể nhìn thấy mục đích thật. Đánh dấu suy đoán về mục đích/quan hệ, không trình bày như sự thật đã nhìn thấy.
+      - **transferPromptVi**: Tạo một câu mới theo cấu trúc trên về bối cảnh khác; giữ nguyên ranh giới giữa quan sát và suy đoán.
+    - [4]
+      - **theoryRef**: passive-forms
+      - **title**: Present passive — nhấn mạnh vật thể/trạng thái
+      - **pattern**: S + is/are + past participle
+      - **imageEvidenceRef**:
+        - **type**: authored_model_grounded_in_visible_facts
+      - **example**: Several charts are displayed, and he is gesturing towards them.
+      - **focusText**: are displayed
+      - **useInThisPhotoVi**: Thể bị động giúp đưa đồ vật và trạng thái quan sát được lên làm chủ ngữ, khi người thực hiện không quan trọng hoặc không thấy rõ.
+      - **commonErrorVi**: Không nhầm is displayed (bị động) với is displaying (đang trưng bày).
+      - **activeRecall**:
+        - **prompt**: Several charts ____, and he is gesturing towards them.
+        - **answer**: are displayed
+        - **explanationVi**: Thể bị động giúp đưa đồ vật và trạng thái quan sát được lên làm chủ ngữ, khi người thực hiện không quan trọng hoặc không thấy rõ.
+      - **transferPromptVi**: Mô tả một vật được đặt hoặc trưng bày ở ảnh khác bằng hiện tại bị động.
+  - **exam30SecondModel**:
+    - **text**: The picture shows a meeting in an office. A man is standing beside a screen and giving a presentation. Several charts are displayed, and he is gesturing towards them. Three people are sitting around a conference table, with notebooks and pens in front of them. They may be discussing work results shown on the charts.
+    - **wordCount**: 55
+    - **prepSeconds**: 45
+    - **responseSeconds**: 30
+    - **purpose**: one_possible_response_not_single_correct_answer
+    - **modelDisclosure**: after_first_take_or_explicit_skip
+  - **claimSafetyVi**: Không khẳng định công ty, doanh thu hay kết quả biểu đồ là tăng trưởng chắc chắn.
+  - **independentSpeakingPlan**:
+    - [1]
+      - **move**: scene
+      - **instructionVi**: Nói 1 câu giới thiệu khung cảnh dựa vào những gì nhìn thấy.
+    - [2]
+      - **move**: main_action
+      - **instructionVi**: Nói 1–2 câu về người/vật và hành động chính bằng hiện tại tiếp diễn.
+    - [3]
+      - **move**: spatial_details
+      - **instructionVi**: Nói 1 câu làm rõ vị trí và một chi tiết phụ.
+    - [4]
+      - **move**: optional_inference
+      - **instructionVi**: Nếu còn thời gian, đưa ra 1 suy đoán dè dặt và không gán ý định chắc chắn.
+  - **retrievalPractice**:
+    - **observableVsInference**:
+      - **visible**: A man is standing near a large screen displaying charts.
+      - **tentative**: The presenter may be explaining company results.
+      - **questionVi**: Trong hai phát biểu, phát biểu nào chỉ là suy đoán?
+      - **answer**: tentative
+    - **sequenceAnswer**:
+      - scene
+      - main_action
+      - spatial_details
+      - optional_inference
+    - **rebuildPromptVi**: Nhìn lại ảnh 10 giây, sau đó nói mà không đọc bài mẫu.
+  - **transfer**:
+    - **taskVi**: Describe a different meeting photograph and distinguish visible charts from claims about business performance.
+    - **successCriteriaVi**:
+      - Mô tả đúng chi tiết nhìn thấy
+      - Dùng ít nhất một hành động V-ing
+      - Dùng một cụm chỉ vị trí
+      - Không biến suy đoán thành sự thật
+  - **review**:
+    - **semanticTextStatus**: DRAFT_REQUIRES_ITEM_LEVEL_REVIEW
+    - **audioStatus**: BROWSER_TTS_OPTIONAL_NO_REFERENCED_AUDIO_REQUIRED
+    - **photoVisualStatus**: contact_sheet_plus_targeted_fullsize_revision; final_fullsize_item_signoff_pending
+    - **semanticAuditRound**: photo-image-corpus-2026-11-06-evidence-and-grammar-fix
+    - **semanticAuditScope**: 33 images contact-sheet visual cross-check; targeted full-size review for ambiguous claims; authored language anchors reviewed; not a claim of finished independent approval
+    - **semanticGraphSha256**: f74be7eea3fd55791d618a097346d1b24f13f417a08769a27893771e3c5dd414
+- **taskRevision**: 4
+
+## Deep teaching V56
+
+- **version**: 1.0-draft-image-grounded
+- **assetId**: dp-pilot-office
+- **learningObjectiveVi**: Từ mô tả quan sát được đến 4–6 câu liên kết; sử dụng ngôn ngữ phù hợp ảnh, không học thuộc bài mẫu.
+- **observationChecklist**:
+  - [1]
+    - **factRef**: 0
+    - **claim**: A man is standing near a large screen displaying charts.
+    - **status**: visible_observation_from_source
+    - **learnerQuestionVi**: Chỉ vào chi tiết trong ảnh chứng minh phát biểu này.
+  - [2]
+    - **factRef**: 1
+    - **claim**: He is gesturing with one hand.
+    - **status**: visible_observation_from_source
+    - **learnerQuestionVi**: Chỉ vào chi tiết trong ảnh chứng minh phát biểu này.
+  - [3]
+    - **factRef**: 2
+    - **claim**: Three people are sitting around a long table.
+    - **status**: visible_observation_from_source
+    - **learnerQuestionVi**: Chỉ vào chi tiết trong ảnh chứng minh phát biểu này.
+  - [4]
+    - **factRef**: 3
+    - **claim**: Two people have pens or notebooks in front of them.
+    - **status**: visible_observation_from_source
+    - **learnerQuestionVi**: Chỉ vào chi tiết trong ảnh chứng minh phát biểu này.
+  - [5]
+    - **factRef**: 4
+    - **claim**: There are laptops, cups and a potted plant on the table.
+    - **status**: visible_observation_from_source
+    - **learnerQuestionVi**: Chỉ vào chi tiết trong ảnh chứng minh phát biểu này.
+- **cautiousInferenceChecklist**:
+  - [1]
+    - **inferenceRef**: 0
+    - **claim**: The presenter may be explaining company results.
+    - **learnerQuestionVi**: Thông tin nào chỉ là suy đoán? Hãy dùng may/might/seem.
+  - [2]
+    - **inferenceRef**: 1
+    - **claim**: The meeting appears fairly informal.
+    - **learnerQuestionVi**: Thông tin nào chỉ là suy đoán? Hãy dùng may/might/seem.
+- **vocabularyAndCollocations**:
+  - [1]
+    - **id**: dp-pilot-office:lex:01
+    - **phrase**: give a presentation
+    - **meaningVi**: thuyết trình
+    - **kind**: collocation
+    - **evidence**:
+      - **type**: observable
+      - **factIndex**: 0
+      - **exactSourceFact**: A man is standing near a large screen displaying charts.
+      - **semanticReviewNoteVi**: Đã đối chiếu với chi tiết ảnh và nguồn câu; chỉ là cách diễn đạt gợi ý, không khẳng định đây là duy nhất một cách mô tả đúng.
+    - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+    - **claimClass**: visible
+    - **usageInThisImageVi**: Give a presentation dùng cho người đứng trình bày, không nói make a presentation trong ngữ cảnh trình bày trực tiếp.
+    - **groundedExampleSentence**: A man is standing near a large screen displaying charts.
+    - **activeRecall**:
+      - **promptVi**: Nhìn ảnh, diễn đạt bằng tiếng Anh ý: “thuyết trình”.
+      - **answer**: give a presentation
+      - **acceptableVariationPolicy**: Đáp án gợi ý, không dùng exact-match để bác bỏ cách diễn đạt đúng khác.
+    - **transferPromptVi**: Áp dụng cụm “give a presentation” vào một ảnh khác có bối cảnh phù hợp; nếu không có chi tiết tương ứng, không được tự bịa.
+  - [2]
+    - **id**: dp-pilot-office:lex:02
+    - **phrase**: gesture towards a chart
+    - **meaningVi**: ra hiệu hướng về biểu đồ
+    - **kind**: action_chunk
+    - **evidence**:
+      - **type**: observable
+      - **factIndex**: 1
+      - **exactSourceFact**: He is gesturing with one hand.
+      - **semanticReviewNoteVi**: Đã đối chiếu với chi tiết ảnh và nguồn câu; chỉ là cách diễn đạt gợi ý, không khẳng định đây là duy nhất một cách mô tả đúng.
+    - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+    - **claimClass**: visible
+    - **usageInThisImageVi**: Gesture towards diễn tả tay hướng tới biểu đồ mà không suy diễn số liệu.
+    - **groundedExampleSentence**: He is gesturing with one hand.
+    - **activeRecall**:
+      - **promptVi**: Nhìn ảnh, diễn đạt bằng tiếng Anh ý: “ra hiệu hướng về biểu đồ”.
+      - **answer**: gesture towards a chart
+      - **acceptableVariationPolicy**: Đáp án gợi ý, không dùng exact-match để bác bỏ cách diễn đạt đúng khác.
+    - **transferPromptVi**: Áp dụng cụm “gesture towards a chart” vào một ảnh khác có bối cảnh phù hợp; nếu không có chi tiết tương ứng, không được tự bịa.
+  - [3]
+    - **id**: dp-pilot-office:lex:03
+    - **phrase**: display charts
+    - **meaningVi**: hiển thị biểu đồ
+    - **kind**: collocation
+    - **evidence**:
+      - **type**: observable
+      - **factIndex**: 0
+      - **exactSourceFact**: A man is standing near a large screen displaying charts.
+      - **semanticReviewNoteVi**: Đã đối chiếu với chi tiết ảnh và nguồn câu; chỉ là cách diễn đạt gợi ý, không khẳng định đây là duy nhất một cách mô tả đúng.
+    - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+    - **claimClass**: visible
+    - **usageInThisImageVi**: Display + charts nói màn hình có các biểu đồ, không cần khẳng định kết quả kinh doanh.
+    - **groundedExampleSentence**: A man is standing near a large screen displaying charts.
+    - **activeRecall**:
+      - **promptVi**: Nhìn ảnh, diễn đạt bằng tiếng Anh ý: “hiển thị biểu đồ”.
+      - **answer**: display charts
+      - **acceptableVariationPolicy**: Đáp án gợi ý, không dùng exact-match để bác bỏ cách diễn đạt đúng khác.
+    - **transferPromptVi**: Áp dụng cụm “display charts” vào một ảnh khác có bối cảnh phù hợp; nếu không có chi tiết tương ứng, không được tự bịa.
+  - [4]
+    - **id**: dp-pilot-office:lex:04
+    - **phrase**: conference table
+    - **meaningVi**: bàn họp
+    - **kind**: noun_phrase
+    - **evidence**:
+      - **type**: observable
+      - **factIndex**: 4
+      - **exactSourceFact**: There are laptops, cups and a potted plant on the table.
+      - **semanticReviewNoteVi**: Đã đối chiếu với chi tiết ảnh và nguồn câu; chỉ là cách diễn đạt gợi ý, không khẳng định đây là duy nhất một cách mô tả đúng.
+    - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+    - **claimClass**: visible
+    - **usageInThisImageVi**: Dùng trong bối cảnh phòng họp có nhiều người đang theo dõi.
+    - **groundedExampleSentence**: There are laptops, cups and a potted plant on the table.
+    - **activeRecall**:
+      - **promptVi**: Nhìn ảnh, diễn đạt bằng tiếng Anh ý: “bàn họp”.
+      - **answer**: conference table
+      - **acceptableVariationPolicy**: Đáp án gợi ý, không dùng exact-match để bác bỏ cách diễn đạt đúng khác.
+    - **transferPromptVi**: Áp dụng cụm “conference table” vào một ảnh khác có bối cảnh phù hợp; nếu không có chi tiết tương ứng, không được tự bịa.
+  - [5]
+    - **id**: dp-pilot-office:lex:05
+    - **phrase**: pens and notebooks
+    - **meaningVi**: bút và sổ ghi chép
+    - **kind**: noun_phrase
+    - **evidence**:
+      - **type**: observable
+      - **factIndex**: 3
+      - **exactSourceFact**: Two people have pens or notebooks in front of them.
+      - **semanticReviewNoteVi**: Đã đối chiếu với chi tiết ảnh và nguồn câu; chỉ là cách diễn đạt gợi ý, không khẳng định đây là duy nhất một cách mô tả đúng.
+    - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+    - **claimClass**: visible
+    - **usageInThisImageVi**: Có bút và sổ trên bàn, nhưng ảnh không chứng minh người nào đang ghi chép; tránh nói chắc họ are taking notes.
+    - **groundedExampleSentence**: Two people have pens or notebooks in front of them.
+    - **activeRecall**:
+      - **promptVi**: Nhìn ảnh, diễn đạt bằng tiếng Anh ý: “bút và sổ ghi chép”.
+      - **answer**: pens and notebooks
+      - **acceptableVariationPolicy**: Đáp án gợi ý, không dùng exact-match để bác bỏ cách diễn đạt đúng khác.
+    - **transferPromptVi**: Áp dụng cụm “pens and notebooks” vào một ảnh khác có bối cảnh phù hợp; nếu thiếu bằng chứng, không khẳng định điều không nhìn thấy.
+- **grammarInContext**:
+  - [1]
+    - **theoryRef**: present-continuous
+    - **title**: Present Continuous — hoạt động đang diễn ra
+    - **pattern**: S + am/is/are + V-ing
+    - **imageEvidenceRef**:
+      - **type**: observable
+      - **index**: 0
+    - **example**: A man is standing near a large screen displaying charts.
+    - **focusText**: is standing
+    - **useInThisPhotoVi**: Trong “A man is standing near a large screen displaying charts.”, cụm “is standing” gồm is + V-ing, dùng để mô tả hành động đang diễn ra tại thời điểm chụp. Học viên phải giữ cả trợ động từ và động từ V-ing; hình ảnh không cho biết người này thường làm việc đó hay không.
+    - **commonErrorVi**: Sai: thay “is standing” bằng V nguyên mẫu hoặc bỏ is; chủ ngữ và is phải hòa hợp số ít/số nhiều, còn động từ chính giữ dạng V-ing.
+    - **activeRecall**:
+      - **prompt**: A man ____ near a large screen displaying charts.
+      - **answer**: is standing
+      - **explanationVi**: Trong “A man is standing near a large screen displaying charts.”, cụm “is standing” gồm is + V-ing, dùng để mô tả hành động đang diễn ra tại thời điểm chụp. Học viên phải giữ cả trợ động từ và động từ V-ing; hình ảnh không cho biết người này thường làm việc đó hay không.
+    - **transferPromptVi**: Tạo một câu mới theo cấu trúc trên về bối cảnh khác; giữ nguyên ranh giới giữa quan sát và suy đoán.
+  - [2]
+    - **theoryRef**: place-prepositions
+    - **title**: Spatial prepositions — vị trí trong ảnh
+    - **pattern**: in / on / at / beside / behind / near / across + noun phrase
+    - **imageEvidenceRef**:
+      - **type**: observable
+      - **index**: 0
+    - **example**: A man is standing near a large screen displaying charts.
+    - **focusText**: near
+    - **useInThisPhotoVi**: Trong câu nguồn, near chỉ quan hệ không gian giữa những đối tượng đang hiện diện trong ảnh. Dùng để tạo sơ đồ tiền cảnh, hậu cảnh, trái/phải; giới từ phải phù hợp vật thể thực sự.
+    - **commonErrorVi**: Không hoán đổi on, in, at hoặc beside/behind chỉ để có câu dài hơn.
+    - **activeRecall**:
+      - **prompt**: A man is standing ____ a large screen displaying charts.
+      - **answer**: near
+      - **explanationVi**: Trong câu nguồn, near chỉ quan hệ không gian giữa những đối tượng đang hiện diện trong ảnh. Dùng để tạo sơ đồ tiền cảnh, hậu cảnh, trái/phải; giới từ phải phù hợp vật thể thực sự.
+    - **transferPromptVi**: Tạo một câu mới theo cấu trúc trên về bối cảnh khác; giữ nguyên ranh giới giữa quan sát và suy đoán.
+  - [3]
+    - **theoryRef**: possibility-modals
+    - **title**: Cautious inference — suy đoán có điều kiện
+    - **pattern**: S + may/might/could + base verb
+    - **imageEvidenceRef**:
+      - **type**: inference
+      - **index**: 0
+    - **example**: The presenter may be explaining company results.
+    - **focusText**: may
+    - **useInThisPhotoVi**: Trong câu nguồn, may đánh dấu mức độ chắc chắn hạn chế: người học không thể nhìn thấy mục đích thật. Đánh dấu suy đoán về mục đích/quan hệ, không trình bày như sự thật đã nhìn thấy.
+    - **commonErrorVi**: Không dùng "may to + verb" hoặc nói chắc điều không thể nhìn thấy.
+    - **activeRecall**:
+      - **prompt**: The presenter ____ be explaining company results.
+      - **answer**: may
+      - **explanationVi**: Trong câu nguồn, may đánh dấu mức độ chắc chắn hạn chế: người học không thể nhìn thấy mục đích thật. Đánh dấu suy đoán về mục đích/quan hệ, không trình bày như sự thật đã nhìn thấy.
+    - **transferPromptVi**: Tạo một câu mới theo cấu trúc trên về bối cảnh khác; giữ nguyên ranh giới giữa quan sát và suy đoán.
+  - [4]
+    - **theoryRef**: passive-forms
+    - **title**: Present passive — nhấn mạnh vật thể/trạng thái
+    - **pattern**: S + is/are + past participle
+    - **imageEvidenceRef**:
+      - **type**: authored_model_grounded_in_visible_facts
+    - **example**: Several charts are displayed, and he is gesturing towards them.
+    - **focusText**: are displayed
+    - **useInThisPhotoVi**: Thể bị động giúp đưa đồ vật và trạng thái quan sát được lên làm chủ ngữ, khi người thực hiện không quan trọng hoặc không thấy rõ.
+    - **commonErrorVi**: Không nhầm is displayed (bị động) với is displaying (đang trưng bày).
+    - **activeRecall**:
+      - **prompt**: Several charts ____, and he is gesturing towards them.
+      - **answer**: are displayed
+      - **explanationVi**: Thể bị động giúp đưa đồ vật và trạng thái quan sát được lên làm chủ ngữ, khi người thực hiện không quan trọng hoặc không thấy rõ.
+    - **transferPromptVi**: Mô tả một vật được đặt hoặc trưng bày ở ảnh khác bằng hiện tại bị động.
+- **exam30SecondModel**:
+  - **text**: The picture shows a meeting in an office. A man is standing beside a screen and giving a presentation. Several charts are displayed, and he is gesturing towards them. Three people are sitting around a conference table, with notebooks and pens in front of them. They may be discussing work results shown on the charts.
+  - **wordCount**: 55
+  - **prepSeconds**: 45
+  - **responseSeconds**: 30
+  - **purpose**: one_possible_response_not_single_correct_answer
+  - **modelDisclosure**: after_first_take_or_explicit_skip
+- **claimSafetyVi**: Không khẳng định công ty, doanh thu hay kết quả biểu đồ là tăng trưởng chắc chắn.
+- **independentSpeakingPlan**:
+  - [1]
+    - **move**: scene
+    - **instructionVi**: Nói 1 câu giới thiệu khung cảnh dựa vào những gì nhìn thấy.
+  - [2]
+    - **move**: main_action
+    - **instructionVi**: Nói 1–2 câu về người/vật và hành động chính bằng hiện tại tiếp diễn.
+  - [3]
+    - **move**: spatial_details
+    - **instructionVi**: Nói 1 câu làm rõ vị trí và một chi tiết phụ.
+  - [4]
+    - **move**: optional_inference
+    - **instructionVi**: Nếu còn thời gian, đưa ra 1 suy đoán dè dặt và không gán ý định chắc chắn.
+- **retrievalPractice**:
+  - **observableVsInference**:
+    - **visible**: A man is standing near a large screen displaying charts.
+    - **tentative**: The presenter may be explaining company results.
+    - **questionVi**: Trong hai phát biểu, phát biểu nào chỉ là suy đoán?
+    - **answer**: tentative
+  - **sequenceAnswer**:
+    - scene
+    - main_action
+    - spatial_details
+    - optional_inference
+  - **rebuildPromptVi**: Nhìn lại ảnh 10 giây, sau đó nói mà không đọc bài mẫu.
+- **transfer**:
+  - **taskVi**: Describe a different meeting photograph and distinguish visible charts from claims about business performance.
+  - **successCriteriaVi**:
+    - Mô tả đúng chi tiết nhìn thấy
+    - Dùng ít nhất một hành động V-ing
+    - Dùng một cụm chỉ vị trí
+    - Không biến suy đoán thành sự thật
+- **review**:
+  - **semanticTextStatus**: DRAFT_REQUIRES_ITEM_LEVEL_REVIEW
+  - **audioStatus**: BROWSER_TTS_OPTIONAL_NO_REFERENCED_AUDIO_REQUIRED
+  - **photoVisualStatus**: contact_sheet_plus_targeted_fullsize_revision; final_fullsize_item_signoff_pending
+  - **semanticAuditRound**: photo-image-corpus-2026-11-06-evidence-and-grammar-fix
+  - **semanticAuditScope**: 33 images contact-sheet visual cross-check; targeted full-size review for ambiguous claims; authored language anchors reviewed; not a claim of finished independent approval
+  - **semanticGraphSha256**: f74be7eea3fd55791d618a097346d1b24f13f417a08769a27893771e3c5dd414

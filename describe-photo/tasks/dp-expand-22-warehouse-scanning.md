@@ -1,0 +1,614 @@
+# dp-expand-22-warehouse-scanning — Scanning and Shelving Parcels
+
+- **Dạng bài:** Describe a photo
+- **Level:** B1 · **Topic:** workplace-duties · **Status:** draft · **Revision:** 3
+- **Timing (giây):** {'learn': 0, 'practice': 65, 'challenge': 30, 'prep': 45}
+
+![Two workers wearing reflective vests handle cardboard parcels in a warehouse; one scans a box beside a rolling cart.](../photos/dp-expand-22-warehouse-scanning.jpg)
+
+## Alt text
+
+Two workers wearing reflective vests handle cardboard parcels in a warehouse; one scans a box beside a rolling cart.
+
+## Observable facts (theo dữ liệu)
+
+- Two workers are handling cardboard boxes in a warehouse.
+- The worker in the foreground is scanning a parcel with a handheld scanner.
+- The other worker is placing or adjusting a large box on a high shelf.
+- Both people are wearing reflective safety vests and gloves.
+- A metal rolling cart filled with parcels is in front of the shelves.
+
+## Possible inferences (theo dữ liệu)
+
+- The workers may be preparing packages to be stored or delivered.
+
+## Prompt
+
+Describe this photograph. Start with the overall scene, then explain visible actions and positions. If you make an inference, signal that it is uncertain.
+
+## Pedagogy (trong catalog)
+
+- **grammarRefs**:
+  - present-continuous
+  - place-prepositions
+  - possibility-modals
+- **analysisPrompt**: Identify the overall scene, main people, visible actions, relative positions and supporting objects. Treat any intention or future event as a cautious inference.
+- **sentenceFrames**:
+  - The photograph shows ...
+  - In the foreground, ...
+  - On the left/right, ...
+  - Behind the main subject, ...
+  - They may be ...
+
+## Transfer prompt
+
+Describe a different workplace photo in which people use equipment to organise, move or check items, keeping any assumptions tentative.
+
+## Photo teaching (pilotPhotoTeaching)
+
+- **taskId**: dp-expand-22-warehouse-scanning
+- **reviewStatus**: draft
+- **descriptionSequence**:
+  - overall
+  - main_subject
+  - visible_actions
+  - spatial_details
+  - secondary_details
+  - cautious_inference
+- **observableFacts**:
+  - Two workers are handling cardboard boxes in a warehouse.
+  - The worker in the foreground is scanning a parcel with a handheld scanner.
+  - The other worker is placing or adjusting a large box on a high shelf.
+  - Both people are wearing reflective safety vests and gloves.
+  - A metal rolling cart filled with parcels is in front of the shelves.
+- **possibleInferences**:
+  - The workers may be preparing packages to be stored or delivered.
+- **guidedQuestions**:
+  - Which objects show that this is a warehouse rather than a shop?
+  - What is the worker in the foreground holding?
+  - What is the second worker doing near the higher shelf?
+  - Where is the parcel cart in relation to the shelves?
+  - What may happen to the boxes next, and can you know their destination?
+- **vocabularyTargets**:
+  - scan a parcel
+  - handheld barcode scanner
+  - high-visibility vest
+  - storage shelf
+  - rolling cart
+- **grammarRefs**:
+  - present-continuous
+  - place-prepositions
+  - possibility-modals
+- **referenceDescription**: The photograph shows two people working in a large warehouse. In the foreground, a woman in a reflective vest is holding a small cardboard box and scanning it with a handheld device. Behind her, another worker is reaching up to place a larger box on a metal shelf. There is a rolling cart full of parcels between them. Both workers are wearing gloves, and many other boxes are stored around the room. They may be sorting packages for storage or delivery, although the destinations are not visible.
+- **evidencePolicy**: Only describe what can be seen as certain; qualify unobservable relationships, intentions, events and outcomes with may/might/could.
+- **learnerActivities**:
+  - label-observable-facts
+  - sort-observation-vs-inference
+  - organise-description-moves
+  - build-grammatical-sentences
+  - record-first-take
+  - record-second-take
+  - transfer-new-photo
+- **transferPrompt**: Describe a different workplace photo in which people use equipment to organise, move or check items, keeping any assumptions tentative.
+- **referencePurpose**: This is one evidence-grounded route; students may use different accurate observations and natural wording.
+- **observationVsInferenceDrill**:
+  - **visibleClaims**:
+    - Two workers are handling cardboard boxes in a warehouse.
+    - The worker in the foreground is scanning a parcel with a handheld scanner.
+    - The other worker is placing or adjusting a large box on a high shelf.
+    - Both people are wearing reflective safety vests and gloves.
+    - A metal rolling cart filled with parcels is in front of the shelves.
+  - **tentativeClaims**:
+    - The workers may be preparing packages to be stored or delivered.
+  - **feedbackRule**: Descriptions must match the visible image. Avoid inferring private facts, identities, relationships, diagnoses or unshown events.
+- **languageFunctions**:
+  - locate-the-scene
+  - identify-main-subject
+  - describe-actions
+  - position-and-details
+  - hedge-inference
+- **descriptionRehearsal**:
+  - [1]
+    - **step**: overview
+    - **prompt**: Summarise the setting with one image-grounded sentence.
+  - [2]
+    - **step**: main-action
+    - **prompt**: Identify the main subject and form a present-continuous sentence.
+  - [3]
+    - **step**: spatial-detail
+    - **prompt**: Connect two visible details using accurate position phrases.
+  - [4]
+    - **step**: inference
+    - **prompt**: Add an optional cautious possibility with may or might.
+  - [5]
+    - **step**: independent-take
+    - **prompt**: Describe the picture without reading the reference answer.
+- **modelDisclosure**: after-independent-first-attempt-or-recorded-skip
+- **wordCountModel**: 87
+- **deepLanguage**:
+  - **version**: 1.0-draft-image-grounded
+  - **assetId**: dp-expand-22-warehouse-scanning
+  - **learningObjectiveVi**: Từ mô tả quan sát được đến 4–6 câu liên kết; sử dụng ngôn ngữ phù hợp ảnh, không học thuộc bài mẫu.
+  - **observationChecklist**:
+    - [1]
+      - **factRef**: 0
+      - **claim**: Two workers are handling cardboard boxes in a warehouse.
+      - **status**: visible_observation_from_source
+      - **learnerQuestionVi**: Chỉ vào chi tiết trong ảnh chứng minh phát biểu này.
+    - [2]
+      - **factRef**: 1
+      - **claim**: The worker in the foreground is scanning a parcel with a handheld scanner.
+      - **status**: visible_observation_from_source
+      - **learnerQuestionVi**: Chỉ vào chi tiết trong ảnh chứng minh phát biểu này.
+    - [3]
+      - **factRef**: 2
+      - **claim**: The other worker is placing or adjusting a large box on a high shelf.
+      - **status**: visible_observation_from_source
+      - **learnerQuestionVi**: Chỉ vào chi tiết trong ảnh chứng minh phát biểu này.
+    - [4]
+      - **factRef**: 3
+      - **claim**: Both people are wearing reflective safety vests and gloves.
+      - **status**: visible_observation_from_source
+      - **learnerQuestionVi**: Chỉ vào chi tiết trong ảnh chứng minh phát biểu này.
+    - [5]
+      - **factRef**: 4
+      - **claim**: A metal rolling cart filled with parcels is in front of the shelves.
+      - **status**: visible_observation_from_source
+      - **learnerQuestionVi**: Chỉ vào chi tiết trong ảnh chứng minh phát biểu này.
+  - **cautiousInferenceChecklist**:
+    - [1]
+      - **inferenceRef**: 0
+      - **claim**: The workers may be preparing packages to be stored or delivered.
+      - **learnerQuestionVi**: Thông tin nào chỉ là suy đoán? Hãy dùng may/might/seem.
+  - **vocabularyAndCollocations**:
+    - [1]
+      - **id**: dp-expand-22-warehouse-scanning:lex:01
+      - **phrase**: scan a parcel
+      - **meaningVi**: quét mã kiện hàng
+      - **kind**: collocation
+      - **evidence**:
+        - **type**: observable
+        - **factIndex**: 1
+        - **exactSourceFact**: The worker in the foreground is scanning a parcel with a handheld scanner.
+        - **semanticReviewNoteVi**: Đã đối chiếu với chi tiết ảnh và nguồn câu; chỉ là cách diễn đạt gợi ý, không khẳng định đây là duy nhất một cách mô tả đúng.
+      - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+      - **claimClass**: visible
+      - **usageInThisImageVi**: Scan mô tả dùng thiết bị cầm tay đọc mã; không suy đoán nội dung kiện.
+      - **groundedExampleSentence**: The worker in the foreground is scanning a parcel with a handheld scanner.
+      - **activeRecall**:
+        - **promptVi**: Nhìn ảnh, diễn đạt bằng tiếng Anh ý: “quét mã kiện hàng”.
+        - **answer**: scan a parcel
+        - **acceptableVariationPolicy**: Đáp án gợi ý, không dùng exact-match để bác bỏ cách diễn đạt đúng khác.
+      - **transferPromptVi**: Áp dụng cụm “scan a parcel” vào một ảnh khác có bối cảnh phù hợp; nếu không có chi tiết tương ứng, không được tự bịa.
+    - [2]
+      - **id**: dp-expand-22-warehouse-scanning:lex:02
+      - **phrase**: handheld scanner
+      - **meaningVi**: máy quét cầm tay
+      - **kind**: noun_phrase
+      - **evidence**:
+        - **type**: observable
+        - **factIndex**: 1
+        - **exactSourceFact**: The worker in the foreground is scanning a parcel with a handheld scanner.
+        - **semanticReviewNoteVi**: Đã đối chiếu với chi tiết ảnh và nguồn câu; chỉ là cách diễn đạt gợi ý, không khẳng định đây là duy nhất một cách mô tả đúng.
+      - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+      - **claimClass**: visible
+      - **usageInThisImageVi**: Handheld là tính từ mô tả thiết bị có thể cầm trong tay.
+      - **groundedExampleSentence**: The worker in the foreground is scanning a parcel with a handheld scanner.
+      - **activeRecall**:
+        - **promptVi**: Nhìn ảnh, diễn đạt bằng tiếng Anh ý: “máy quét cầm tay”.
+        - **answer**: handheld scanner
+        - **acceptableVariationPolicy**: Đáp án gợi ý, không dùng exact-match để bác bỏ cách diễn đạt đúng khác.
+      - **transferPromptVi**: Áp dụng cụm “handheld scanner” vào một ảnh khác có bối cảnh phù hợp; nếu không có chi tiết tương ứng, không được tự bịa.
+    - [3]
+      - **id**: dp-expand-22-warehouse-scanning:lex:03
+      - **phrase**: high-visibility vest
+      - **meaningVi**: áo phản quang
+      - **kind**: noun_phrase
+      - **evidence**:
+        - **type**: observable
+        - **factIndex**: 3
+        - **exactSourceFact**: Both people are wearing reflective safety vests and gloves.
+        - **semanticReviewNoteVi**: Đã đối chiếu với chi tiết ảnh và nguồn câu; chỉ là cách diễn đạt gợi ý, không khẳng định đây là duy nhất một cách mô tả đúng.
+      - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+      - **claimClass**: visible
+      - **usageInThisImageVi**: Vest có dải phản quang, thường được dùng trong kho.
+      - **groundedExampleSentence**: Both people are wearing reflective safety vests and gloves.
+      - **activeRecall**:
+        - **promptVi**: Nhìn ảnh, diễn đạt bằng tiếng Anh ý: “áo phản quang”.
+        - **answer**: high-visibility vest
+        - **acceptableVariationPolicy**: Đáp án gợi ý, không dùng exact-match để bác bỏ cách diễn đạt đúng khác.
+      - **transferPromptVi**: Áp dụng cụm “high-visibility vest” vào một ảnh khác có bối cảnh phù hợp; nếu không có chi tiết tương ứng, không được tự bịa.
+    - [4]
+      - **id**: dp-expand-22-warehouse-scanning:lex:04
+      - **phrase**: storage shelf
+      - **meaningVi**: kệ lưu kho
+      - **kind**: noun_phrase
+      - **evidence**:
+        - **type**: observable
+        - **factIndex**: 2
+        - **exactSourceFact**: The other worker is placing or adjusting a large box on a high shelf.
+        - **semanticReviewNoteVi**: Đã đối chiếu với chi tiết ảnh và nguồn câu; chỉ là cách diễn đạt gợi ý, không khẳng định đây là duy nhất một cách mô tả đúng.
+      - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+      - **claimClass**: visible
+      - **usageInThisImageVi**: Shelf là kệ xếp thùng, khác với cart xe đẩy bên dưới.
+      - **groundedExampleSentence**: The other worker is placing or adjusting a large box on a high shelf.
+      - **activeRecall**:
+        - **promptVi**: Nhìn ảnh, diễn đạt bằng tiếng Anh ý: “kệ lưu kho”.
+        - **answer**: storage shelf
+        - **acceptableVariationPolicy**: Đáp án gợi ý, không dùng exact-match để bác bỏ cách diễn đạt đúng khác.
+      - **transferPromptVi**: Áp dụng cụm “storage shelf” vào một ảnh khác có bối cảnh phù hợp; nếu không có chi tiết tương ứng, không được tự bịa.
+    - [5]
+      - **id**: dp-expand-22-warehouse-scanning:lex:05
+      - **phrase**: rolling cart
+      - **meaningVi**: xe đẩy có bánh
+      - **kind**: noun_phrase
+      - **evidence**:
+        - **type**: observable
+        - **factIndex**: 4
+        - **exactSourceFact**: A metal rolling cart filled with parcels is in front of the shelves.
+        - **semanticReviewNoteVi**: Đã đối chiếu với chi tiết ảnh và nguồn câu; chỉ là cách diễn đạt gợi ý, không khẳng định đây là duy nhất một cách mô tả đúng.
+      - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+      - **claimClass**: visible
+      - **usageInThisImageVi**: Rolling nhấn mạnh thiết bị dễ di chuyển chở các thùng.
+      - **groundedExampleSentence**: A metal rolling cart filled with parcels is in front of the shelves.
+      - **activeRecall**:
+        - **promptVi**: Nhìn ảnh, diễn đạt bằng tiếng Anh ý: “xe đẩy có bánh”.
+        - **answer**: rolling cart
+        - **acceptableVariationPolicy**: Đáp án gợi ý, không dùng exact-match để bác bỏ cách diễn đạt đúng khác.
+      - **transferPromptVi**: Áp dụng cụm “rolling cart” vào một ảnh khác có bối cảnh phù hợp; nếu không có chi tiết tương ứng, không được tự bịa.
+  - **grammarInContext**:
+    - [1]
+      - **theoryRef**: present-continuous
+      - **title**: Present Continuous — hoạt động đang diễn ra
+      - **pattern**: S + am/is/are + V-ing
+      - **imageEvidenceRef**:
+        - **type**: observable
+        - **index**: 0
+      - **example**: Two workers are handling cardboard boxes in a warehouse.
+      - **focusText**: are handling
+      - **useInThisPhotoVi**: Trong “Two workers are handling cardboard boxes in a warehouse.”, cụm “are handling” gồm are + V-ing, dùng để mô tả hành động đang diễn ra tại thời điểm chụp. Học viên phải giữ cả trợ động từ và động từ V-ing; hình ảnh không cho biết người này thường làm việc đó hay không.
+      - **commonErrorVi**: Sai: thay “are handling” bằng V nguyên mẫu hoặc bỏ are; chủ ngữ và are phải hòa hợp số ít/số nhiều, còn động từ chính giữ dạng V-ing.
+      - **activeRecall**:
+        - **prompt**: Two workers ____ cardboard boxes in a warehouse.
+        - **answer**: are handling
+        - **explanationVi**: Trong “Two workers are handling cardboard boxes in a warehouse.”, cụm “are handling” gồm are + V-ing, dùng để mô tả hành động đang diễn ra tại thời điểm chụp. Học viên phải giữ cả trợ động từ và động từ V-ing; hình ảnh không cho biết người này thường làm việc đó hay không.
+      - **transferPromptVi**: Tạo một câu mới theo cấu trúc trên về bối cảnh khác; giữ nguyên ranh giới giữa quan sát và suy đoán.
+    - [2]
+      - **theoryRef**: place-prepositions
+      - **title**: Spatial prepositions — vị trí trong ảnh
+      - **pattern**: in / on / at / beside / behind / near / across + noun phrase
+      - **imageEvidenceRef**:
+        - **type**: observable
+        - **index**: 1
+      - **example**: The worker in the foreground is scanning a parcel with a handheld scanner.
+      - **focusText**: in
+      - **useInThisPhotoVi**: Trong câu nguồn, in chỉ quan hệ không gian giữa những đối tượng đang hiện diện trong ảnh. Dùng để tạo sơ đồ tiền cảnh, hậu cảnh, trái/phải; giới từ phải phù hợp vật thể thực sự.
+      - **commonErrorVi**: Không hoán đổi on, in, at hoặc beside/behind chỉ để có câu dài hơn.
+      - **activeRecall**:
+        - **prompt**: The worker ____ the foreground is scanning a parcel with a handheld scanner.
+        - **answer**: in
+        - **explanationVi**: Trong câu nguồn, in chỉ quan hệ không gian giữa những đối tượng đang hiện diện trong ảnh. Dùng để tạo sơ đồ tiền cảnh, hậu cảnh, trái/phải; giới từ phải phù hợp vật thể thực sự.
+      - **transferPromptVi**: Tạo một câu mới theo cấu trúc trên về bối cảnh khác; giữ nguyên ranh giới giữa quan sát và suy đoán.
+    - [3]
+      - **theoryRef**: possibility-modals
+      - **title**: Cautious inference — suy đoán có điều kiện
+      - **pattern**: S + may/might/could + base verb
+      - **imageEvidenceRef**:
+        - **type**: inference
+        - **index**: 0
+      - **example**: The workers may be preparing packages to be stored or delivered.
+      - **focusText**: may
+      - **useInThisPhotoVi**: Trong câu nguồn, may đánh dấu mức độ chắc chắn hạn chế: người học không thể nhìn thấy mục đích thật. Đánh dấu suy đoán về mục đích/quan hệ, không trình bày như sự thật đã nhìn thấy.
+      - **commonErrorVi**: Không dùng "may to + verb" hoặc nói chắc điều không thể nhìn thấy.
+      - **activeRecall**:
+        - **prompt**: The workers ____ be preparing packages to be stored or delivered.
+        - **answer**: may
+        - **explanationVi**: Trong câu nguồn, may đánh dấu mức độ chắc chắn hạn chế: người học không thể nhìn thấy mục đích thật. Đánh dấu suy đoán về mục đích/quan hệ, không trình bày như sự thật đã nhìn thấy.
+      - **transferPromptVi**: Tạo một câu mới theo cấu trúc trên về bối cảnh khác; giữ nguyên ranh giới giữa quan sát và suy đoán.
+    - [4]
+      - **theoryRef**: there-is-are
+      - **title**: There is/are — liệt kê chi tiết thực sự có trong ảnh
+      - **pattern**: There + is/are + noun phrase (+ place phrase)
+      - **imageEvidenceRef**:
+        - **type**: authored_model_grounded_in_visible_facts
+      - **example**: There are more boxes and a rolling cart beside them.
+      - **focusText**: are
+      - **useInThisPhotoVi**: Dùng There is/are để đưa đối tượng mới vào mô tả. Phải chia is/are theo số ít/số nhiều của danh từ ngay phía sau.
+      - **commonErrorVi**: Không viết There have/There has với nghĩa có một vật ở vị trí nào đó.
+      - **activeRecall**:
+        - **prompt**: There ____ more boxes and a rolling cart beside them.
+        - **answer**: are
+        - **explanationVi**: Dùng There is/are để đưa đối tượng mới vào mô tả. Phải chia is/are theo số ít/số nhiều của danh từ ngay phía sau.
+      - **transferPromptVi**: Tả một ảnh khác bằng câu There is/are có danh từ và vị trí cụ thể.
+  - **exam30SecondModel**:
+    - **text**: The photo shows two workers in a warehouse. A woman is scanning a parcel with a handheld device. Behind her, another worker is placing a large box on a high shelf. Both workers are wearing reflective vests and gloves. There are more boxes and a rolling cart beside them. They may be sorting packages for delivery.
+    - **wordCount**: 56
+    - **prepSeconds**: 45
+    - **responseSeconds**: 30
+    - **purpose**: one_possible_response_not_single_correct_answer
+    - **modelDisclosure**: after_first_take_or_explicit_skip
+  - **claimSafetyVi**: Không khẳng định hãng vận chuyển, điểm giao hàng hoặc số lượng đơn hàng.
+  - **independentSpeakingPlan**:
+    - [1]
+      - **move**: scene
+      - **instructionVi**: Nói 1 câu giới thiệu khung cảnh dựa vào những gì nhìn thấy.
+    - [2]
+      - **move**: main_action
+      - **instructionVi**: Nói 1–2 câu về người/vật và hành động chính bằng hiện tại tiếp diễn.
+    - [3]
+      - **move**: spatial_details
+      - **instructionVi**: Nói 1 câu làm rõ vị trí và một chi tiết phụ.
+    - [4]
+      - **move**: optional_inference
+      - **instructionVi**: Nếu còn thời gian, đưa ra 1 suy đoán dè dặt và không gán ý định chắc chắn.
+  - **retrievalPractice**:
+    - **observableVsInference**:
+      - **visible**: Two workers are handling cardboard boxes in a warehouse.
+      - **tentative**: The workers may be preparing packages to be stored or delivered.
+      - **questionVi**: Trong hai phát biểu, phát biểu nào chỉ là suy đoán?
+      - **answer**: tentative
+    - **sequenceAnswer**:
+      - scene
+      - main_action
+      - spatial_details
+      - optional_inference
+    - **rebuildPromptVi**: Nhìn lại ảnh 10 giây, sau đó nói mà không đọc bài mẫu.
+  - **transfer**:
+    - **taskVi**: Describe a different workplace photo in which people use equipment to organise, move or check items, keeping any assumptions tentative.
+    - **successCriteriaVi**:
+      - Mô tả đúng chi tiết nhìn thấy
+      - Dùng ít nhất một hành động V-ing
+      - Dùng một cụm chỉ vị trí
+      - Không biến suy đoán thành sự thật
+  - **review**:
+    - **semanticTextStatus**: DRAFT_REQUIRES_ITEM_LEVEL_REVIEW
+    - **audioStatus**: BROWSER_TTS_OPTIONAL_NO_REFERENCED_AUDIO_REQUIRED
+    - **photoVisualStatus**: contact_sheet_plus_targeted_fullsize_revision; final_fullsize_item_signoff_pending
+    - **semanticAuditRound**: photo-image-corpus-2026-11-06-evidence-and-grammar-fix
+    - **semanticAuditScope**: 33 images contact-sheet visual cross-check; targeted full-size review for ambiguous claims; authored language anchors reviewed; not a claim of finished independent approval
+    - **semanticGraphSha256**: bc6142c3eaeb1edb7c7778c5b876a282569c5efa8875bff8709735ba94d8e4ee
+- **taskRevision**: 3
+
+## Deep teaching V56
+
+- **version**: 1.0-draft-image-grounded
+- **assetId**: dp-expand-22-warehouse-scanning
+- **learningObjectiveVi**: Từ mô tả quan sát được đến 4–6 câu liên kết; sử dụng ngôn ngữ phù hợp ảnh, không học thuộc bài mẫu.
+- **observationChecklist**:
+  - [1]
+    - **factRef**: 0
+    - **claim**: Two workers are handling cardboard boxes in a warehouse.
+    - **status**: visible_observation_from_source
+    - **learnerQuestionVi**: Chỉ vào chi tiết trong ảnh chứng minh phát biểu này.
+  - [2]
+    - **factRef**: 1
+    - **claim**: The worker in the foreground is scanning a parcel with a handheld scanner.
+    - **status**: visible_observation_from_source
+    - **learnerQuestionVi**: Chỉ vào chi tiết trong ảnh chứng minh phát biểu này.
+  - [3]
+    - **factRef**: 2
+    - **claim**: The other worker is placing or adjusting a large box on a high shelf.
+    - **status**: visible_observation_from_source
+    - **learnerQuestionVi**: Chỉ vào chi tiết trong ảnh chứng minh phát biểu này.
+  - [4]
+    - **factRef**: 3
+    - **claim**: Both people are wearing reflective safety vests and gloves.
+    - **status**: visible_observation_from_source
+    - **learnerQuestionVi**: Chỉ vào chi tiết trong ảnh chứng minh phát biểu này.
+  - [5]
+    - **factRef**: 4
+    - **claim**: A metal rolling cart filled with parcels is in front of the shelves.
+    - **status**: visible_observation_from_source
+    - **learnerQuestionVi**: Chỉ vào chi tiết trong ảnh chứng minh phát biểu này.
+- **cautiousInferenceChecklist**:
+  - [1]
+    - **inferenceRef**: 0
+    - **claim**: The workers may be preparing packages to be stored or delivered.
+    - **learnerQuestionVi**: Thông tin nào chỉ là suy đoán? Hãy dùng may/might/seem.
+- **vocabularyAndCollocations**:
+  - [1]
+    - **id**: dp-expand-22-warehouse-scanning:lex:01
+    - **phrase**: scan a parcel
+    - **meaningVi**: quét mã kiện hàng
+    - **kind**: collocation
+    - **evidence**:
+      - **type**: observable
+      - **factIndex**: 1
+      - **exactSourceFact**: The worker in the foreground is scanning a parcel with a handheld scanner.
+      - **semanticReviewNoteVi**: Đã đối chiếu với chi tiết ảnh và nguồn câu; chỉ là cách diễn đạt gợi ý, không khẳng định đây là duy nhất một cách mô tả đúng.
+    - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+    - **claimClass**: visible
+    - **usageInThisImageVi**: Scan mô tả dùng thiết bị cầm tay đọc mã; không suy đoán nội dung kiện.
+    - **groundedExampleSentence**: The worker in the foreground is scanning a parcel with a handheld scanner.
+    - **activeRecall**:
+      - **promptVi**: Nhìn ảnh, diễn đạt bằng tiếng Anh ý: “quét mã kiện hàng”.
+      - **answer**: scan a parcel
+      - **acceptableVariationPolicy**: Đáp án gợi ý, không dùng exact-match để bác bỏ cách diễn đạt đúng khác.
+    - **transferPromptVi**: Áp dụng cụm “scan a parcel” vào một ảnh khác có bối cảnh phù hợp; nếu không có chi tiết tương ứng, không được tự bịa.
+  - [2]
+    - **id**: dp-expand-22-warehouse-scanning:lex:02
+    - **phrase**: handheld scanner
+    - **meaningVi**: máy quét cầm tay
+    - **kind**: noun_phrase
+    - **evidence**:
+      - **type**: observable
+      - **factIndex**: 1
+      - **exactSourceFact**: The worker in the foreground is scanning a parcel with a handheld scanner.
+      - **semanticReviewNoteVi**: Đã đối chiếu với chi tiết ảnh và nguồn câu; chỉ là cách diễn đạt gợi ý, không khẳng định đây là duy nhất một cách mô tả đúng.
+    - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+    - **claimClass**: visible
+    - **usageInThisImageVi**: Handheld là tính từ mô tả thiết bị có thể cầm trong tay.
+    - **groundedExampleSentence**: The worker in the foreground is scanning a parcel with a handheld scanner.
+    - **activeRecall**:
+      - **promptVi**: Nhìn ảnh, diễn đạt bằng tiếng Anh ý: “máy quét cầm tay”.
+      - **answer**: handheld scanner
+      - **acceptableVariationPolicy**: Đáp án gợi ý, không dùng exact-match để bác bỏ cách diễn đạt đúng khác.
+    - **transferPromptVi**: Áp dụng cụm “handheld scanner” vào một ảnh khác có bối cảnh phù hợp; nếu không có chi tiết tương ứng, không được tự bịa.
+  - [3]
+    - **id**: dp-expand-22-warehouse-scanning:lex:03
+    - **phrase**: high-visibility vest
+    - **meaningVi**: áo phản quang
+    - **kind**: noun_phrase
+    - **evidence**:
+      - **type**: observable
+      - **factIndex**: 3
+      - **exactSourceFact**: Both people are wearing reflective safety vests and gloves.
+      - **semanticReviewNoteVi**: Đã đối chiếu với chi tiết ảnh và nguồn câu; chỉ là cách diễn đạt gợi ý, không khẳng định đây là duy nhất một cách mô tả đúng.
+    - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+    - **claimClass**: visible
+    - **usageInThisImageVi**: Vest có dải phản quang, thường được dùng trong kho.
+    - **groundedExampleSentence**: Both people are wearing reflective safety vests and gloves.
+    - **activeRecall**:
+      - **promptVi**: Nhìn ảnh, diễn đạt bằng tiếng Anh ý: “áo phản quang”.
+      - **answer**: high-visibility vest
+      - **acceptableVariationPolicy**: Đáp án gợi ý, không dùng exact-match để bác bỏ cách diễn đạt đúng khác.
+    - **transferPromptVi**: Áp dụng cụm “high-visibility vest” vào một ảnh khác có bối cảnh phù hợp; nếu không có chi tiết tương ứng, không được tự bịa.
+  - [4]
+    - **id**: dp-expand-22-warehouse-scanning:lex:04
+    - **phrase**: storage shelf
+    - **meaningVi**: kệ lưu kho
+    - **kind**: noun_phrase
+    - **evidence**:
+      - **type**: observable
+      - **factIndex**: 2
+      - **exactSourceFact**: The other worker is placing or adjusting a large box on a high shelf.
+      - **semanticReviewNoteVi**: Đã đối chiếu với chi tiết ảnh và nguồn câu; chỉ là cách diễn đạt gợi ý, không khẳng định đây là duy nhất một cách mô tả đúng.
+    - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+    - **claimClass**: visible
+    - **usageInThisImageVi**: Shelf là kệ xếp thùng, khác với cart xe đẩy bên dưới.
+    - **groundedExampleSentence**: The other worker is placing or adjusting a large box on a high shelf.
+    - **activeRecall**:
+      - **promptVi**: Nhìn ảnh, diễn đạt bằng tiếng Anh ý: “kệ lưu kho”.
+      - **answer**: storage shelf
+      - **acceptableVariationPolicy**: Đáp án gợi ý, không dùng exact-match để bác bỏ cách diễn đạt đúng khác.
+    - **transferPromptVi**: Áp dụng cụm “storage shelf” vào một ảnh khác có bối cảnh phù hợp; nếu không có chi tiết tương ứng, không được tự bịa.
+  - [5]
+    - **id**: dp-expand-22-warehouse-scanning:lex:05
+    - **phrase**: rolling cart
+    - **meaningVi**: xe đẩy có bánh
+    - **kind**: noun_phrase
+    - **evidence**:
+      - **type**: observable
+      - **factIndex**: 4
+      - **exactSourceFact**: A metal rolling cart filled with parcels is in front of the shelves.
+      - **semanticReviewNoteVi**: Đã đối chiếu với chi tiết ảnh và nguồn câu; chỉ là cách diễn đạt gợi ý, không khẳng định đây là duy nhất một cách mô tả đúng.
+    - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+    - **claimClass**: visible
+    - **usageInThisImageVi**: Rolling nhấn mạnh thiết bị dễ di chuyển chở các thùng.
+    - **groundedExampleSentence**: A metal rolling cart filled with parcels is in front of the shelves.
+    - **activeRecall**:
+      - **promptVi**: Nhìn ảnh, diễn đạt bằng tiếng Anh ý: “xe đẩy có bánh”.
+      - **answer**: rolling cart
+      - **acceptableVariationPolicy**: Đáp án gợi ý, không dùng exact-match để bác bỏ cách diễn đạt đúng khác.
+    - **transferPromptVi**: Áp dụng cụm “rolling cart” vào một ảnh khác có bối cảnh phù hợp; nếu không có chi tiết tương ứng, không được tự bịa.
+- **grammarInContext**:
+  - [1]
+    - **theoryRef**: present-continuous
+    - **title**: Present Continuous — hoạt động đang diễn ra
+    - **pattern**: S + am/is/are + V-ing
+    - **imageEvidenceRef**:
+      - **type**: observable
+      - **index**: 0
+    - **example**: Two workers are handling cardboard boxes in a warehouse.
+    - **focusText**: are handling
+    - **useInThisPhotoVi**: Trong “Two workers are handling cardboard boxes in a warehouse.”, cụm “are handling” gồm are + V-ing, dùng để mô tả hành động đang diễn ra tại thời điểm chụp. Học viên phải giữ cả trợ động từ và động từ V-ing; hình ảnh không cho biết người này thường làm việc đó hay không.
+    - **commonErrorVi**: Sai: thay “are handling” bằng V nguyên mẫu hoặc bỏ are; chủ ngữ và are phải hòa hợp số ít/số nhiều, còn động từ chính giữ dạng V-ing.
+    - **activeRecall**:
+      - **prompt**: Two workers ____ cardboard boxes in a warehouse.
+      - **answer**: are handling
+      - **explanationVi**: Trong “Two workers are handling cardboard boxes in a warehouse.”, cụm “are handling” gồm are + V-ing, dùng để mô tả hành động đang diễn ra tại thời điểm chụp. Học viên phải giữ cả trợ động từ và động từ V-ing; hình ảnh không cho biết người này thường làm việc đó hay không.
+    - **transferPromptVi**: Tạo một câu mới theo cấu trúc trên về bối cảnh khác; giữ nguyên ranh giới giữa quan sát và suy đoán.
+  - [2]
+    - **theoryRef**: place-prepositions
+    - **title**: Spatial prepositions — vị trí trong ảnh
+    - **pattern**: in / on / at / beside / behind / near / across + noun phrase
+    - **imageEvidenceRef**:
+      - **type**: observable
+      - **index**: 1
+    - **example**: The worker in the foreground is scanning a parcel with a handheld scanner.
+    - **focusText**: in
+    - **useInThisPhotoVi**: Trong câu nguồn, in chỉ quan hệ không gian giữa những đối tượng đang hiện diện trong ảnh. Dùng để tạo sơ đồ tiền cảnh, hậu cảnh, trái/phải; giới từ phải phù hợp vật thể thực sự.
+    - **commonErrorVi**: Không hoán đổi on, in, at hoặc beside/behind chỉ để có câu dài hơn.
+    - **activeRecall**:
+      - **prompt**: The worker ____ the foreground is scanning a parcel with a handheld scanner.
+      - **answer**: in
+      - **explanationVi**: Trong câu nguồn, in chỉ quan hệ không gian giữa những đối tượng đang hiện diện trong ảnh. Dùng để tạo sơ đồ tiền cảnh, hậu cảnh, trái/phải; giới từ phải phù hợp vật thể thực sự.
+    - **transferPromptVi**: Tạo một câu mới theo cấu trúc trên về bối cảnh khác; giữ nguyên ranh giới giữa quan sát và suy đoán.
+  - [3]
+    - **theoryRef**: possibility-modals
+    - **title**: Cautious inference — suy đoán có điều kiện
+    - **pattern**: S + may/might/could + base verb
+    - **imageEvidenceRef**:
+      - **type**: inference
+      - **index**: 0
+    - **example**: The workers may be preparing packages to be stored or delivered.
+    - **focusText**: may
+    - **useInThisPhotoVi**: Trong câu nguồn, may đánh dấu mức độ chắc chắn hạn chế: người học không thể nhìn thấy mục đích thật. Đánh dấu suy đoán về mục đích/quan hệ, không trình bày như sự thật đã nhìn thấy.
+    - **commonErrorVi**: Không dùng "may to + verb" hoặc nói chắc điều không thể nhìn thấy.
+    - **activeRecall**:
+      - **prompt**: The workers ____ be preparing packages to be stored or delivered.
+      - **answer**: may
+      - **explanationVi**: Trong câu nguồn, may đánh dấu mức độ chắc chắn hạn chế: người học không thể nhìn thấy mục đích thật. Đánh dấu suy đoán về mục đích/quan hệ, không trình bày như sự thật đã nhìn thấy.
+    - **transferPromptVi**: Tạo một câu mới theo cấu trúc trên về bối cảnh khác; giữ nguyên ranh giới giữa quan sát và suy đoán.
+  - [4]
+    - **theoryRef**: there-is-are
+    - **title**: There is/are — liệt kê chi tiết thực sự có trong ảnh
+    - **pattern**: There + is/are + noun phrase (+ place phrase)
+    - **imageEvidenceRef**:
+      - **type**: authored_model_grounded_in_visible_facts
+    - **example**: There are more boxes and a rolling cart beside them.
+    - **focusText**: are
+    - **useInThisPhotoVi**: Dùng There is/are để đưa đối tượng mới vào mô tả. Phải chia is/are theo số ít/số nhiều của danh từ ngay phía sau.
+    - **commonErrorVi**: Không viết There have/There has với nghĩa có một vật ở vị trí nào đó.
+    - **activeRecall**:
+      - **prompt**: There ____ more boxes and a rolling cart beside them.
+      - **answer**: are
+      - **explanationVi**: Dùng There is/are để đưa đối tượng mới vào mô tả. Phải chia is/are theo số ít/số nhiều của danh từ ngay phía sau.
+    - **transferPromptVi**: Tả một ảnh khác bằng câu There is/are có danh từ và vị trí cụ thể.
+- **exam30SecondModel**:
+  - **text**: The photo shows two workers in a warehouse. A woman is scanning a parcel with a handheld device. Behind her, another worker is placing a large box on a high shelf. Both workers are wearing reflective vests and gloves. There are more boxes and a rolling cart beside them. They may be sorting packages for delivery.
+  - **wordCount**: 56
+  - **prepSeconds**: 45
+  - **responseSeconds**: 30
+  - **purpose**: one_possible_response_not_single_correct_answer
+  - **modelDisclosure**: after_first_take_or_explicit_skip
+- **claimSafetyVi**: Không khẳng định hãng vận chuyển, điểm giao hàng hoặc số lượng đơn hàng.
+- **independentSpeakingPlan**:
+  - [1]
+    - **move**: scene
+    - **instructionVi**: Nói 1 câu giới thiệu khung cảnh dựa vào những gì nhìn thấy.
+  - [2]
+    - **move**: main_action
+    - **instructionVi**: Nói 1–2 câu về người/vật và hành động chính bằng hiện tại tiếp diễn.
+  - [3]
+    - **move**: spatial_details
+    - **instructionVi**: Nói 1 câu làm rõ vị trí và một chi tiết phụ.
+  - [4]
+    - **move**: optional_inference
+    - **instructionVi**: Nếu còn thời gian, đưa ra 1 suy đoán dè dặt và không gán ý định chắc chắn.
+- **retrievalPractice**:
+  - **observableVsInference**:
+    - **visible**: Two workers are handling cardboard boxes in a warehouse.
+    - **tentative**: The workers may be preparing packages to be stored or delivered.
+    - **questionVi**: Trong hai phát biểu, phát biểu nào chỉ là suy đoán?
+    - **answer**: tentative
+  - **sequenceAnswer**:
+    - scene
+    - main_action
+    - spatial_details
+    - optional_inference
+  - **rebuildPromptVi**: Nhìn lại ảnh 10 giây, sau đó nói mà không đọc bài mẫu.
+- **transfer**:
+  - **taskVi**: Describe a different workplace photo in which people use equipment to organise, move or check items, keeping any assumptions tentative.
+  - **successCriteriaVi**:
+    - Mô tả đúng chi tiết nhìn thấy
+    - Dùng ít nhất một hành động V-ing
+    - Dùng một cụm chỉ vị trí
+    - Không biến suy đoán thành sự thật
+- **review**:
+  - **semanticTextStatus**: DRAFT_REQUIRES_ITEM_LEVEL_REVIEW
+  - **audioStatus**: BROWSER_TTS_OPTIONAL_NO_REFERENCED_AUDIO_REQUIRED
+  - **photoVisualStatus**: contact_sheet_plus_targeted_fullsize_revision; final_fullsize_item_signoff_pending
+  - **semanticAuditRound**: photo-image-corpus-2026-11-06-evidence-and-grammar-fix
+  - **semanticAuditScope**: 33 images contact-sheet visual cross-check; targeted full-size review for ambiguous claims; authored language anchors reviewed; not a claim of finished independent approval
+  - **semanticGraphSha256**: bc6142c3eaeb1edb7c7778c5b876a282569c5efa8875bff8709735ba94d8e4ee

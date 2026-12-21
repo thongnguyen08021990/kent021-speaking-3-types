@@ -1,0 +1,629 @@
+# dp-pilot-cafe — Ordering at a Coffee Shop
+
+- **Dạng bài:** Describe a photo
+- **Level:** A2 · **Topic:** caf-s · **Status:** draft · **Revision:** 4
+- **Timing (giây):** {'learn': 0, 'practice': 75, 'challenge': 30, 'prep': 45}
+
+![A barista is pouring milk into a coffee while a customer waits at the counter; other customers sit at tables.](../photos/dp-pilot-cafe.jpg)
+
+## Alt text
+
+A barista is pouring milk into a coffee while a customer waits at the counter; other customers sit at tables.
+
+## Observable facts (theo dữ liệu)
+
+- A barista is pouring milk from a metal pitcher into a coffee cup.
+- A woman with a backpack is standing on the other side of the counter.
+- There are pastries inside a glass display case.
+- One customer is using a laptop near the front window.
+- Two people are sitting together at a table in the background.
+
+## Possible inferences (theo dữ liệu)
+
+- The woman may be waiting for a coffee she ordered.
+- The café seems busy but relaxed.
+
+## Prompt
+
+Describe the people and activities in this café. Start with the barista and customer, then add background details.
+
+## Pedagogy (trong catalog)
+
+- **grammarRefs**:
+  - there-is-are
+  - present-continuous
+  - place-prepositions
+- **analysisPrompt**: Describe the whole scene first, then people, observable actions, positions and details. Do not state assumptions as facts.
+- **sentenceFrames**:
+  - In the foreground, a barista is ...
+  - Across the counter, a customer is ...
+  - In the background, there are ...
+- **vocabulary**:
+  - barista
+  - counter
+  - pastry display
+  - pour milk
+  - in the background
+
+## Transfer prompt
+
+Describe a different café scene: imagine a quiet café with only one customer. Use the same overall-to-detail sequence.
+
+## Photo teaching (pilotPhotoTeaching)
+
+- **taskId**: dp-pilot-cafe
+- **referenceDescription**: The photo shows a bright café. In the foreground, a barista is pouring milk into a cup while a woman waits at the counter. There is a pastry display beside them. In the background, several customers are sitting at tables, and one person is working on a laptop. The café looks lively.
+- **descriptionSequence**:
+  - overall
+  - main_subject
+  - actions
+  - spatial_details
+  - secondary_details
+  - cautious_inference
+- **guidedQuestions**:
+  - What is the most noticeable activity at the counter?
+  - What is the barista pouring and from which container?
+  - Where are the waiting customer, pastry display and laptop user?
+  - What other people can be seen towards the back of the café?
+  - Does the image prove what the customer ordered or only suggest a possibility?
+- **observableFacts**:
+  - A barista is pouring milk from a metal pitcher into a coffee cup.
+  - A woman with a backpack is standing on the other side of the counter.
+  - There are pastries inside a glass display case.
+  - One customer is using a laptop near the front window.
+  - Two people are sitting together at a table in the background.
+- **possibleInferences**:
+  - The woman may be waiting for a coffee she ordered.
+  - The café seems busy but relaxed.
+- **reviewStatus**: draft
+- **grammarRefs**:
+  - there-is-are
+  - present-continuous
+  - place-prepositions
+- **vocabularyTargets**:
+  - barista
+  - counter
+  - pastry display
+  - pour milk
+  - in the background
+- **learnerActivities**:
+  - label-observable-facts
+  - sort-observation-vs-inference
+  - organise-description-moves
+  - build-grammatical-sentences
+  - record-first-take
+  - record-second-take
+  - transfer-new-photo
+- **evidencePolicy**: Model and ideas must not be presented as the learner’s own experience; distinguish evidence from possible inference.
+- **transferPrompt**: Describe a quieter café image with only one customer; organise the description from overall setting to details.
+- **referencePurpose**: Illustration of one defensible overall→actions→positions→details→hedged inference sequence; other accurate descriptions are acceptable.
+- **observationVsInferenceDrill**:
+  - **visibleClaims**:
+    - A barista is pouring milk from a metal pitcher into a coffee cup.
+    - A woman with a backpack is standing on the other side of the counter.
+    - There are pastries inside a glass display case.
+    - One customer is using a laptop near the front window.
+    - Two people are sitting together at a table in the background.
+  - **tentativeClaims**:
+    - The woman may be waiting for a coffee she ordered.
+    - The café seems busy but relaxed.
+  - **feedbackRule**: An unsupported conclusion must be reframed with may/might/could, not taught as certain fact.
+- **languageFunctions**:
+  - locate-the-scene
+  - identify-main-subject
+  - describe-actions
+  - position-and-details
+  - hedge-inference
+- **descriptionRehearsal**:
+  - [1]
+    - **step**: overview
+    - **prompt**: State the place or overall scene using only visible evidence.
+  - [2]
+    - **step**: main-action
+    - **prompt**: Use the present continuous for visible ongoing activity.
+  - [3]
+    - **step**: spatial-detail
+    - **prompt**: Add precise foreground/background and place expressions.
+  - [4]
+    - **step**: inference
+    - **prompt**: If useful, include one inference with may, might, could or seems; explain that it is uncertain.
+  - [5]
+    - **step**: independent-take
+    - **prompt**: Describe the photo in your own words without reading the model.
+- **modelDisclosure**: after-independent-first-attempt-or-recorded-skip
+- **wordCountModel**: 52
+- **deepLanguage**:
+  - **version**: 1.0-draft-image-grounded
+  - **assetId**: dp-pilot-cafe
+  - **learningObjectiveVi**: Từ mô tả quan sát được đến 4–6 câu liên kết; sử dụng ngôn ngữ phù hợp ảnh, không học thuộc bài mẫu.
+  - **observationChecklist**:
+    - [1]
+      - **factRef**: 0
+      - **claim**: A barista is pouring milk from a metal pitcher into a coffee cup.
+      - **status**: visible_observation_from_source
+      - **learnerQuestionVi**: Chỉ vào chi tiết trong ảnh chứng minh phát biểu này.
+    - [2]
+      - **factRef**: 1
+      - **claim**: A woman with a backpack is standing on the other side of the counter.
+      - **status**: visible_observation_from_source
+      - **learnerQuestionVi**: Chỉ vào chi tiết trong ảnh chứng minh phát biểu này.
+    - [3]
+      - **factRef**: 2
+      - **claim**: There are pastries inside a glass display case.
+      - **status**: visible_observation_from_source
+      - **learnerQuestionVi**: Chỉ vào chi tiết trong ảnh chứng minh phát biểu này.
+    - [4]
+      - **factRef**: 3
+      - **claim**: One customer is using a laptop near the front window.
+      - **status**: visible_observation_from_source
+      - **learnerQuestionVi**: Chỉ vào chi tiết trong ảnh chứng minh phát biểu này.
+    - [5]
+      - **factRef**: 4
+      - **claim**: Two people are sitting together at a table in the background.
+      - **status**: visible_observation_from_source
+      - **learnerQuestionVi**: Chỉ vào chi tiết trong ảnh chứng minh phát biểu này.
+  - **cautiousInferenceChecklist**:
+    - [1]
+      - **inferenceRef**: 0
+      - **claim**: The woman may be waiting for a coffee she ordered.
+      - **learnerQuestionVi**: Thông tin nào chỉ là suy đoán? Hãy dùng may/might/seem.
+    - [2]
+      - **inferenceRef**: 1
+      - **claim**: The café seems busy but relaxed.
+      - **learnerQuestionVi**: Thông tin nào chỉ là suy đoán? Hãy dùng may/might/seem.
+  - **vocabularyAndCollocations**:
+    - [1]
+      - **id**: dp-pilot-cafe:lex:01
+      - **phrase**: coffee shop counter
+      - **meaningVi**: quầy phục vụ quán cà phê
+      - **kind**: noun_phrase
+      - **evidence**:
+        - **type**: observable
+        - **factIndex**: 1
+        - **exactSourceFact**: A woman with a backpack is standing on the other side of the counter.
+        - **semanticReviewNoteVi**: Đã đối chiếu với chi tiết ảnh và nguồn câu; chỉ là cách diễn đạt gợi ý, không khẳng định đây là duy nhất một cách mô tả đúng.
+      - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+      - **claimClass**: visible
+      - **usageInThisImageVi**: Counter là khu giao tiếp giữa nhân viên và khách hàng, phía trước tủ bánh.
+      - **groundedExampleSentence**: A woman with a backpack is standing on the other side of the counter.
+      - **activeRecall**:
+        - **promptVi**: Nhìn ảnh, diễn đạt bằng tiếng Anh ý: “quầy phục vụ quán cà phê”.
+        - **answer**: coffee shop counter
+        - **acceptableVariationPolicy**: Đáp án gợi ý, không dùng exact-match để bác bỏ cách diễn đạt đúng khác.
+      - **transferPromptVi**: Áp dụng cụm “coffee shop counter” vào một ảnh khác có bối cảnh phù hợp; nếu không có chi tiết tương ứng, không được tự bịa.
+    - [2]
+      - **id**: dp-pilot-cafe:lex:02
+      - **phrase**: pastry display
+      - **meaningVi**: tủ trưng bày bánh ngọt
+      - **kind**: noun_phrase
+      - **evidence**:
+        - **type**: observable
+        - **factIndex**: 2
+        - **exactSourceFact**: There are pastries inside a glass display case.
+        - **semanticReviewNoteVi**: Đã đối chiếu với chi tiết ảnh và nguồn câu; chỉ là cách diễn đạt gợi ý, không khẳng định đây là duy nhất một cách mô tả đúng.
+      - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+      - **claimClass**: visible
+      - **usageInThisImageVi**: Pastry là bánh nướng ngọt, phân biệt với toàn bộ đồ uống của quán.
+      - **groundedExampleSentence**: There are pastries inside a glass display case.
+      - **activeRecall**:
+        - **promptVi**: Nhìn ảnh, diễn đạt bằng tiếng Anh ý: “tủ trưng bày bánh ngọt”.
+        - **answer**: pastry display
+        - **acceptableVariationPolicy**: Đáp án gợi ý, không dùng exact-match để bác bỏ cách diễn đạt đúng khác.
+      - **transferPromptVi**: Áp dụng cụm “pastry display” vào một ảnh khác có bối cảnh phù hợp; nếu không có chi tiết tương ứng, không được tự bịa.
+    - [3]
+      - **id**: dp-pilot-cafe:lex:03
+      - **phrase**: pour milk into a cup
+      - **meaningVi**: rót sữa vào cốc
+      - **kind**: collocation
+      - **evidence**:
+        - **type**: observable
+        - **factIndex**: 0
+        - **exactSourceFact**: A barista is pouring milk from a metal pitcher into a coffee cup.
+        - **semanticReviewNoteVi**: Đã đối chiếu với chi tiết ảnh và nguồn câu; chỉ là cách diễn đạt gợi ý, không khẳng định đây là duy nhất một cách mô tả đúng.
+      - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+      - **claimClass**: visible
+      - **usageInThisImageVi**: Pour milk into a cup là hành động đang thấy rõ: người pha chế cầm bình kim loại và rót xuống cốc.
+      - **groundedExampleSentence**: A barista is pouring milk from a metal pitcher into a coffee cup.
+      - **activeRecall**:
+        - **promptVi**: Nhìn ảnh, diễn đạt bằng tiếng Anh ý: “rót sữa vào cốc”.
+        - **answer**: pour milk into a cup
+        - **acceptableVariationPolicy**: Đáp án gợi ý, không dùng exact-match để bác bỏ cách diễn đạt đúng khác.
+      - **transferPromptVi**: Áp dụng cụm “pour milk into a cup” vào một ảnh khác có bối cảnh phù hợp; nếu không có chi tiết tương ứng, không được tự bịa.
+    - [4]
+      - **id**: dp-pilot-cafe:lex:04
+      - **phrase**: stand at the counter
+      - **meaningVi**: đứng tại quầy
+      - **kind**: spatial_expression
+      - **evidence**:
+        - **type**: observable
+        - **factIndex**: 1
+        - **exactSourceFact**: A woman with a backpack is standing on the other side of the counter.
+        - **semanticReviewNoteVi**: Đã đối chiếu với chi tiết ảnh và nguồn câu; chỉ là cách diễn đạt gợi ý, không khẳng định đây là duy nhất một cách mô tả đúng.
+      - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+      - **claimClass**: visible
+      - **usageInThisImageVi**: At the counter đúng vị trí khách đứng gọi đồ.
+      - **groundedExampleSentence**: A woman with a backpack is standing on the other side of the counter.
+      - **activeRecall**:
+        - **promptVi**: Nhìn ảnh, diễn đạt bằng tiếng Anh ý: “đứng tại quầy”.
+        - **answer**: stand at the counter
+        - **acceptableVariationPolicy**: Đáp án gợi ý, không dùng exact-match để bác bỏ cách diễn đạt đúng khác.
+      - **transferPromptVi**: Áp dụng cụm “stand at the counter” vào một ảnh khác có bối cảnh phù hợp; nếu không có chi tiết tương ứng, không được tự bịa.
+    - [5]
+      - **id**: dp-pilot-cafe:lex:05
+      - **phrase**: in the background
+      - **meaningVi**: ở hậu cảnh
+      - **kind**: spatial_expression
+      - **evidence**:
+        - **type**: observable
+        - **factIndex**: 4
+        - **exactSourceFact**: Two people are sitting together at a table in the background.
+        - **semanticReviewNoteVi**: Đã đối chiếu với chi tiết ảnh và nguồn câu; chỉ là cách diễn đạt gợi ý, không khẳng định đây là duy nhất một cách mô tả đúng.
+      - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+      - **claimClass**: visible
+      - **usageInThisImageVi**: Chuyển từ quầy bánh sang các khách ngồi phía sau.
+      - **groundedExampleSentence**: Two people are sitting together at a table in the background.
+      - **activeRecall**:
+        - **promptVi**: Nhìn ảnh, diễn đạt bằng tiếng Anh ý: “ở hậu cảnh”.
+        - **answer**: in the background
+        - **acceptableVariationPolicy**: Đáp án gợi ý, không dùng exact-match để bác bỏ cách diễn đạt đúng khác.
+      - **transferPromptVi**: Áp dụng cụm “in the background” vào một ảnh khác có bối cảnh phù hợp; nếu không có chi tiết tương ứng, không được tự bịa.
+  - **grammarInContext**:
+    - [1]
+      - **theoryRef**: present-continuous
+      - **title**: Present Continuous — hoạt động đang diễn ra
+      - **pattern**: S + am/is/are + V-ing
+      - **imageEvidenceRef**:
+        - **type**: observable
+        - **index**: 0
+      - **example**: A barista is pouring milk from a metal pitcher into a coffee cup.
+      - **focusText**: is pouring
+      - **useInThisPhotoVi**: Trong “A barista is pouring milk from a metal pitcher into a coffee cup.”, cụm “is pouring” gồm is + V-ing, dùng để mô tả hành động đang diễn ra tại thời điểm chụp. Học viên phải giữ cả trợ động từ và động từ V-ing; hình ảnh không cho biết người này thường làm việc đó hay không.
+      - **commonErrorVi**: Sai: thay “is pouring” bằng V nguyên mẫu hoặc bỏ is; chủ ngữ và is phải hòa hợp số ít/số nhiều, còn động từ chính giữ dạng V-ing.
+      - **activeRecall**:
+        - **prompt**: A barista ____ milk from a metal pitcher into a coffee cup.
+        - **answer**: is pouring
+        - **explanationVi**: Trong “A barista is pouring milk from a metal pitcher into a coffee cup.”, cụm “is pouring” gồm is + V-ing, dùng để mô tả hành động đang diễn ra tại thời điểm chụp. Học viên phải giữ cả trợ động từ và động từ V-ing; hình ảnh không cho biết người này thường làm việc đó hay không.
+      - **transferPromptVi**: Tạo một câu mới theo cấu trúc trên về bối cảnh khác; giữ nguyên ranh giới giữa quan sát và suy đoán.
+    - [2]
+      - **theoryRef**: place-prepositions
+      - **title**: Spatial prepositions — vị trí trong ảnh
+      - **pattern**: in / on / at / beside / behind / near / across + noun phrase
+      - **imageEvidenceRef**:
+        - **type**: observable
+        - **index**: 4
+      - **example**: Two people are sitting together at a table in the background.
+      - **focusText**: at
+      - **useInThisPhotoVi**: Trong câu nguồn, at chỉ quan hệ không gian giữa những đối tượng đang hiện diện trong ảnh. Dùng để tạo sơ đồ tiền cảnh, hậu cảnh, trái/phải; giới từ phải phù hợp vật thể thực sự.
+      - **commonErrorVi**: Không hoán đổi on, in, at hoặc beside/behind chỉ để có câu dài hơn.
+      - **activeRecall**:
+        - **prompt**: Two people are sitting together ____ a table in the background.
+        - **answer**: at
+        - **explanationVi**: Trong câu nguồn, at chỉ quan hệ không gian giữa những đối tượng đang hiện diện trong ảnh. Dùng để tạo sơ đồ tiền cảnh, hậu cảnh, trái/phải; giới từ phải phù hợp vật thể thực sự.
+      - **transferPromptVi**: Tạo một câu mới theo cấu trúc trên về bối cảnh khác; giữ nguyên ranh giới giữa quan sát và suy đoán.
+    - [3]
+      - **theoryRef**: possibility-modals
+      - **title**: Cautious inference — suy đoán có điều kiện
+      - **pattern**: S + may/might/could + base verb
+      - **imageEvidenceRef**:
+        - **type**: inference
+        - **index**: 0
+      - **example**: The woman may be waiting for a coffee she ordered.
+      - **focusText**: may
+      - **useInThisPhotoVi**: Trong câu nguồn, may đánh dấu mức độ chắc chắn hạn chế: người học không thể nhìn thấy mục đích thật. Đánh dấu suy đoán về mục đích/quan hệ, không trình bày như sự thật đã nhìn thấy.
+      - **commonErrorVi**: Không dùng "may to + verb" hoặc nói chắc điều không thể nhìn thấy.
+      - **activeRecall**:
+        - **prompt**: The woman ____ be waiting for a coffee she ordered.
+        - **answer**: may
+        - **explanationVi**: Trong câu nguồn, may đánh dấu mức độ chắc chắn hạn chế: người học không thể nhìn thấy mục đích thật. Đánh dấu suy đoán về mục đích/quan hệ, không trình bày như sự thật đã nhìn thấy.
+      - **transferPromptVi**: Tạo một câu mới theo cấu trúc trên về bối cảnh khác; giữ nguyên ranh giới giữa quan sát và suy đoán.
+    - [4]
+      - **theoryRef**: passive-forms
+      - **title**: Present passive — nhấn mạnh vật thể/trạng thái
+      - **pattern**: S + is/are + past participle
+      - **imageEvidenceRef**:
+        - **type**: authored_model_grounded_in_visible_facts
+      - **example**: A woman is standing at the counter, and pastries are displayed in a glass case.
+      - **focusText**: are displayed
+      - **useInThisPhotoVi**: Thể bị động giúp đưa đồ vật và trạng thái quan sát được lên làm chủ ngữ, khi người thực hiện không quan trọng hoặc không thấy rõ.
+      - **commonErrorVi**: Không nhầm is displayed (bị động) với is displaying (đang trưng bày).
+      - **activeRecall**:
+        - **prompt**: A woman is standing at the counter, and pastries ____ in a glass case.
+        - **answer**: are displayed
+        - **explanationVi**: Thể bị động giúp đưa đồ vật và trạng thái quan sát được lên làm chủ ngữ, khi người thực hiện không quan trọng hoặc không thấy rõ.
+      - **transferPromptVi**: Mô tả một vật được đặt hoặc trưng bày ở ảnh khác bằng hiện tại bị động.
+  - **exam30SecondModel**:
+    - **text**: The photo shows a coffee shop. A barista is pouring milk from a metal pitcher into a cup. A woman is standing at the counter, and pastries are displayed in a glass case. Other people are sitting at tables, while one person is using a laptop. The woman may be waiting for her drink.
+    - **wordCount**: 54
+    - **prepSeconds**: 45
+    - **responseSeconds**: 30
+    - **purpose**: one_possible_response_not_single_correct_answer
+    - **modelDisclosure**: after_first_take_or_explicit_skip
+  - **claimSafetyVi**: Không khẳng định loại thức uống hoặc khách đã thanh toán.
+  - **independentSpeakingPlan**:
+    - [1]
+      - **move**: scene
+      - **instructionVi**: Nói 1 câu giới thiệu khung cảnh dựa vào những gì nhìn thấy.
+    - [2]
+      - **move**: main_action
+      - **instructionVi**: Nói 1–2 câu về người/vật và hành động chính bằng hiện tại tiếp diễn.
+    - [3]
+      - **move**: spatial_details
+      - **instructionVi**: Nói 1 câu làm rõ vị trí và một chi tiết phụ.
+    - [4]
+      - **move**: optional_inference
+      - **instructionVi**: Nếu còn thời gian, đưa ra 1 suy đoán dè dặt và không gán ý định chắc chắn.
+  - **retrievalPractice**:
+    - **observableVsInference**:
+      - **visible**: A barista is pouring milk from a metal pitcher into a coffee cup.
+      - **tentative**: The woman may be waiting for a coffee she ordered.
+      - **questionVi**: Trong hai phát biểu, phát biểu nào chỉ là suy đoán?
+      - **answer**: tentative
+    - **sequenceAnswer**:
+      - scene
+      - main_action
+      - spatial_details
+      - optional_inference
+    - **rebuildPromptVi**: Nhìn lại ảnh 10 giây, sau đó nói mà không đọc bài mẫu.
+  - **transfer**:
+    - **taskVi**: Describe a quieter café image with only one customer; organise the description from overall setting to details.
+    - **successCriteriaVi**:
+      - Mô tả đúng chi tiết nhìn thấy
+      - Dùng ít nhất một hành động V-ing
+      - Dùng một cụm chỉ vị trí
+      - Không biến suy đoán thành sự thật
+  - **review**:
+    - **semanticTextStatus**: DRAFT_REQUIRES_ITEM_LEVEL_REVIEW
+    - **audioStatus**: BROWSER_TTS_OPTIONAL_NO_REFERENCED_AUDIO_REQUIRED
+    - **photoVisualStatus**: contact_sheet_plus_targeted_fullsize_revision; final_fullsize_item_signoff_pending
+    - **semanticAuditRound**: photo-image-corpus-2026-11-06-evidence-and-grammar-fix
+    - **semanticAuditScope**: 33 images contact-sheet visual cross-check; targeted full-size review for ambiguous claims; authored language anchors reviewed; not a claim of finished independent approval
+    - **semanticGraphSha256**: b5c95e871ef6ba8fbbf4824c70f47cee2d491121170f14201f7de604976a38c8
+- **taskRevision**: 4
+
+## Deep teaching V56
+
+- **version**: 1.0-draft-image-grounded
+- **assetId**: dp-pilot-cafe
+- **learningObjectiveVi**: Từ mô tả quan sát được đến 4–6 câu liên kết; sử dụng ngôn ngữ phù hợp ảnh, không học thuộc bài mẫu.
+- **observationChecklist**:
+  - [1]
+    - **factRef**: 0
+    - **claim**: A barista is pouring milk from a metal pitcher into a coffee cup.
+    - **status**: visible_observation_from_source
+    - **learnerQuestionVi**: Chỉ vào chi tiết trong ảnh chứng minh phát biểu này.
+  - [2]
+    - **factRef**: 1
+    - **claim**: A woman with a backpack is standing on the other side of the counter.
+    - **status**: visible_observation_from_source
+    - **learnerQuestionVi**: Chỉ vào chi tiết trong ảnh chứng minh phát biểu này.
+  - [3]
+    - **factRef**: 2
+    - **claim**: There are pastries inside a glass display case.
+    - **status**: visible_observation_from_source
+    - **learnerQuestionVi**: Chỉ vào chi tiết trong ảnh chứng minh phát biểu này.
+  - [4]
+    - **factRef**: 3
+    - **claim**: One customer is using a laptop near the front window.
+    - **status**: visible_observation_from_source
+    - **learnerQuestionVi**: Chỉ vào chi tiết trong ảnh chứng minh phát biểu này.
+  - [5]
+    - **factRef**: 4
+    - **claim**: Two people are sitting together at a table in the background.
+    - **status**: visible_observation_from_source
+    - **learnerQuestionVi**: Chỉ vào chi tiết trong ảnh chứng minh phát biểu này.
+- **cautiousInferenceChecklist**:
+  - [1]
+    - **inferenceRef**: 0
+    - **claim**: The woman may be waiting for a coffee she ordered.
+    - **learnerQuestionVi**: Thông tin nào chỉ là suy đoán? Hãy dùng may/might/seem.
+  - [2]
+    - **inferenceRef**: 1
+    - **claim**: The café seems busy but relaxed.
+    - **learnerQuestionVi**: Thông tin nào chỉ là suy đoán? Hãy dùng may/might/seem.
+- **vocabularyAndCollocations**:
+  - [1]
+    - **id**: dp-pilot-cafe:lex:01
+    - **phrase**: coffee shop counter
+    - **meaningVi**: quầy phục vụ quán cà phê
+    - **kind**: noun_phrase
+    - **evidence**:
+      - **type**: observable
+      - **factIndex**: 1
+      - **exactSourceFact**: A woman with a backpack is standing on the other side of the counter.
+      - **semanticReviewNoteVi**: Đã đối chiếu với chi tiết ảnh và nguồn câu; chỉ là cách diễn đạt gợi ý, không khẳng định đây là duy nhất một cách mô tả đúng.
+    - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+    - **claimClass**: visible
+    - **usageInThisImageVi**: Counter là khu giao tiếp giữa nhân viên và khách hàng, phía trước tủ bánh.
+    - **groundedExampleSentence**: A woman with a backpack is standing on the other side of the counter.
+    - **activeRecall**:
+      - **promptVi**: Nhìn ảnh, diễn đạt bằng tiếng Anh ý: “quầy phục vụ quán cà phê”.
+      - **answer**: coffee shop counter
+      - **acceptableVariationPolicy**: Đáp án gợi ý, không dùng exact-match để bác bỏ cách diễn đạt đúng khác.
+    - **transferPromptVi**: Áp dụng cụm “coffee shop counter” vào một ảnh khác có bối cảnh phù hợp; nếu không có chi tiết tương ứng, không được tự bịa.
+  - [2]
+    - **id**: dp-pilot-cafe:lex:02
+    - **phrase**: pastry display
+    - **meaningVi**: tủ trưng bày bánh ngọt
+    - **kind**: noun_phrase
+    - **evidence**:
+      - **type**: observable
+      - **factIndex**: 2
+      - **exactSourceFact**: There are pastries inside a glass display case.
+      - **semanticReviewNoteVi**: Đã đối chiếu với chi tiết ảnh và nguồn câu; chỉ là cách diễn đạt gợi ý, không khẳng định đây là duy nhất một cách mô tả đúng.
+    - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+    - **claimClass**: visible
+    - **usageInThisImageVi**: Pastry là bánh nướng ngọt, phân biệt với toàn bộ đồ uống của quán.
+    - **groundedExampleSentence**: There are pastries inside a glass display case.
+    - **activeRecall**:
+      - **promptVi**: Nhìn ảnh, diễn đạt bằng tiếng Anh ý: “tủ trưng bày bánh ngọt”.
+      - **answer**: pastry display
+      - **acceptableVariationPolicy**: Đáp án gợi ý, không dùng exact-match để bác bỏ cách diễn đạt đúng khác.
+    - **transferPromptVi**: Áp dụng cụm “pastry display” vào một ảnh khác có bối cảnh phù hợp; nếu không có chi tiết tương ứng, không được tự bịa.
+  - [3]
+    - **id**: dp-pilot-cafe:lex:03
+    - **phrase**: pour milk into a cup
+    - **meaningVi**: rót sữa vào cốc
+    - **kind**: collocation
+    - **evidence**:
+      - **type**: observable
+      - **factIndex**: 0
+      - **exactSourceFact**: A barista is pouring milk from a metal pitcher into a coffee cup.
+      - **semanticReviewNoteVi**: Đã đối chiếu với chi tiết ảnh và nguồn câu; chỉ là cách diễn đạt gợi ý, không khẳng định đây là duy nhất một cách mô tả đúng.
+    - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+    - **claimClass**: visible
+    - **usageInThisImageVi**: Pour milk into a cup là hành động đang thấy rõ: người pha chế cầm bình kim loại và rót xuống cốc.
+    - **groundedExampleSentence**: A barista is pouring milk from a metal pitcher into a coffee cup.
+    - **activeRecall**:
+      - **promptVi**: Nhìn ảnh, diễn đạt bằng tiếng Anh ý: “rót sữa vào cốc”.
+      - **answer**: pour milk into a cup
+      - **acceptableVariationPolicy**: Đáp án gợi ý, không dùng exact-match để bác bỏ cách diễn đạt đúng khác.
+    - **transferPromptVi**: Áp dụng cụm “pour milk into a cup” vào một ảnh khác có bối cảnh phù hợp; nếu không có chi tiết tương ứng, không được tự bịa.
+  - [4]
+    - **id**: dp-pilot-cafe:lex:04
+    - **phrase**: stand at the counter
+    - **meaningVi**: đứng tại quầy
+    - **kind**: spatial_expression
+    - **evidence**:
+      - **type**: observable
+      - **factIndex**: 1
+      - **exactSourceFact**: A woman with a backpack is standing on the other side of the counter.
+      - **semanticReviewNoteVi**: Đã đối chiếu với chi tiết ảnh và nguồn câu; chỉ là cách diễn đạt gợi ý, không khẳng định đây là duy nhất một cách mô tả đúng.
+    - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+    - **claimClass**: visible
+    - **usageInThisImageVi**: At the counter đúng vị trí khách đứng gọi đồ.
+    - **groundedExampleSentence**: A woman with a backpack is standing on the other side of the counter.
+    - **activeRecall**:
+      - **promptVi**: Nhìn ảnh, diễn đạt bằng tiếng Anh ý: “đứng tại quầy”.
+      - **answer**: stand at the counter
+      - **acceptableVariationPolicy**: Đáp án gợi ý, không dùng exact-match để bác bỏ cách diễn đạt đúng khác.
+    - **transferPromptVi**: Áp dụng cụm “stand at the counter” vào một ảnh khác có bối cảnh phù hợp; nếu không có chi tiết tương ứng, không được tự bịa.
+  - [5]
+    - **id**: dp-pilot-cafe:lex:05
+    - **phrase**: in the background
+    - **meaningVi**: ở hậu cảnh
+    - **kind**: spatial_expression
+    - **evidence**:
+      - **type**: observable
+      - **factIndex**: 4
+      - **exactSourceFact**: Two people are sitting together at a table in the background.
+      - **semanticReviewNoteVi**: Đã đối chiếu với chi tiết ảnh và nguồn câu; chỉ là cách diễn đạt gợi ý, không khẳng định đây là duy nhất một cách mô tả đúng.
+    - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+    - **claimClass**: visible
+    - **usageInThisImageVi**: Chuyển từ quầy bánh sang các khách ngồi phía sau.
+    - **groundedExampleSentence**: Two people are sitting together at a table in the background.
+    - **activeRecall**:
+      - **promptVi**: Nhìn ảnh, diễn đạt bằng tiếng Anh ý: “ở hậu cảnh”.
+      - **answer**: in the background
+      - **acceptableVariationPolicy**: Đáp án gợi ý, không dùng exact-match để bác bỏ cách diễn đạt đúng khác.
+    - **transferPromptVi**: Áp dụng cụm “in the background” vào một ảnh khác có bối cảnh phù hợp; nếu không có chi tiết tương ứng, không được tự bịa.
+- **grammarInContext**:
+  - [1]
+    - **theoryRef**: present-continuous
+    - **title**: Present Continuous — hoạt động đang diễn ra
+    - **pattern**: S + am/is/are + V-ing
+    - **imageEvidenceRef**:
+      - **type**: observable
+      - **index**: 0
+    - **example**: A barista is pouring milk from a metal pitcher into a coffee cup.
+    - **focusText**: is pouring
+    - **useInThisPhotoVi**: Trong “A barista is pouring milk from a metal pitcher into a coffee cup.”, cụm “is pouring” gồm is + V-ing, dùng để mô tả hành động đang diễn ra tại thời điểm chụp. Học viên phải giữ cả trợ động từ và động từ V-ing; hình ảnh không cho biết người này thường làm việc đó hay không.
+    - **commonErrorVi**: Sai: thay “is pouring” bằng V nguyên mẫu hoặc bỏ is; chủ ngữ và is phải hòa hợp số ít/số nhiều, còn động từ chính giữ dạng V-ing.
+    - **activeRecall**:
+      - **prompt**: A barista ____ milk from a metal pitcher into a coffee cup.
+      - **answer**: is pouring
+      - **explanationVi**: Trong “A barista is pouring milk from a metal pitcher into a coffee cup.”, cụm “is pouring” gồm is + V-ing, dùng để mô tả hành động đang diễn ra tại thời điểm chụp. Học viên phải giữ cả trợ động từ và động từ V-ing; hình ảnh không cho biết người này thường làm việc đó hay không.
+    - **transferPromptVi**: Tạo một câu mới theo cấu trúc trên về bối cảnh khác; giữ nguyên ranh giới giữa quan sát và suy đoán.
+  - [2]
+    - **theoryRef**: place-prepositions
+    - **title**: Spatial prepositions — vị trí trong ảnh
+    - **pattern**: in / on / at / beside / behind / near / across + noun phrase
+    - **imageEvidenceRef**:
+      - **type**: observable
+      - **index**: 4
+    - **example**: Two people are sitting together at a table in the background.
+    - **focusText**: at
+    - **useInThisPhotoVi**: Trong câu nguồn, at chỉ quan hệ không gian giữa những đối tượng đang hiện diện trong ảnh. Dùng để tạo sơ đồ tiền cảnh, hậu cảnh, trái/phải; giới từ phải phù hợp vật thể thực sự.
+    - **commonErrorVi**: Không hoán đổi on, in, at hoặc beside/behind chỉ để có câu dài hơn.
+    - **activeRecall**:
+      - **prompt**: Two people are sitting together ____ a table in the background.
+      - **answer**: at
+      - **explanationVi**: Trong câu nguồn, at chỉ quan hệ không gian giữa những đối tượng đang hiện diện trong ảnh. Dùng để tạo sơ đồ tiền cảnh, hậu cảnh, trái/phải; giới từ phải phù hợp vật thể thực sự.
+    - **transferPromptVi**: Tạo một câu mới theo cấu trúc trên về bối cảnh khác; giữ nguyên ranh giới giữa quan sát và suy đoán.
+  - [3]
+    - **theoryRef**: possibility-modals
+    - **title**: Cautious inference — suy đoán có điều kiện
+    - **pattern**: S + may/might/could + base verb
+    - **imageEvidenceRef**:
+      - **type**: inference
+      - **index**: 0
+    - **example**: The woman may be waiting for a coffee she ordered.
+    - **focusText**: may
+    - **useInThisPhotoVi**: Trong câu nguồn, may đánh dấu mức độ chắc chắn hạn chế: người học không thể nhìn thấy mục đích thật. Đánh dấu suy đoán về mục đích/quan hệ, không trình bày như sự thật đã nhìn thấy.
+    - **commonErrorVi**: Không dùng "may to + verb" hoặc nói chắc điều không thể nhìn thấy.
+    - **activeRecall**:
+      - **prompt**: The woman ____ be waiting for a coffee she ordered.
+      - **answer**: may
+      - **explanationVi**: Trong câu nguồn, may đánh dấu mức độ chắc chắn hạn chế: người học không thể nhìn thấy mục đích thật. Đánh dấu suy đoán về mục đích/quan hệ, không trình bày như sự thật đã nhìn thấy.
+    - **transferPromptVi**: Tạo một câu mới theo cấu trúc trên về bối cảnh khác; giữ nguyên ranh giới giữa quan sát và suy đoán.
+  - [4]
+    - **theoryRef**: passive-forms
+    - **title**: Present passive — nhấn mạnh vật thể/trạng thái
+    - **pattern**: S + is/are + past participle
+    - **imageEvidenceRef**:
+      - **type**: authored_model_grounded_in_visible_facts
+    - **example**: A woman is standing at the counter, and pastries are displayed in a glass case.
+    - **focusText**: are displayed
+    - **useInThisPhotoVi**: Thể bị động giúp đưa đồ vật và trạng thái quan sát được lên làm chủ ngữ, khi người thực hiện không quan trọng hoặc không thấy rõ.
+    - **commonErrorVi**: Không nhầm is displayed (bị động) với is displaying (đang trưng bày).
+    - **activeRecall**:
+      - **prompt**: A woman is standing at the counter, and pastries ____ in a glass case.
+      - **answer**: are displayed
+      - **explanationVi**: Thể bị động giúp đưa đồ vật và trạng thái quan sát được lên làm chủ ngữ, khi người thực hiện không quan trọng hoặc không thấy rõ.
+    - **transferPromptVi**: Mô tả một vật được đặt hoặc trưng bày ở ảnh khác bằng hiện tại bị động.
+- **exam30SecondModel**:
+  - **text**: The photo shows a coffee shop. A barista is pouring milk from a metal pitcher into a cup. A woman is standing at the counter, and pastries are displayed in a glass case. Other people are sitting at tables, while one person is using a laptop. The woman may be waiting for her drink.
+  - **wordCount**: 54
+  - **prepSeconds**: 45
+  - **responseSeconds**: 30
+  - **purpose**: one_possible_response_not_single_correct_answer
+  - **modelDisclosure**: after_first_take_or_explicit_skip
+- **claimSafetyVi**: Không khẳng định loại thức uống hoặc khách đã thanh toán.
+- **independentSpeakingPlan**:
+  - [1]
+    - **move**: scene
+    - **instructionVi**: Nói 1 câu giới thiệu khung cảnh dựa vào những gì nhìn thấy.
+  - [2]
+    - **move**: main_action
+    - **instructionVi**: Nói 1–2 câu về người/vật và hành động chính bằng hiện tại tiếp diễn.
+  - [3]
+    - **move**: spatial_details
+    - **instructionVi**: Nói 1 câu làm rõ vị trí và một chi tiết phụ.
+  - [4]
+    - **move**: optional_inference
+    - **instructionVi**: Nếu còn thời gian, đưa ra 1 suy đoán dè dặt và không gán ý định chắc chắn.
+- **retrievalPractice**:
+  - **observableVsInference**:
+    - **visible**: A barista is pouring milk from a metal pitcher into a coffee cup.
+    - **tentative**: The woman may be waiting for a coffee she ordered.
+    - **questionVi**: Trong hai phát biểu, phát biểu nào chỉ là suy đoán?
+    - **answer**: tentative
+  - **sequenceAnswer**:
+    - scene
+    - main_action
+    - spatial_details
+    - optional_inference
+  - **rebuildPromptVi**: Nhìn lại ảnh 10 giây, sau đó nói mà không đọc bài mẫu.
+- **transfer**:
+  - **taskVi**: Describe a quieter café image with only one customer; organise the description from overall setting to details.
+  - **successCriteriaVi**:
+    - Mô tả đúng chi tiết nhìn thấy
+    - Dùng ít nhất một hành động V-ing
+    - Dùng một cụm chỉ vị trí
+    - Không biến suy đoán thành sự thật
+- **review**:
+  - **semanticTextStatus**: DRAFT_REQUIRES_ITEM_LEVEL_REVIEW
+  - **audioStatus**: BROWSER_TTS_OPTIONAL_NO_REFERENCED_AUDIO_REQUIRED
+  - **photoVisualStatus**: contact_sheet_plus_targeted_fullsize_revision; final_fullsize_item_signoff_pending
+  - **semanticAuditRound**: photo-image-corpus-2026-11-06-evidence-and-grammar-fix
+  - **semanticAuditScope**: 33 images contact-sheet visual cross-check; targeted full-size review for ambiguous claims; authored language anchors reviewed; not a claim of finished independent approval
+  - **semanticGraphSha256**: b5c95e871ef6ba8fbbf4824c70f47cee2d491121170f14201f7de604976a38c8

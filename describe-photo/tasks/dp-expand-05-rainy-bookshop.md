@@ -1,0 +1,584 @@
+# dp-expand-05-rainy-bookshop — People Outside Shops on a Wet Street
+
+- **Dạng bài:** Describe a photo
+- **Level:** B1 · **Topic:** sightseeing · **Status:** draft · **Revision:** 4
+- **Timing (giây):** {'learn': 0, 'practice': 55, 'challenge': 30, 'prep': 45}
+
+![A wet pavement runs past illuminated shop windows; one person holding an umbrella stands beside a shop entrance.](../photos/dp-expand-05-rainy-bookshop.jpg)
+
+## Alt text
+
+A wet pavement runs past illuminated shop windows; one person holding an umbrella stands beside a shop entrance.
+
+## Observable facts (theo dữ liệu)
+
+- The pavement is wet and reflects the lights from nearby shops.
+- A person carrying an umbrella is standing near a shop entrance on the right.
+- Another person in a hooded coat is walking along the pavement.
+- Shop windows show illuminated displays and shelves.
+- Several trees and potted plants line the street.
+
+## Possible inferences (theo dữ liệu)
+
+- The person with the umbrella might be stopping to get out of the rain.
+
+## Prompt
+
+Describe this photograph. Begin with the overall scene; explain visible actions and positions before making any cautious inference.
+
+## Pedagogy (trong catalog)
+
+- **grammarRefs**:
+  - adjective-phrases
+  - present-continuous
+  - possibility-modals
+- **analysisPrompt**: Start with what is clearly visible. Locate the main subjects, describe their actions and positions, and mark uncertain interpretations with may/might/seem.
+- **sentenceFrames**:
+  - The photograph shows ...
+  - In the foreground, ...
+  - On the left/right, ...
+  - In the background, ...
+  - They may be ...
+
+## Transfer prompt
+
+Describe another image with a different setting but the same sequence: overview, subjects, actions, spatial details, then cautious inference.
+
+## Photo teaching (pilotPhotoTeaching)
+
+- **taskId**: dp-expand-05-rainy-bookshop
+- **reviewStatus**: draft
+- **descriptionSequence**:
+  - overall
+  - main_subject
+  - visible_actions
+  - spatial_details
+  - secondary_details
+  - cautious_inference
+- **observableFacts**:
+  - The pavement is wet and reflects the lights from nearby shops.
+  - A person carrying an umbrella is standing near a shop entrance on the right.
+  - Another person in a hooded coat is walking along the pavement.
+  - Shop windows show illuminated displays and shelves.
+  - Several trees and potted plants line the street.
+- **possibleInferences**:
+  - The person with the umbrella might be stopping to get out of the rain.
+- **guidedQuestions**:
+  - Which visual details tell you that it is raining or has recently rained?
+  - What is the person with the umbrella doing?
+  - Where is the bookshop in relation to the wet pavement?
+  - How do reflections and shop lights change the appearance of the street?
+  - Why is seeking shelter a possible explanation rather than a proven motive?
+- **vocabularyTargets**:
+  - wet pavement
+  - carry an umbrella
+  - window display
+  - stand near a shop entrance
+- **grammarRefs**:
+  - adjective-phrases
+  - present-continuous
+  - possibility-modals
+- **referenceDescription**: The photograph shows a wet street with several shops and trees. One person is standing near a shop entrance and holding a dark umbrella, while someone in a hooded coat is walking along the pavement. The shop windows are brightly lit, and reflections are visible on the wet ground. The shop windows appear to contain shelves and displays, but the shop names cannot be confirmed from the image. The person with the umbrella may be looking for shelter from the rain.
+- **evidencePolicy**: Keep visible observation distinct from interpretation; never invent names, destinations or private intentions.
+- **learnerActivities**:
+  - label-observable-facts
+  - order-description-moves
+  - select-language-frames
+  - record-first-take
+  - record-second-take
+  - describe-new-context
+- **transferPrompt**: Describe a different rainy street photograph using reflections, spatial descriptions and cautious intentions.
+- **referencePurpose**: Illustration of one defensible overall→actions→positions→details→hedged inference sequence; other accurate descriptions are acceptable.
+- **observationVsInferenceDrill**:
+  - **visibleClaims**:
+    - The pavement is wet and reflects the lights from nearby shops.
+    - A person carrying an umbrella is standing near a shop entrance on the right.
+    - Another person in a hooded coat is walking along the pavement.
+    - Shop windows show illuminated displays and shelves.
+    - Several trees and potted plants line the street.
+  - **tentativeClaims**:
+    - The person with the umbrella might be stopping to get out of the rain.
+  - **feedbackRule**: An unsupported conclusion must be reframed with may/might/could, not taught as certain fact.
+- **languageFunctions**:
+  - locate-the-scene
+  - identify-main-subject
+  - describe-actions
+  - position-and-details
+  - hedge-inference
+- **descriptionRehearsal**:
+  - [1]
+    - **step**: overview
+    - **prompt**: State the place or overall scene using only visible evidence.
+  - [2]
+    - **step**: main-action
+    - **prompt**: Use the present continuous for visible ongoing activity.
+  - [3]
+    - **step**: spatial-detail
+    - **prompt**: Add precise foreground/background and place expressions.
+  - [4]
+    - **step**: inference
+    - **prompt**: If useful, include one inference with may, might, could or seems; explain that it is uncertain.
+  - [5]
+    - **step**: independent-take
+    - **prompt**: Describe the photo in your own words without reading the model.
+- **modelDisclosure**: after-independent-first-attempt-or-recorded-skip
+- **wordCountModel**: 81
+- **deepLanguage**:
+  - **version**: 1.0-draft-image-grounded
+  - **assetId**: dp-expand-05-rainy-bookshop
+  - **learningObjectiveVi**: Từ mô tả quan sát được đến 4–6 câu liên kết; sử dụng ngôn ngữ phù hợp ảnh, không học thuộc bài mẫu.
+  - **observationChecklist**:
+    - [1]
+      - **factRef**: 0
+      - **claim**: The pavement is wet and reflects the lights from nearby shops.
+      - **status**: visible_observation_from_source
+      - **learnerQuestionVi**: Chỉ vào chi tiết trong ảnh chứng minh phát biểu này.
+    - [2]
+      - **factRef**: 1
+      - **claim**: A person carrying an umbrella is standing near a shop entrance on the right.
+      - **status**: visible_observation_from_source
+      - **learnerQuestionVi**: Chỉ vào chi tiết trong ảnh chứng minh phát biểu này.
+    - [3]
+      - **factRef**: 2
+      - **claim**: Another person in a hooded coat is walking along the pavement.
+      - **status**: visible_observation_from_source
+      - **learnerQuestionVi**: Chỉ vào chi tiết trong ảnh chứng minh phát biểu này.
+    - [4]
+      - **factRef**: 3
+      - **claim**: Shop windows show illuminated displays and shelves.
+      - **status**: visible_observation_from_source
+      - **learnerQuestionVi**: Chỉ vào chi tiết trong ảnh chứng minh phát biểu này.
+    - [5]
+      - **factRef**: 4
+      - **claim**: Several trees and potted plants line the street.
+      - **status**: visible_observation_from_source
+      - **learnerQuestionVi**: Chỉ vào chi tiết trong ảnh chứng minh phát biểu này.
+  - **cautiousInferenceChecklist**:
+    - [1]
+      - **inferenceRef**: 0
+      - **claim**: The person with the umbrella might be stopping to get out of the rain.
+      - **learnerQuestionVi**: Thông tin nào chỉ là suy đoán? Hãy dùng may/might/seem.
+  - **vocabularyAndCollocations**:
+    - [1]
+      - **id**: dp-expand-05-rainy-bookshop:lex:01
+      - **phrase**: wet pavement
+      - **meaningVi**: vỉa hè ướt
+      - **kind**: noun_phrase
+      - **evidence**:
+        - **type**: observable
+        - **factIndex**: 0
+        - **exactSourceFact**: The pavement is wet and reflects the lights from nearby shops.
+        - **semanticReviewNoteVi**: Đã đối chiếu với chi tiết ảnh và nguồn câu; chỉ là cách diễn đạt gợi ý, không khẳng định đây là duy nhất một cách mô tả đúng.
+      - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+      - **claimClass**: visible
+      - **usageInThisImageVi**: Dùng wet pavement để nêu bằng chứng trời vừa/đang mưa; không suy ra thời điểm cụ thể.
+      - **groundedExampleSentence**: The pavement is wet and reflects the lights from nearby shops.
+      - **activeRecall**:
+        - **promptVi**: Nhìn ảnh, diễn đạt bằng tiếng Anh ý: “vỉa hè ướt”.
+        - **answer**: wet pavement
+        - **acceptableVariationPolicy**: Đáp án gợi ý, không dùng exact-match để bác bỏ cách diễn đạt đúng khác.
+      - **transferPromptVi**: Áp dụng cụm “wet pavement” vào một ảnh khác có bối cảnh phù hợp; nếu không có chi tiết tương ứng, không được tự bịa.
+    - [2]
+      - **id**: dp-expand-05-rainy-bookshop:lex:02
+      - **phrase**: carry an umbrella
+      - **meaningVi**: cầm/mang ô
+      - **kind**: collocation
+      - **evidence**:
+        - **type**: observable
+        - **factIndex**: 1
+        - **exactSourceFact**: A person carrying an umbrella is standing near a shop entrance on the right.
+        - **semanticReviewNoteVi**: Đã đối chiếu với chi tiết ảnh và nguồn câu; chỉ là cách diễn đạt gợi ý, không khẳng định đây là duy nhất một cách mô tả đúng.
+      - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+      - **claimClass**: visible
+      - **usageInThisImageVi**: Carry an umbrella là hành động có thể quan sát, khác với open an umbrella.
+      - **groundedExampleSentence**: A person carrying an umbrella is standing near a shop entrance on the right.
+      - **activeRecall**:
+        - **promptVi**: Nhìn ảnh, diễn đạt bằng tiếng Anh ý: “cầm/mang ô”.
+        - **answer**: carry an umbrella
+        - **acceptableVariationPolicy**: Đáp án gợi ý, không dùng exact-match để bác bỏ cách diễn đạt đúng khác.
+      - **transferPromptVi**: Áp dụng cụm “carry an umbrella” vào một ảnh khác có bối cảnh phù hợp; nếu không có chi tiết tương ứng, không được tự bịa.
+    - [3]
+      - **id**: dp-expand-05-rainy-bookshop:lex:03
+      - **phrase**: window display
+      - **meaningVi**: khu trưng bày trong cửa kính
+      - **kind**: noun_phrase
+      - **evidence**:
+        - **type**: observable
+        - **factIndex**: 3
+        - **exactSourceFact**: Shop windows show illuminated displays and shelves.
+        - **semanticReviewNoteVi**: Đã đối chiếu với chi tiết ảnh và nguồn câu; chỉ là cách diễn đạt gợi ý, không khẳng định đây là duy nhất một cách mô tả đúng.
+      - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+      - **claimClass**: visible
+      - **usageInThisImageVi**: Nêu các vật bày bên trong cửa kính; loại hình cửa hàng chưa chắc nhận diện được qua nhãn.
+      - **groundedExampleSentence**: Shop windows show illuminated displays and shelves.
+      - **activeRecall**:
+        - **promptVi**: Nhìn ảnh, diễn đạt bằng tiếng Anh ý: “khu trưng bày trong cửa kính”.
+        - **answer**: window display
+        - **acceptableVariationPolicy**: Đáp án gợi ý, không dùng exact-match để bác bỏ cách diễn đạt đúng khác.
+      - **transferPromptVi**: Áp dụng cụm “window display” vào một ảnh khác có bối cảnh phù hợp; nếu không có chi tiết tương ứng, không được tự bịa.
+    - [4]
+      - **id**: dp-expand-05-rainy-bookshop:lex:04
+      - **phrase**: stand near a shop entrance
+      - **meaningVi**: đứng gần lối vào cửa hàng
+      - **kind**: spatial_expression
+      - **evidence**:
+        - **type**: observable
+        - **factIndex**: 1
+        - **exactSourceFact**: A person carrying an umbrella is standing near a shop entrance on the right.
+        - **semanticReviewNoteVi**: Đã đối chiếu với chi tiết ảnh và nguồn câu; chỉ là cách diễn đạt gợi ý, không khẳng định đây là duy nhất một cách mô tả đúng.
+      - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+      - **claimClass**: visible
+      - **usageInThisImageVi**: Stand near a shop entrance mô tả người đứng cạnh cửa; ảnh không chứng minh người ấy đang bước vào bên trong.
+      - **groundedExampleSentence**: A person carrying an umbrella is standing near a shop entrance on the right.
+      - **activeRecall**:
+        - **promptVi**: Nhìn ảnh, diễn đạt ý: “đứng gần lối vào cửa hàng”.
+        - **answer**: stand near a shop entrance
+        - **acceptableVariationPolicy**: Chấp nhận những cách mô tả khác nếu đúng ảnh.
+      - **transferPromptVi**: Áp dụng cụm “stand near a shop entrance” vào ảnh khác có người ở gần cửa; không tự suy đoán họ đang bước vào.
+    - [5]
+      - **id**: dp-expand-05-rainy-bookshop:lex:05
+      - **phrase**: reflection on the pavement
+      - **meaningVi**: hình phản chiếu trên vỉa hè
+      - **kind**: noun_phrase
+      - **evidence**:
+        - **type**: observable
+        - **factIndex**: 0
+        - **exactSourceFact**: The pavement is wet and reflects the lights from nearby shops.
+        - **semanticReviewNoteVi**: Đã đối chiếu với chi tiết ảnh và nguồn câu; chỉ là cách diễn đạt gợi ý, không khẳng định đây là duy nhất một cách mô tả đúng.
+      - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+      - **claimClass**: visible
+      - **usageInThisImageVi**: Dùng để nói ánh sáng mặt tiền phản chiếu trên nền đường ướt.
+      - **groundedExampleSentence**: The pavement is wet and reflects the lights from nearby shops.
+      - **activeRecall**:
+        - **promptVi**: Nhìn ảnh, diễn đạt bằng tiếng Anh ý: “hình phản chiếu trên vỉa hè”.
+        - **answer**: reflection on the pavement
+        - **acceptableVariationPolicy**: Đáp án gợi ý, không dùng exact-match để bác bỏ cách diễn đạt đúng khác.
+      - **transferPromptVi**: Áp dụng cụm “reflection on the pavement” vào một ảnh khác có bối cảnh phù hợp; nếu không có chi tiết tương ứng, không được tự bịa.
+  - **grammarInContext**:
+    - [1]
+      - **theoryRef**: present-continuous
+      - **title**: Present Continuous — hoạt động đang diễn ra
+      - **pattern**: S + am/is/are + V-ing
+      - **imageEvidenceRef**:
+        - **type**: observable
+        - **index**: 1
+      - **example**: A person carrying an umbrella is standing near a shop entrance on the right.
+      - **focusText**: is standing
+      - **useInThisPhotoVi**: Trong “A person carrying an umbrella is standing near a shop entrance on the right.”, cụm “is standing” gồm is + V-ing, dùng để mô tả hành động đang diễn ra tại thời điểm chụp. Học viên phải giữ cả trợ động từ và động từ V-ing; hình ảnh không cho biết người này thường làm việc đó hay không.
+      - **commonErrorVi**: Sai: thay “is standing” bằng V nguyên mẫu hoặc bỏ is; chủ ngữ và is phải hòa hợp số ít/số nhiều, còn động từ chính giữ dạng V-ing.
+      - **activeRecall**:
+        - **prompt**: A person carrying an umbrella ____ near a shop entrance on the right.
+        - **answer**: is standing
+        - **explanationVi**: Trong “A person carrying an umbrella is standing near a shop entrance on the right.”, cụm “is standing” gồm is + V-ing, dùng để mô tả hành động đang diễn ra tại thời điểm chụp. Học viên phải giữ cả trợ động từ và động từ V-ing; hình ảnh không cho biết người này thường làm việc đó hay không.
+      - **transferPromptVi**: Tạo một câu mới theo cấu trúc trên về bối cảnh khác; giữ nguyên ranh giới giữa quan sát và suy đoán.
+    - [2]
+      - **theoryRef**: place-prepositions
+      - **title**: Spatial prepositions — vị trí trong ảnh
+      - **pattern**: in / on / at / beside / behind / near / across + noun phrase
+      - **imageEvidenceRef**:
+        - **type**: observable
+        - **index**: 2
+      - **example**: Another person in a hooded coat is walking along the pavement.
+      - **focusText**: along
+      - **useInThisPhotoVi**: Trong câu “Another person in a hooded coat is walking along the pavement.”, giới từ “along” tạo ra một quan hệ vị trí cụ thể, không phải mô tả trang phục hoặc một trạng từ đứng riêng. Hãy xác định chính xác hai thực thể mà giới từ liên kết trước khi chuyển sang ảnh khác.
+      - **commonErrorVi**: Không dùng nearby như một giới từ trước danh từ; in a shirt/coat chỉ mô tả trang phục, không chứng minh vị trí không gian.
+      - **activeRecall**:
+        - **prompt**: Another person in a hooded coat is walking ____ the pavement.
+        - **answer**: along
+        - **explanationVi**: Trong câu “Another person in a hooded coat is walking along the pavement.”, giới từ “along” tạo ra một quan hệ vị trí cụ thể, không phải mô tả trang phục hoặc một trạng từ đứng riêng. Hãy xác định chính xác hai thực thể mà giới từ liên kết trước khi chuyển sang ảnh khác.
+      - **transferPromptVi**: Tạo một câu mới theo cấu trúc trên về bối cảnh khác; giữ nguyên ranh giới giữa quan sát và suy đoán.
+    - [3]
+      - **theoryRef**: possibility-modals
+      - **title**: Cautious inference — suy đoán có điều kiện
+      - **pattern**: S + may/might/could + base verb
+      - **imageEvidenceRef**:
+        - **type**: inference
+        - **index**: 0
+      - **example**: The person with the umbrella might be stopping to get out of the rain.
+      - **focusText**: might
+      - **useInThisPhotoVi**: Trong câu nguồn, might đánh dấu mức độ chắc chắn hạn chế: người học không thể nhìn thấy mục đích thật. Đánh dấu suy đoán về mục đích/quan hệ, không trình bày như sự thật đã nhìn thấy.
+      - **commonErrorVi**: Không dùng "may to + verb" hoặc nói chắc điều không thể nhìn thấy.
+      - **activeRecall**:
+        - **prompt**: The person with the umbrella ____ be stopping to get out of the rain.
+        - **answer**: might
+        - **explanationVi**: Trong câu nguồn, might đánh dấu mức độ chắc chắn hạn chế: người học không thể nhìn thấy mục đích thật. Đánh dấu suy đoán về mục đích/quan hệ, không trình bày như sự thật đã nhìn thấy.
+      - **transferPromptVi**: Tạo một câu mới theo cấu trúc trên về bối cảnh khác; giữ nguyên ranh giới giữa quan sát và suy đoán.
+  - **exam30SecondModel**:
+    - **text**: This photo shows a wet street lined with shops. One person is standing near a shop entrance with an umbrella, while another walks along the pavement. Bright shop lights are reflected on the ground. Trees and plants are visible beside the buildings. The wet pavement and umbrellas suggest that it is raining or has just rained.
+    - **wordCount**: 56
+    - **prepSeconds**: 45
+    - **responseSeconds**: 30
+    - **purpose**: one_possible_response_not_single_correct_answer
+    - **modelDisclosure**: after_first_take_or_explicit_skip
+  - **claimSafetyVi**: Không khẳng định cửa hàng chắc chắn là hiệu sách, trời vẫn đang mưa hay khách vào mua hàng.
+  - **independentSpeakingPlan**:
+    - [1]
+      - **move**: scene
+      - **instructionVi**: Nói 1 câu giới thiệu khung cảnh dựa vào những gì nhìn thấy.
+    - [2]
+      - **move**: main_action
+      - **instructionVi**: Nói 1–2 câu về người/vật và hành động chính bằng hiện tại tiếp diễn.
+    - [3]
+      - **move**: spatial_details
+      - **instructionVi**: Nói 1 câu làm rõ vị trí và một chi tiết phụ.
+    - [4]
+      - **move**: optional_inference
+      - **instructionVi**: Nếu còn thời gian, đưa ra 1 suy đoán dè dặt và không gán ý định chắc chắn.
+  - **retrievalPractice**:
+    - **observableVsInference**:
+      - **visible**: The pavement is wet and reflects the lights from nearby shops.
+      - **tentative**: The person with the umbrella might be stopping to get out of the rain.
+      - **questionVi**: Trong hai phát biểu, phát biểu nào chỉ là suy đoán?
+      - **answer**: tentative
+    - **sequenceAnswer**:
+      - scene
+      - main_action
+      - spatial_details
+      - optional_inference
+    - **rebuildPromptVi**: Nhìn lại ảnh 10 giây, sau đó nói mà không đọc bài mẫu.
+  - **transfer**:
+    - **taskVi**: Describe a different rainy street photograph using reflections, spatial descriptions and cautious intentions.
+    - **successCriteriaVi**:
+      - Mô tả đúng chi tiết nhìn thấy
+      - Dùng ít nhất một hành động V-ing
+      - Dùng một cụm chỉ vị trí
+      - Không biến suy đoán thành sự thật
+  - **review**:
+    - **semanticTextStatus**: DRAFT_REQUIRES_ITEM_LEVEL_REVIEW
+    - **audioStatus**: BROWSER_TTS_OPTIONAL_NO_REFERENCED_AUDIO_REQUIRED
+    - **photoVisualStatus**: contact_sheet_plus_targeted_fullsize_revision; final_fullsize_item_signoff_pending
+    - **semanticAuditRound**: photo-image-corpus-2026-11-06-evidence-and-grammar-fix
+    - **semanticAuditScope**: 33 images contact-sheet visual cross-check; targeted full-size review for ambiguous claims; authored language anchors reviewed; not a claim of finished independent approval
+    - **semanticGraphSha256**: 1df52f8693759d6e77dd07003616e43109ab3f40a32159a55008a3945b9c1c57
+    - **visualCrosscheckNote**: 2026-11-06: Compared manually against contact-sheet and relevant full-resolution photo; corrected unsupported scene/title/count claims; photo asset bytes unchanged.
+- **taskRevision**: 4
+
+## Deep teaching V56
+
+- **version**: 1.0-draft-image-grounded
+- **assetId**: dp-expand-05-rainy-bookshop
+- **learningObjectiveVi**: Từ mô tả quan sát được đến 4–6 câu liên kết; sử dụng ngôn ngữ phù hợp ảnh, không học thuộc bài mẫu.
+- **observationChecklist**:
+  - [1]
+    - **factRef**: 0
+    - **claim**: The pavement is wet and reflects the lights from nearby shops.
+    - **status**: visible_observation_from_source
+    - **learnerQuestionVi**: Chỉ vào chi tiết trong ảnh chứng minh phát biểu này.
+  - [2]
+    - **factRef**: 1
+    - **claim**: A person carrying an umbrella is standing near a shop entrance on the right.
+    - **status**: visible_observation_from_source
+    - **learnerQuestionVi**: Chỉ vào chi tiết trong ảnh chứng minh phát biểu này.
+  - [3]
+    - **factRef**: 2
+    - **claim**: Another person in a hooded coat is walking along the pavement.
+    - **status**: visible_observation_from_source
+    - **learnerQuestionVi**: Chỉ vào chi tiết trong ảnh chứng minh phát biểu này.
+  - [4]
+    - **factRef**: 3
+    - **claim**: Shop windows show illuminated displays and shelves.
+    - **status**: visible_observation_from_source
+    - **learnerQuestionVi**: Chỉ vào chi tiết trong ảnh chứng minh phát biểu này.
+  - [5]
+    - **factRef**: 4
+    - **claim**: Several trees and potted plants line the street.
+    - **status**: visible_observation_from_source
+    - **learnerQuestionVi**: Chỉ vào chi tiết trong ảnh chứng minh phát biểu này.
+- **cautiousInferenceChecklist**:
+  - [1]
+    - **inferenceRef**: 0
+    - **claim**: The person with the umbrella might be stopping to get out of the rain.
+    - **learnerQuestionVi**: Thông tin nào chỉ là suy đoán? Hãy dùng may/might/seem.
+- **vocabularyAndCollocations**:
+  - [1]
+    - **id**: dp-expand-05-rainy-bookshop:lex:01
+    - **phrase**: wet pavement
+    - **meaningVi**: vỉa hè ướt
+    - **kind**: noun_phrase
+    - **evidence**:
+      - **type**: observable
+      - **factIndex**: 0
+      - **exactSourceFact**: The pavement is wet and reflects the lights from nearby shops.
+      - **semanticReviewNoteVi**: Đã đối chiếu với chi tiết ảnh và nguồn câu; chỉ là cách diễn đạt gợi ý, không khẳng định đây là duy nhất một cách mô tả đúng.
+    - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+    - **claimClass**: visible
+    - **usageInThisImageVi**: Dùng wet pavement để nêu bằng chứng trời vừa/đang mưa; không suy ra thời điểm cụ thể.
+    - **groundedExampleSentence**: The pavement is wet and reflects the lights from nearby shops.
+    - **activeRecall**:
+      - **promptVi**: Nhìn ảnh, diễn đạt bằng tiếng Anh ý: “vỉa hè ướt”.
+      - **answer**: wet pavement
+      - **acceptableVariationPolicy**: Đáp án gợi ý, không dùng exact-match để bác bỏ cách diễn đạt đúng khác.
+    - **transferPromptVi**: Áp dụng cụm “wet pavement” vào một ảnh khác có bối cảnh phù hợp; nếu không có chi tiết tương ứng, không được tự bịa.
+  - [2]
+    - **id**: dp-expand-05-rainy-bookshop:lex:02
+    - **phrase**: carry an umbrella
+    - **meaningVi**: cầm/mang ô
+    - **kind**: collocation
+    - **evidence**:
+      - **type**: observable
+      - **factIndex**: 1
+      - **exactSourceFact**: A person carrying an umbrella is standing near a shop entrance on the right.
+      - **semanticReviewNoteVi**: Đã đối chiếu với chi tiết ảnh và nguồn câu; chỉ là cách diễn đạt gợi ý, không khẳng định đây là duy nhất một cách mô tả đúng.
+    - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+    - **claimClass**: visible
+    - **usageInThisImageVi**: Carry an umbrella là hành động có thể quan sát, khác với open an umbrella.
+    - **groundedExampleSentence**: A person carrying an umbrella is standing near a shop entrance on the right.
+    - **activeRecall**:
+      - **promptVi**: Nhìn ảnh, diễn đạt bằng tiếng Anh ý: “cầm/mang ô”.
+      - **answer**: carry an umbrella
+      - **acceptableVariationPolicy**: Đáp án gợi ý, không dùng exact-match để bác bỏ cách diễn đạt đúng khác.
+    - **transferPromptVi**: Áp dụng cụm “carry an umbrella” vào một ảnh khác có bối cảnh phù hợp; nếu không có chi tiết tương ứng, không được tự bịa.
+  - [3]
+    - **id**: dp-expand-05-rainy-bookshop:lex:03
+    - **phrase**: window display
+    - **meaningVi**: khu trưng bày trong cửa kính
+    - **kind**: noun_phrase
+    - **evidence**:
+      - **type**: observable
+      - **factIndex**: 3
+      - **exactSourceFact**: Shop windows show illuminated displays and shelves.
+      - **semanticReviewNoteVi**: Đã đối chiếu với chi tiết ảnh và nguồn câu; chỉ là cách diễn đạt gợi ý, không khẳng định đây là duy nhất một cách mô tả đúng.
+    - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+    - **claimClass**: visible
+    - **usageInThisImageVi**: Nêu các vật bày bên trong cửa kính; loại hình cửa hàng chưa chắc nhận diện được qua nhãn.
+    - **groundedExampleSentence**: Shop windows show illuminated displays and shelves.
+    - **activeRecall**:
+      - **promptVi**: Nhìn ảnh, diễn đạt bằng tiếng Anh ý: “khu trưng bày trong cửa kính”.
+      - **answer**: window display
+      - **acceptableVariationPolicy**: Đáp án gợi ý, không dùng exact-match để bác bỏ cách diễn đạt đúng khác.
+    - **transferPromptVi**: Áp dụng cụm “window display” vào một ảnh khác có bối cảnh phù hợp; nếu không có chi tiết tương ứng, không được tự bịa.
+  - [4]
+    - **id**: dp-expand-05-rainy-bookshop:lex:04
+    - **phrase**: stand near a shop entrance
+    - **meaningVi**: đứng gần lối vào cửa hàng
+    - **kind**: spatial_expression
+    - **evidence**:
+      - **type**: observable
+      - **factIndex**: 1
+      - **exactSourceFact**: A person carrying an umbrella is standing near a shop entrance on the right.
+      - **semanticReviewNoteVi**: Đã đối chiếu với chi tiết ảnh và nguồn câu; chỉ là cách diễn đạt gợi ý, không khẳng định đây là duy nhất một cách mô tả đúng.
+    - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+    - **claimClass**: visible
+    - **usageInThisImageVi**: Stand near a shop entrance mô tả người đứng cạnh cửa; ảnh không chứng minh người ấy đang bước vào bên trong.
+    - **groundedExampleSentence**: A person carrying an umbrella is standing near a shop entrance on the right.
+    - **activeRecall**:
+      - **promptVi**: Nhìn ảnh, diễn đạt ý: “đứng gần lối vào cửa hàng”.
+      - **answer**: stand near a shop entrance
+      - **acceptableVariationPolicy**: Chấp nhận những cách mô tả khác nếu đúng ảnh.
+    - **transferPromptVi**: Áp dụng cụm “stand near a shop entrance” vào ảnh khác có người ở gần cửa; không tự suy đoán họ đang bước vào.
+  - [5]
+    - **id**: dp-expand-05-rainy-bookshop:lex:05
+    - **phrase**: reflection on the pavement
+    - **meaningVi**: hình phản chiếu trên vỉa hè
+    - **kind**: noun_phrase
+    - **evidence**:
+      - **type**: observable
+      - **factIndex**: 0
+      - **exactSourceFact**: The pavement is wet and reflects the lights from nearby shops.
+      - **semanticReviewNoteVi**: Đã đối chiếu với chi tiết ảnh và nguồn câu; chỉ là cách diễn đạt gợi ý, không khẳng định đây là duy nhất một cách mô tả đúng.
+    - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+    - **claimClass**: visible
+    - **usageInThisImageVi**: Dùng để nói ánh sáng mặt tiền phản chiếu trên nền đường ướt.
+    - **groundedExampleSentence**: The pavement is wet and reflects the lights from nearby shops.
+    - **activeRecall**:
+      - **promptVi**: Nhìn ảnh, diễn đạt bằng tiếng Anh ý: “hình phản chiếu trên vỉa hè”.
+      - **answer**: reflection on the pavement
+      - **acceptableVariationPolicy**: Đáp án gợi ý, không dùng exact-match để bác bỏ cách diễn đạt đúng khác.
+    - **transferPromptVi**: Áp dụng cụm “reflection on the pavement” vào một ảnh khác có bối cảnh phù hợp; nếu không có chi tiết tương ứng, không được tự bịa.
+- **grammarInContext**:
+  - [1]
+    - **theoryRef**: present-continuous
+    - **title**: Present Continuous — hoạt động đang diễn ra
+    - **pattern**: S + am/is/are + V-ing
+    - **imageEvidenceRef**:
+      - **type**: observable
+      - **index**: 1
+    - **example**: A person carrying an umbrella is standing near a shop entrance on the right.
+    - **focusText**: is standing
+    - **useInThisPhotoVi**: Trong “A person carrying an umbrella is standing near a shop entrance on the right.”, cụm “is standing” gồm is + V-ing, dùng để mô tả hành động đang diễn ra tại thời điểm chụp. Học viên phải giữ cả trợ động từ và động từ V-ing; hình ảnh không cho biết người này thường làm việc đó hay không.
+    - **commonErrorVi**: Sai: thay “is standing” bằng V nguyên mẫu hoặc bỏ is; chủ ngữ và is phải hòa hợp số ít/số nhiều, còn động từ chính giữ dạng V-ing.
+    - **activeRecall**:
+      - **prompt**: A person carrying an umbrella ____ near a shop entrance on the right.
+      - **answer**: is standing
+      - **explanationVi**: Trong “A person carrying an umbrella is standing near a shop entrance on the right.”, cụm “is standing” gồm is + V-ing, dùng để mô tả hành động đang diễn ra tại thời điểm chụp. Học viên phải giữ cả trợ động từ và động từ V-ing; hình ảnh không cho biết người này thường làm việc đó hay không.
+    - **transferPromptVi**: Tạo một câu mới theo cấu trúc trên về bối cảnh khác; giữ nguyên ranh giới giữa quan sát và suy đoán.
+  - [2]
+    - **theoryRef**: place-prepositions
+    - **title**: Spatial prepositions — vị trí trong ảnh
+    - **pattern**: in / on / at / beside / behind / near / across + noun phrase
+    - **imageEvidenceRef**:
+      - **type**: observable
+      - **index**: 2
+    - **example**: Another person in a hooded coat is walking along the pavement.
+    - **focusText**: along
+    - **useInThisPhotoVi**: Trong câu “Another person in a hooded coat is walking along the pavement.”, giới từ “along” tạo ra một quan hệ vị trí cụ thể, không phải mô tả trang phục hoặc một trạng từ đứng riêng. Hãy xác định chính xác hai thực thể mà giới từ liên kết trước khi chuyển sang ảnh khác.
+    - **commonErrorVi**: Không dùng nearby như một giới từ trước danh từ; in a shirt/coat chỉ mô tả trang phục, không chứng minh vị trí không gian.
+    - **activeRecall**:
+      - **prompt**: Another person in a hooded coat is walking ____ the pavement.
+      - **answer**: along
+      - **explanationVi**: Trong câu “Another person in a hooded coat is walking along the pavement.”, giới từ “along” tạo ra một quan hệ vị trí cụ thể, không phải mô tả trang phục hoặc một trạng từ đứng riêng. Hãy xác định chính xác hai thực thể mà giới từ liên kết trước khi chuyển sang ảnh khác.
+    - **transferPromptVi**: Tạo một câu mới theo cấu trúc trên về bối cảnh khác; giữ nguyên ranh giới giữa quan sát và suy đoán.
+  - [3]
+    - **theoryRef**: possibility-modals
+    - **title**: Cautious inference — suy đoán có điều kiện
+    - **pattern**: S + may/might/could + base verb
+    - **imageEvidenceRef**:
+      - **type**: inference
+      - **index**: 0
+    - **example**: The person with the umbrella might be stopping to get out of the rain.
+    - **focusText**: might
+    - **useInThisPhotoVi**: Trong câu nguồn, might đánh dấu mức độ chắc chắn hạn chế: người học không thể nhìn thấy mục đích thật. Đánh dấu suy đoán về mục đích/quan hệ, không trình bày như sự thật đã nhìn thấy.
+    - **commonErrorVi**: Không dùng "may to + verb" hoặc nói chắc điều không thể nhìn thấy.
+    - **activeRecall**:
+      - **prompt**: The person with the umbrella ____ be stopping to get out of the rain.
+      - **answer**: might
+      - **explanationVi**: Trong câu nguồn, might đánh dấu mức độ chắc chắn hạn chế: người học không thể nhìn thấy mục đích thật. Đánh dấu suy đoán về mục đích/quan hệ, không trình bày như sự thật đã nhìn thấy.
+    - **transferPromptVi**: Tạo một câu mới theo cấu trúc trên về bối cảnh khác; giữ nguyên ranh giới giữa quan sát và suy đoán.
+- **exam30SecondModel**:
+  - **text**: This photo shows a wet street lined with shops. One person is standing near a shop entrance with an umbrella, while another walks along the pavement. Bright shop lights are reflected on the ground. Trees and plants are visible beside the buildings. The wet pavement and umbrellas suggest that it is raining or has just rained.
+  - **wordCount**: 56
+  - **prepSeconds**: 45
+  - **responseSeconds**: 30
+  - **purpose**: one_possible_response_not_single_correct_answer
+  - **modelDisclosure**: after_first_take_or_explicit_skip
+- **claimSafetyVi**: Không khẳng định cửa hàng chắc chắn là hiệu sách, trời vẫn đang mưa hay khách vào mua hàng.
+- **independentSpeakingPlan**:
+  - [1]
+    - **move**: scene
+    - **instructionVi**: Nói 1 câu giới thiệu khung cảnh dựa vào những gì nhìn thấy.
+  - [2]
+    - **move**: main_action
+    - **instructionVi**: Nói 1–2 câu về người/vật và hành động chính bằng hiện tại tiếp diễn.
+  - [3]
+    - **move**: spatial_details
+    - **instructionVi**: Nói 1 câu làm rõ vị trí và một chi tiết phụ.
+  - [4]
+    - **move**: optional_inference
+    - **instructionVi**: Nếu còn thời gian, đưa ra 1 suy đoán dè dặt và không gán ý định chắc chắn.
+- **retrievalPractice**:
+  - **observableVsInference**:
+    - **visible**: The pavement is wet and reflects the lights from nearby shops.
+    - **tentative**: The person with the umbrella might be stopping to get out of the rain.
+    - **questionVi**: Trong hai phát biểu, phát biểu nào chỉ là suy đoán?
+    - **answer**: tentative
+  - **sequenceAnswer**:
+    - scene
+    - main_action
+    - spatial_details
+    - optional_inference
+  - **rebuildPromptVi**: Nhìn lại ảnh 10 giây, sau đó nói mà không đọc bài mẫu.
+- **transfer**:
+  - **taskVi**: Describe a different rainy street photograph using reflections, spatial descriptions and cautious intentions.
+  - **successCriteriaVi**:
+    - Mô tả đúng chi tiết nhìn thấy
+    - Dùng ít nhất một hành động V-ing
+    - Dùng một cụm chỉ vị trí
+    - Không biến suy đoán thành sự thật
+- **review**:
+  - **semanticTextStatus**: DRAFT_REQUIRES_ITEM_LEVEL_REVIEW
+  - **audioStatus**: BROWSER_TTS_OPTIONAL_NO_REFERENCED_AUDIO_REQUIRED
+  - **photoVisualStatus**: contact_sheet_plus_targeted_fullsize_revision; final_fullsize_item_signoff_pending
+  - **semanticAuditRound**: photo-image-corpus-2026-11-06-evidence-and-grammar-fix
+  - **semanticAuditScope**: 33 images contact-sheet visual cross-check; targeted full-size review for ambiguous claims; authored language anchors reviewed; not a claim of finished independent approval
+  - **semanticGraphSha256**: 1df52f8693759d6e77dd07003616e43109ab3f40a32159a55008a3945b9c1c57
+  - **visualCrosscheckNote**: 2026-11-06: Compared manually against contact-sheet and relevant full-resolution photo; corrected unsupported scene/title/count claims; photo asset bytes unchanged.

@@ -1,0 +1,205 @@
+[
+ {
+  "id": "present-simple",
+  "title": "Present Simple",
+  "theoryVi": "Dùng cho thói quen, sự thật hoặc tình trạng tương đối ổn định.",
+  "example": "I usually study in the evening.",
+  "pattern": "subject + base verb (s/es for third-person singular)"
+ },
+ {
+  "id": "present-continuous",
+  "title": "Present Continuous",
+  "theoryVi": "Dùng cho hành động đang diễn ra hoặc tình trạng tạm thời.",
+  "example": "She is waiting at the entrance.",
+  "pattern": "am/is/are + V-ing"
+ },
+ {
+  "id": "frequency-adverbs",
+  "title": "Adverbs of frequency",
+  "theoryVi": "Nói về tần suất mà không cần bịa ra con số.",
+  "example": "I often go there with my friends.",
+  "pattern": "usually / often / sometimes / hardly ever"
+ },
+ {
+  "id": "prefer-gerund",
+  "title": "Preference structures",
+  "theoryVi": "Chọn cách biểu đạt sở thích thích hợp, không suy rằng thích là sự thật khách quan.",
+  "example": "I prefer watching films at home.",
+  "pattern": "prefer + V-ing / prefer A to B"
+ },
+ {
+  "id": "because-clause",
+  "title": "Reasons with because",
+  "theoryVi": "Liên hệ nguyên nhân cụ thể với câu trả lời.",
+  "example": "I like it because it helps me unwind.",
+  "pattern": "main clause + because + clause"
+ },
+ {
+  "id": "comparatives",
+  "title": "Comparatives",
+  "theoryVi": "So sánh mức độ tính chất hoặc cách thức thực hiện hành động giữa các lựa chọn/giai đoạn; phân biệt với “more than + số lượng”.",
+  "example": "The old town is quieter than the centre.",
+  "pattern": "comparative adjective/adverb (+ than); -er / more / less"
+ },
+ {
+  "id": "opinion-clauses",
+  "title": "Giving an evaluation",
+  "theoryVi": "Nhận xét trực tiếp rồi làm rõ tiêu chí đánh giá.",
+  "example": "I think it is useful because it saves time.",
+  "pattern": "I think / In my view + clause"
+ },
+ {
+  "id": "adjective-phrases",
+  "title": "Descriptive adjective phrases",
+  "theoryVi": "Mở rộng miêu tả bằng đặc tính có thể quan sát.",
+  "example": "a spacious, well-lit lobby",
+  "pattern": "adjective + noun"
+ },
+ {
+  "id": "past-simple",
+  "title": "Past Simple",
+  "theoryVi": "Diễn tả trải nghiệm đã kết thúc với bối cảnh thời gian cụ thể.",
+  "example": "I visited it last summer.",
+  "pattern": "past verb + time marker"
+ },
+ {
+  "id": "present-perfect",
+  "title": "Present Perfect",
+  "theoryVi": "Kết nối kinh nghiệm trong đời với hiện tại.",
+  "example": "I have visited the museum twice.",
+  "pattern": "have/has + past participle"
+ },
+ {
+  "id": "time-expressions",
+  "title": "Time and sequence",
+  "theoryVi": "Sắp xếp sự kiện theo thời gian.",
+  "example": "At first, I was nervous, but later I relaxed.",
+  "pattern": "at first / afterwards / eventually"
+ },
+ {
+  "id": "used-to",
+  "title": "Used to for past habits",
+  "theoryVi": "So sánh thói quen trước đây với hiện tại.",
+  "example": "I used to travel by bus, but now I cycle.",
+  "pattern": "used to + base verb"
+ },
+ {
+  "id": "present-perfect-change",
+  "title": "Describing change",
+  "theoryVi": "Diễn đạt sự thay đổi kéo dài đến hiện tại.",
+  "example": "The neighbourhood has become busier.",
+  "pattern": "has/have become + comparative"
+ },
+ {
+  "id": "would-conditional",
+  "title": "Hypothetical would",
+  "theoryVi": "Nói về giả định một cách rõ ràng.",
+  "example": "If I had more time, I would practise every day.",
+  "pattern": "if + past, would + verb"
+ },
+ {
+  "id": "going-to",
+  "title": "Plans with going to",
+  "theoryVi": "Diễn tả kế hoạch/dự định.",
+  "example": "I am going to join a course next month.",
+  "pattern": "am/is/are going to + verb"
+ },
+ {
+  "id": "first-conditional",
+  "title": "First conditional",
+  "theoryVi": "Nói điều kiện có khả năng xảy ra.",
+  "example": "If I finish early, I will meet my friends.",
+  "pattern": "if + present, will + verb"
+ },
+ {
+  "id": "there-is-are",
+  "title": "There is / are",
+  "theoryVi": "Giới thiệu người/vật trong ảnh.",
+  "example": "There are several people near the counter.",
+  "pattern": "there is + singular; there are + plural"
+ },
+ {
+  "id": "place-prepositions",
+  "title": "Prepositions of place",
+  "theoryVi": "Định vị vật thể theo khung hình.",
+  "example": "A bicycle is parked next to the entrance.",
+  "pattern": "next to / behind / in front of / on the left"
+ },
+ {
+  "id": "relative-clauses",
+  "title": "Relative clauses",
+  "theoryVi": "Bổ sung thông tin không làm mệnh đề chính bị rối.",
+  "example": "The woman who is standing by the window is smiling.",
+  "pattern": "who / which / that + clause"
+ },
+ {
+  "id": "possibility-modals",
+  "title": "Cautious inference",
+  "theoryVi": "Phân biệt điều nhìn thấy và suy đoán.",
+  "example": "They might be waiting for a train.",
+  "pattern": "might / may / could + base verb"
+ },
+ {
+  "id": "information-answers",
+  "title": "Information-based responses",
+  "theoryVi": "Trả lời đúng dữ liệu được cung cấp.",
+  "example": "The workshop begins at nine o’clock in Room A.",
+  "pattern": "The + event + begins at + time"
+ },
+ {
+  "id": "report-unknown",
+  "title": "Avoid inventing missing information",
+  "theoryVi": "Khi dữ liệu không có, nói rõ giới hạn.",
+  "example": "The timetable does not specify the price.",
+  "pattern": "The information does not mention ..."
+ },
+ {
+  "id": "discourse-sequence",
+  "title": "Organising a long turn",
+  "theoryVi": "Dùng liên kết ý nhưng không lạm dụng công thức.",
+  "example": "One thing I remember clearly is the noise.",
+  "pattern": "opening → detail → event → reflection"
+ },
+ {
+  "id": "thought-groups",
+  "title": "Thought groups",
+  "theoryVi": "Ngắt theo cụm nghĩa thay vì đọc rời từng từ.",
+  "example": "Please meet us / at the main entrance / at nine.",
+  "pattern": "chunk by meaning"
+ },
+ {
+  "id": "sentence-stress",
+  "title": "Sentence stress",
+  "theoryVi": "Nhấn từ mang thông tin mới và quan trọng.",
+  "example": "The meeting starts at NINE, not TEN.",
+  "pattern": "stress content words"
+ },
+ {
+  "id": "intonation",
+  "title": "Intonation and clarity",
+  "theoryVi": "Dùng ngữ điệu phù hợp với mục đích nói.",
+  "example": "Could you help me, please?",
+  "pattern": "falling / rising patterns vary by intention"
+ },
+ {
+  "id": "quantity-thresholds",
+  "title": "Quantity thresholds",
+  "theoryVi": "Nêu số lượng vượt, dưới hoặc đạt một mốc; khác cấu trúc so sánh tính từ.",
+  "example": "More than fifty guests were expected.",
+  "pattern": "more than / fewer than / at least + number + noun"
+ },
+ {
+  "id": "passive-forms",
+  "title": "Passive forms",
+  "theoryVi": "Nhấn mạnh người/vật chịu tác động; có thể dùng dạng being + V3 sau giới từ.",
+  "example": "The same problem was being passed between departments.",
+  "pattern": "be + V3; being + V3"
+ },
+ {
+  "id": "contrastive-choice",
+  "title": "Contrastive choices",
+  "theoryVi": "Dùng instead of / rather than để nêu lựa chọn thay thế một hành động khác.",
+  "example": "Rather than repeating my complaint, I gave clear information.",
+  "pattern": "instead of / rather than + noun or V-ing"
+ }
+]

@@ -1,0 +1,603 @@
+# dp-pilot-park — People Exercising in a Park
+
+- **Dạng bài:** Describe a photo
+- **Level:** B2 · **Topic:** fitness · **Status:** draft · **Revision:** 6
+- **Timing (giây):** {'learn': 0, 'practice': 90, 'challenge': 30, 'prep': 45}
+
+![A woman jogs along a tree-lined path while two people stretch and a person walks a dog in the background.](../photos/dp-pilot-park.jpg)
+
+## Alt text
+
+A woman jogs along a tree-lined path while two people stretch and a person walks a dog in the background.
+
+## Observable facts (theo dữ liệu)
+
+- A woman is jogging along a park path on the left.
+- Two people are stretching near a bench on the right.
+- A person is walking a dog in the background.
+- There are tall trees, grass and a winding path.
+- A water bottle and a towel are near the bench.
+
+## Possible inferences (theo dữ liệu)
+
+- The people might be using the park for exercise and relaxation.
+- The people seem to be enjoying outdoor exercise.
+
+## Prompt
+
+Describe how people are using the park for exercise and relaxation. Organize foreground, middle ground and background.
+
+## Pedagogy (trong catalog)
+
+- **grammarRefs**:
+  - present-continuous
+  - relative-clauses
+  - adjective-phrases
+  - possibility-modals
+- **analysisPrompt**: Describe the whole scene first, then people, observable actions, positions and details. Do not state assumptions as facts.
+- **sentenceFrames**:
+  - In the foreground, a woman is ...
+  - Meanwhile, two people are ...
+  - Further back, ...
+  - The atmosphere seems ...
+- **vocabulary**:
+  - jog along a path
+  - stretch
+  - wooden bench
+  - tree-lined path
+  - in the middle ground
+
+## Transfer prompt
+
+Describe a different outdoor activity scene with at least three people doing different things, keeping observation separate from interpretation.
+
+## Photo teaching (pilotPhotoTeaching)
+
+- **taskId**: dp-pilot-park
+- **referenceDescription**: The photograph shows people taking part in different outdoor activities in a park. A woman is jogging along a tree-lined path, while two people are stretching near a bench on the right. In the background, another person is walking a dog. A towel and a bottle are close to the bench, and sunlight is coming through the trees. Several people appear to be using the park for exercise, but the image does not establish the exact time of day or their personal reasons for being there.
+- **descriptionSequence**:
+  - overall
+  - main_subject
+  - actions
+  - spatial_details
+  - secondary_details
+  - cautious_inference
+- **guidedQuestions**:
+  - What features show that this is an outdoor exercise scene?
+  - What is the runner doing on the left?
+  - Where are the stretching people and the person with a dog?
+  - Which objects are visible near the bench?
+  - Can you identify the exact time of day or anyone’s personal feelings?
+- **observableFacts**:
+  - A woman is jogging along a park path on the left.
+  - Two people are stretching near a bench on the right.
+  - A person is walking a dog in the background.
+  - There are tall trees, grass and a winding path.
+  - A water bottle and a towel are near the bench.
+- **possibleInferences**:
+  - The people might be using the park for exercise and relaxation.
+  - The people seem to be enjoying outdoor exercise.
+- **reviewStatus**: draft
+- **grammarRefs**:
+  - present-continuous
+  - relative-clauses
+  - adjective-phrases
+  - possibility-modals
+- **vocabularyTargets**:
+  - jog along a path
+  - stretch beside a bench
+  - tree-lined path
+  - in the background
+- **learnerActivities**:
+  - label-observable-facts
+  - sort-observation-vs-inference
+  - organise-description-moves
+  - build-grammatical-sentences
+  - record-first-take
+  - record-second-take
+  - transfer-new-photo
+- **evidencePolicy**: Model and ideas must not be presented as the learner’s own experience; distinguish evidence from possible inference.
+- **transferPrompt**: Describe another park activity with clear positions, visible movement and cautious mood language.
+- **referencePurpose**: Illustration of one defensible overall→actions→positions→details→hedged inference sequence; other accurate descriptions are acceptable.
+- **observationVsInferenceDrill**:
+  - **visibleClaims**:
+    - A woman is jogging along a park path on the left.
+    - Two people are stretching near a bench on the right.
+    - A person is walking a dog in the background.
+    - There are tall trees, grass and a winding path.
+    - A water bottle and a towel are near the bench.
+  - **tentativeClaims**:
+    - The people might be using the park for exercise and relaxation.
+    - The people seem to be enjoying outdoor exercise.
+  - **feedbackRule**: An unsupported conclusion must be reframed with may/might/could, not taught as certain fact.
+- **languageFunctions**:
+  - locate-the-scene
+  - identify-main-subject
+  - describe-actions
+  - position-and-details
+  - hedge-inference
+- **descriptionRehearsal**:
+  - [1]
+    - **step**: overview
+    - **prompt**: State the place or overall scene using only visible evidence.
+  - [2]
+    - **step**: main-action
+    - **prompt**: Use the present continuous for visible ongoing activity.
+  - [3]
+    - **step**: spatial-detail
+    - **prompt**: Add precise foreground/background and place expressions.
+  - [4]
+    - **step**: inference
+    - **prompt**: If useful, include one inference with may, might, could or seems; explain that it is uncertain.
+  - [5]
+    - **step**: independent-take
+    - **prompt**: Describe the photo in your own words without reading the model.
+- **modelDisclosure**: after-independent-first-attempt-or-recorded-skip
+- **wordCountModel**: 86
+- **deepLanguage**:
+  - **version**: 1.0-draft-image-grounded
+  - **assetId**: dp-pilot-park
+  - **learningObjectiveVi**: Từ mô tả quan sát được đến 4–6 câu liên kết; sử dụng ngôn ngữ phù hợp ảnh, không học thuộc bài mẫu.
+  - **observationChecklist**:
+    - [1]
+      - **factRef**: 0
+      - **claim**: A woman is jogging along a park path on the left.
+      - **status**: visible_observation_from_source
+      - **learnerQuestionVi**: Chỉ vào chi tiết trong ảnh chứng minh phát biểu này.
+    - [2]
+      - **factRef**: 1
+      - **claim**: Two people are stretching near a bench on the right.
+      - **status**: visible_observation_from_source
+      - **learnerQuestionVi**: Chỉ vào chi tiết trong ảnh chứng minh phát biểu này.
+    - [3]
+      - **factRef**: 2
+      - **claim**: A person is walking a dog in the background.
+      - **status**: visible_observation_from_source
+      - **learnerQuestionVi**: Chỉ vào chi tiết trong ảnh chứng minh phát biểu này.
+    - [4]
+      - **factRef**: 3
+      - **claim**: There are tall trees, grass and a winding path.
+      - **status**: visible_observation_from_source
+      - **learnerQuestionVi**: Chỉ vào chi tiết trong ảnh chứng minh phát biểu này.
+    - [5]
+      - **factRef**: 4
+      - **claim**: A water bottle and a towel are near the bench.
+      - **status**: visible_observation_from_source
+      - **learnerQuestionVi**: Chỉ vào chi tiết trong ảnh chứng minh phát biểu này.
+  - **cautiousInferenceChecklist**:
+    - [1]
+      - **inferenceRef**: 0
+      - **claim**: The people might be using the park for exercise and relaxation.
+      - **learnerQuestionVi**: Thông tin nào chỉ là suy đoán? Hãy dùng may/might/seem.
+    - [2]
+      - **inferenceRef**: 1
+      - **claim**: The people seem to be enjoying outdoor exercise.
+      - **learnerQuestionVi**: Thông tin nào chỉ là suy đoán? Hãy dùng may/might/seem.
+  - **vocabularyAndCollocations**:
+    - [1]
+      - **id**: dp-pilot-park:lex:01
+      - **phrase**: jog along a path
+      - **meaningVi**: chạy bộ dọc lối đi
+      - **kind**: collocation
+      - **evidence**:
+        - **type**: observable
+        - **factIndex**: 0
+        - **exactSourceFact**: A woman is jogging along a park path on the left.
+        - **semanticReviewNoteVi**: Đã đối chiếu với chi tiết ảnh và nguồn câu; chỉ là cách diễn đạt gợi ý, không khẳng định đây là duy nhất một cách mô tả đúng.
+      - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+      - **claimClass**: visible
+      - **usageInThisImageVi**: Jog là chạy chậm để tập thể dục, khác với sprint.
+      - **groundedExampleSentence**: A woman is jogging along a park path on the left.
+      - **activeRecall**:
+        - **promptVi**: Nhìn ảnh, diễn đạt bằng tiếng Anh ý: “chạy bộ dọc lối đi”.
+        - **answer**: jog along a path
+        - **acceptableVariationPolicy**: Đáp án gợi ý, không dùng exact-match để bác bỏ cách diễn đạt đúng khác.
+      - **transferPromptVi**: Áp dụng cụm “jog along a path” vào một ảnh khác có bối cảnh phù hợp; nếu không có chi tiết tương ứng, không được tự bịa.
+    - [2]
+      - **id**: dp-pilot-park:lex:02
+      - **phrase**: stretch beside a bench
+      - **meaningVi**: duỗi cơ cạnh ghế
+      - **kind**: action_chunk
+      - **evidence**:
+        - **type**: observable
+        - **factIndex**: 1
+        - **exactSourceFact**: Two people are stretching near a bench on the right.
+        - **semanticReviewNoteVi**: Đã đối chiếu với chi tiết ảnh và nguồn câu; chỉ là cách diễn đạt gợi ý, không khẳng định đây là duy nhất một cách mô tả đúng.
+      - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+      - **claimClass**: visible
+      - **usageInThisImageVi**: Beside diễn tả vị trí người tập, không có nghĩa đứng trên ghế.
+      - **groundedExampleSentence**: Two people are stretching near a bench on the right.
+      - **activeRecall**:
+        - **promptVi**: Nhìn ảnh, diễn đạt bằng tiếng Anh ý: “duỗi cơ cạnh ghế”.
+        - **answer**: stretch beside a bench
+        - **acceptableVariationPolicy**: Đáp án gợi ý, không dùng exact-match để bác bỏ cách diễn đạt đúng khác.
+      - **transferPromptVi**: Áp dụng cụm “stretch beside a bench” vào một ảnh khác có bối cảnh phù hợp; nếu không có chi tiết tương ứng, không được tự bịa.
+    - [3]
+      - **id**: dp-pilot-park:lex:03
+      - **phrase**: tree-lined path
+      - **meaningVi**: lối đi có cây hai bên
+      - **kind**: noun_phrase
+      - **evidence**:
+        - **type**: observable
+        - **factIndex**: 3
+        - **exactSourceFact**: There are tall trees, grass and a winding path.
+        - **semanticReviewNoteVi**: Đã đối chiếu với chi tiết ảnh và nguồn câu; chỉ là cách diễn đạt gợi ý, không khẳng định đây là duy nhất một cách mô tả đúng.
+      - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+      - **claimClass**: visible
+      - **usageInThisImageVi**: Tree-lined là tính từ ghép mô tả hàng cây cạnh lối đi.
+      - **groundedExampleSentence**: There are tall trees, grass and a winding path.
+      - **activeRecall**:
+        - **promptVi**: Nhìn ảnh, diễn đạt bằng tiếng Anh ý: “lối đi có cây hai bên”.
+        - **answer**: tree-lined path
+        - **acceptableVariationPolicy**: Đáp án gợi ý, không dùng exact-match để bác bỏ cách diễn đạt đúng khác.
+      - **transferPromptVi**: Áp dụng cụm “tree-lined path” vào một ảnh khác có bối cảnh phù hợp; nếu không có chi tiết tương ứng, không được tự bịa.
+    - [4]
+      - **id**: dp-pilot-park:lex:04
+      - **phrase**: in the background
+      - **meaningVi**: ở phía sau trong ảnh
+      - **kind**: spatial_expression
+      - **evidence**:
+        - **type**: observable
+        - **factIndex**: 2
+        - **exactSourceFact**: A person is walking a dog in the background.
+        - **semanticReviewNoteVi**: Đã đối chiếu với chi tiết ảnh và nguồn câu; chỉ là cách diễn đạt gợi ý, không khẳng định đây là duy nhất một cách mô tả đúng.
+      - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+      - **claimClass**: visible
+      - **usageInThisImageVi**: Dùng cho người dắt chó đi dạo phía xa so với người chạy bộ ở phía trước.
+      - **groundedExampleSentence**: A person is walking a dog in the background.
+      - **activeRecall**:
+        - **promptVi**: Nhìn ảnh, diễn đạt bằng tiếng Anh ý: “ở phía sau trong ảnh”.
+        - **answer**: in the background
+        - **acceptableVariationPolicy**: Đáp án gợi ý, không dùng exact-match để bác bỏ cách diễn đạt đúng khác.
+      - **transferPromptVi**: Áp dụng cụm “in the background” vào một ảnh khác có bối cảnh phù hợp; nếu không có chi tiết tương ứng, không được tự bịa.
+    - [5]
+      - **id**: dp-pilot-park:lex:05
+      - **phrase**: walk a dog
+      - **meaningVi**: dắt chó đi dạo
+      - **kind**: collocation
+      - **evidence**:
+        - **type**: observable
+        - **factIndex**: 2
+        - **exactSourceFact**: A person is walking a dog in the background.
+        - **semanticReviewNoteVi**: Đã đối chiếu với chi tiết ảnh và nguồn câu; chỉ là cách diễn đạt gợi ý, không khẳng định đây là duy nhất một cách mô tả đúng.
+      - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+      - **claimClass**: visible
+      - **usageInThisImageVi**: Walk a dog mô tả người cùng con chó trên đường.
+      - **groundedExampleSentence**: A person is walking a dog in the background.
+      - **activeRecall**:
+        - **promptVi**: Nhìn ảnh, diễn đạt bằng tiếng Anh ý: “dắt chó đi dạo”.
+        - **answer**: walk a dog
+        - **acceptableVariationPolicy**: Đáp án gợi ý, không dùng exact-match để bác bỏ cách diễn đạt đúng khác.
+      - **transferPromptVi**: Áp dụng cụm “walk a dog” vào một ảnh khác có bối cảnh phù hợp; nếu không có chi tiết tương ứng, không được tự bịa.
+  - **grammarInContext**:
+    - [1]
+      - **theoryRef**: present-continuous
+      - **title**: Present Continuous — hoạt động đang diễn ra
+      - **pattern**: S + am/is/are + V-ing
+      - **imageEvidenceRef**:
+        - **type**: observable
+        - **index**: 0
+      - **example**: A woman is jogging along a park path on the left.
+      - **focusText**: is jogging
+      - **useInThisPhotoVi**: Trong “A woman is jogging along a park path on the left.”, cụm “is jogging” gồm is + V-ing, dùng để mô tả hành động đang diễn ra tại thời điểm chụp. Học viên phải giữ cả trợ động từ và động từ V-ing; hình ảnh không cho biết người này thường làm việc đó hay không.
+      - **commonErrorVi**: Sai: thay “is jogging” bằng V nguyên mẫu hoặc bỏ is; chủ ngữ và is phải hòa hợp số ít/số nhiều, còn động từ chính giữ dạng V-ing.
+      - **activeRecall**:
+        - **prompt**: A woman ____ along a park path on the left.
+        - **answer**: is jogging
+        - **explanationVi**: Trong “A woman is jogging along a park path on the left.”, cụm “is jogging” gồm is + V-ing, dùng để mô tả hành động đang diễn ra tại thời điểm chụp. Học viên phải giữ cả trợ động từ và động từ V-ing; hình ảnh không cho biết người này thường làm việc đó hay không.
+      - **transferPromptVi**: Tạo một câu mới theo cấu trúc trên về bối cảnh khác; giữ nguyên ranh giới giữa quan sát và suy đoán.
+    - [2]
+      - **theoryRef**: place-prepositions
+      - **title**: Spatial prepositions — vị trí trong ảnh
+      - **pattern**: in / on / at / beside / behind / near / across + noun phrase
+      - **imageEvidenceRef**:
+        - **type**: observable
+        - **index**: 2
+      - **example**: A person is walking a dog in the background.
+      - **focusText**: in
+      - **useInThisPhotoVi**: Trong câu nguồn, in chỉ quan hệ không gian giữa những đối tượng đang hiện diện trong ảnh. Dùng để tạo sơ đồ tiền cảnh, hậu cảnh, trái/phải; giới từ phải phù hợp vật thể thực sự.
+      - **commonErrorVi**: Không hoán đổi on, in, at hoặc beside/behind chỉ để có câu dài hơn.
+      - **activeRecall**:
+        - **prompt**: A person is walk____g a dog in the background.
+        - **answer**: in
+        - **explanationVi**: Trong câu nguồn, in chỉ quan hệ không gian giữa những đối tượng đang hiện diện trong ảnh. Dùng để tạo sơ đồ tiền cảnh, hậu cảnh, trái/phải; giới từ phải phù hợp vật thể thực sự.
+      - **transferPromptVi**: Tạo một câu mới theo cấu trúc trên về bối cảnh khác; giữ nguyên ranh giới giữa quan sát và suy đoán.
+    - [3]
+      - **theoryRef**: possibility-modals
+      - **title**: Cautious inference – might be + V-ing
+      - **pattern**: S + may/might/could + be + V-ing (tentative ongoing activity)
+      - **imageEvidenceRef**:
+        - **type**: inference
+        - **index**: 0
+      - **example**: The people might be using the park for exercise and relaxation.
+      - **focusText**: might
+      - **useInThisPhotoVi**: Trong “The people might be using the park for exercise and relaxation.”, might be + V-ing cho biết suy đoán về mục đích của hoạt động có thể đang diễn ra trong ảnh, dựa trên người chạy và giãn cơ. Đây KHÔNG phải might have + V3 suy đoán về quá khứ.
+      - **commonErrorVi**: Không dùng might have been photographed để giải thích câu might be using. Sau might phải dùng be (không phải are/is), và không khẳng định mục đích thư giãn là sự thật được ảnh chứng minh.
+      - **activeRecall**:
+        - **prompt**: The people ____ be using the park for exercise and relaxation.
+        - **answer**: might
+        - **explanationVi**: Might + be + V-ing đưa ra một giả thiết thận trọng về hoạt động/mục đích đang diễn ra.
+      - **transferPromptVi**: Khi gặp ảnh sinh hoạt ngoài trời khác, dùng might be + V-ing để suy đoán một hoạt động có dấu hiệu nhưng chưa rõ mục đích; không dùng might have + V3.
+  - **exam30SecondModel**:
+    - **text**: This photograph shows people exercising in a green park. A woman is jogging along a tree-lined path in the foreground. On the right, two people are stretching near a wooden bench. Further back, another person is walking a dog. Sunlight is shining through the trees. The trees and sunlight make the setting look bright and peaceful.
+    - **wordCount**: 56
+    - **prepSeconds**: 45
+    - **responseSeconds**: 30
+    - **purpose**: one_possible_response_not_single_correct_answer
+    - **modelDisclosure**: after_first_take_or_explicit_skip
+  - **claimSafetyVi**: Không khẳng định họ tham gia câu lạc bộ hoặc đúng thời điểm buổi sáng.
+  - **independentSpeakingPlan**:
+    - [1]
+      - **move**: scene
+      - **instructionVi**: Nói 1 câu giới thiệu khung cảnh dựa vào những gì nhìn thấy.
+    - [2]
+      - **move**: main_action
+      - **instructionVi**: Nói 1–2 câu về người/vật và hành động chính bằng hiện tại tiếp diễn.
+    - [3]
+      - **move**: spatial_details
+      - **instructionVi**: Nói 1 câu làm rõ vị trí và một chi tiết phụ.
+    - [4]
+      - **move**: optional_inference
+      - **instructionVi**: Nếu còn thời gian, đưa ra 1 suy đoán dè dặt và không gán ý định chắc chắn.
+  - **retrievalPractice**:
+    - **observableVsInference**:
+      - **visible**: A woman is jogging along a park path on the left.
+      - **tentative**: The people might be using the park for exercise and relaxation.
+      - **questionVi**: Trong hai phát biểu, phát biểu nào chỉ là suy đoán?
+      - **answer**: tentative
+    - **sequenceAnswer**:
+      - scene
+      - main_action
+      - spatial_details
+      - optional_inference
+    - **rebuildPromptVi**: Nhìn lại ảnh 10 giây, sau đó nói mà không đọc bài mẫu.
+  - **transfer**:
+    - **taskVi**: Describe another park activity with clear positions, visible movement and cautious mood language.
+    - **successCriteriaVi**:
+      - Mô tả đúng chi tiết nhìn thấy
+      - Dùng ít nhất một hành động V-ing
+      - Dùng một cụm chỉ vị trí
+      - Không biến suy đoán thành sự thật
+  - **review**:
+    - **semanticTextStatus**: DRAFT_REQUIRES_ITEM_LEVEL_REVIEW
+    - **audioStatus**: BROWSER_TTS_OPTIONAL_NO_REFERENCED_AUDIO_REQUIRED
+    - **photoVisualStatus**: contact_sheet_plus_targeted_fullsize_revision; final_fullsize_item_signoff_pending
+    - **semanticAuditRound**: 2026-11-07-deep-lexical-and-grammar-regression
+    - **semanticAuditScope**: Targeted semantic corrections verified against exact photo fact sentences, inference dependencies and learning drills; no audio claim and not a final approval.
+    - **semanticGraphSha256**: 3f3dac66b391dd634e37d57de78662bfbe5e9fc60b5524a89978ef9d16dc9d8b
+    - **visualCrosscheckNote**: 2026-11-06: Compared manually against contact-sheet and relevant full-resolution photo; corrected unsupported scene/title/count claims; photo asset bytes unchanged.
+- **taskRevision**: 6
+
+## Deep teaching V56
+
+- **version**: 1.0-draft-image-grounded
+- **assetId**: dp-pilot-park
+- **learningObjectiveVi**: Từ mô tả quan sát được đến 4–6 câu liên kết; sử dụng ngôn ngữ phù hợp ảnh, không học thuộc bài mẫu.
+- **observationChecklist**:
+  - [1]
+    - **factRef**: 0
+    - **claim**: A woman is jogging along a park path on the left.
+    - **status**: visible_observation_from_source
+    - **learnerQuestionVi**: Chỉ vào chi tiết trong ảnh chứng minh phát biểu này.
+  - [2]
+    - **factRef**: 1
+    - **claim**: Two people are stretching near a bench on the right.
+    - **status**: visible_observation_from_source
+    - **learnerQuestionVi**: Chỉ vào chi tiết trong ảnh chứng minh phát biểu này.
+  - [3]
+    - **factRef**: 2
+    - **claim**: A person is walking a dog in the background.
+    - **status**: visible_observation_from_source
+    - **learnerQuestionVi**: Chỉ vào chi tiết trong ảnh chứng minh phát biểu này.
+  - [4]
+    - **factRef**: 3
+    - **claim**: There are tall trees, grass and a winding path.
+    - **status**: visible_observation_from_source
+    - **learnerQuestionVi**: Chỉ vào chi tiết trong ảnh chứng minh phát biểu này.
+  - [5]
+    - **factRef**: 4
+    - **claim**: A water bottle and a towel are near the bench.
+    - **status**: visible_observation_from_source
+    - **learnerQuestionVi**: Chỉ vào chi tiết trong ảnh chứng minh phát biểu này.
+- **cautiousInferenceChecklist**:
+  - [1]
+    - **inferenceRef**: 0
+    - **claim**: The people might be using the park for exercise and relaxation.
+    - **learnerQuestionVi**: Thông tin nào chỉ là suy đoán? Hãy dùng may/might/seem.
+  - [2]
+    - **inferenceRef**: 1
+    - **claim**: The people seem to be enjoying outdoor exercise.
+    - **learnerQuestionVi**: Thông tin nào chỉ là suy đoán? Hãy dùng may/might/seem.
+- **vocabularyAndCollocations**:
+  - [1]
+    - **id**: dp-pilot-park:lex:01
+    - **phrase**: jog along a path
+    - **meaningVi**: chạy bộ dọc lối đi
+    - **kind**: collocation
+    - **evidence**:
+      - **type**: observable
+      - **factIndex**: 0
+      - **exactSourceFact**: A woman is jogging along a park path on the left.
+      - **semanticReviewNoteVi**: Đã đối chiếu với chi tiết ảnh và nguồn câu; chỉ là cách diễn đạt gợi ý, không khẳng định đây là duy nhất một cách mô tả đúng.
+    - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+    - **claimClass**: visible
+    - **usageInThisImageVi**: Jog là chạy chậm để tập thể dục, khác với sprint.
+    - **groundedExampleSentence**: A woman is jogging along a park path on the left.
+    - **activeRecall**:
+      - **promptVi**: Nhìn ảnh, diễn đạt bằng tiếng Anh ý: “chạy bộ dọc lối đi”.
+      - **answer**: jog along a path
+      - **acceptableVariationPolicy**: Đáp án gợi ý, không dùng exact-match để bác bỏ cách diễn đạt đúng khác.
+    - **transferPromptVi**: Áp dụng cụm “jog along a path” vào một ảnh khác có bối cảnh phù hợp; nếu không có chi tiết tương ứng, không được tự bịa.
+  - [2]
+    - **id**: dp-pilot-park:lex:02
+    - **phrase**: stretch beside a bench
+    - **meaningVi**: duỗi cơ cạnh ghế
+    - **kind**: action_chunk
+    - **evidence**:
+      - **type**: observable
+      - **factIndex**: 1
+      - **exactSourceFact**: Two people are stretching near a bench on the right.
+      - **semanticReviewNoteVi**: Đã đối chiếu với chi tiết ảnh và nguồn câu; chỉ là cách diễn đạt gợi ý, không khẳng định đây là duy nhất một cách mô tả đúng.
+    - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+    - **claimClass**: visible
+    - **usageInThisImageVi**: Beside diễn tả vị trí người tập, không có nghĩa đứng trên ghế.
+    - **groundedExampleSentence**: Two people are stretching near a bench on the right.
+    - **activeRecall**:
+      - **promptVi**: Nhìn ảnh, diễn đạt bằng tiếng Anh ý: “duỗi cơ cạnh ghế”.
+      - **answer**: stretch beside a bench
+      - **acceptableVariationPolicy**: Đáp án gợi ý, không dùng exact-match để bác bỏ cách diễn đạt đúng khác.
+    - **transferPromptVi**: Áp dụng cụm “stretch beside a bench” vào một ảnh khác có bối cảnh phù hợp; nếu không có chi tiết tương ứng, không được tự bịa.
+  - [3]
+    - **id**: dp-pilot-park:lex:03
+    - **phrase**: tree-lined path
+    - **meaningVi**: lối đi có cây hai bên
+    - **kind**: noun_phrase
+    - **evidence**:
+      - **type**: observable
+      - **factIndex**: 3
+      - **exactSourceFact**: There are tall trees, grass and a winding path.
+      - **semanticReviewNoteVi**: Đã đối chiếu với chi tiết ảnh và nguồn câu; chỉ là cách diễn đạt gợi ý, không khẳng định đây là duy nhất một cách mô tả đúng.
+    - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+    - **claimClass**: visible
+    - **usageInThisImageVi**: Tree-lined là tính từ ghép mô tả hàng cây cạnh lối đi.
+    - **groundedExampleSentence**: There are tall trees, grass and a winding path.
+    - **activeRecall**:
+      - **promptVi**: Nhìn ảnh, diễn đạt bằng tiếng Anh ý: “lối đi có cây hai bên”.
+      - **answer**: tree-lined path
+      - **acceptableVariationPolicy**: Đáp án gợi ý, không dùng exact-match để bác bỏ cách diễn đạt đúng khác.
+    - **transferPromptVi**: Áp dụng cụm “tree-lined path” vào một ảnh khác có bối cảnh phù hợp; nếu không có chi tiết tương ứng, không được tự bịa.
+  - [4]
+    - **id**: dp-pilot-park:lex:04
+    - **phrase**: in the background
+    - **meaningVi**: ở phía sau trong ảnh
+    - **kind**: spatial_expression
+    - **evidence**:
+      - **type**: observable
+      - **factIndex**: 2
+      - **exactSourceFact**: A person is walking a dog in the background.
+      - **semanticReviewNoteVi**: Đã đối chiếu với chi tiết ảnh và nguồn câu; chỉ là cách diễn đạt gợi ý, không khẳng định đây là duy nhất một cách mô tả đúng.
+    - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+    - **claimClass**: visible
+    - **usageInThisImageVi**: Dùng cho người dắt chó đi dạo phía xa so với người chạy bộ ở phía trước.
+    - **groundedExampleSentence**: A person is walking a dog in the background.
+    - **activeRecall**:
+      - **promptVi**: Nhìn ảnh, diễn đạt bằng tiếng Anh ý: “ở phía sau trong ảnh”.
+      - **answer**: in the background
+      - **acceptableVariationPolicy**: Đáp án gợi ý, không dùng exact-match để bác bỏ cách diễn đạt đúng khác.
+    - **transferPromptVi**: Áp dụng cụm “in the background” vào một ảnh khác có bối cảnh phù hợp; nếu không có chi tiết tương ứng, không được tự bịa.
+  - [5]
+    - **id**: dp-pilot-park:lex:05
+    - **phrase**: walk a dog
+    - **meaningVi**: dắt chó đi dạo
+    - **kind**: collocation
+    - **evidence**:
+      - **type**: observable
+      - **factIndex**: 2
+      - **exactSourceFact**: A person is walking a dog in the background.
+      - **semanticReviewNoteVi**: Đã đối chiếu với chi tiết ảnh và nguồn câu; chỉ là cách diễn đạt gợi ý, không khẳng định đây là duy nhất một cách mô tả đúng.
+    - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+    - **claimClass**: visible
+    - **usageInThisImageVi**: Walk a dog mô tả người cùng con chó trên đường.
+    - **groundedExampleSentence**: A person is walking a dog in the background.
+    - **activeRecall**:
+      - **promptVi**: Nhìn ảnh, diễn đạt bằng tiếng Anh ý: “dắt chó đi dạo”.
+      - **answer**: walk a dog
+      - **acceptableVariationPolicy**: Đáp án gợi ý, không dùng exact-match để bác bỏ cách diễn đạt đúng khác.
+    - **transferPromptVi**: Áp dụng cụm “walk a dog” vào một ảnh khác có bối cảnh phù hợp; nếu không có chi tiết tương ứng, không được tự bịa.
+- **grammarInContext**:
+  - [1]
+    - **theoryRef**: present-continuous
+    - **title**: Present Continuous — hoạt động đang diễn ra
+    - **pattern**: S + am/is/are + V-ing
+    - **imageEvidenceRef**:
+      - **type**: observable
+      - **index**: 0
+    - **example**: A woman is jogging along a park path on the left.
+    - **focusText**: is jogging
+    - **useInThisPhotoVi**: Trong “A woman is jogging along a park path on the left.”, cụm “is jogging” gồm is + V-ing, dùng để mô tả hành động đang diễn ra tại thời điểm chụp. Học viên phải giữ cả trợ động từ và động từ V-ing; hình ảnh không cho biết người này thường làm việc đó hay không.
+    - **commonErrorVi**: Sai: thay “is jogging” bằng V nguyên mẫu hoặc bỏ is; chủ ngữ và is phải hòa hợp số ít/số nhiều, còn động từ chính giữ dạng V-ing.
+    - **activeRecall**:
+      - **prompt**: A woman ____ along a park path on the left.
+      - **answer**: is jogging
+      - **explanationVi**: Trong “A woman is jogging along a park path on the left.”, cụm “is jogging” gồm is + V-ing, dùng để mô tả hành động đang diễn ra tại thời điểm chụp. Học viên phải giữ cả trợ động từ và động từ V-ing; hình ảnh không cho biết người này thường làm việc đó hay không.
+    - **transferPromptVi**: Tạo một câu mới theo cấu trúc trên về bối cảnh khác; giữ nguyên ranh giới giữa quan sát và suy đoán.
+  - [2]
+    - **theoryRef**: place-prepositions
+    - **title**: Spatial prepositions — vị trí trong ảnh
+    - **pattern**: in / on / at / beside / behind / near / across + noun phrase
+    - **imageEvidenceRef**:
+      - **type**: observable
+      - **index**: 2
+    - **example**: A person is walking a dog in the background.
+    - **focusText**: in
+    - **useInThisPhotoVi**: Trong câu nguồn, in chỉ quan hệ không gian giữa những đối tượng đang hiện diện trong ảnh. Dùng để tạo sơ đồ tiền cảnh, hậu cảnh, trái/phải; giới từ phải phù hợp vật thể thực sự.
+    - **commonErrorVi**: Không hoán đổi on, in, at hoặc beside/behind chỉ để có câu dài hơn.
+    - **activeRecall**:
+      - **prompt**: A person is walk____g a dog in the background.
+      - **answer**: in
+      - **explanationVi**: Trong câu nguồn, in chỉ quan hệ không gian giữa những đối tượng đang hiện diện trong ảnh. Dùng để tạo sơ đồ tiền cảnh, hậu cảnh, trái/phải; giới từ phải phù hợp vật thể thực sự.
+    - **transferPromptVi**: Tạo một câu mới theo cấu trúc trên về bối cảnh khác; giữ nguyên ranh giới giữa quan sát và suy đoán.
+  - [3]
+    - **theoryRef**: possibility-modals
+    - **title**: Cautious inference – might be + V-ing
+    - **pattern**: S + may/might/could + be + V-ing (tentative ongoing activity)
+    - **imageEvidenceRef**:
+      - **type**: inference
+      - **index**: 0
+    - **example**: The people might be using the park for exercise and relaxation.
+    - **focusText**: might
+    - **useInThisPhotoVi**: Trong “The people might be using the park for exercise and relaxation.”, might be + V-ing cho biết suy đoán về mục đích của hoạt động có thể đang diễn ra trong ảnh, dựa trên người chạy và giãn cơ. Đây KHÔNG phải might have + V3 suy đoán về quá khứ.
+    - **commonErrorVi**: Không dùng might have been photographed để giải thích câu might be using. Sau might phải dùng be (không phải are/is), và không khẳng định mục đích thư giãn là sự thật được ảnh chứng minh.
+    - **activeRecall**:
+      - **prompt**: The people ____ be using the park for exercise and relaxation.
+      - **answer**: might
+      - **explanationVi**: Might + be + V-ing đưa ra một giả thiết thận trọng về hoạt động/mục đích đang diễn ra.
+    - **transferPromptVi**: Khi gặp ảnh sinh hoạt ngoài trời khác, dùng might be + V-ing để suy đoán một hoạt động có dấu hiệu nhưng chưa rõ mục đích; không dùng might have + V3.
+- **exam30SecondModel**:
+  - **text**: This photograph shows people exercising in a green park. A woman is jogging along a tree-lined path in the foreground. On the right, two people are stretching near a wooden bench. Further back, another person is walking a dog. Sunlight is shining through the trees. The trees and sunlight make the setting look bright and peaceful.
+  - **wordCount**: 56
+  - **prepSeconds**: 45
+  - **responseSeconds**: 30
+  - **purpose**: one_possible_response_not_single_correct_answer
+  - **modelDisclosure**: after_first_take_or_explicit_skip
+- **claimSafetyVi**: Không khẳng định họ tham gia câu lạc bộ hoặc đúng thời điểm buổi sáng.
+- **independentSpeakingPlan**:
+  - [1]
+    - **move**: scene
+    - **instructionVi**: Nói 1 câu giới thiệu khung cảnh dựa vào những gì nhìn thấy.
+  - [2]
+    - **move**: main_action
+    - **instructionVi**: Nói 1–2 câu về người/vật và hành động chính bằng hiện tại tiếp diễn.
+  - [3]
+    - **move**: spatial_details
+    - **instructionVi**: Nói 1 câu làm rõ vị trí và một chi tiết phụ.
+  - [4]
+    - **move**: optional_inference
+    - **instructionVi**: Nếu còn thời gian, đưa ra 1 suy đoán dè dặt và không gán ý định chắc chắn.
+- **retrievalPractice**:
+  - **observableVsInference**:
+    - **visible**: A woman is jogging along a park path on the left.
+    - **tentative**: The people might be using the park for exercise and relaxation.
+    - **questionVi**: Trong hai phát biểu, phát biểu nào chỉ là suy đoán?
+    - **answer**: tentative
+  - **sequenceAnswer**:
+    - scene
+    - main_action
+    - spatial_details
+    - optional_inference
+  - **rebuildPromptVi**: Nhìn lại ảnh 10 giây, sau đó nói mà không đọc bài mẫu.
+- **transfer**:
+  - **taskVi**: Describe another park activity with clear positions, visible movement and cautious mood language.
+  - **successCriteriaVi**:
+    - Mô tả đúng chi tiết nhìn thấy
+    - Dùng ít nhất một hành động V-ing
+    - Dùng một cụm chỉ vị trí
+    - Không biến suy đoán thành sự thật
+- **review**:
+  - **semanticTextStatus**: DRAFT_REQUIRES_ITEM_LEVEL_REVIEW
+  - **audioStatus**: BROWSER_TTS_OPTIONAL_NO_REFERENCED_AUDIO_REQUIRED
+  - **photoVisualStatus**: contact_sheet_plus_targeted_fullsize_revision; final_fullsize_item_signoff_pending
+  - **semanticAuditRound**: 2026-11-07-deep-lexical-and-grammar-regression
+  - **semanticAuditScope**: Targeted semantic corrections verified against exact photo fact sentences, inference dependencies and learning drills; no audio claim and not a final approval.
+  - **semanticGraphSha256**: 3f3dac66b391dd634e37d57de78662bfbe5e9fc60b5524a89978ef9d16dc9d8b
+  - **visualCrosscheckNote**: 2026-11-06: Compared manually against contact-sheet and relevant full-resolution photo; corrected unsupported scene/title/count claims; photo asset bytes unchanged.

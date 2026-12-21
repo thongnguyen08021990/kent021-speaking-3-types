@@ -1,0 +1,614 @@
+# dp-expand-18-library-shelving — Organising Books in a Public Library
+
+- **Dạng bài:** Describe a photo
+- **Level:** B1 · **Topic:** study-habits · **Status:** draft · **Revision:** 3
+- **Timing (giây):** {'learn': 0, 'practice': 65, 'challenge': 30, 'prep': 45}
+
+![Inside a library, a man puts a book on a tall shelf while a woman stands nearby holding several books; a book trolley is in the foreground.](../photos/dp-expand-18-library-shelving.jpg)
+
+## Alt text
+
+Inside a library, a man puts a book on a tall shelf while a woman stands nearby holding several books; a book trolley is in the foreground.
+
+## Observable facts (theo dữ liệu)
+
+- A man in a dark polo shirt is placing or adjusting a book on a library shelf.
+- A woman in a light sweater is standing nearby and holding several books.
+- A metal trolley containing more books stands in the foreground.
+- Tall wooden bookshelves line the left side of the room.
+- Tables, chairs and more shelves can be seen in the bright background.
+
+## Possible inferences (theo dữ liệu)
+
+- The two people may be sorting returned books or preparing books for readers.
+
+## Prompt
+
+Describe this photograph. Start with the overall scene, then explain visible actions and positions. If you make an inference, signal that it is uncertain.
+
+## Pedagogy (trong catalog)
+
+- **grammarRefs**:
+  - present-continuous
+  - there-is-are
+  - place-prepositions
+- **analysisPrompt**: Identify the overall scene, main people, actions and visible objects; locate details spatially and keep interpretations tentative.
+- **sentenceFrames**:
+  - The picture shows ...
+  - On the left/right, ...
+  - In the foreground, ...
+  - Behind them, ...
+  - They may be ...
+
+## Transfer prompt
+
+Describe another photo set in a library or bookshop, contrasting an action in the foreground with the arrangement of objects behind it.
+
+## Photo teaching (pilotPhotoTeaching)
+
+- **taskId**: dp-expand-18-library-shelving
+- **reviewStatus**: draft
+- **descriptionSequence**:
+  - overall
+  - main_subject
+  - visible_actions
+  - spatial_details
+  - secondary_details
+  - cautious_inference
+- **observableFacts**:
+  - A man in a dark polo shirt is placing or adjusting a book on a library shelf.
+  - A woman in a light sweater is standing nearby and holding several books.
+  - A metal trolley containing more books stands in the foreground.
+  - Tall wooden bookshelves line the left side of the room.
+  - Tables, chairs and more shelves can be seen in the bright background.
+- **possibleInferences**:
+  - The two people may be sorting returned books or preparing books for readers.
+- **guidedQuestions**:
+  - What details tell you that the room is a library rather than a bookshop?
+  - What is the man on the left doing with the books?
+  - What is the woman holding, and where is she standing?
+  - How would you describe the trolley and shelves using foreground and background?
+  - Could you know whether these people are staff or volunteers from the photograph alone?
+- **vocabularyTargets**:
+  - library shelf
+  - book trolley
+  - arrange books
+  - a stack of books
+  - reading area
+- **grammarRefs**:
+  - present-continuous
+  - there-is-are
+  - place-prepositions
+- **referenceDescription**: This photo was taken inside a spacious library. On the left, a man is standing close to a tall wooden bookshelf and placing a book among the others. On the right, a woman is holding several books in her arms. A metal trolley with more books is visible in the foreground. The library has long rows of shelves as well as tables and chairs in the background. The two people may be organising books for visitors, but their exact roles are not clear from the picture.
+- **evidencePolicy**: Visible observations must be image-grounded; use may/might/could for uncertain intentions, relationships and events.
+- **learnerActivities**:
+  - label-observable-facts
+  - sort-observation-vs-inference
+  - organise-description-moves
+  - build-grammatical-sentences
+  - record-first-take
+  - record-second-take
+  - transfer-new-photo
+- **transferPrompt**: Describe another photo set in a library or bookshop, contrasting an action in the foreground with the arrangement of objects behind it.
+- **referencePurpose**: A defensible description sequence is illustrated; learners may describe other accurate details in their own language.
+- **observationVsInferenceDrill**:
+  - **visibleClaims**:
+    - A man in a dark polo shirt is placing or adjusting a book on a library shelf.
+    - A woman in a light sweater is standing nearby and holding several books.
+    - A metal trolley containing more books stands in the foreground.
+    - Tall wooden bookshelves line the left side of the room.
+    - Tables, chairs and more shelves can be seen in the bright background.
+  - **tentativeClaims**:
+    - The two people may be sorting returned books or preparing books for readers.
+  - **feedbackRule**: Avoid assuming private facts such as identities, relationships, motivations or specific events; qualify non-visible claims.
+- **languageFunctions**:
+  - locate-the-scene
+  - identify-main-subject
+  - describe-actions
+  - position-and-details
+  - hedge-inference
+- **descriptionRehearsal**:
+  - [1]
+    - **step**: overview
+    - **prompt**: Name the overall scene using visible evidence.
+  - [2]
+    - **step**: main-action
+    - **prompt**: Identify the people and use appropriate present continuous forms.
+  - [3]
+    - **step**: spatial-detail
+    - **prompt**: Connect two visible details with accurate spatial language.
+  - [4]
+    - **step**: inference
+    - **prompt**: If relevant, offer a cautious interpretation using may or might.
+  - [5]
+    - **step**: independent-take
+    - **prompt**: Give a complete description without reading the reference model.
+- **modelDisclosure**: after-independent-first-attempt-or-recorded-skip
+- **wordCountModel**: 86
+- **deepLanguage**:
+  - **version**: 1.0-draft-image-grounded
+  - **assetId**: dp-expand-18-library-shelving
+  - **learningObjectiveVi**: Từ mô tả quan sát được đến 4–6 câu liên kết; sử dụng ngôn ngữ phù hợp ảnh, không học thuộc bài mẫu.
+  - **observationChecklist**:
+    - [1]
+      - **factRef**: 0
+      - **claim**: A man in a dark polo shirt is placing or adjusting a book on a library shelf.
+      - **status**: visible_observation_from_source
+      - **learnerQuestionVi**: Chỉ vào chi tiết trong ảnh chứng minh phát biểu này.
+    - [2]
+      - **factRef**: 1
+      - **claim**: A woman in a light sweater is standing nearby and holding several books.
+      - **status**: visible_observation_from_source
+      - **learnerQuestionVi**: Chỉ vào chi tiết trong ảnh chứng minh phát biểu này.
+    - [3]
+      - **factRef**: 2
+      - **claim**: A metal trolley containing more books stands in the foreground.
+      - **status**: visible_observation_from_source
+      - **learnerQuestionVi**: Chỉ vào chi tiết trong ảnh chứng minh phát biểu này.
+    - [4]
+      - **factRef**: 3
+      - **claim**: Tall wooden bookshelves line the left side of the room.
+      - **status**: visible_observation_from_source
+      - **learnerQuestionVi**: Chỉ vào chi tiết trong ảnh chứng minh phát biểu này.
+    - [5]
+      - **factRef**: 4
+      - **claim**: Tables, chairs and more shelves can be seen in the bright background.
+      - **status**: visible_observation_from_source
+      - **learnerQuestionVi**: Chỉ vào chi tiết trong ảnh chứng minh phát biểu này.
+  - **cautiousInferenceChecklist**:
+    - [1]
+      - **inferenceRef**: 0
+      - **claim**: The two people may be sorting returned books or preparing books for readers.
+      - **learnerQuestionVi**: Thông tin nào chỉ là suy đoán? Hãy dùng may/might/seem.
+  - **vocabularyAndCollocations**:
+    - [1]
+      - **id**: dp-expand-18-library-shelving:lex:01
+      - **phrase**: place a book on a shelf
+      - **meaningVi**: đặt sách lên giá
+      - **kind**: action_chunk
+      - **evidence**:
+        - **type**: observable
+        - **factIndex**: 0
+        - **exactSourceFact**: A man in a dark polo shirt is placing or adjusting a book on a library shelf.
+        - **semanticReviewNoteVi**: Đã đối chiếu với chi tiết ảnh và nguồn câu; chỉ là cách diễn đạt gợi ý, không khẳng định đây là duy nhất một cách mô tả đúng.
+      - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+      - **claimClass**: visible
+      - **usageInThisImageVi**: Place sth on sth là hành động cất/xếp quyển sách vào đúng vị trí.
+      - **groundedExampleSentence**: A man in a dark polo shirt is placing or adjusting a book on a library shelf.
+      - **activeRecall**:
+        - **promptVi**: Nhìn ảnh, diễn đạt bằng tiếng Anh ý: “đặt sách lên giá”.
+        - **answer**: place a book on a shelf
+        - **acceptableVariationPolicy**: Đáp án gợi ý, không dùng exact-match để bác bỏ cách diễn đạt đúng khác.
+      - **transferPromptVi**: Áp dụng cụm “place a book on a shelf” vào một ảnh khác có bối cảnh phù hợp; nếu không có chi tiết tương ứng, không được tự bịa.
+    - [2]
+      - **id**: dp-expand-18-library-shelving:lex:02
+      - **phrase**: book trolley
+      - **meaningVi**: xe đẩy sách
+      - **kind**: noun_phrase
+      - **evidence**:
+        - **type**: observable
+        - **factIndex**: 2
+        - **exactSourceFact**: A metal trolley containing more books stands in the foreground.
+        - **semanticReviewNoteVi**: Đã đối chiếu với chi tiết ảnh và nguồn câu; chỉ là cách diễn đạt gợi ý, không khẳng định đây là duy nhất một cách mô tả đúng.
+      - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+      - **claimClass**: visible
+      - **usageInThisImageVi**: Trolley là xe chứa sách ở giữa lối đi, không phải xe mua hàng.
+      - **groundedExampleSentence**: A metal trolley containing more books stands in the foreground.
+      - **activeRecall**:
+        - **promptVi**: Nhìn ảnh, diễn đạt bằng tiếng Anh ý: “xe đẩy sách”.
+        - **answer**: book trolley
+        - **acceptableVariationPolicy**: Đáp án gợi ý, không dùng exact-match để bác bỏ cách diễn đạt đúng khác.
+      - **transferPromptVi**: Áp dụng cụm “book trolley” vào một ảnh khác có bối cảnh phù hợp; nếu không có chi tiết tương ứng, không được tự bịa.
+    - [3]
+      - **id**: dp-expand-18-library-shelving:lex:03
+      - **phrase**: organise books
+      - **meaningVi**: sắp xếp sách
+      - **kind**: collocation
+      - **evidence**:
+        - **type**: inference
+        - **factIndex**: 0
+        - **exactSourceFact**: The two people may be sorting returned books or preparing books for readers.
+        - **semanticReviewNoteVi**: Đây là suy đoán về mục đích/quan hệ; phải dùng may/might/seem, không trình bày như quan sát chắc chắn.
+      - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+      - **claimClass**: tentative
+      - **usageInThisImageVi**: Organise mô tả công việc sắp xếp, không chắc theo hệ phân loại nào.
+      - **groundedExampleSentence**: The two people may be sorting returned books or preparing books for readers.
+      - **activeRecall**:
+        - **promptVi**: Nhìn ảnh, diễn đạt bằng tiếng Anh ý: “sắp xếp sách”.
+        - **answer**: organise books
+        - **acceptableVariationPolicy**: Đáp án gợi ý, không dùng exact-match để bác bỏ cách diễn đạt đúng khác.
+      - **transferPromptVi**: Áp dụng cụm “organise books” vào một ảnh khác có bối cảnh phù hợp; nếu không có chi tiết tương ứng, không được tự bịa.
+    - [4]
+      - **id**: dp-expand-18-library-shelving:lex:04
+      - **phrase**: library shelves
+      - **meaningVi**: các giá sách trong thư viện
+      - **kind**: noun_phrase
+      - **evidence**:
+        - **type**: observable
+        - **factIndex**: 3
+        - **exactSourceFact**: Tall wooden bookshelves line the left side of the room.
+        - **semanticReviewNoteVi**: Đã đối chiếu với chi tiết ảnh và nguồn câu; chỉ là cách diễn đạt gợi ý, không khẳng định đây là duy nhất một cách mô tả đúng.
+      - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+      - **claimClass**: visible
+      - **usageInThisImageVi**: Dùng shelves số nhiều cho nhiều giá dài chạy dọc theo phòng.
+      - **groundedExampleSentence**: Tall wooden bookshelves line the left side of the room.
+      - **activeRecall**:
+        - **promptVi**: Nhìn ảnh, diễn đạt bằng tiếng Anh ý: “các giá sách trong thư viện”.
+        - **answer**: library shelves
+        - **acceptableVariationPolicy**: Đáp án gợi ý, không dùng exact-match để bác bỏ cách diễn đạt đúng khác.
+      - **transferPromptVi**: Áp dụng cụm “library shelves” vào một ảnh khác có bối cảnh phù hợp; nếu không có chi tiết tương ứng, không được tự bịa.
+    - [5]
+      - **id**: dp-expand-18-library-shelving:lex:05
+      - **phrase**: carry a stack of books
+      - **meaningVi**: ôm/mang một chồng sách
+      - **kind**: collocation
+      - **evidence**:
+        - **type**: observable
+        - **factIndex**: 1
+        - **exactSourceFact**: A woman in a light sweater is standing nearby and holding several books.
+        - **semanticReviewNoteVi**: Đã đối chiếu với chi tiết ảnh và nguồn câu; chỉ là cách diễn đạt gợi ý, không khẳng định đây là duy nhất một cách mô tả đúng.
+      - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+      - **claimClass**: visible
+      - **usageInThisImageVi**: Carry a stack nêu hành động người ở tiền cảnh đang giữ nhiều sách.
+      - **groundedExampleSentence**: A woman in a light sweater is standing nearby and holding several books.
+      - **activeRecall**:
+        - **promptVi**: Nhìn ảnh, diễn đạt bằng tiếng Anh ý: “ôm/mang một chồng sách”.
+        - **answer**: carry a stack of books
+        - **acceptableVariationPolicy**: Đáp án gợi ý, không dùng exact-match để bác bỏ cách diễn đạt đúng khác.
+      - **transferPromptVi**: Áp dụng cụm “carry a stack of books” vào một ảnh khác có bối cảnh phù hợp; nếu không có chi tiết tương ứng, không được tự bịa.
+  - **grammarInContext**:
+    - [1]
+      - **theoryRef**: present-continuous
+      - **title**: Present Continuous — hoạt động đang diễn ra
+      - **pattern**: S + am/is/are + V-ing
+      - **imageEvidenceRef**:
+        - **type**: observable
+        - **index**: 0
+      - **example**: A man in a dark polo shirt is placing or adjusting a book on a library shelf.
+      - **focusText**: is placing
+      - **useInThisPhotoVi**: Trong “A man in a dark polo shirt is placing or adjusting a book on a library shelf.”, cụm “is placing” gồm is + V-ing, dùng để mô tả hành động đang diễn ra tại thời điểm chụp. Học viên phải giữ cả trợ động từ và động từ V-ing; hình ảnh không cho biết người này thường làm việc đó hay không.
+      - **commonErrorVi**: Sai: thay “is placing” bằng V nguyên mẫu hoặc bỏ is; chủ ngữ và is phải hòa hợp số ít/số nhiều, còn động từ chính giữ dạng V-ing.
+      - **activeRecall**:
+        - **prompt**: A man in a dark polo shirt ____ or adjusting a book on a library shelf.
+        - **answer**: is placing
+        - **explanationVi**: Trong “A man in a dark polo shirt is placing or adjusting a book on a library shelf.”, cụm “is placing” gồm is + V-ing, dùng để mô tả hành động đang diễn ra tại thời điểm chụp. Học viên phải giữ cả trợ động từ và động từ V-ing; hình ảnh không cho biết người này thường làm việc đó hay không.
+      - **transferPromptVi**: Tạo một câu mới theo cấu trúc trên về bối cảnh khác; giữ nguyên ranh giới giữa quan sát và suy đoán.
+    - [2]
+      - **theoryRef**: place-prepositions
+      - **title**: Spatial prepositions — vị trí trong ảnh
+      - **pattern**: in / on / at / beside / behind / near / across + noun phrase
+      - **imageEvidenceRef**:
+        - **type**: observable
+        - **index**: 0
+      - **example**: A man in a dark polo shirt is placing or adjusting a book on a library shelf.
+      - **focusText**: on
+      - **useInThisPhotoVi**: Trong câu “A man in a dark polo shirt is placing or adjusting a book on a library shelf.”, giới từ “on” tạo ra một quan hệ vị trí cụ thể, không phải mô tả trang phục hoặc một trạng từ đứng riêng. Hãy xác định chính xác hai thực thể mà giới từ liên kết trước khi chuyển sang ảnh khác.
+      - **commonErrorVi**: Không dùng nearby như một giới từ trước danh từ; in a shirt/coat chỉ mô tả trang phục, không chứng minh vị trí không gian.
+      - **activeRecall**:
+        - **prompt**: A man in a dark polo shirt is placing or adjusting a book ____ a library shelf.
+        - **answer**: on
+        - **explanationVi**: Trong câu “A man in a dark polo shirt is placing or adjusting a book on a library shelf.”, giới từ “on” tạo ra một quan hệ vị trí cụ thể, không phải mô tả trang phục hoặc một trạng từ đứng riêng. Hãy xác định chính xác hai thực thể mà giới từ liên kết trước khi chuyển sang ảnh khác.
+      - **transferPromptVi**: Tạo một câu mới theo cấu trúc trên về bối cảnh khác; giữ nguyên ranh giới giữa quan sát và suy đoán.
+    - [3]
+      - **theoryRef**: possibility-modals
+      - **title**: Cautious inference — suy đoán có điều kiện
+      - **pattern**: S + may/might/could + base verb
+      - **imageEvidenceRef**:
+        - **type**: inference
+        - **index**: 0
+      - **example**: The two people may be sorting returned books or preparing books for readers.
+      - **focusText**: may
+      - **useInThisPhotoVi**: Trong câu nguồn, may đánh dấu mức độ chắc chắn hạn chế: người học không thể nhìn thấy mục đích thật. Đánh dấu suy đoán về mục đích/quan hệ, không trình bày như sự thật đã nhìn thấy.
+      - **commonErrorVi**: Không dùng "may to + verb" hoặc nói chắc điều không thể nhìn thấy.
+      - **activeRecall**:
+        - **prompt**: The two people ____ be sorting returned books or preparing books for readers.
+        - **answer**: may
+        - **explanationVi**: Trong câu nguồn, may đánh dấu mức độ chắc chắn hạn chế: người học không thể nhìn thấy mục đích thật. Đánh dấu suy đoán về mục đích/quan hệ, không trình bày như sự thật đã nhìn thấy.
+      - **transferPromptVi**: Tạo một câu mới theo cấu trúc trên về bối cảnh khác; giữ nguyên ranh giới giữa quan sát và suy đoán.
+    - [4]
+      - **theoryRef**: there-is-are
+      - **title**: There is/are — liệt kê chi tiết thực sự có trong ảnh
+      - **pattern**: There + is/are + noun phrase (+ place phrase)
+      - **imageEvidenceRef**:
+        - **type**: authored_model_grounded_in_visible_facts
+      - **example**: There are more books and reading tables in the background.
+      - **focusText**: are
+      - **useInThisPhotoVi**: Dùng There is/are để đưa đối tượng mới vào mô tả. Phải chia is/are theo số ít/số nhiều của danh từ ngay phía sau.
+      - **commonErrorVi**: Không viết There have/There has với nghĩa có một vật ở vị trí nào đó.
+      - **activeRecall**:
+        - **prompt**: There ____ more books and reading tables in the background.
+        - **answer**: are
+        - **explanationVi**: Dùng There is/are để đưa đối tượng mới vào mô tả. Phải chia is/are theo số ít/số nhiều của danh từ ngay phía sau.
+      - **transferPromptVi**: Tả một ảnh khác bằng câu There is/are có danh từ và vị trí cụ thể.
+  - **exam30SecondModel**:
+    - **text**: The photo shows two people among tall bookshelves in a library. One man is reaching up to place a book on a shelf. In the foreground, a woman is holding several books near a book trolley. There are more books and reading tables in the background. They seem to be sorting books and placing them back on the shelves.
+    - **wordCount**: 59
+    - **prepSeconds**: 45
+    - **responseSeconds**: 30
+    - **purpose**: one_possible_response_not_single_correct_answer
+    - **modelDisclosure**: after_first_take_or_explicit_skip
+  - **claimSafetyVi**: Không khẳng định hai người là thủ thư hoặc sách thuộc thể loại cụ thể.
+  - **independentSpeakingPlan**:
+    - [1]
+      - **move**: scene
+      - **instructionVi**: Nói 1 câu giới thiệu khung cảnh dựa vào những gì nhìn thấy.
+    - [2]
+      - **move**: main_action
+      - **instructionVi**: Nói 1–2 câu về người/vật và hành động chính bằng hiện tại tiếp diễn.
+    - [3]
+      - **move**: spatial_details
+      - **instructionVi**: Nói 1 câu làm rõ vị trí và một chi tiết phụ.
+    - [4]
+      - **move**: optional_inference
+      - **instructionVi**: Nếu còn thời gian, đưa ra 1 suy đoán dè dặt và không gán ý định chắc chắn.
+  - **retrievalPractice**:
+    - **observableVsInference**:
+      - **visible**: A man in a dark polo shirt is placing or adjusting a book on a library shelf.
+      - **tentative**: The two people may be sorting returned books or preparing books for readers.
+      - **questionVi**: Trong hai phát biểu, phát biểu nào chỉ là suy đoán?
+      - **answer**: tentative
+    - **sequenceAnswer**:
+      - scene
+      - main_action
+      - spatial_details
+      - optional_inference
+    - **rebuildPromptVi**: Nhìn lại ảnh 10 giây, sau đó nói mà không đọc bài mẫu.
+  - **transfer**:
+    - **taskVi**: Describe another photo set in a library or bookshop, contrasting an action in the foreground with the arrangement of objects behind it.
+    - **successCriteriaVi**:
+      - Mô tả đúng chi tiết nhìn thấy
+      - Dùng ít nhất một hành động V-ing
+      - Dùng một cụm chỉ vị trí
+      - Không biến suy đoán thành sự thật
+  - **review**:
+    - **semanticTextStatus**: DRAFT_REQUIRES_ITEM_LEVEL_REVIEW
+    - **audioStatus**: BROWSER_TTS_OPTIONAL_NO_REFERENCED_AUDIO_REQUIRED
+    - **photoVisualStatus**: contact_sheet_plus_targeted_fullsize_revision; final_fullsize_item_signoff_pending
+    - **semanticAuditRound**: photo-image-corpus-2026-11-06-evidence-and-grammar-fix
+    - **semanticAuditScope**: 33 images contact-sheet visual cross-check; targeted full-size review for ambiguous claims; authored language anchors reviewed; not a claim of finished independent approval
+    - **semanticGraphSha256**: 6581dacc9537cca5c2dd847ef28f410997125752fcaf5353a725870c454a9904
+- **taskRevision**: 3
+
+## Deep teaching V56
+
+- **version**: 1.0-draft-image-grounded
+- **assetId**: dp-expand-18-library-shelving
+- **learningObjectiveVi**: Từ mô tả quan sát được đến 4–6 câu liên kết; sử dụng ngôn ngữ phù hợp ảnh, không học thuộc bài mẫu.
+- **observationChecklist**:
+  - [1]
+    - **factRef**: 0
+    - **claim**: A man in a dark polo shirt is placing or adjusting a book on a library shelf.
+    - **status**: visible_observation_from_source
+    - **learnerQuestionVi**: Chỉ vào chi tiết trong ảnh chứng minh phát biểu này.
+  - [2]
+    - **factRef**: 1
+    - **claim**: A woman in a light sweater is standing nearby and holding several books.
+    - **status**: visible_observation_from_source
+    - **learnerQuestionVi**: Chỉ vào chi tiết trong ảnh chứng minh phát biểu này.
+  - [3]
+    - **factRef**: 2
+    - **claim**: A metal trolley containing more books stands in the foreground.
+    - **status**: visible_observation_from_source
+    - **learnerQuestionVi**: Chỉ vào chi tiết trong ảnh chứng minh phát biểu này.
+  - [4]
+    - **factRef**: 3
+    - **claim**: Tall wooden bookshelves line the left side of the room.
+    - **status**: visible_observation_from_source
+    - **learnerQuestionVi**: Chỉ vào chi tiết trong ảnh chứng minh phát biểu này.
+  - [5]
+    - **factRef**: 4
+    - **claim**: Tables, chairs and more shelves can be seen in the bright background.
+    - **status**: visible_observation_from_source
+    - **learnerQuestionVi**: Chỉ vào chi tiết trong ảnh chứng minh phát biểu này.
+- **cautiousInferenceChecklist**:
+  - [1]
+    - **inferenceRef**: 0
+    - **claim**: The two people may be sorting returned books or preparing books for readers.
+    - **learnerQuestionVi**: Thông tin nào chỉ là suy đoán? Hãy dùng may/might/seem.
+- **vocabularyAndCollocations**:
+  - [1]
+    - **id**: dp-expand-18-library-shelving:lex:01
+    - **phrase**: place a book on a shelf
+    - **meaningVi**: đặt sách lên giá
+    - **kind**: action_chunk
+    - **evidence**:
+      - **type**: observable
+      - **factIndex**: 0
+      - **exactSourceFact**: A man in a dark polo shirt is placing or adjusting a book on a library shelf.
+      - **semanticReviewNoteVi**: Đã đối chiếu với chi tiết ảnh và nguồn câu; chỉ là cách diễn đạt gợi ý, không khẳng định đây là duy nhất một cách mô tả đúng.
+    - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+    - **claimClass**: visible
+    - **usageInThisImageVi**: Place sth on sth là hành động cất/xếp quyển sách vào đúng vị trí.
+    - **groundedExampleSentence**: A man in a dark polo shirt is placing or adjusting a book on a library shelf.
+    - **activeRecall**:
+      - **promptVi**: Nhìn ảnh, diễn đạt bằng tiếng Anh ý: “đặt sách lên giá”.
+      - **answer**: place a book on a shelf
+      - **acceptableVariationPolicy**: Đáp án gợi ý, không dùng exact-match để bác bỏ cách diễn đạt đúng khác.
+    - **transferPromptVi**: Áp dụng cụm “place a book on a shelf” vào một ảnh khác có bối cảnh phù hợp; nếu không có chi tiết tương ứng, không được tự bịa.
+  - [2]
+    - **id**: dp-expand-18-library-shelving:lex:02
+    - **phrase**: book trolley
+    - **meaningVi**: xe đẩy sách
+    - **kind**: noun_phrase
+    - **evidence**:
+      - **type**: observable
+      - **factIndex**: 2
+      - **exactSourceFact**: A metal trolley containing more books stands in the foreground.
+      - **semanticReviewNoteVi**: Đã đối chiếu với chi tiết ảnh và nguồn câu; chỉ là cách diễn đạt gợi ý, không khẳng định đây là duy nhất một cách mô tả đúng.
+    - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+    - **claimClass**: visible
+    - **usageInThisImageVi**: Trolley là xe chứa sách ở giữa lối đi, không phải xe mua hàng.
+    - **groundedExampleSentence**: A metal trolley containing more books stands in the foreground.
+    - **activeRecall**:
+      - **promptVi**: Nhìn ảnh, diễn đạt bằng tiếng Anh ý: “xe đẩy sách”.
+      - **answer**: book trolley
+      - **acceptableVariationPolicy**: Đáp án gợi ý, không dùng exact-match để bác bỏ cách diễn đạt đúng khác.
+    - **transferPromptVi**: Áp dụng cụm “book trolley” vào một ảnh khác có bối cảnh phù hợp; nếu không có chi tiết tương ứng, không được tự bịa.
+  - [3]
+    - **id**: dp-expand-18-library-shelving:lex:03
+    - **phrase**: organise books
+    - **meaningVi**: sắp xếp sách
+    - **kind**: collocation
+    - **evidence**:
+      - **type**: inference
+      - **factIndex**: 0
+      - **exactSourceFact**: The two people may be sorting returned books or preparing books for readers.
+      - **semanticReviewNoteVi**: Đây là suy đoán về mục đích/quan hệ; phải dùng may/might/seem, không trình bày như quan sát chắc chắn.
+    - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+    - **claimClass**: tentative
+    - **usageInThisImageVi**: Organise mô tả công việc sắp xếp, không chắc theo hệ phân loại nào.
+    - **groundedExampleSentence**: The two people may be sorting returned books or preparing books for readers.
+    - **activeRecall**:
+      - **promptVi**: Nhìn ảnh, diễn đạt bằng tiếng Anh ý: “sắp xếp sách”.
+      - **answer**: organise books
+      - **acceptableVariationPolicy**: Đáp án gợi ý, không dùng exact-match để bác bỏ cách diễn đạt đúng khác.
+    - **transferPromptVi**: Áp dụng cụm “organise books” vào một ảnh khác có bối cảnh phù hợp; nếu không có chi tiết tương ứng, không được tự bịa.
+  - [4]
+    - **id**: dp-expand-18-library-shelving:lex:04
+    - **phrase**: library shelves
+    - **meaningVi**: các giá sách trong thư viện
+    - **kind**: noun_phrase
+    - **evidence**:
+      - **type**: observable
+      - **factIndex**: 3
+      - **exactSourceFact**: Tall wooden bookshelves line the left side of the room.
+      - **semanticReviewNoteVi**: Đã đối chiếu với chi tiết ảnh và nguồn câu; chỉ là cách diễn đạt gợi ý, không khẳng định đây là duy nhất một cách mô tả đúng.
+    - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+    - **claimClass**: visible
+    - **usageInThisImageVi**: Dùng shelves số nhiều cho nhiều giá dài chạy dọc theo phòng.
+    - **groundedExampleSentence**: Tall wooden bookshelves line the left side of the room.
+    - **activeRecall**:
+      - **promptVi**: Nhìn ảnh, diễn đạt bằng tiếng Anh ý: “các giá sách trong thư viện”.
+      - **answer**: library shelves
+      - **acceptableVariationPolicy**: Đáp án gợi ý, không dùng exact-match để bác bỏ cách diễn đạt đúng khác.
+    - **transferPromptVi**: Áp dụng cụm “library shelves” vào một ảnh khác có bối cảnh phù hợp; nếu không có chi tiết tương ứng, không được tự bịa.
+  - [5]
+    - **id**: dp-expand-18-library-shelving:lex:05
+    - **phrase**: carry a stack of books
+    - **meaningVi**: ôm/mang một chồng sách
+    - **kind**: collocation
+    - **evidence**:
+      - **type**: observable
+      - **factIndex**: 1
+      - **exactSourceFact**: A woman in a light sweater is standing nearby and holding several books.
+      - **semanticReviewNoteVi**: Đã đối chiếu với chi tiết ảnh và nguồn câu; chỉ là cách diễn đạt gợi ý, không khẳng định đây là duy nhất một cách mô tả đúng.
+    - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+    - **claimClass**: visible
+    - **usageInThisImageVi**: Carry a stack nêu hành động người ở tiền cảnh đang giữ nhiều sách.
+    - **groundedExampleSentence**: A woman in a light sweater is standing nearby and holding several books.
+    - **activeRecall**:
+      - **promptVi**: Nhìn ảnh, diễn đạt bằng tiếng Anh ý: “ôm/mang một chồng sách”.
+      - **answer**: carry a stack of books
+      - **acceptableVariationPolicy**: Đáp án gợi ý, không dùng exact-match để bác bỏ cách diễn đạt đúng khác.
+    - **transferPromptVi**: Áp dụng cụm “carry a stack of books” vào một ảnh khác có bối cảnh phù hợp; nếu không có chi tiết tương ứng, không được tự bịa.
+- **grammarInContext**:
+  - [1]
+    - **theoryRef**: present-continuous
+    - **title**: Present Continuous — hoạt động đang diễn ra
+    - **pattern**: S + am/is/are + V-ing
+    - **imageEvidenceRef**:
+      - **type**: observable
+      - **index**: 0
+    - **example**: A man in a dark polo shirt is placing or adjusting a book on a library shelf.
+    - **focusText**: is placing
+    - **useInThisPhotoVi**: Trong “A man in a dark polo shirt is placing or adjusting a book on a library shelf.”, cụm “is placing” gồm is + V-ing, dùng để mô tả hành động đang diễn ra tại thời điểm chụp. Học viên phải giữ cả trợ động từ và động từ V-ing; hình ảnh không cho biết người này thường làm việc đó hay không.
+    - **commonErrorVi**: Sai: thay “is placing” bằng V nguyên mẫu hoặc bỏ is; chủ ngữ và is phải hòa hợp số ít/số nhiều, còn động từ chính giữ dạng V-ing.
+    - **activeRecall**:
+      - **prompt**: A man in a dark polo shirt ____ or adjusting a book on a library shelf.
+      - **answer**: is placing
+      - **explanationVi**: Trong “A man in a dark polo shirt is placing or adjusting a book on a library shelf.”, cụm “is placing” gồm is + V-ing, dùng để mô tả hành động đang diễn ra tại thời điểm chụp. Học viên phải giữ cả trợ động từ và động từ V-ing; hình ảnh không cho biết người này thường làm việc đó hay không.
+    - **transferPromptVi**: Tạo một câu mới theo cấu trúc trên về bối cảnh khác; giữ nguyên ranh giới giữa quan sát và suy đoán.
+  - [2]
+    - **theoryRef**: place-prepositions
+    - **title**: Spatial prepositions — vị trí trong ảnh
+    - **pattern**: in / on / at / beside / behind / near / across + noun phrase
+    - **imageEvidenceRef**:
+      - **type**: observable
+      - **index**: 0
+    - **example**: A man in a dark polo shirt is placing or adjusting a book on a library shelf.
+    - **focusText**: on
+    - **useInThisPhotoVi**: Trong câu “A man in a dark polo shirt is placing or adjusting a book on a library shelf.”, giới từ “on” tạo ra một quan hệ vị trí cụ thể, không phải mô tả trang phục hoặc một trạng từ đứng riêng. Hãy xác định chính xác hai thực thể mà giới từ liên kết trước khi chuyển sang ảnh khác.
+    - **commonErrorVi**: Không dùng nearby như một giới từ trước danh từ; in a shirt/coat chỉ mô tả trang phục, không chứng minh vị trí không gian.
+    - **activeRecall**:
+      - **prompt**: A man in a dark polo shirt is placing or adjusting a book ____ a library shelf.
+      - **answer**: on
+      - **explanationVi**: Trong câu “A man in a dark polo shirt is placing or adjusting a book on a library shelf.”, giới từ “on” tạo ra một quan hệ vị trí cụ thể, không phải mô tả trang phục hoặc một trạng từ đứng riêng. Hãy xác định chính xác hai thực thể mà giới từ liên kết trước khi chuyển sang ảnh khác.
+    - **transferPromptVi**: Tạo một câu mới theo cấu trúc trên về bối cảnh khác; giữ nguyên ranh giới giữa quan sát và suy đoán.
+  - [3]
+    - **theoryRef**: possibility-modals
+    - **title**: Cautious inference — suy đoán có điều kiện
+    - **pattern**: S + may/might/could + base verb
+    - **imageEvidenceRef**:
+      - **type**: inference
+      - **index**: 0
+    - **example**: The two people may be sorting returned books or preparing books for readers.
+    - **focusText**: may
+    - **useInThisPhotoVi**: Trong câu nguồn, may đánh dấu mức độ chắc chắn hạn chế: người học không thể nhìn thấy mục đích thật. Đánh dấu suy đoán về mục đích/quan hệ, không trình bày như sự thật đã nhìn thấy.
+    - **commonErrorVi**: Không dùng "may to + verb" hoặc nói chắc điều không thể nhìn thấy.
+    - **activeRecall**:
+      - **prompt**: The two people ____ be sorting returned books or preparing books for readers.
+      - **answer**: may
+      - **explanationVi**: Trong câu nguồn, may đánh dấu mức độ chắc chắn hạn chế: người học không thể nhìn thấy mục đích thật. Đánh dấu suy đoán về mục đích/quan hệ, không trình bày như sự thật đã nhìn thấy.
+    - **transferPromptVi**: Tạo một câu mới theo cấu trúc trên về bối cảnh khác; giữ nguyên ranh giới giữa quan sát và suy đoán.
+  - [4]
+    - **theoryRef**: there-is-are
+    - **title**: There is/are — liệt kê chi tiết thực sự có trong ảnh
+    - **pattern**: There + is/are + noun phrase (+ place phrase)
+    - **imageEvidenceRef**:
+      - **type**: authored_model_grounded_in_visible_facts
+    - **example**: There are more books and reading tables in the background.
+    - **focusText**: are
+    - **useInThisPhotoVi**: Dùng There is/are để đưa đối tượng mới vào mô tả. Phải chia is/are theo số ít/số nhiều của danh từ ngay phía sau.
+    - **commonErrorVi**: Không viết There have/There has với nghĩa có một vật ở vị trí nào đó.
+    - **activeRecall**:
+      - **prompt**: There ____ more books and reading tables in the background.
+      - **answer**: are
+      - **explanationVi**: Dùng There is/are để đưa đối tượng mới vào mô tả. Phải chia is/are theo số ít/số nhiều của danh từ ngay phía sau.
+    - **transferPromptVi**: Tả một ảnh khác bằng câu There is/are có danh từ và vị trí cụ thể.
+- **exam30SecondModel**:
+  - **text**: The photo shows two people among tall bookshelves in a library. One man is reaching up to place a book on a shelf. In the foreground, a woman is holding several books near a book trolley. There are more books and reading tables in the background. They seem to be sorting books and placing them back on the shelves.
+  - **wordCount**: 59
+  - **prepSeconds**: 45
+  - **responseSeconds**: 30
+  - **purpose**: one_possible_response_not_single_correct_answer
+  - **modelDisclosure**: after_first_take_or_explicit_skip
+- **claimSafetyVi**: Không khẳng định hai người là thủ thư hoặc sách thuộc thể loại cụ thể.
+- **independentSpeakingPlan**:
+  - [1]
+    - **move**: scene
+    - **instructionVi**: Nói 1 câu giới thiệu khung cảnh dựa vào những gì nhìn thấy.
+  - [2]
+    - **move**: main_action
+    - **instructionVi**: Nói 1–2 câu về người/vật và hành động chính bằng hiện tại tiếp diễn.
+  - [3]
+    - **move**: spatial_details
+    - **instructionVi**: Nói 1 câu làm rõ vị trí và một chi tiết phụ.
+  - [4]
+    - **move**: optional_inference
+    - **instructionVi**: Nếu còn thời gian, đưa ra 1 suy đoán dè dặt và không gán ý định chắc chắn.
+- **retrievalPractice**:
+  - **observableVsInference**:
+    - **visible**: A man in a dark polo shirt is placing or adjusting a book on a library shelf.
+    - **tentative**: The two people may be sorting returned books or preparing books for readers.
+    - **questionVi**: Trong hai phát biểu, phát biểu nào chỉ là suy đoán?
+    - **answer**: tentative
+  - **sequenceAnswer**:
+    - scene
+    - main_action
+    - spatial_details
+    - optional_inference
+  - **rebuildPromptVi**: Nhìn lại ảnh 10 giây, sau đó nói mà không đọc bài mẫu.
+- **transfer**:
+  - **taskVi**: Describe another photo set in a library or bookshop, contrasting an action in the foreground with the arrangement of objects behind it.
+  - **successCriteriaVi**:
+    - Mô tả đúng chi tiết nhìn thấy
+    - Dùng ít nhất một hành động V-ing
+    - Dùng một cụm chỉ vị trí
+    - Không biến suy đoán thành sự thật
+- **review**:
+  - **semanticTextStatus**: DRAFT_REQUIRES_ITEM_LEVEL_REVIEW
+  - **audioStatus**: BROWSER_TTS_OPTIONAL_NO_REFERENCED_AUDIO_REQUIRED
+  - **photoVisualStatus**: contact_sheet_plus_targeted_fullsize_revision; final_fullsize_item_signoff_pending
+  - **semanticAuditRound**: photo-image-corpus-2026-11-06-evidence-and-grammar-fix
+  - **semanticAuditScope**: 33 images contact-sheet visual cross-check; targeted full-size review for ambiguous claims; authored language anchors reviewed; not a claim of finished independent approval
+  - **semanticGraphSha256**: 6581dacc9537cca5c2dd847ef28f410997125752fcaf5353a725870c454a9904

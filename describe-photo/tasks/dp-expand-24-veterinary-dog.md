@@ -1,0 +1,614 @@
+# dp-expand-24-veterinary-dog — Examining a Dog at a Veterinary Clinic
+
+- **Dạng bài:** Describe a photo
+- **Level:** A2 · **Topic:** doctor-visits · **Status:** draft · **Revision:** 3
+- **Timing (giây):** {'learn': 0, 'practice': 65, 'challenge': 30, 'prep': 45}
+
+![A veterinarian uses a stethoscope to examine a golden dog on a metal table while another man stands beside it.](../photos/dp-expand-24-veterinary-dog.jpg)
+
+## Alt text
+
+A veterinarian uses a stethoscope to examine a golden dog on a metal table while another man stands beside it.
+
+## Observable facts (theo dữ liệu)
+
+- A large golden-coloured dog is sitting on a metal examination table.
+- A woman in a white coat is holding a stethoscope against the dog.
+- A man in a green shirt is standing beside the dog and touching its back.
+- The dog has its mouth open and its tongue out.
+- The room has white cabinets and medical equipment on the wall.
+
+## Possible inferences (theo dữ liệu)
+
+- The dog may be receiving a routine health check.
+
+## Prompt
+
+Describe this photograph. Start with the overall scene, then explain visible actions and positions. If you make an inference, signal that it is uncertain.
+
+## Pedagogy (trong catalog)
+
+- **grammarRefs**:
+  - present-continuous
+  - there-is-are
+  - place-prepositions
+- **analysisPrompt**: Identify the overall scene, main people, visible actions, relative positions and supporting objects. Treat any intention or future event as a cautious inference.
+- **sentenceFrames**:
+  - The photograph shows ...
+  - In the foreground, ...
+  - On the left/right, ...
+  - Behind the main subject, ...
+  - They may be ...
+
+## Transfer prompt
+
+Describe another photo of a person looking after an animal, describing the action and the care equipment without assuming a medical diagnosis.
+
+## Photo teaching (pilotPhotoTeaching)
+
+- **taskId**: dp-expand-24-veterinary-dog
+- **reviewStatus**: draft
+- **descriptionSequence**:
+  - overall
+  - main_subject
+  - visible_actions
+  - spatial_details
+  - secondary_details
+  - cautious_inference
+- **observableFacts**:
+  - A large golden-coloured dog is sitting on a metal examination table.
+  - A woman in a white coat is holding a stethoscope against the dog.
+  - A man in a green shirt is standing beside the dog and touching its back.
+  - The dog has its mouth open and its tongue out.
+  - The room has white cabinets and medical equipment on the wall.
+- **possibleInferences**:
+  - The dog may be receiving a routine health check.
+- **guidedQuestions**:
+  - Which animal can you see, and where is it sitting?
+  - What instrument is the woman holding against the animal?
+  - Where is the man standing?
+  - What can you see in the background that suggests a clinic?
+  - Why might the dog be here, and is the reason visible?
+- **vocabularyTargets**:
+  - veterinary clinic
+  - examination table
+  - use a stethoscope
+  - a pet owner
+  - health check
+- **grammarRefs**:
+  - present-continuous
+  - there-is-are
+  - place-prepositions
+- **referenceDescription**: The photo shows a dog being examined in a bright veterinary clinic. A large golden-coloured dog is sitting on a metal table. A woman in a white coat is using a stethoscope, and a man in a green shirt is standing next to the dog with one hand on its back. The dog has its mouth open and its tongue out. There are white cabinets and medical tools in the background. The dog may be having a routine check-up, but we cannot tell the exact reason for the visit.
+- **evidencePolicy**: Only describe what can be seen as certain; qualify unobservable relationships, intentions, events and outcomes with may/might/could.
+- **learnerActivities**:
+  - label-observable-facts
+  - sort-observation-vs-inference
+  - organise-description-moves
+  - build-grammatical-sentences
+  - record-first-take
+  - record-second-take
+  - transfer-new-photo
+- **transferPrompt**: Describe another photo of a person looking after an animal, describing the action and the care equipment without assuming a medical diagnosis.
+- **referencePurpose**: This is one evidence-grounded route; students may use different accurate observations and natural wording.
+- **observationVsInferenceDrill**:
+  - **visibleClaims**:
+    - A large golden-coloured dog is sitting on a metal examination table.
+    - A woman in a white coat is holding a stethoscope against the dog.
+    - A man in a green shirt is standing beside the dog and touching its back.
+    - The dog has its mouth open and its tongue out.
+    - The room has white cabinets and medical equipment on the wall.
+  - **tentativeClaims**:
+    - The dog may be receiving a routine health check.
+  - **feedbackRule**: Descriptions must match the visible image. Avoid inferring private facts, identities, relationships, diagnoses or unshown events.
+- **languageFunctions**:
+  - locate-the-scene
+  - identify-main-subject
+  - describe-actions
+  - position-and-details
+  - hedge-inference
+- **descriptionRehearsal**:
+  - [1]
+    - **step**: overview
+    - **prompt**: Summarise the setting with one image-grounded sentence.
+  - [2]
+    - **step**: main-action
+    - **prompt**: Identify the main subject and form a present-continuous sentence.
+  - [3]
+    - **step**: spatial-detail
+    - **prompt**: Connect two visible details using accurate position phrases.
+  - [4]
+    - **step**: inference
+    - **prompt**: Add an optional cautious possibility with may or might.
+  - [5]
+    - **step**: independent-take
+    - **prompt**: Describe the picture without reading the reference answer.
+- **modelDisclosure**: after-independent-first-attempt-or-recorded-skip
+- **wordCountModel**: 89
+- **deepLanguage**:
+  - **version**: 1.0-draft-image-grounded
+  - **assetId**: dp-expand-24-veterinary-dog
+  - **learningObjectiveVi**: Từ mô tả quan sát được đến 4–6 câu liên kết; sử dụng ngôn ngữ phù hợp ảnh, không học thuộc bài mẫu.
+  - **observationChecklist**:
+    - [1]
+      - **factRef**: 0
+      - **claim**: A large golden-coloured dog is sitting on a metal examination table.
+      - **status**: visible_observation_from_source
+      - **learnerQuestionVi**: Chỉ vào chi tiết trong ảnh chứng minh phát biểu này.
+    - [2]
+      - **factRef**: 1
+      - **claim**: A woman in a white coat is holding a stethoscope against the dog.
+      - **status**: visible_observation_from_source
+      - **learnerQuestionVi**: Chỉ vào chi tiết trong ảnh chứng minh phát biểu này.
+    - [3]
+      - **factRef**: 2
+      - **claim**: A man in a green shirt is standing beside the dog and touching its back.
+      - **status**: visible_observation_from_source
+      - **learnerQuestionVi**: Chỉ vào chi tiết trong ảnh chứng minh phát biểu này.
+    - [4]
+      - **factRef**: 3
+      - **claim**: The dog has its mouth open and its tongue out.
+      - **status**: visible_observation_from_source
+      - **learnerQuestionVi**: Chỉ vào chi tiết trong ảnh chứng minh phát biểu này.
+    - [5]
+      - **factRef**: 4
+      - **claim**: The room has white cabinets and medical equipment on the wall.
+      - **status**: visible_observation_from_source
+      - **learnerQuestionVi**: Chỉ vào chi tiết trong ảnh chứng minh phát biểu này.
+  - **cautiousInferenceChecklist**:
+    - [1]
+      - **inferenceRef**: 0
+      - **claim**: The dog may be receiving a routine health check.
+      - **learnerQuestionVi**: Thông tin nào chỉ là suy đoán? Hãy dùng may/might/seem.
+  - **vocabularyAndCollocations**:
+    - [1]
+      - **id**: dp-expand-24-veterinary-dog:lex:01
+      - **phrase**: veterinary clinic
+      - **meaningVi**: phòng khám thú y
+      - **kind**: noun_phrase
+      - **evidence**:
+        - **type**: observable
+        - **factIndex**: 4
+        - **exactSourceFact**: The room has white cabinets and medical equipment on the wall.
+        - **semanticReviewNoteVi**: Đã đối chiếu với chi tiết ảnh và nguồn câu; chỉ là cách diễn đạt gợi ý, không khẳng định đây là duy nhất một cách mô tả đúng.
+      - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+      - **claimClass**: visible
+      - **usageInThisImageVi**: Veterinary dùng cho chăm sóc động vật, khác với hospital cho người.
+      - **groundedExampleSentence**: The room has white cabinets and medical equipment on the wall.
+      - **activeRecall**:
+        - **promptVi**: Nhìn ảnh, diễn đạt bằng tiếng Anh ý: “phòng khám thú y”.
+        - **answer**: veterinary clinic
+        - **acceptableVariationPolicy**: Đáp án gợi ý, không dùng exact-match để bác bỏ cách diễn đạt đúng khác.
+      - **transferPromptVi**: Áp dụng cụm “veterinary clinic” vào một ảnh khác có bối cảnh phù hợp; nếu không có chi tiết tương ứng, không được tự bịa.
+    - [2]
+      - **id**: dp-expand-24-veterinary-dog:lex:02
+      - **phrase**: examination table
+      - **meaningVi**: bàn khám
+      - **kind**: noun_phrase
+      - **evidence**:
+        - **type**: observable
+        - **factIndex**: 0
+        - **exactSourceFact**: A large golden-coloured dog is sitting on a metal examination table.
+        - **semanticReviewNoteVi**: Đã đối chiếu với chi tiết ảnh và nguồn câu; chỉ là cách diễn đạt gợi ý, không khẳng định đây là duy nhất một cách mô tả đúng.
+      - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+      - **claimClass**: visible
+      - **usageInThisImageVi**: Bàn kim loại là nơi con chó đang ngồi để được khám.
+      - **groundedExampleSentence**: A large golden-coloured dog is sitting on a metal examination table.
+      - **activeRecall**:
+        - **promptVi**: Nhìn ảnh, diễn đạt bằng tiếng Anh ý: “bàn khám”.
+        - **answer**: examination table
+        - **acceptableVariationPolicy**: Đáp án gợi ý, không dùng exact-match để bác bỏ cách diễn đạt đúng khác.
+      - **transferPromptVi**: Áp dụng cụm “examination table” vào một ảnh khác có bối cảnh phù hợp; nếu không có chi tiết tương ứng, không được tự bịa.
+    - [3]
+      - **id**: dp-expand-24-veterinary-dog:lex:03
+      - **phrase**: use a stethoscope
+      - **meaningVi**: sử dụng ống nghe
+      - **kind**: collocation
+      - **evidence**:
+        - **type**: observable
+        - **factIndex**: 1
+        - **exactSourceFact**: A woman in a white coat is holding a stethoscope against the dog.
+        - **semanticReviewNoteVi**: Đã đối chiếu với chi tiết ảnh và nguồn câu; chỉ là cách diễn đạt gợi ý, không khẳng định đây là duy nhất một cách mô tả đúng.
+      - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+      - **claimClass**: visible
+      - **usageInThisImageVi**: Stethoscope là dụng cụ người khám đặt trên thân chó.
+      - **groundedExampleSentence**: A woman in a white coat is holding a stethoscope against the dog.
+      - **activeRecall**:
+        - **promptVi**: Nhìn ảnh, diễn đạt bằng tiếng Anh ý: “sử dụng ống nghe”.
+        - **answer**: use a stethoscope
+        - **acceptableVariationPolicy**: Đáp án gợi ý, không dùng exact-match để bác bỏ cách diễn đạt đúng khác.
+      - **transferPromptVi**: Áp dụng cụm “use a stethoscope” vào một ảnh khác có bối cảnh phù hợp; nếu không có chi tiết tương ứng, không được tự bịa.
+    - [4]
+      - **id**: dp-expand-24-veterinary-dog:lex:04
+      - **phrase**: stand beside the dog
+      - **meaningVi**: đứng cạnh con chó
+      - **kind**: action_chunk
+      - **evidence**:
+        - **type**: observable
+        - **factIndex**: 2
+        - **exactSourceFact**: A man in a green shirt is standing beside the dog and touching its back.
+        - **semanticReviewNoteVi**: Đã đối chiếu với chi tiết ảnh và nguồn câu; chỉ là cách diễn đạt gợi ý, không khẳng định đây là duy nhất một cách mô tả đúng.
+      - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+      - **claimClass**: visible
+      - **usageInThisImageVi**: Diễn đạt đúng vị trí người đàn ông, không tự khẳng định đó là chủ nuôi.
+      - **groundedExampleSentence**: A man in a green shirt is standing beside the dog and touching its back.
+      - **activeRecall**:
+        - **promptVi**: Nhìn ảnh, diễn đạt bằng tiếng Anh ý: “đứng cạnh con chó”.
+        - **answer**: stand beside the dog
+        - **acceptableVariationPolicy**: Đáp án gợi ý, không dùng exact-match để bác bỏ cách diễn đạt đúng khác.
+      - **transferPromptVi**: Áp dụng cụm “stand beside the dog” vào một ảnh khác có bối cảnh phù hợp; nếu không có chi tiết tương ứng, không được tự bịa.
+    - [5]
+      - **id**: dp-expand-24-veterinary-dog:lex:05
+      - **phrase**: routine health check
+      - **meaningVi**: khám sức khỏe định kỳ
+      - **kind**: collocation
+      - **evidence**:
+        - **type**: inference
+        - **factIndex**: 0
+        - **exactSourceFact**: The dog may be receiving a routine health check.
+        - **semanticReviewNoteVi**: Đây là suy đoán về mục đích/quan hệ; phải dùng may/might/seem, không trình bày như quan sát chắc chắn.
+      - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+      - **claimClass**: tentative
+      - **usageInThisImageVi**: Routine là diễn giải suy đoán; dùng may be having a routine check.
+      - **groundedExampleSentence**: The dog may be receiving a routine health check.
+      - **activeRecall**:
+        - **promptVi**: Nhìn ảnh, diễn đạt bằng tiếng Anh ý: “khám sức khỏe định kỳ”.
+        - **answer**: routine health check
+        - **acceptableVariationPolicy**: Đáp án gợi ý, không dùng exact-match để bác bỏ cách diễn đạt đúng khác.
+      - **transferPromptVi**: Áp dụng cụm “routine health check” vào một ảnh khác có bối cảnh phù hợp; nếu không có chi tiết tương ứng, không được tự bịa.
+  - **grammarInContext**:
+    - [1]
+      - **theoryRef**: present-continuous
+      - **title**: Present Continuous — hoạt động đang diễn ra
+      - **pattern**: S + am/is/are + V-ing
+      - **imageEvidenceRef**:
+        - **type**: observable
+        - **index**: 0
+      - **example**: A large golden-coloured dog is sitting on a metal examination table.
+      - **focusText**: is sitting
+      - **useInThisPhotoVi**: Trong “A large golden-coloured dog is sitting on a metal examination table.”, cụm “is sitting” gồm is + V-ing, dùng để mô tả hành động đang diễn ra tại thời điểm chụp. Học viên phải giữ cả trợ động từ và động từ V-ing; hình ảnh không cho biết người này thường làm việc đó hay không.
+      - **commonErrorVi**: Sai: thay “is sitting” bằng V nguyên mẫu hoặc bỏ is; chủ ngữ và is phải hòa hợp số ít/số nhiều, còn động từ chính giữ dạng V-ing.
+      - **activeRecall**:
+        - **prompt**: A large golden-coloured dog ____ on a metal examination table.
+        - **answer**: is sitting
+        - **explanationVi**: Trong “A large golden-coloured dog is sitting on a metal examination table.”, cụm “is sitting” gồm is + V-ing, dùng để mô tả hành động đang diễn ra tại thời điểm chụp. Học viên phải giữ cả trợ động từ và động từ V-ing; hình ảnh không cho biết người này thường làm việc đó hay không.
+      - **transferPromptVi**: Tạo một câu mới theo cấu trúc trên về bối cảnh khác; giữ nguyên ranh giới giữa quan sát và suy đoán.
+    - [2]
+      - **theoryRef**: place-prepositions
+      - **title**: Spatial prepositions — vị trí trong ảnh
+      - **pattern**: in / on / at / beside / behind / near / across + noun phrase
+      - **imageEvidenceRef**:
+        - **type**: observable
+        - **index**: 2
+      - **example**: A man in a green shirt is standing beside the dog and touching its back.
+      - **focusText**: beside
+      - **useInThisPhotoVi**: Trong câu “A man in a green shirt is standing beside the dog and touching its back.”, giới từ “beside” tạo ra một quan hệ vị trí cụ thể, không phải mô tả trang phục hoặc một trạng từ đứng riêng. Hãy xác định chính xác hai thực thể mà giới từ liên kết trước khi chuyển sang ảnh khác.
+      - **commonErrorVi**: Không dùng nearby như một giới từ trước danh từ; in a shirt/coat chỉ mô tả trang phục, không chứng minh vị trí không gian.
+      - **activeRecall**:
+        - **prompt**: A man in a green shirt is standing ____ the dog and touching its back.
+        - **answer**: beside
+        - **explanationVi**: Trong câu “A man in a green shirt is standing beside the dog and touching its back.”, giới từ “beside” tạo ra một quan hệ vị trí cụ thể, không phải mô tả trang phục hoặc một trạng từ đứng riêng. Hãy xác định chính xác hai thực thể mà giới từ liên kết trước khi chuyển sang ảnh khác.
+      - **transferPromptVi**: Tạo một câu mới theo cấu trúc trên về bối cảnh khác; giữ nguyên ranh giới giữa quan sát và suy đoán.
+    - [3]
+      - **theoryRef**: possibility-modals
+      - **title**: Cautious inference — suy đoán có điều kiện
+      - **pattern**: S + may/might/could + base verb
+      - **imageEvidenceRef**:
+        - **type**: inference
+        - **index**: 0
+      - **example**: The dog may be receiving a routine health check.
+      - **focusText**: may
+      - **useInThisPhotoVi**: Trong câu nguồn, may đánh dấu mức độ chắc chắn hạn chế: người học không thể nhìn thấy mục đích thật. Đánh dấu suy đoán về mục đích/quan hệ, không trình bày như sự thật đã nhìn thấy.
+      - **commonErrorVi**: Không dùng "may to + verb" hoặc nói chắc điều không thể nhìn thấy.
+      - **activeRecall**:
+        - **prompt**: The dog ____ be receiving a routine health check.
+        - **answer**: may
+        - **explanationVi**: Trong câu nguồn, may đánh dấu mức độ chắc chắn hạn chế: người học không thể nhìn thấy mục đích thật. Đánh dấu suy đoán về mục đích/quan hệ, không trình bày như sự thật đã nhìn thấy.
+      - **transferPromptVi**: Tạo một câu mới theo cấu trúc trên về bối cảnh khác; giữ nguyên ranh giới giữa quan sát và suy đoán.
+    - [4]
+      - **theoryRef**: there-is-are
+      - **title**: There is/are — liệt kê chi tiết thực sự có trong ảnh
+      - **pattern**: There + is/are + noun phrase (+ place phrase)
+      - **imageEvidenceRef**:
+        - **type**: authored_model_grounded_in_visible_facts
+      - **example**: There are medical tools behind them.
+      - **focusText**: are
+      - **useInThisPhotoVi**: Dùng There is/are để đưa đối tượng mới vào mô tả. Phải chia is/are theo số ít/số nhiều của danh từ ngay phía sau.
+      - **commonErrorVi**: Không viết There have/There has với nghĩa có một vật ở vị trí nào đó.
+      - **activeRecall**:
+        - **prompt**: There ____ medical tools behind them.
+        - **answer**: are
+        - **explanationVi**: Dùng There is/are để đưa đối tượng mới vào mô tả. Phải chia is/are theo số ít/số nhiều của danh từ ngay phía sau.
+      - **transferPromptVi**: Tả một ảnh khác bằng câu There is/are có danh từ và vị trí cụ thể.
+  - **exam30SecondModel**:
+    - **text**: This photo shows a dog being examined in a veterinary clinic. A woman in a white coat is using a stethoscope. A man is standing beside the dog and touching its back. The dog is sitting on a metal table. There are medical tools behind them. It may be having a health check.
+    - **wordCount**: 53
+    - **prepSeconds**: 45
+    - **responseSeconds**: 30
+    - **purpose**: one_possible_response_not_single_correct_answer
+    - **modelDisclosure**: after_first_take_or_explicit_skip
+  - **claimSafetyVi**: Không khẳng định con chó bị bệnh gì hoặc người đàn ông chắc chắn là chủ nuôi.
+  - **independentSpeakingPlan**:
+    - [1]
+      - **move**: scene
+      - **instructionVi**: Nói 1 câu giới thiệu khung cảnh dựa vào những gì nhìn thấy.
+    - [2]
+      - **move**: main_action
+      - **instructionVi**: Nói 1–2 câu về người/vật và hành động chính bằng hiện tại tiếp diễn.
+    - [3]
+      - **move**: spatial_details
+      - **instructionVi**: Nói 1 câu làm rõ vị trí và một chi tiết phụ.
+    - [4]
+      - **move**: optional_inference
+      - **instructionVi**: Nếu còn thời gian, đưa ra 1 suy đoán dè dặt và không gán ý định chắc chắn.
+  - **retrievalPractice**:
+    - **observableVsInference**:
+      - **visible**: A large golden-coloured dog is sitting on a metal examination table.
+      - **tentative**: The dog may be receiving a routine health check.
+      - **questionVi**: Trong hai phát biểu, phát biểu nào chỉ là suy đoán?
+      - **answer**: tentative
+    - **sequenceAnswer**:
+      - scene
+      - main_action
+      - spatial_details
+      - optional_inference
+    - **rebuildPromptVi**: Nhìn lại ảnh 10 giây, sau đó nói mà không đọc bài mẫu.
+  - **transfer**:
+    - **taskVi**: Describe another photo of a person looking after an animal, describing the action and the care equipment without assuming a medical diagnosis.
+    - **successCriteriaVi**:
+      - Mô tả đúng chi tiết nhìn thấy
+      - Dùng ít nhất một hành động V-ing
+      - Dùng một cụm chỉ vị trí
+      - Không biến suy đoán thành sự thật
+  - **review**:
+    - **semanticTextStatus**: DRAFT_REQUIRES_ITEM_LEVEL_REVIEW
+    - **audioStatus**: BROWSER_TTS_OPTIONAL_NO_REFERENCED_AUDIO_REQUIRED
+    - **photoVisualStatus**: contact_sheet_plus_targeted_fullsize_revision; final_fullsize_item_signoff_pending
+    - **semanticAuditRound**: photo-image-corpus-2026-11-06-evidence-and-grammar-fix
+    - **semanticAuditScope**: 33 images contact-sheet visual cross-check; targeted full-size review for ambiguous claims; authored language anchors reviewed; not a claim of finished independent approval
+    - **semanticGraphSha256**: faf040042367030beb9a763a6721a09210b654efe01bf02aaddcc167a2712edf
+- **taskRevision**: 3
+
+## Deep teaching V56
+
+- **version**: 1.0-draft-image-grounded
+- **assetId**: dp-expand-24-veterinary-dog
+- **learningObjectiveVi**: Từ mô tả quan sát được đến 4–6 câu liên kết; sử dụng ngôn ngữ phù hợp ảnh, không học thuộc bài mẫu.
+- **observationChecklist**:
+  - [1]
+    - **factRef**: 0
+    - **claim**: A large golden-coloured dog is sitting on a metal examination table.
+    - **status**: visible_observation_from_source
+    - **learnerQuestionVi**: Chỉ vào chi tiết trong ảnh chứng minh phát biểu này.
+  - [2]
+    - **factRef**: 1
+    - **claim**: A woman in a white coat is holding a stethoscope against the dog.
+    - **status**: visible_observation_from_source
+    - **learnerQuestionVi**: Chỉ vào chi tiết trong ảnh chứng minh phát biểu này.
+  - [3]
+    - **factRef**: 2
+    - **claim**: A man in a green shirt is standing beside the dog and touching its back.
+    - **status**: visible_observation_from_source
+    - **learnerQuestionVi**: Chỉ vào chi tiết trong ảnh chứng minh phát biểu này.
+  - [4]
+    - **factRef**: 3
+    - **claim**: The dog has its mouth open and its tongue out.
+    - **status**: visible_observation_from_source
+    - **learnerQuestionVi**: Chỉ vào chi tiết trong ảnh chứng minh phát biểu này.
+  - [5]
+    - **factRef**: 4
+    - **claim**: The room has white cabinets and medical equipment on the wall.
+    - **status**: visible_observation_from_source
+    - **learnerQuestionVi**: Chỉ vào chi tiết trong ảnh chứng minh phát biểu này.
+- **cautiousInferenceChecklist**:
+  - [1]
+    - **inferenceRef**: 0
+    - **claim**: The dog may be receiving a routine health check.
+    - **learnerQuestionVi**: Thông tin nào chỉ là suy đoán? Hãy dùng may/might/seem.
+- **vocabularyAndCollocations**:
+  - [1]
+    - **id**: dp-expand-24-veterinary-dog:lex:01
+    - **phrase**: veterinary clinic
+    - **meaningVi**: phòng khám thú y
+    - **kind**: noun_phrase
+    - **evidence**:
+      - **type**: observable
+      - **factIndex**: 4
+      - **exactSourceFact**: The room has white cabinets and medical equipment on the wall.
+      - **semanticReviewNoteVi**: Đã đối chiếu với chi tiết ảnh và nguồn câu; chỉ là cách diễn đạt gợi ý, không khẳng định đây là duy nhất một cách mô tả đúng.
+    - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+    - **claimClass**: visible
+    - **usageInThisImageVi**: Veterinary dùng cho chăm sóc động vật, khác với hospital cho người.
+    - **groundedExampleSentence**: The room has white cabinets and medical equipment on the wall.
+    - **activeRecall**:
+      - **promptVi**: Nhìn ảnh, diễn đạt bằng tiếng Anh ý: “phòng khám thú y”.
+      - **answer**: veterinary clinic
+      - **acceptableVariationPolicy**: Đáp án gợi ý, không dùng exact-match để bác bỏ cách diễn đạt đúng khác.
+    - **transferPromptVi**: Áp dụng cụm “veterinary clinic” vào một ảnh khác có bối cảnh phù hợp; nếu không có chi tiết tương ứng, không được tự bịa.
+  - [2]
+    - **id**: dp-expand-24-veterinary-dog:lex:02
+    - **phrase**: examination table
+    - **meaningVi**: bàn khám
+    - **kind**: noun_phrase
+    - **evidence**:
+      - **type**: observable
+      - **factIndex**: 0
+      - **exactSourceFact**: A large golden-coloured dog is sitting on a metal examination table.
+      - **semanticReviewNoteVi**: Đã đối chiếu với chi tiết ảnh và nguồn câu; chỉ là cách diễn đạt gợi ý, không khẳng định đây là duy nhất một cách mô tả đúng.
+    - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+    - **claimClass**: visible
+    - **usageInThisImageVi**: Bàn kim loại là nơi con chó đang ngồi để được khám.
+    - **groundedExampleSentence**: A large golden-coloured dog is sitting on a metal examination table.
+    - **activeRecall**:
+      - **promptVi**: Nhìn ảnh, diễn đạt bằng tiếng Anh ý: “bàn khám”.
+      - **answer**: examination table
+      - **acceptableVariationPolicy**: Đáp án gợi ý, không dùng exact-match để bác bỏ cách diễn đạt đúng khác.
+    - **transferPromptVi**: Áp dụng cụm “examination table” vào một ảnh khác có bối cảnh phù hợp; nếu không có chi tiết tương ứng, không được tự bịa.
+  - [3]
+    - **id**: dp-expand-24-veterinary-dog:lex:03
+    - **phrase**: use a stethoscope
+    - **meaningVi**: sử dụng ống nghe
+    - **kind**: collocation
+    - **evidence**:
+      - **type**: observable
+      - **factIndex**: 1
+      - **exactSourceFact**: A woman in a white coat is holding a stethoscope against the dog.
+      - **semanticReviewNoteVi**: Đã đối chiếu với chi tiết ảnh và nguồn câu; chỉ là cách diễn đạt gợi ý, không khẳng định đây là duy nhất một cách mô tả đúng.
+    - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+    - **claimClass**: visible
+    - **usageInThisImageVi**: Stethoscope là dụng cụ người khám đặt trên thân chó.
+    - **groundedExampleSentence**: A woman in a white coat is holding a stethoscope against the dog.
+    - **activeRecall**:
+      - **promptVi**: Nhìn ảnh, diễn đạt bằng tiếng Anh ý: “sử dụng ống nghe”.
+      - **answer**: use a stethoscope
+      - **acceptableVariationPolicy**: Đáp án gợi ý, không dùng exact-match để bác bỏ cách diễn đạt đúng khác.
+    - **transferPromptVi**: Áp dụng cụm “use a stethoscope” vào một ảnh khác có bối cảnh phù hợp; nếu không có chi tiết tương ứng, không được tự bịa.
+  - [4]
+    - **id**: dp-expand-24-veterinary-dog:lex:04
+    - **phrase**: stand beside the dog
+    - **meaningVi**: đứng cạnh con chó
+    - **kind**: action_chunk
+    - **evidence**:
+      - **type**: observable
+      - **factIndex**: 2
+      - **exactSourceFact**: A man in a green shirt is standing beside the dog and touching its back.
+      - **semanticReviewNoteVi**: Đã đối chiếu với chi tiết ảnh và nguồn câu; chỉ là cách diễn đạt gợi ý, không khẳng định đây là duy nhất một cách mô tả đúng.
+    - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+    - **claimClass**: visible
+    - **usageInThisImageVi**: Diễn đạt đúng vị trí người đàn ông, không tự khẳng định đó là chủ nuôi.
+    - **groundedExampleSentence**: A man in a green shirt is standing beside the dog and touching its back.
+    - **activeRecall**:
+      - **promptVi**: Nhìn ảnh, diễn đạt bằng tiếng Anh ý: “đứng cạnh con chó”.
+      - **answer**: stand beside the dog
+      - **acceptableVariationPolicy**: Đáp án gợi ý, không dùng exact-match để bác bỏ cách diễn đạt đúng khác.
+    - **transferPromptVi**: Áp dụng cụm “stand beside the dog” vào một ảnh khác có bối cảnh phù hợp; nếu không có chi tiết tương ứng, không được tự bịa.
+  - [5]
+    - **id**: dp-expand-24-veterinary-dog:lex:05
+    - **phrase**: routine health check
+    - **meaningVi**: khám sức khỏe định kỳ
+    - **kind**: collocation
+    - **evidence**:
+      - **type**: inference
+      - **factIndex**: 0
+      - **exactSourceFact**: The dog may be receiving a routine health check.
+      - **semanticReviewNoteVi**: Đây là suy đoán về mục đích/quan hệ; phải dùng may/might/seem, không trình bày như quan sát chắc chắn.
+    - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+    - **claimClass**: tentative
+    - **usageInThisImageVi**: Routine là diễn giải suy đoán; dùng may be having a routine check.
+    - **groundedExampleSentence**: The dog may be receiving a routine health check.
+    - **activeRecall**:
+      - **promptVi**: Nhìn ảnh, diễn đạt bằng tiếng Anh ý: “khám sức khỏe định kỳ”.
+      - **answer**: routine health check
+      - **acceptableVariationPolicy**: Đáp án gợi ý, không dùng exact-match để bác bỏ cách diễn đạt đúng khác.
+    - **transferPromptVi**: Áp dụng cụm “routine health check” vào một ảnh khác có bối cảnh phù hợp; nếu không có chi tiết tương ứng, không được tự bịa.
+- **grammarInContext**:
+  - [1]
+    - **theoryRef**: present-continuous
+    - **title**: Present Continuous — hoạt động đang diễn ra
+    - **pattern**: S + am/is/are + V-ing
+    - **imageEvidenceRef**:
+      - **type**: observable
+      - **index**: 0
+    - **example**: A large golden-coloured dog is sitting on a metal examination table.
+    - **focusText**: is sitting
+    - **useInThisPhotoVi**: Trong “A large golden-coloured dog is sitting on a metal examination table.”, cụm “is sitting” gồm is + V-ing, dùng để mô tả hành động đang diễn ra tại thời điểm chụp. Học viên phải giữ cả trợ động từ và động từ V-ing; hình ảnh không cho biết người này thường làm việc đó hay không.
+    - **commonErrorVi**: Sai: thay “is sitting” bằng V nguyên mẫu hoặc bỏ is; chủ ngữ và is phải hòa hợp số ít/số nhiều, còn động từ chính giữ dạng V-ing.
+    - **activeRecall**:
+      - **prompt**: A large golden-coloured dog ____ on a metal examination table.
+      - **answer**: is sitting
+      - **explanationVi**: Trong “A large golden-coloured dog is sitting on a metal examination table.”, cụm “is sitting” gồm is + V-ing, dùng để mô tả hành động đang diễn ra tại thời điểm chụp. Học viên phải giữ cả trợ động từ và động từ V-ing; hình ảnh không cho biết người này thường làm việc đó hay không.
+    - **transferPromptVi**: Tạo một câu mới theo cấu trúc trên về bối cảnh khác; giữ nguyên ranh giới giữa quan sát và suy đoán.
+  - [2]
+    - **theoryRef**: place-prepositions
+    - **title**: Spatial prepositions — vị trí trong ảnh
+    - **pattern**: in / on / at / beside / behind / near / across + noun phrase
+    - **imageEvidenceRef**:
+      - **type**: observable
+      - **index**: 2
+    - **example**: A man in a green shirt is standing beside the dog and touching its back.
+    - **focusText**: beside
+    - **useInThisPhotoVi**: Trong câu “A man in a green shirt is standing beside the dog and touching its back.”, giới từ “beside” tạo ra một quan hệ vị trí cụ thể, không phải mô tả trang phục hoặc một trạng từ đứng riêng. Hãy xác định chính xác hai thực thể mà giới từ liên kết trước khi chuyển sang ảnh khác.
+    - **commonErrorVi**: Không dùng nearby như một giới từ trước danh từ; in a shirt/coat chỉ mô tả trang phục, không chứng minh vị trí không gian.
+    - **activeRecall**:
+      - **prompt**: A man in a green shirt is standing ____ the dog and touching its back.
+      - **answer**: beside
+      - **explanationVi**: Trong câu “A man in a green shirt is standing beside the dog and touching its back.”, giới từ “beside” tạo ra một quan hệ vị trí cụ thể, không phải mô tả trang phục hoặc một trạng từ đứng riêng. Hãy xác định chính xác hai thực thể mà giới từ liên kết trước khi chuyển sang ảnh khác.
+    - **transferPromptVi**: Tạo một câu mới theo cấu trúc trên về bối cảnh khác; giữ nguyên ranh giới giữa quan sát và suy đoán.
+  - [3]
+    - **theoryRef**: possibility-modals
+    - **title**: Cautious inference — suy đoán có điều kiện
+    - **pattern**: S + may/might/could + base verb
+    - **imageEvidenceRef**:
+      - **type**: inference
+      - **index**: 0
+    - **example**: The dog may be receiving a routine health check.
+    - **focusText**: may
+    - **useInThisPhotoVi**: Trong câu nguồn, may đánh dấu mức độ chắc chắn hạn chế: người học không thể nhìn thấy mục đích thật. Đánh dấu suy đoán về mục đích/quan hệ, không trình bày như sự thật đã nhìn thấy.
+    - **commonErrorVi**: Không dùng "may to + verb" hoặc nói chắc điều không thể nhìn thấy.
+    - **activeRecall**:
+      - **prompt**: The dog ____ be receiving a routine health check.
+      - **answer**: may
+      - **explanationVi**: Trong câu nguồn, may đánh dấu mức độ chắc chắn hạn chế: người học không thể nhìn thấy mục đích thật. Đánh dấu suy đoán về mục đích/quan hệ, không trình bày như sự thật đã nhìn thấy.
+    - **transferPromptVi**: Tạo một câu mới theo cấu trúc trên về bối cảnh khác; giữ nguyên ranh giới giữa quan sát và suy đoán.
+  - [4]
+    - **theoryRef**: there-is-are
+    - **title**: There is/are — liệt kê chi tiết thực sự có trong ảnh
+    - **pattern**: There + is/are + noun phrase (+ place phrase)
+    - **imageEvidenceRef**:
+      - **type**: authored_model_grounded_in_visible_facts
+    - **example**: There are medical tools behind them.
+    - **focusText**: are
+    - **useInThisPhotoVi**: Dùng There is/are để đưa đối tượng mới vào mô tả. Phải chia is/are theo số ít/số nhiều của danh từ ngay phía sau.
+    - **commonErrorVi**: Không viết There have/There has với nghĩa có một vật ở vị trí nào đó.
+    - **activeRecall**:
+      - **prompt**: There ____ medical tools behind them.
+      - **answer**: are
+      - **explanationVi**: Dùng There is/are để đưa đối tượng mới vào mô tả. Phải chia is/are theo số ít/số nhiều của danh từ ngay phía sau.
+    - **transferPromptVi**: Tả một ảnh khác bằng câu There is/are có danh từ và vị trí cụ thể.
+- **exam30SecondModel**:
+  - **text**: This photo shows a dog being examined in a veterinary clinic. A woman in a white coat is using a stethoscope. A man is standing beside the dog and touching its back. The dog is sitting on a metal table. There are medical tools behind them. It may be having a health check.
+  - **wordCount**: 53
+  - **prepSeconds**: 45
+  - **responseSeconds**: 30
+  - **purpose**: one_possible_response_not_single_correct_answer
+  - **modelDisclosure**: after_first_take_or_explicit_skip
+- **claimSafetyVi**: Không khẳng định con chó bị bệnh gì hoặc người đàn ông chắc chắn là chủ nuôi.
+- **independentSpeakingPlan**:
+  - [1]
+    - **move**: scene
+    - **instructionVi**: Nói 1 câu giới thiệu khung cảnh dựa vào những gì nhìn thấy.
+  - [2]
+    - **move**: main_action
+    - **instructionVi**: Nói 1–2 câu về người/vật và hành động chính bằng hiện tại tiếp diễn.
+  - [3]
+    - **move**: spatial_details
+    - **instructionVi**: Nói 1 câu làm rõ vị trí và một chi tiết phụ.
+  - [4]
+    - **move**: optional_inference
+    - **instructionVi**: Nếu còn thời gian, đưa ra 1 suy đoán dè dặt và không gán ý định chắc chắn.
+- **retrievalPractice**:
+  - **observableVsInference**:
+    - **visible**: A large golden-coloured dog is sitting on a metal examination table.
+    - **tentative**: The dog may be receiving a routine health check.
+    - **questionVi**: Trong hai phát biểu, phát biểu nào chỉ là suy đoán?
+    - **answer**: tentative
+  - **sequenceAnswer**:
+    - scene
+    - main_action
+    - spatial_details
+    - optional_inference
+  - **rebuildPromptVi**: Nhìn lại ảnh 10 giây, sau đó nói mà không đọc bài mẫu.
+- **transfer**:
+  - **taskVi**: Describe another photo of a person looking after an animal, describing the action and the care equipment without assuming a medical diagnosis.
+  - **successCriteriaVi**:
+    - Mô tả đúng chi tiết nhìn thấy
+    - Dùng ít nhất một hành động V-ing
+    - Dùng một cụm chỉ vị trí
+    - Không biến suy đoán thành sự thật
+- **review**:
+  - **semanticTextStatus**: DRAFT_REQUIRES_ITEM_LEVEL_REVIEW
+  - **audioStatus**: BROWSER_TTS_OPTIONAL_NO_REFERENCED_AUDIO_REQUIRED
+  - **photoVisualStatus**: contact_sheet_plus_targeted_fullsize_revision; final_fullsize_item_signoff_pending
+  - **semanticAuditRound**: photo-image-corpus-2026-11-06-evidence-and-grammar-fix
+  - **semanticAuditScope**: 33 images contact-sheet visual cross-check; targeted full-size review for ambiguous claims; authored language anchors reviewed; not a claim of finished independent approval
+  - **semanticGraphSha256**: faf040042367030beb9a763a6721a09210b654efe01bf02aaddcc167a2712edf

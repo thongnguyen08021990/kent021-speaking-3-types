@@ -1,0 +1,631 @@
+# dp-pilot-station — A Busy Railway Platform
+
+- **Dạng bài:** Describe a photo
+- **Level:** B1 · **Topic:** transportation · **Status:** draft · **Revision:** 4
+- **Timing (giây):** {'learn': 0, 'practice': 90, 'challenge': 30, 'prep': 45}
+
+![Passengers wait with luggage on a train platform while a woman adjusts a child’s backpack and a train stands nearby.](../photos/dp-pilot-station.jpg)
+
+## Alt text
+
+Passengers wait with luggage on a train platform while a woman adjusts a child’s backpack and a train stands nearby.
+
+## Observable facts (theo dữ liệu)
+
+- A train is next to a platform with many passengers.
+- Several people are standing with suitcases.
+- A man near the left is looking at his phone.
+- A woman is bending down to adjust a child’s backpack.
+- The platform has a roof and several overhead structures.
+
+## Possible inferences (theo dữ liệu)
+
+- Some passengers may be preparing to board the train.
+- The woman and child might be travelling together.
+
+## Prompt
+
+Describe the railway platform, its passengers and the action taking place near the luggage.
+
+## Pedagogy (trong catalog)
+
+- **grammarRefs**:
+  - there-is-are
+  - present-continuous
+  - place-prepositions
+  - possibility-modals
+- **analysisPrompt**: Describe the whole scene first, then people, observable actions, positions and details. Do not state assumptions as facts.
+- **sentenceFrames**:
+  - There are several passengers ...
+  - On the right, ...
+  - In the background, ...
+- **vocabulary**:
+  - railway platform
+  - rolling suitcase
+  - luggage
+  - adjust a backpack
+  - stand in line
+
+## Transfer prompt
+
+Describe a crowded airport waiting area. Focus on position, activities and cautious inference.
+
+## Photo teaching (pilotPhotoTeaching)
+
+- **taskId**: dp-pilot-station
+- **referenceDescription**: This photo shows a busy railway platform. Several travellers are standing with their luggage beside a train. On the left, a man is checking his phone, while near the centre a woman is adjusting a child’s backpack. More passengers can be seen in the background. They may be getting ready to board.
+- **descriptionSequence**:
+  - overall
+  - main_subject
+  - actions
+  - spatial_details
+  - secondary_details
+  - cautious_inference
+- **guidedQuestions**:
+  - What is visible beside the train platform?
+  - What is the adult bending down to adjust?
+  - Where are the people and their suitcases?
+  - Which parts of the roof and platform help establish the setting?
+  - Can you be sure where the train is going or who will board it?
+- **observableFacts**:
+  - A train is next to a platform with many passengers.
+  - Several people are standing with suitcases.
+  - A man near the left is looking at his phone.
+  - A woman is bending down to adjust a child’s backpack.
+  - The platform has a roof and several overhead structures.
+- **possibleInferences**:
+  - Some passengers may be preparing to board the train.
+  - The woman and child might be travelling together.
+- **reviewStatus**: draft
+- **grammarRefs**:
+  - there-is-are
+  - present-continuous
+  - place-prepositions
+  - possibility-modals
+- **vocabularyTargets**:
+  - railway platform
+  - rolling suitcase
+  - luggage
+  - adjust a backpack
+  - stand in line
+- **learnerActivities**:
+  - label-observable-facts
+  - sort-observation-vs-inference
+  - organise-description-moves
+  - build-grammatical-sentences
+  - record-first-take
+  - record-second-take
+  - transfer-new-photo
+- **evidencePolicy**: Model and ideas must not be presented as the learner’s own experience; distinguish evidence from possible inference.
+- **transferPrompt**: Describe another railway platform scene with a different arrangement of passengers and baggage.
+- **referencePurpose**: Illustration of one defensible overall→actions→positions→details→hedged inference sequence; other accurate descriptions are acceptable.
+- **observationVsInferenceDrill**:
+  - **visibleClaims**:
+    - A train is next to a platform with many passengers.
+    - Several people are standing with suitcases.
+    - A man near the left is looking at his phone.
+    - A woman is bending down to adjust a child’s backpack.
+    - The platform has a roof and several overhead structures.
+  - **tentativeClaims**:
+    - Some passengers may be preparing to board the train.
+    - The woman and child might be travelling together.
+  - **feedbackRule**: An unsupported conclusion must be reframed with may/might/could, not taught as certain fact.
+- **languageFunctions**:
+  - locate-the-scene
+  - identify-main-subject
+  - describe-actions
+  - position-and-details
+  - hedge-inference
+- **descriptionRehearsal**:
+  - [1]
+    - **step**: overview
+    - **prompt**: State the place or overall scene using only visible evidence.
+  - [2]
+    - **step**: main-action
+    - **prompt**: Use the present continuous for visible ongoing activity.
+  - [3]
+    - **step**: spatial-detail
+    - **prompt**: Add precise foreground/background and place expressions.
+  - [4]
+    - **step**: inference
+    - **prompt**: If useful, include one inference with may, might, could or seems; explain that it is uncertain.
+  - [5]
+    - **step**: independent-take
+    - **prompt**: Describe the photo in your own words without reading the model.
+- **modelDisclosure**: after-independent-first-attempt-or-recorded-skip
+- **wordCountModel**: 52
+- **deepLanguage**:
+  - **version**: 1.0-draft-image-grounded
+  - **assetId**: dp-pilot-station
+  - **learningObjectiveVi**: Từ mô tả quan sát được đến 4–6 câu liên kết; sử dụng ngôn ngữ phù hợp ảnh, không học thuộc bài mẫu.
+  - **observationChecklist**:
+    - [1]
+      - **factRef**: 0
+      - **claim**: A train is next to a platform with many passengers.
+      - **status**: visible_observation_from_source
+      - **learnerQuestionVi**: Chỉ vào chi tiết trong ảnh chứng minh phát biểu này.
+    - [2]
+      - **factRef**: 1
+      - **claim**: Several people are standing with suitcases.
+      - **status**: visible_observation_from_source
+      - **learnerQuestionVi**: Chỉ vào chi tiết trong ảnh chứng minh phát biểu này.
+    - [3]
+      - **factRef**: 2
+      - **claim**: A man near the left is looking at his phone.
+      - **status**: visible_observation_from_source
+      - **learnerQuestionVi**: Chỉ vào chi tiết trong ảnh chứng minh phát biểu này.
+    - [4]
+      - **factRef**: 3
+      - **claim**: A woman is bending down to adjust a child’s backpack.
+      - **status**: visible_observation_from_source
+      - **learnerQuestionVi**: Chỉ vào chi tiết trong ảnh chứng minh phát biểu này.
+    - [5]
+      - **factRef**: 4
+      - **claim**: The platform has a roof and several overhead structures.
+      - **status**: visible_observation_from_source
+      - **learnerQuestionVi**: Chỉ vào chi tiết trong ảnh chứng minh phát biểu này.
+  - **cautiousInferenceChecklist**:
+    - [1]
+      - **inferenceRef**: 0
+      - **claim**: Some passengers may be preparing to board the train.
+      - **learnerQuestionVi**: Thông tin nào chỉ là suy đoán? Hãy dùng may/might/seem.
+    - [2]
+      - **inferenceRef**: 1
+      - **claim**: The woman and child might be travelling together.
+      - **learnerQuestionVi**: Thông tin nào chỉ là suy đoán? Hãy dùng may/might/seem.
+  - **vocabularyAndCollocations**:
+    - [1]
+      - **id**: dp-pilot-station:lex:01
+      - **phrase**: railway platform
+      - **meaningVi**: sân ga tàu hỏa
+      - **kind**: noun_phrase
+      - **evidence**:
+        - **type**: observable
+        - **factIndex**: 4
+        - **exactSourceFact**: The platform has a roof and several overhead structures.
+        - **semanticReviewNoteVi**: Đã đối chiếu với chi tiết ảnh và nguồn câu; chỉ là cách diễn đạt gợi ý, không khẳng định đây là duy nhất một cách mô tả đúng.
+      - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+      - **claimClass**: visible
+      - **usageInThisImageVi**: Platform là khu đứng chờ bên đường ray, không nhầm với airport terminal.
+      - **groundedExampleSentence**: The platform has a roof and several overhead structures.
+      - **activeRecall**:
+        - **promptVi**: Nhìn ảnh, diễn đạt bằng tiếng Anh ý: “sân ga tàu hỏa”.
+        - **answer**: railway platform
+        - **acceptableVariationPolicy**: Đáp án gợi ý, không dùng exact-match để bác bỏ cách diễn đạt đúng khác.
+      - **transferPromptVi**: Áp dụng cụm “railway platform” vào một ảnh khác có bối cảnh phù hợp; nếu không có chi tiết tương ứng, không được tự bịa.
+    - [2]
+      - **id**: dp-pilot-station:lex:02
+      - **phrase**: rolling suitcase
+      - **meaningVi**: va-li kéo
+      - **kind**: noun_phrase
+      - **evidence**:
+        - **type**: observable
+        - **factIndex**: 1
+        - **exactSourceFact**: Several people are standing with suitcases.
+        - **semanticReviewNoteVi**: Đã đối chiếu với chi tiết ảnh và nguồn câu; chỉ là cách diễn đạt gợi ý, không khẳng định đây là duy nhất một cách mô tả đúng.
+      - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+      - **claimClass**: visible
+      - **usageInThisImageVi**: Rolling suitcase chỉ hành lý có bánh xe bên cạnh hành khách.
+      - **groundedExampleSentence**: Several people are standing with suitcases.
+      - **activeRecall**:
+        - **promptVi**: Nhìn ảnh, diễn đạt bằng tiếng Anh ý: “va-li kéo”.
+        - **answer**: rolling suitcase
+        - **acceptableVariationPolicy**: Đáp án gợi ý, không dùng exact-match để bác bỏ cách diễn đạt đúng khác.
+      - **transferPromptVi**: Áp dụng cụm “rolling suitcase” vào một ảnh khác có bối cảnh phù hợp; nếu không có chi tiết tương ứng, không được tự bịa.
+    - [3]
+      - **id**: dp-pilot-station:lex:03
+      - **phrase**: look at a phone
+      - **meaningVi**: nhìn vào điện thoại
+      - **kind**: collocation
+      - **evidence**:
+        - **type**: observable
+        - **factIndex**: 2
+        - **exactSourceFact**: A man near the left is looking at his phone.
+        - **semanticReviewNoteVi**: Đã đối chiếu với chi tiết ảnh và nguồn câu; chỉ là cách diễn đạt gợi ý, không khẳng định đây là duy nhất một cách mô tả đúng.
+      - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+      - **claimClass**: visible
+      - **usageInThisImageVi**: Diễn đạt hành động của hành khách bên trái, không suy đoán họ đang đọc tin gì.
+      - **groundedExampleSentence**: A man near the left is looking at his phone.
+      - **activeRecall**:
+        - **promptVi**: Nhìn ảnh, diễn đạt bằng tiếng Anh ý: “nhìn vào điện thoại”.
+        - **answer**: look at a phone
+        - **acceptableVariationPolicy**: Đáp án gợi ý, không dùng exact-match để bác bỏ cách diễn đạt đúng khác.
+      - **transferPromptVi**: Áp dụng cụm “look at a phone” vào một ảnh khác có bối cảnh phù hợp; nếu không có chi tiết tương ứng, không được tự bịa.
+    - [4]
+      - **id**: dp-pilot-station:lex:04
+      - **phrase**: waiting passengers
+      - **meaningVi**: các hành khách đang chờ
+      - **kind**: noun_phrase
+      - **evidence**:
+        - **type**: observable
+        - **factIndex**: 0
+        - **exactSourceFact**: A train is next to a platform with many passengers.
+        - **semanticReviewNoteVi**: Đã đối chiếu với chi tiết ảnh và nguồn câu; chỉ là cách diễn đạt gợi ý, không khẳng định đây là duy nhất một cách mô tả đúng.
+      - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+      - **claimClass**: visible
+      - **usageInThisImageVi**: Waiting là phân từ bổ nghĩa, không khẳng định họ đang đợi chuyến nào.
+      - **groundedExampleSentence**: A train is next to a platform with many passengers.
+      - **activeRecall**:
+        - **promptVi**: Nhìn ảnh, diễn đạt bằng tiếng Anh ý: “các hành khách đang chờ”.
+        - **answer**: waiting passengers
+        - **acceptableVariationPolicy**: Đáp án gợi ý, không dùng exact-match để bác bỏ cách diễn đạt đúng khác.
+      - **transferPromptVi**: Áp dụng cụm “waiting passengers” vào một ảnh khác có bối cảnh phù hợp; nếu không có chi tiết tương ứng, không được tự bịa.
+    - [5]
+      - **id**: dp-pilot-station:lex:05
+      - **phrase**: train by the platform
+      - **meaningVi**: con tàu cạnh sân ga
+      - **kind**: spatial_expression
+      - **evidence**:
+        - **type**: observable
+        - **factIndex**: 0
+        - **exactSourceFact**: A train is next to a platform with many passengers.
+        - **semanticReviewNoteVi**: Đã đối chiếu với chi tiết ảnh và nguồn câu; chỉ là cách diễn đạt gợi ý, không khẳng định đây là duy nhất một cách mô tả đúng.
+      - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+      - **claimClass**: visible
+      - **usageInThisImageVi**: By diễn đạt quan hệ tàu sát sân ga.
+      - **groundedExampleSentence**: A train is next to a platform with many passengers.
+      - **activeRecall**:
+        - **promptVi**: Nhìn ảnh, diễn đạt bằng tiếng Anh ý: “con tàu cạnh sân ga”.
+        - **answer**: train by the platform
+        - **acceptableVariationPolicy**: Đáp án gợi ý, không dùng exact-match để bác bỏ cách diễn đạt đúng khác.
+      - **transferPromptVi**: Áp dụng cụm “train by the platform” vào một ảnh khác có bối cảnh phù hợp; nếu không có chi tiết tương ứng, không được tự bịa.
+  - **grammarInContext**:
+    - [1]
+      - **theoryRef**: present-continuous
+      - **title**: Present Continuous — hoạt động đang diễn ra
+      - **pattern**: S + am/is/are + V-ing
+      - **imageEvidenceRef**:
+        - **type**: observable
+        - **index**: 1
+      - **example**: Several people are standing with suitcases.
+      - **focusText**: are standing
+      - **useInThisPhotoVi**: Trong “Several people are standing with suitcases.”, cụm “are standing” gồm are + V-ing, dùng để mô tả hành động đang diễn ra tại thời điểm chụp. Học viên phải giữ cả trợ động từ và động từ V-ing; hình ảnh không cho biết người này thường làm việc đó hay không.
+      - **commonErrorVi**: Sai: thay “are standing” bằng V nguyên mẫu hoặc bỏ are; chủ ngữ và are phải hòa hợp số ít/số nhiều, còn động từ chính giữ dạng V-ing.
+      - **activeRecall**:
+        - **prompt**: Several people ____ with suitcases.
+        - **answer**: are standing
+        - **explanationVi**: Trong “Several people are standing with suitcases.”, cụm “are standing” gồm are + V-ing, dùng để mô tả hành động đang diễn ra tại thời điểm chụp. Học viên phải giữ cả trợ động từ và động từ V-ing; hình ảnh không cho biết người này thường làm việc đó hay không.
+      - **transferPromptVi**: Tạo một câu mới theo cấu trúc trên về bối cảnh khác; giữ nguyên ranh giới giữa quan sát và suy đoán.
+    - [2]
+      - **theoryRef**: place-prepositions
+      - **title**: Spatial prepositions — vị trí trong ảnh
+      - **pattern**: in / on / at / beside / behind / near / across + noun phrase
+      - **imageEvidenceRef**:
+        - **type**: observable
+        - **index**: 0
+      - **example**: A train is next to a platform with many passengers.
+      - **focusText**: next to
+      - **useInThisPhotoVi**: Trong câu nguồn, next to chỉ quan hệ không gian giữa những đối tượng đang hiện diện trong ảnh. Dùng để tạo sơ đồ tiền cảnh, hậu cảnh, trái/phải; giới từ phải phù hợp vật thể thực sự.
+      - **commonErrorVi**: Không hoán đổi on, in, at hoặc beside/behind chỉ để có câu dài hơn.
+      - **activeRecall**:
+        - **prompt**: A train is ____ a platform with many passengers.
+        - **answer**: next to
+        - **explanationVi**: Trong câu nguồn, next to chỉ quan hệ không gian giữa những đối tượng đang hiện diện trong ảnh. Dùng để tạo sơ đồ tiền cảnh, hậu cảnh, trái/phải; giới từ phải phù hợp vật thể thực sự.
+      - **transferPromptVi**: Tạo một câu mới theo cấu trúc trên về bối cảnh khác; giữ nguyên ranh giới giữa quan sát và suy đoán.
+    - [3]
+      - **theoryRef**: possibility-modals
+      - **title**: Cautious inference — suy đoán có điều kiện
+      - **pattern**: S + may/might/could + base verb
+      - **imageEvidenceRef**:
+        - **type**: inference
+        - **index**: 0
+      - **example**: Some passengers may be preparing to board the train.
+      - **focusText**: may
+      - **useInThisPhotoVi**: Trong câu nguồn, may đánh dấu mức độ chắc chắn hạn chế: người học không thể nhìn thấy mục đích thật. Đánh dấu suy đoán về mục đích/quan hệ, không trình bày như sự thật đã nhìn thấy.
+      - **commonErrorVi**: Không dùng "may to + verb" hoặc nói chắc điều không thể nhìn thấy.
+      - **activeRecall**:
+        - **prompt**: Some passengers ____ be preparing to board the train.
+        - **answer**: may
+        - **explanationVi**: Trong câu nguồn, may đánh dấu mức độ chắc chắn hạn chế: người học không thể nhìn thấy mục đích thật. Đánh dấu suy đoán về mục đích/quan hệ, không trình bày như sự thật đã nhìn thấy.
+      - **transferPromptVi**: Tạo một câu mới theo cấu trúc trên về bối cảnh khác; giữ nguyên ranh giới giữa quan sát và suy đoán.
+    - [4]
+      - **theoryRef**: passive-forms
+      - **title**: Present passive — nhấn mạnh vật thể/trạng thái
+      - **pattern**: S + is/are + past participle
+      - **imageEvidenceRef**:
+        - **type**: authored_model_grounded_in_visible_facts
+      - **example**: Several passengers are standing beside their suitcases, and a train is stopped along the platform.
+      - **focusText**: is stopped
+      - **useInThisPhotoVi**: Thể bị động giúp đưa đồ vật và trạng thái quan sát được lên làm chủ ngữ, khi người thực hiện không quan trọng hoặc không thấy rõ.
+      - **commonErrorVi**: Không nhầm is displayed (bị động) với is displaying (đang trưng bày).
+      - **activeRecall**:
+        - **prompt**: Several passengers are standing beside their suitcases, and a train ____ along the platform.
+        - **answer**: is stopped
+        - **explanationVi**: Thể bị động giúp đưa đồ vật và trạng thái quan sát được lên làm chủ ngữ, khi người thực hiện không quan trọng hoặc không thấy rõ.
+      - **transferPromptVi**: Mô tả một vật được đặt hoặc trưng bày ở ảnh khác bằng hiện tại bị động.
+  - **exam30SecondModel**:
+    - **text**: The picture shows a busy railway platform. Several passengers are standing beside their suitcases, and a train is stopped along the platform. A man in the foreground is looking down at his phone. Other people are walking or talking nearby. Some travellers may be waiting to board the train beside the platform.
+    - **wordCount**: 52
+    - **prepSeconds**: 45
+    - **responseSeconds**: 30
+    - **purpose**: one_possible_response_not_single_correct_answer
+    - **modelDisclosure**: after_first_take_or_explicit_skip
+  - **claimSafetyVi**: Không khẳng định mọi người đều xếp hàng ngay ngắn, điểm đến hoặc giờ tàu.
+  - **independentSpeakingPlan**:
+    - [1]
+      - **move**: scene
+      - **instructionVi**: Nói 1 câu giới thiệu khung cảnh dựa vào những gì nhìn thấy.
+    - [2]
+      - **move**: main_action
+      - **instructionVi**: Nói 1–2 câu về người/vật và hành động chính bằng hiện tại tiếp diễn.
+    - [3]
+      - **move**: spatial_details
+      - **instructionVi**: Nói 1 câu làm rõ vị trí và một chi tiết phụ.
+    - [4]
+      - **move**: optional_inference
+      - **instructionVi**: Nếu còn thời gian, đưa ra 1 suy đoán dè dặt và không gán ý định chắc chắn.
+  - **retrievalPractice**:
+    - **observableVsInference**:
+      - **visible**: A train is next to a platform with many passengers.
+      - **tentative**: Some passengers may be preparing to board the train.
+      - **questionVi**: Trong hai phát biểu, phát biểu nào chỉ là suy đoán?
+      - **answer**: tentative
+    - **sequenceAnswer**:
+      - scene
+      - main_action
+      - spatial_details
+      - optional_inference
+    - **rebuildPromptVi**: Nhìn lại ảnh 10 giây, sau đó nói mà không đọc bài mẫu.
+  - **transfer**:
+    - **taskVi**: Describe another railway platform scene with a different arrangement of passengers and baggage.
+    - **successCriteriaVi**:
+      - Mô tả đúng chi tiết nhìn thấy
+      - Dùng ít nhất một hành động V-ing
+      - Dùng một cụm chỉ vị trí
+      - Không biến suy đoán thành sự thật
+  - **review**:
+    - **semanticTextStatus**: DRAFT_REQUIRES_ITEM_LEVEL_REVIEW
+    - **audioStatus**: BROWSER_TTS_OPTIONAL_NO_REFERENCED_AUDIO_REQUIRED
+    - **photoVisualStatus**: contact_sheet_plus_targeted_fullsize_revision; final_fullsize_item_signoff_pending
+    - **semanticAuditRound**: photo-image-corpus-2026-11-06-evidence-and-grammar-fix
+    - **semanticAuditScope**: 33 images contact-sheet visual cross-check; targeted full-size review for ambiguous claims; authored language anchors reviewed; not a claim of finished independent approval
+    - **semanticGraphSha256**: 019a902647670ae7bab4770c454a2ef3dd02b5dcb82d7b409b63be5215cf94ee
+- **taskRevision**: 4
+
+## Deep teaching V56
+
+- **version**: 1.0-draft-image-grounded
+- **assetId**: dp-pilot-station
+- **learningObjectiveVi**: Từ mô tả quan sát được đến 4–6 câu liên kết; sử dụng ngôn ngữ phù hợp ảnh, không học thuộc bài mẫu.
+- **observationChecklist**:
+  - [1]
+    - **factRef**: 0
+    - **claim**: A train is next to a platform with many passengers.
+    - **status**: visible_observation_from_source
+    - **learnerQuestionVi**: Chỉ vào chi tiết trong ảnh chứng minh phát biểu này.
+  - [2]
+    - **factRef**: 1
+    - **claim**: Several people are standing with suitcases.
+    - **status**: visible_observation_from_source
+    - **learnerQuestionVi**: Chỉ vào chi tiết trong ảnh chứng minh phát biểu này.
+  - [3]
+    - **factRef**: 2
+    - **claim**: A man near the left is looking at his phone.
+    - **status**: visible_observation_from_source
+    - **learnerQuestionVi**: Chỉ vào chi tiết trong ảnh chứng minh phát biểu này.
+  - [4]
+    - **factRef**: 3
+    - **claim**: A woman is bending down to adjust a child’s backpack.
+    - **status**: visible_observation_from_source
+    - **learnerQuestionVi**: Chỉ vào chi tiết trong ảnh chứng minh phát biểu này.
+  - [5]
+    - **factRef**: 4
+    - **claim**: The platform has a roof and several overhead structures.
+    - **status**: visible_observation_from_source
+    - **learnerQuestionVi**: Chỉ vào chi tiết trong ảnh chứng minh phát biểu này.
+- **cautiousInferenceChecklist**:
+  - [1]
+    - **inferenceRef**: 0
+    - **claim**: Some passengers may be preparing to board the train.
+    - **learnerQuestionVi**: Thông tin nào chỉ là suy đoán? Hãy dùng may/might/seem.
+  - [2]
+    - **inferenceRef**: 1
+    - **claim**: The woman and child might be travelling together.
+    - **learnerQuestionVi**: Thông tin nào chỉ là suy đoán? Hãy dùng may/might/seem.
+- **vocabularyAndCollocations**:
+  - [1]
+    - **id**: dp-pilot-station:lex:01
+    - **phrase**: railway platform
+    - **meaningVi**: sân ga tàu hỏa
+    - **kind**: noun_phrase
+    - **evidence**:
+      - **type**: observable
+      - **factIndex**: 4
+      - **exactSourceFact**: The platform has a roof and several overhead structures.
+      - **semanticReviewNoteVi**: Đã đối chiếu với chi tiết ảnh và nguồn câu; chỉ là cách diễn đạt gợi ý, không khẳng định đây là duy nhất một cách mô tả đúng.
+    - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+    - **claimClass**: visible
+    - **usageInThisImageVi**: Platform là khu đứng chờ bên đường ray, không nhầm với airport terminal.
+    - **groundedExampleSentence**: The platform has a roof and several overhead structures.
+    - **activeRecall**:
+      - **promptVi**: Nhìn ảnh, diễn đạt bằng tiếng Anh ý: “sân ga tàu hỏa”.
+      - **answer**: railway platform
+      - **acceptableVariationPolicy**: Đáp án gợi ý, không dùng exact-match để bác bỏ cách diễn đạt đúng khác.
+    - **transferPromptVi**: Áp dụng cụm “railway platform” vào một ảnh khác có bối cảnh phù hợp; nếu không có chi tiết tương ứng, không được tự bịa.
+  - [2]
+    - **id**: dp-pilot-station:lex:02
+    - **phrase**: rolling suitcase
+    - **meaningVi**: va-li kéo
+    - **kind**: noun_phrase
+    - **evidence**:
+      - **type**: observable
+      - **factIndex**: 1
+      - **exactSourceFact**: Several people are standing with suitcases.
+      - **semanticReviewNoteVi**: Đã đối chiếu với chi tiết ảnh và nguồn câu; chỉ là cách diễn đạt gợi ý, không khẳng định đây là duy nhất một cách mô tả đúng.
+    - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+    - **claimClass**: visible
+    - **usageInThisImageVi**: Rolling suitcase chỉ hành lý có bánh xe bên cạnh hành khách.
+    - **groundedExampleSentence**: Several people are standing with suitcases.
+    - **activeRecall**:
+      - **promptVi**: Nhìn ảnh, diễn đạt bằng tiếng Anh ý: “va-li kéo”.
+      - **answer**: rolling suitcase
+      - **acceptableVariationPolicy**: Đáp án gợi ý, không dùng exact-match để bác bỏ cách diễn đạt đúng khác.
+    - **transferPromptVi**: Áp dụng cụm “rolling suitcase” vào một ảnh khác có bối cảnh phù hợp; nếu không có chi tiết tương ứng, không được tự bịa.
+  - [3]
+    - **id**: dp-pilot-station:lex:03
+    - **phrase**: look at a phone
+    - **meaningVi**: nhìn vào điện thoại
+    - **kind**: collocation
+    - **evidence**:
+      - **type**: observable
+      - **factIndex**: 2
+      - **exactSourceFact**: A man near the left is looking at his phone.
+      - **semanticReviewNoteVi**: Đã đối chiếu với chi tiết ảnh và nguồn câu; chỉ là cách diễn đạt gợi ý, không khẳng định đây là duy nhất một cách mô tả đúng.
+    - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+    - **claimClass**: visible
+    - **usageInThisImageVi**: Diễn đạt hành động của hành khách bên trái, không suy đoán họ đang đọc tin gì.
+    - **groundedExampleSentence**: A man near the left is looking at his phone.
+    - **activeRecall**:
+      - **promptVi**: Nhìn ảnh, diễn đạt bằng tiếng Anh ý: “nhìn vào điện thoại”.
+      - **answer**: look at a phone
+      - **acceptableVariationPolicy**: Đáp án gợi ý, không dùng exact-match để bác bỏ cách diễn đạt đúng khác.
+    - **transferPromptVi**: Áp dụng cụm “look at a phone” vào một ảnh khác có bối cảnh phù hợp; nếu không có chi tiết tương ứng, không được tự bịa.
+  - [4]
+    - **id**: dp-pilot-station:lex:04
+    - **phrase**: waiting passengers
+    - **meaningVi**: các hành khách đang chờ
+    - **kind**: noun_phrase
+    - **evidence**:
+      - **type**: observable
+      - **factIndex**: 0
+      - **exactSourceFact**: A train is next to a platform with many passengers.
+      - **semanticReviewNoteVi**: Đã đối chiếu với chi tiết ảnh và nguồn câu; chỉ là cách diễn đạt gợi ý, không khẳng định đây là duy nhất một cách mô tả đúng.
+    - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+    - **claimClass**: visible
+    - **usageInThisImageVi**: Waiting là phân từ bổ nghĩa, không khẳng định họ đang đợi chuyến nào.
+    - **groundedExampleSentence**: A train is next to a platform with many passengers.
+    - **activeRecall**:
+      - **promptVi**: Nhìn ảnh, diễn đạt bằng tiếng Anh ý: “các hành khách đang chờ”.
+      - **answer**: waiting passengers
+      - **acceptableVariationPolicy**: Đáp án gợi ý, không dùng exact-match để bác bỏ cách diễn đạt đúng khác.
+    - **transferPromptVi**: Áp dụng cụm “waiting passengers” vào một ảnh khác có bối cảnh phù hợp; nếu không có chi tiết tương ứng, không được tự bịa.
+  - [5]
+    - **id**: dp-pilot-station:lex:05
+    - **phrase**: train by the platform
+    - **meaningVi**: con tàu cạnh sân ga
+    - **kind**: spatial_expression
+    - **evidence**:
+      - **type**: observable
+      - **factIndex**: 0
+      - **exactSourceFact**: A train is next to a platform with many passengers.
+      - **semanticReviewNoteVi**: Đã đối chiếu với chi tiết ảnh và nguồn câu; chỉ là cách diễn đạt gợi ý, không khẳng định đây là duy nhất một cách mô tả đúng.
+    - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+    - **claimClass**: visible
+    - **usageInThisImageVi**: By diễn đạt quan hệ tàu sát sân ga.
+    - **groundedExampleSentence**: A train is next to a platform with many passengers.
+    - **activeRecall**:
+      - **promptVi**: Nhìn ảnh, diễn đạt bằng tiếng Anh ý: “con tàu cạnh sân ga”.
+      - **answer**: train by the platform
+      - **acceptableVariationPolicy**: Đáp án gợi ý, không dùng exact-match để bác bỏ cách diễn đạt đúng khác.
+    - **transferPromptVi**: Áp dụng cụm “train by the platform” vào một ảnh khác có bối cảnh phù hợp; nếu không có chi tiết tương ứng, không được tự bịa.
+- **grammarInContext**:
+  - [1]
+    - **theoryRef**: present-continuous
+    - **title**: Present Continuous — hoạt động đang diễn ra
+    - **pattern**: S + am/is/are + V-ing
+    - **imageEvidenceRef**:
+      - **type**: observable
+      - **index**: 1
+    - **example**: Several people are standing with suitcases.
+    - **focusText**: are standing
+    - **useInThisPhotoVi**: Trong “Several people are standing with suitcases.”, cụm “are standing” gồm are + V-ing, dùng để mô tả hành động đang diễn ra tại thời điểm chụp. Học viên phải giữ cả trợ động từ và động từ V-ing; hình ảnh không cho biết người này thường làm việc đó hay không.
+    - **commonErrorVi**: Sai: thay “are standing” bằng V nguyên mẫu hoặc bỏ are; chủ ngữ và are phải hòa hợp số ít/số nhiều, còn động từ chính giữ dạng V-ing.
+    - **activeRecall**:
+      - **prompt**: Several people ____ with suitcases.
+      - **answer**: are standing
+      - **explanationVi**: Trong “Several people are standing with suitcases.”, cụm “are standing” gồm are + V-ing, dùng để mô tả hành động đang diễn ra tại thời điểm chụp. Học viên phải giữ cả trợ động từ và động từ V-ing; hình ảnh không cho biết người này thường làm việc đó hay không.
+    - **transferPromptVi**: Tạo một câu mới theo cấu trúc trên về bối cảnh khác; giữ nguyên ranh giới giữa quan sát và suy đoán.
+  - [2]
+    - **theoryRef**: place-prepositions
+    - **title**: Spatial prepositions — vị trí trong ảnh
+    - **pattern**: in / on / at / beside / behind / near / across + noun phrase
+    - **imageEvidenceRef**:
+      - **type**: observable
+      - **index**: 0
+    - **example**: A train is next to a platform with many passengers.
+    - **focusText**: next to
+    - **useInThisPhotoVi**: Trong câu nguồn, next to chỉ quan hệ không gian giữa những đối tượng đang hiện diện trong ảnh. Dùng để tạo sơ đồ tiền cảnh, hậu cảnh, trái/phải; giới từ phải phù hợp vật thể thực sự.
+    - **commonErrorVi**: Không hoán đổi on, in, at hoặc beside/behind chỉ để có câu dài hơn.
+    - **activeRecall**:
+      - **prompt**: A train is ____ a platform with many passengers.
+      - **answer**: next to
+      - **explanationVi**: Trong câu nguồn, next to chỉ quan hệ không gian giữa những đối tượng đang hiện diện trong ảnh. Dùng để tạo sơ đồ tiền cảnh, hậu cảnh, trái/phải; giới từ phải phù hợp vật thể thực sự.
+    - **transferPromptVi**: Tạo một câu mới theo cấu trúc trên về bối cảnh khác; giữ nguyên ranh giới giữa quan sát và suy đoán.
+  - [3]
+    - **theoryRef**: possibility-modals
+    - **title**: Cautious inference — suy đoán có điều kiện
+    - **pattern**: S + may/might/could + base verb
+    - **imageEvidenceRef**:
+      - **type**: inference
+      - **index**: 0
+    - **example**: Some passengers may be preparing to board the train.
+    - **focusText**: may
+    - **useInThisPhotoVi**: Trong câu nguồn, may đánh dấu mức độ chắc chắn hạn chế: người học không thể nhìn thấy mục đích thật. Đánh dấu suy đoán về mục đích/quan hệ, không trình bày như sự thật đã nhìn thấy.
+    - **commonErrorVi**: Không dùng "may to + verb" hoặc nói chắc điều không thể nhìn thấy.
+    - **activeRecall**:
+      - **prompt**: Some passengers ____ be preparing to board the train.
+      - **answer**: may
+      - **explanationVi**: Trong câu nguồn, may đánh dấu mức độ chắc chắn hạn chế: người học không thể nhìn thấy mục đích thật. Đánh dấu suy đoán về mục đích/quan hệ, không trình bày như sự thật đã nhìn thấy.
+    - **transferPromptVi**: Tạo một câu mới theo cấu trúc trên về bối cảnh khác; giữ nguyên ranh giới giữa quan sát và suy đoán.
+  - [4]
+    - **theoryRef**: passive-forms
+    - **title**: Present passive — nhấn mạnh vật thể/trạng thái
+    - **pattern**: S + is/are + past participle
+    - **imageEvidenceRef**:
+      - **type**: authored_model_grounded_in_visible_facts
+    - **example**: Several passengers are standing beside their suitcases, and a train is stopped along the platform.
+    - **focusText**: is stopped
+    - **useInThisPhotoVi**: Thể bị động giúp đưa đồ vật và trạng thái quan sát được lên làm chủ ngữ, khi người thực hiện không quan trọng hoặc không thấy rõ.
+    - **commonErrorVi**: Không nhầm is displayed (bị động) với is displaying (đang trưng bày).
+    - **activeRecall**:
+      - **prompt**: Several passengers are standing beside their suitcases, and a train ____ along the platform.
+      - **answer**: is stopped
+      - **explanationVi**: Thể bị động giúp đưa đồ vật và trạng thái quan sát được lên làm chủ ngữ, khi người thực hiện không quan trọng hoặc không thấy rõ.
+    - **transferPromptVi**: Mô tả một vật được đặt hoặc trưng bày ở ảnh khác bằng hiện tại bị động.
+- **exam30SecondModel**:
+  - **text**: The picture shows a busy railway platform. Several passengers are standing beside their suitcases, and a train is stopped along the platform. A man in the foreground is looking down at his phone. Other people are walking or talking nearby. Some travellers may be waiting to board the train beside the platform.
+  - **wordCount**: 52
+  - **prepSeconds**: 45
+  - **responseSeconds**: 30
+  - **purpose**: one_possible_response_not_single_correct_answer
+  - **modelDisclosure**: after_first_take_or_explicit_skip
+- **claimSafetyVi**: Không khẳng định mọi người đều xếp hàng ngay ngắn, điểm đến hoặc giờ tàu.
+- **independentSpeakingPlan**:
+  - [1]
+    - **move**: scene
+    - **instructionVi**: Nói 1 câu giới thiệu khung cảnh dựa vào những gì nhìn thấy.
+  - [2]
+    - **move**: main_action
+    - **instructionVi**: Nói 1–2 câu về người/vật và hành động chính bằng hiện tại tiếp diễn.
+  - [3]
+    - **move**: spatial_details
+    - **instructionVi**: Nói 1 câu làm rõ vị trí và một chi tiết phụ.
+  - [4]
+    - **move**: optional_inference
+    - **instructionVi**: Nếu còn thời gian, đưa ra 1 suy đoán dè dặt và không gán ý định chắc chắn.
+- **retrievalPractice**:
+  - **observableVsInference**:
+    - **visible**: A train is next to a platform with many passengers.
+    - **tentative**: Some passengers may be preparing to board the train.
+    - **questionVi**: Trong hai phát biểu, phát biểu nào chỉ là suy đoán?
+    - **answer**: tentative
+  - **sequenceAnswer**:
+    - scene
+    - main_action
+    - spatial_details
+    - optional_inference
+  - **rebuildPromptVi**: Nhìn lại ảnh 10 giây, sau đó nói mà không đọc bài mẫu.
+- **transfer**:
+  - **taskVi**: Describe another railway platform scene with a different arrangement of passengers and baggage.
+  - **successCriteriaVi**:
+    - Mô tả đúng chi tiết nhìn thấy
+    - Dùng ít nhất một hành động V-ing
+    - Dùng một cụm chỉ vị trí
+    - Không biến suy đoán thành sự thật
+- **review**:
+  - **semanticTextStatus**: DRAFT_REQUIRES_ITEM_LEVEL_REVIEW
+  - **audioStatus**: BROWSER_TTS_OPTIONAL_NO_REFERENCED_AUDIO_REQUIRED
+  - **photoVisualStatus**: contact_sheet_plus_targeted_fullsize_revision; final_fullsize_item_signoff_pending
+  - **semanticAuditRound**: photo-image-corpus-2026-11-06-evidence-and-grammar-fix
+  - **semanticAuditScope**: 33 images contact-sheet visual cross-check; targeted full-size review for ambiguous claims; authored language anchors reviewed; not a claim of finished independent approval
+  - **semanticGraphSha256**: 019a902647670ae7bab4770c454a2ef3dd02b5dcb82d7b409b63be5215cf94ee

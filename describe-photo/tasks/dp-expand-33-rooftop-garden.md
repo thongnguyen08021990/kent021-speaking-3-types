@@ -1,0 +1,642 @@
+# dp-expand-33-rooftop-garden — Tending Plants in a Rooftop Garden
+
+- **Dạng bài:** Describe a photo
+- **Level:** B1 · **Topic:** environment · **Status:** draft · **Revision:** 1
+- **Timing (giây):** {'learn': 0, 'practice': 55, 'challenge': 30, 'prep': 45}
+
+![On a sunny rooftop, a woman trims green plants with shears while a man waters a raised planter, with buildings beyond a railing.](../photos/dp-expand-33-rooftop-garden.jpg)
+
+## Alt text
+
+On a sunny rooftop, a woman trims green plants with shears while a man waters a raised planter, with buildings beyond a railing.
+
+## Observable facts (theo dữ liệu)
+
+- Two people are tending plants in a rooftop garden.
+- A woman in a green T-shirt is trimming leafy stems with pruning shears.
+- A man in a beige shirt is watering plants with a green watering can.
+- Both people are wearing gardening gloves.
+- Several raised wooden planters are filled with green plants.
+- A black metal railing runs along the edge of the rooftop.
+- Tall buildings are visible beyond the railing.
+
+## Possible inferences (theo dữ liệu)
+
+- They might be growing herbs to use at home.
+
+## Prompt
+
+Describe the photo. Identify the two gardeners, their visible actions, tools, planters and rooftop setting. Do not assume who owns the garden or why the herbs are grown.
+
+## Pedagogy (trong catalog)
+
+- **grammarRefs**:
+  - present-continuous
+  - there-is-are
+  - place-prepositions
+  - possibility-modals
+- **analysisPrompt**: Describe only the visible pruning, watering, gloves, planters and rooftop background; ownership and the future use of plants are unknown.
+- **sentenceFrames**:
+  - The photograph shows ...
+  - A woman is ... while a man is ...
+  - They are wearing ...
+  - There are ...
+  - Beyond the railing, ...
+  - They might be ...
+
+## Transfer prompt
+
+Describe another photo of people caring for plants. Distinguish the equipment and actions you can see from guesses about why they are gardening.
+
+## Photo teaching (pilotPhotoTeaching)
+
+- **taskId**: dp-expand-33-rooftop-garden
+- **taskRevision**: 1
+- **reviewStatus**: draft
+- **descriptionSequence**:
+  - overall
+  - main_subject
+  - visible_actions
+  - spatial_details
+  - secondary_details
+  - cautious_inference
+- **observableFacts**:
+  - Two people are tending plants in a rooftop garden.
+  - A woman in a green T-shirt is trimming leafy stems with pruning shears.
+  - A man in a beige shirt is watering plants with a green watering can.
+  - Both people are wearing gardening gloves.
+  - Several raised wooden planters are filled with green plants.
+  - A black metal railing runs along the edge of the rooftop.
+  - Tall buildings are visible beyond the railing.
+- **possibleInferences**:
+  - They might be growing herbs to use at home.
+- **guidedQuestions**:
+  - What setting is visible, and what suggests it is on a roof?
+  - What is the woman doing with the shears?
+  - What is the man holding and what is coming out of it?
+  - Where are the wooden planters and railing relative to the people?
+  - Which claims about ownership or future use of plants would only be guesses?
+- **vocabularyTargets**:
+  - trim plants with pruning shears
+  - water plants with a watering can
+  - wear gardening gloves
+  - raised wooden planter
+  - rooftop railing
+- **grammarRefs**:
+  - present-continuous
+  - there-is-are
+  - place-prepositions
+  - possibility-modals
+- **referenceDescription**: The picture shows a rooftop garden with two people looking after plants. In the foreground, a woman wearing a green T-shirt and gloves is holding pruning shears close to some leafy stems. On her right, a man in a beige shirt is tipping a green watering can over another planter. He is also wearing gloves. The garden contains several raised wooden planters with different green plants growing close together. A black metal railing marks the far side of the rooftop, and tall buildings can be seen beyond it. The scene is outdoors in bright daylight. Both people appear to be engaged in gardening activities, although a still photograph cannot establish what they plan to do with the plants afterward.
+- **evidencePolicy**: Visible gardening actions, equipment and positions are reliable; ownership, plant variety and later use require cautious language.
+- **learnerActivities**:
+  - label-observable-facts
+  - order-description-moves
+  - select-language-frames
+  - record-first-take
+  - record-second-take
+  - describe-new-context
+- **transferPrompt**: Describe another photo of people caring for plants. Distinguish the equipment and actions you can see from guesses about why they are gardening.
+- **referencePurpose**: Longer image-grounded example disclosed after learner first try, not a memorization target.
+- **observationVsInferenceDrill**:
+  - **visibleClaims**:
+    - Two people are tending plants in a rooftop garden.
+    - A woman in a green T-shirt is trimming leafy stems with pruning shears.
+    - A man in a beige shirt is watering plants with a green watering can.
+    - Both people are wearing gardening gloves.
+    - Several raised wooden planters are filled with green plants.
+    - A black metal railing runs along the edge of the rooftop.
+    - Tall buildings are visible beyond the railing.
+  - **tentativeClaims**:
+    - They might be growing herbs to use at home.
+  - **teachingPointVi**: Phải tách động tác tỉa cây và tưới cây nhìn thấy được khỏi suy đoán về chủ sở hữu, loại cây hay mục đích dùng cây.
+- **languageFunctions**:
+  - locate-the-scene
+  - identify-main-subject
+  - describe-actions
+  - position-and-details
+  - hedge-inference
+- **descriptionRehearsal**:
+  - [1]
+    - **step**: first_take
+    - **prompt**: Describe the photo independently before opening the reference.
+  - [2]
+    - **step**: analysis
+    - **prompt**: Check the actions, gloves, planters and background visible in the image.
+  - [3]
+    - **step**: language_lab
+    - **prompt**: Practise five image-grounded phrases and four grammar structures.
+  - [4]
+    - **step**: guided_build
+    - **prompt**: Connect the scene, shears, watering can and spatial details in your own words.
+  - [5]
+    - **step**: second_take
+    - **prompt**: Record an improved 30-second description then transfer to another garden photo.
+- **modelDisclosure**: after-independent-first-attempt-or-recorded-skip
+- **wordCountModel**: 119
+- **deepLanguage**:
+  - **version**: 1.0-draft-image-grounded
+  - **assetId**: dp-expand-33-rooftop-garden
+  - **learningObjectiveVi**: Mô tả hoạt động tỉa và tưới cây trên sân thượng, sử dụng cụm từ về dụng cụ làm vườn, hiện tại tiếp diễn và giới từ chỉ cảnh phía xa.
+  - **observationChecklist**:
+    - [1]
+      - **factRef**: 0
+      - **claim**: Two people are tending plants in a rooftop garden.
+      - **status**: visible_observation_from_source
+      - **learnerQuestionVi**: Chỉ chi tiết trực tiếp thấy trong ảnh và tránh gán ý định hoặc nghề nghiệp cho nhân vật.
+    - [2]
+      - **factRef**: 1
+      - **claim**: A woman in a green T-shirt is trimming leafy stems with pruning shears.
+      - **status**: visible_observation_from_source
+      - **learnerQuestionVi**: Chỉ chi tiết trực tiếp thấy trong ảnh và tránh gán ý định hoặc nghề nghiệp cho nhân vật.
+    - [3]
+      - **factRef**: 2
+      - **claim**: A man in a beige shirt is watering plants with a green watering can.
+      - **status**: visible_observation_from_source
+      - **learnerQuestionVi**: Chỉ chi tiết trực tiếp thấy trong ảnh và tránh gán ý định hoặc nghề nghiệp cho nhân vật.
+    - [4]
+      - **factRef**: 3
+      - **claim**: Both people are wearing gardening gloves.
+      - **status**: visible_observation_from_source
+      - **learnerQuestionVi**: Chỉ chi tiết trực tiếp thấy trong ảnh và tránh gán ý định hoặc nghề nghiệp cho nhân vật.
+    - [5]
+      - **factRef**: 4
+      - **claim**: Several raised wooden planters are filled with green plants.
+      - **status**: visible_observation_from_source
+      - **learnerQuestionVi**: Chỉ chi tiết trực tiếp thấy trong ảnh và tránh gán ý định hoặc nghề nghiệp cho nhân vật.
+    - [6]
+      - **factRef**: 5
+      - **claim**: A black metal railing runs along the edge of the rooftop.
+      - **status**: visible_observation_from_source
+      - **learnerQuestionVi**: Chỉ chi tiết trực tiếp thấy trong ảnh và tránh gán ý định hoặc nghề nghiệp cho nhân vật.
+    - [7]
+      - **factRef**: 6
+      - **claim**: Tall buildings are visible beyond the railing.
+      - **status**: visible_observation_from_source
+      - **learnerQuestionVi**: Chỉ chi tiết trực tiếp thấy trong ảnh và tránh gán ý định hoặc nghề nghiệp cho nhân vật.
+  - **cautiousInferenceChecklist**:
+    - [1]
+      - **inferenceRef**: 0
+      - **claim**: They might be growing herbs to use at home.
+      - **learnerQuestionVi**: Vì sao dùng might be thay vì khẳng định cây được trồng để nấu ăn ở nhà?
+  - **vocabularyAndCollocations**:
+    - [1]
+      - **id**: dp-expand-33-rooftop-garden:lex:01
+      - **phrase**: trim plants with pruning shears
+      - **meaningVi**: dùng kéo tỉa cây
+      - **kind**: action_chunk
+      - **evidence**:
+        - **type**: observable
+        - **factIndex**: 1
+        - **exactSourceFact**: A woman in a green T-shirt is trimming leafy stems with pruning shears.
+        - **semanticReviewNoteVi**: Cụm từ được biên soạn dựa trên hành động hoặc vật thể nhìn thấy trong ảnh AI; không phải lời thoại hay trích dẫn của người được chụp.
+      - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+      - **claimClass**: visible
+      - **usageInThisImageVi**: Trim plants with pruning shears dùng cho động tác cắt bớt lá hoặc cành bằng dụng cụ có lưỡi rõ ràng, không có nghĩa là thu hoạch xong.
+      - **groundedExampleSentence**: A woman in a green T-shirt is trimming leafy stems with pruning shears.
+      - **activeRecall**:
+        - **promptVi**: Nhìn ảnh rồi tự diễn đạt bằng tiếng Anh: dùng kéo tỉa cây.
+        - **answer**: trim plants with pruning shears
+        - **acceptableVariationPolicy**: Chấp nhận cách diễn đạt đồng nghĩa tự nhiên và khớp hình; không suy đoán hành động ngoài khung hình.
+      - **transferPromptVi**: Ở ảnh khác, nếu thấy người cắt cành bằng kéo, hãy dùng trim ... with shears; đừng nói harvest khi chưa có bằng chứng.
+    - [2]
+      - **id**: dp-expand-33-rooftop-garden:lex:02
+      - **phrase**: water plants with a watering can
+      - **meaningVi**: tưới cây bằng bình tưới
+      - **kind**: action_chunk
+      - **evidence**:
+        - **type**: observable
+        - **factIndex**: 2
+        - **exactSourceFact**: A man in a beige shirt is watering plants with a green watering can.
+        - **semanticReviewNoteVi**: Cụm từ được biên soạn dựa trên hành động hoặc vật thể nhìn thấy trong ảnh AI; không phải lời thoại hay trích dẫn của người được chụp.
+      - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+      - **claimClass**: visible
+      - **usageInThisImageVi**: Water plants with a watering can diễn đạt động tác rót nước lên cây; trong hình không có vòi tưới nối với ống nước.
+      - **groundedExampleSentence**: A man in a beige shirt is watering plants with a green watering can.
+      - **activeRecall**:
+        - **promptVi**: Nhìn ảnh rồi tự diễn đạt bằng tiếng Anh: tưới cây bằng bình tưới.
+        - **answer**: water plants with a watering can
+        - **acceptableVariationPolicy**: Chấp nhận cách diễn đạt đồng nghĩa tự nhiên và khớp hình; không suy đoán hành động ngoài khung hình.
+      - **transferPromptVi**: So sánh water plants with a watering can và spray plants with a hose khi mô tả hai khu vườn khác nhau.
+    - [3]
+      - **id**: dp-expand-33-rooftop-garden:lex:03
+      - **phrase**: wear gardening gloves
+      - **meaningVi**: đeo găng tay làm vườn
+      - **kind**: action_chunk
+      - **evidence**:
+        - **type**: observable
+        - **factIndex**: 3
+        - **exactSourceFact**: Both people are wearing gardening gloves.
+        - **semanticReviewNoteVi**: Cụm từ được biên soạn dựa trên hành động hoặc vật thể nhìn thấy trong ảnh AI; không phải lời thoại hay trích dẫn của người được chụp.
+      - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+      - **claimClass**: visible
+      - **usageInThisImageVi**: Wear gardening gloves nói về trang phục bảo vệ tay đang nhìn rõ ở cả hai người; không suy đoán họ là nhân viên chuyên nghiệp.
+      - **groundedExampleSentence**: Both people are wearing gardening gloves.
+      - **activeRecall**:
+        - **promptVi**: Nhìn ảnh rồi tự diễn đạt bằng tiếng Anh: đeo găng tay làm vườn.
+        - **answer**: wear gardening gloves
+        - **acceptableVariationPolicy**: Chấp nhận cách diễn đạt đồng nghĩa tự nhiên và khớp hình; không suy đoán hành động ngoài khung hình.
+      - **transferPromptVi**: Đối chiếu ảnh khác và dùng wear ... gloves chỉ khi găng tay xuất hiện rõ ở nhân vật.
+    - [4]
+      - **id**: dp-expand-33-rooftop-garden:lex:04
+      - **phrase**: raised wooden planter
+      - **meaningVi**: bồn trồng cây bằng gỗ được kê cao
+      - **kind**: noun_phrase
+      - **evidence**:
+        - **type**: observable
+        - **factIndex**: 4
+        - **exactSourceFact**: Several raised wooden planters are filled with green plants.
+        - **semanticReviewNoteVi**: Cụm từ được biên soạn dựa trên hành động hoặc vật thể nhìn thấy trong ảnh AI; không phải lời thoại hay trích dẫn của người được chụp.
+      - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+      - **claimClass**: visible
+      - **usageInThisImageVi**: Raised wooden planter chỉ bồn cây hình hộp bằng gỗ nằm cao hơn nền, không đồng nghĩa với chậu nhỏ hay luống cây dưới đất.
+      - **groundedExampleSentence**: Several raised wooden planters are filled with green plants.
+      - **activeRecall**:
+        - **promptVi**: Nhìn ảnh rồi tự diễn đạt bằng tiếng Anh: bồn trồng cây bằng gỗ được kê cao.
+        - **answer**: raised wooden planter
+        - **acceptableVariationPolicy**: Chấp nhận cách diễn đạt đồng nghĩa tự nhiên và khớp hình; không suy đoán hành động ngoài khung hình.
+      - **transferPromptVi**: Thử phân biệt raised planter, flowerpot và garden bed ở ảnh chăm sóc cây tiếp theo.
+    - [5]
+      - **id**: dp-expand-33-rooftop-garden:lex:05
+      - **phrase**: rooftop railing
+      - **meaningVi**: lan can sân thượng
+      - **kind**: compound_noun
+      - **evidence**:
+        - **type**: observable
+        - **factIndex**: 5
+        - **exactSourceFact**: A black metal railing runs along the edge of the rooftop.
+        - **semanticReviewNoteVi**: Cụm từ được biên soạn dựa trên hành động hoặc vật thể nhìn thấy trong ảnh AI; không phải lời thoại hay trích dẫn của người được chụp.
+      - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+      - **claimClass**: visible
+      - **usageInThisImageVi**: Rooftop railing gọi đúng thanh chắn kim loại ở mép sân thượng; đây là mốc vị trí để nói về các tòa nhà phía xa.
+      - **groundedExampleSentence**: A black metal railing runs along the edge of the rooftop.
+      - **activeRecall**:
+        - **promptVi**: Nhìn ảnh rồi tự diễn đạt bằng tiếng Anh: lan can sân thượng.
+        - **answer**: rooftop railing
+        - **acceptableVariationPolicy**: Chấp nhận cách diễn đạt đồng nghĩa tự nhiên và khớp hình; không suy đoán hành động ngoài khung hình.
+      - **transferPromptVi**: Trong ảnh ban công khác, so sánh balcony railing và rooftop railing theo vị trí xuất hiện của lan can.
+  - **grammarInContext**:
+    - [1]
+      - **theoryRef**: present-continuous
+      - **title**: Present Continuous — hành động đang thể hiện trong ảnh
+      - **pattern**: S + am/is/are + V-ing
+      - **imageEvidenceRef**:
+        - **type**: observable
+        - **index**: 1
+      - **example**: A woman in a green T-shirt is trimming leafy stems with pruning shears.
+      - **focusText**: is trimming
+      - **useInThisPhotoVi**: Is trimming chỉ hành động người phụ nữ đang dùng kéo tỉa cây trong khoảnh khắc chụp; không khẳng định cô ấy đã thu hoạch xong hoặc sẽ bán cây.
+      - **commonErrorVi**: Không dùng she trimming hoặc is trim; phải có cả trợ động từ is và động từ trimming khi viết câu khẳng định.
+      - **activeRecall**:
+        - **prompt**: A woman in a green T-shirt ____ leafy stems with pruning shears.
+        - **answer**: is trimming
+        - **explanationVi**: Is trimming chỉ hành động người phụ nữ đang dùng kéo tỉa cây trong khoảnh khắc chụp; không khẳng định cô ấy đã thu hoạch xong hoặc sẽ bán cây.
+      - **transferPromptVi**: Ở một ảnh mới, chọn một hành động rõ ràng rồi nói cả chủ ngữ, be và V-ing, không chỉ gọi tên vật thể.
+    - [2]
+      - **theoryRef**: there-is-are
+      - **title**: There are — giới thiệu nhiều bồn trồng
+      - **pattern**: There are + plural noun phrase + place
+      - **imageEvidenceRef**:
+        - **type**: authored_model_grounded_in_visible_facts
+      - **example**: There are several raised wooden planters filled with green plants.
+      - **focusText**: There are
+      - **useInThisPhotoVi**: There are giúp giới thiệu nhiều bồn gỗ trong ảnh; dùng danh từ số nhiều planters và có thể thêm vị trí thay vì liệt kê quá mức tên loài cây.
+      - **commonErrorVi**: Không viết There is several planters vì planters là số nhiều; tránh thêm tên cây khi ảnh không đủ để nhận diện chính xác.
+      - **activeRecall**:
+        - **prompt**: ____ several raised wooden planters filled with green plants.
+        - **answer**: There are
+        - **explanationVi**: There are giúp giới thiệu nhiều bồn gỗ trong ảnh; dùng danh từ số nhiều planters và có thể thêm vị trí thay vì liệt kê quá mức tên loài cây.
+      - **transferPromptVi**: Dùng There are để giới thiệu ít nhất hai đồ vật cùng loại trong một ảnh khu vườn khác.
+    - [3]
+      - **theoryRef**: place-prepositions
+      - **title**: Beyond — mô tả cảnh phía xa
+      - **pattern**: S + be + beyond + landmark
+      - **imageEvidenceRef**:
+        - **type**: observable
+        - **index**: 6
+      - **example**: Tall buildings are visible beyond the railing.
+      - **focusText**: beyond the railing
+      - **useInThisPhotoVi**: Beyond the railing định vị các tòa nhà ở phía xa qua lan can sân thượng; không đồng nghĩa với behind the man hoặc ngay cạnh người đang làm vườn.
+      - **commonErrorVi**: Đừng dùng in the railing để mô tả các tòa nhà phía sau lan can; beyond diễn tả vị trí ở phía xa mốc quan sát.
+      - **activeRecall**:
+        - **prompt**: Tall buildings are visible ____.
+        - **answer**: beyond the railing
+        - **explanationVi**: Beyond the railing định vị các tòa nhà ở phía xa qua lan can sân thượng; không đồng nghĩa với behind the man hoặc ngay cạnh người đang làm vườn.
+      - **transferPromptVi**: Trong một bức ảnh khác, chọn mốc gần như hàng rào rồi dùng beyond để nói về cảnh xa.
+    - [4]
+      - **theoryRef**: possibility-modals
+      - **title**: Might — nói điều chưa thể xác nhận
+      - **pattern**: S + might + be + V-ing
+      - **imageEvidenceRef**:
+        - **type**: inference
+        - **index**: 0
+      - **example**: They might be growing herbs to use at home.
+      - **focusText**: might be growing
+      - **useInThisPhotoVi**: Might be growing đánh dấu suy đoán về mục đích trồng cây; ảnh cho thấy tưới và tỉa nhưng không cho biết cây sẽ được sử dụng ở đâu.
+      - **commonErrorVi**: Không viết They are growing herbs to use at home như một sự thật chắc chắn; chủ nhà và mục đích vẫn chưa được hình ảnh xác nhận.
+      - **activeRecall**:
+        - **prompt**: They ____ herbs to use at home.
+        - **answer**: might be growing
+        - **explanationVi**: Might be growing đánh dấu suy đoán về mục đích trồng cây; ảnh cho thấy tưới và tỉa nhưng không cho biết cây sẽ được sử dụng ở đâu.
+      - **transferPromptVi**: Khi mô tả một người chăm sóc cây ở ảnh khác, dùng might be để nêu một khả năng mà không khẳng định chắc chắn.
+  - **exam30SecondModel**:
+    - **text**: This photo shows two people working in a rooftop garden. In the foreground, a woman is trimming leafy plants with pruning shears, while a man behind her is watering another planter. Both are wearing gardening gloves. There are several raised wooden planters filled with green plants. A black metal railing and city buildings can be seen in the background.
+    - **wordCount**: 59
+    - **prepSeconds**: 45
+    - **responseSeconds**: 30
+    - **purpose**: one_possible_response_not_single_correct_answer
+    - **modelDisclosure**: after_first_take_or_explicit_skip
+  - **claimSafetyVi**: Ảnh cho thấy người phụ nữ tỉa cây và người đàn ông tưới cây, nhưng không chứng minh họ là chủ vườn hoặc cây sẽ được dùng cho món ăn.
+  - **independentSpeakingPlan**:
+    - [1]
+      - **move**: scene
+      - **instructionVi**: Nêu bối cảnh khu vườn trên sân thượng và hai nhân vật.
+    - [2]
+      - **move**: main_action
+      - **instructionVi**: Dùng is trimming / is watering cho hai hành động nhìn thấy được.
+    - [3]
+      - **move**: spatial_details
+      - **instructionVi**: Mô tả bồn cây, găng tay, lan can và các tòa nhà phía xa.
+    - [4]
+      - **move**: optional_inference
+      - **instructionVi**: Nếu nói về mục đích trồng cây, dùng might và giải thích đây là suy đoán.
+  - **retrievalPractice**:
+    - **observableVsInference**:
+      - **visible**: Two people are tending plants in a rooftop garden.
+      - **tentative**: They might be growing herbs to use at home.
+      - **questionVi**: Câu nào là suy đoán chưa có bằng chứng trực tiếp?
+      - **answer**: tentative
+    - **sequenceAnswer**:
+      - scene
+      - main_action
+      - spatial_details
+      - optional_inference
+    - **rebuildPromptVi**: Đóng bài mẫu, mô tả lại ảnh trong 30 giây theo scene → actions → details, và chỉ nêu inference khi cần.
+  - **transfer**:
+    - **taskVi**: Describe another photo of people caring for plants. Distinguish the equipment and actions you can see from guesses about why they are gardening.
+    - **successCriteriaVi**:
+      - Mô tả tối thiểu hai hành động thực sự thấy được trong ảnh.
+      - Dùng đúng am/is/are + V-ing với chủ ngữ phù hợp.
+      - Gọi tên dụng cụ và vị trí đúng với những gì thấy trong hình.
+      - Không khẳng định người trồng là chủ vườn hay mục đích dùng rau nếu ảnh không chứng minh.
+  - **review**:
+    - **semanticTextStatus**: DRAFT_REQUIRES_ITEM_LEVEL_REVIEW
+    - **audioStatus**: BROWSER_TTS_OPTIONAL_NO_REFERENCED_AUDIO_REQUIRED
+    - **photoVisualStatus**: one_source_image_checked_full_resolution;further_independent_audit_pending
+    - **semanticAuditRound**: 2026-11-07-new-rooftop-garden-image
+    - **semanticAuditScope**: Image checked full size: woman using shears, man watering with a green can, raised planters, gloves, black railing and distant city buildings. Avoid ownership and future-use assumptions. AI image, not stock.
+    - **semanticGraphSha256**: 8aaf8a6d299a3ff9983f3b2c8d2e08e0c0aa69915e4f15e9db39003d4f8669fb
+
+## Deep teaching V56
+
+- **version**: 1.0-draft-image-grounded
+- **assetId**: dp-expand-33-rooftop-garden
+- **learningObjectiveVi**: Mô tả hoạt động tỉa và tưới cây trên sân thượng, sử dụng cụm từ về dụng cụ làm vườn, hiện tại tiếp diễn và giới từ chỉ cảnh phía xa.
+- **observationChecklist**:
+  - [1]
+    - **factRef**: 0
+    - **claim**: Two people are tending plants in a rooftop garden.
+    - **status**: visible_observation_from_source
+    - **learnerQuestionVi**: Chỉ chi tiết trực tiếp thấy trong ảnh và tránh gán ý định hoặc nghề nghiệp cho nhân vật.
+  - [2]
+    - **factRef**: 1
+    - **claim**: A woman in a green T-shirt is trimming leafy stems with pruning shears.
+    - **status**: visible_observation_from_source
+    - **learnerQuestionVi**: Chỉ chi tiết trực tiếp thấy trong ảnh và tránh gán ý định hoặc nghề nghiệp cho nhân vật.
+  - [3]
+    - **factRef**: 2
+    - **claim**: A man in a beige shirt is watering plants with a green watering can.
+    - **status**: visible_observation_from_source
+    - **learnerQuestionVi**: Chỉ chi tiết trực tiếp thấy trong ảnh và tránh gán ý định hoặc nghề nghiệp cho nhân vật.
+  - [4]
+    - **factRef**: 3
+    - **claim**: Both people are wearing gardening gloves.
+    - **status**: visible_observation_from_source
+    - **learnerQuestionVi**: Chỉ chi tiết trực tiếp thấy trong ảnh và tránh gán ý định hoặc nghề nghiệp cho nhân vật.
+  - [5]
+    - **factRef**: 4
+    - **claim**: Several raised wooden planters are filled with green plants.
+    - **status**: visible_observation_from_source
+    - **learnerQuestionVi**: Chỉ chi tiết trực tiếp thấy trong ảnh và tránh gán ý định hoặc nghề nghiệp cho nhân vật.
+  - [6]
+    - **factRef**: 5
+    - **claim**: A black metal railing runs along the edge of the rooftop.
+    - **status**: visible_observation_from_source
+    - **learnerQuestionVi**: Chỉ chi tiết trực tiếp thấy trong ảnh và tránh gán ý định hoặc nghề nghiệp cho nhân vật.
+  - [7]
+    - **factRef**: 6
+    - **claim**: Tall buildings are visible beyond the railing.
+    - **status**: visible_observation_from_source
+    - **learnerQuestionVi**: Chỉ chi tiết trực tiếp thấy trong ảnh và tránh gán ý định hoặc nghề nghiệp cho nhân vật.
+- **cautiousInferenceChecklist**:
+  - [1]
+    - **inferenceRef**: 0
+    - **claim**: They might be growing herbs to use at home.
+    - **learnerQuestionVi**: Vì sao dùng might be thay vì khẳng định cây được trồng để nấu ăn ở nhà?
+- **vocabularyAndCollocations**:
+  - [1]
+    - **id**: dp-expand-33-rooftop-garden:lex:01
+    - **phrase**: trim plants with pruning shears
+    - **meaningVi**: dùng kéo tỉa cây
+    - **kind**: action_chunk
+    - **evidence**:
+      - **type**: observable
+      - **factIndex**: 1
+      - **exactSourceFact**: A woman in a green T-shirt is trimming leafy stems with pruning shears.
+      - **semanticReviewNoteVi**: Cụm từ được biên soạn dựa trên hành động hoặc vật thể nhìn thấy trong ảnh AI; không phải lời thoại hay trích dẫn của người được chụp.
+    - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+    - **claimClass**: visible
+    - **usageInThisImageVi**: Trim plants with pruning shears dùng cho động tác cắt bớt lá hoặc cành bằng dụng cụ có lưỡi rõ ràng, không có nghĩa là thu hoạch xong.
+    - **groundedExampleSentence**: A woman in a green T-shirt is trimming leafy stems with pruning shears.
+    - **activeRecall**:
+      - **promptVi**: Nhìn ảnh rồi tự diễn đạt bằng tiếng Anh: dùng kéo tỉa cây.
+      - **answer**: trim plants with pruning shears
+      - **acceptableVariationPolicy**: Chấp nhận cách diễn đạt đồng nghĩa tự nhiên và khớp hình; không suy đoán hành động ngoài khung hình.
+    - **transferPromptVi**: Ở ảnh khác, nếu thấy người cắt cành bằng kéo, hãy dùng trim ... with shears; đừng nói harvest khi chưa có bằng chứng.
+  - [2]
+    - **id**: dp-expand-33-rooftop-garden:lex:02
+    - **phrase**: water plants with a watering can
+    - **meaningVi**: tưới cây bằng bình tưới
+    - **kind**: action_chunk
+    - **evidence**:
+      - **type**: observable
+      - **factIndex**: 2
+      - **exactSourceFact**: A man in a beige shirt is watering plants with a green watering can.
+      - **semanticReviewNoteVi**: Cụm từ được biên soạn dựa trên hành động hoặc vật thể nhìn thấy trong ảnh AI; không phải lời thoại hay trích dẫn của người được chụp.
+    - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+    - **claimClass**: visible
+    - **usageInThisImageVi**: Water plants with a watering can diễn đạt động tác rót nước lên cây; trong hình không có vòi tưới nối với ống nước.
+    - **groundedExampleSentence**: A man in a beige shirt is watering plants with a green watering can.
+    - **activeRecall**:
+      - **promptVi**: Nhìn ảnh rồi tự diễn đạt bằng tiếng Anh: tưới cây bằng bình tưới.
+      - **answer**: water plants with a watering can
+      - **acceptableVariationPolicy**: Chấp nhận cách diễn đạt đồng nghĩa tự nhiên và khớp hình; không suy đoán hành động ngoài khung hình.
+    - **transferPromptVi**: So sánh water plants with a watering can và spray plants with a hose khi mô tả hai khu vườn khác nhau.
+  - [3]
+    - **id**: dp-expand-33-rooftop-garden:lex:03
+    - **phrase**: wear gardening gloves
+    - **meaningVi**: đeo găng tay làm vườn
+    - **kind**: action_chunk
+    - **evidence**:
+      - **type**: observable
+      - **factIndex**: 3
+      - **exactSourceFact**: Both people are wearing gardening gloves.
+      - **semanticReviewNoteVi**: Cụm từ được biên soạn dựa trên hành động hoặc vật thể nhìn thấy trong ảnh AI; không phải lời thoại hay trích dẫn của người được chụp.
+    - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+    - **claimClass**: visible
+    - **usageInThisImageVi**: Wear gardening gloves nói về trang phục bảo vệ tay đang nhìn rõ ở cả hai người; không suy đoán họ là nhân viên chuyên nghiệp.
+    - **groundedExampleSentence**: Both people are wearing gardening gloves.
+    - **activeRecall**:
+      - **promptVi**: Nhìn ảnh rồi tự diễn đạt bằng tiếng Anh: đeo găng tay làm vườn.
+      - **answer**: wear gardening gloves
+      - **acceptableVariationPolicy**: Chấp nhận cách diễn đạt đồng nghĩa tự nhiên và khớp hình; không suy đoán hành động ngoài khung hình.
+    - **transferPromptVi**: Đối chiếu ảnh khác và dùng wear ... gloves chỉ khi găng tay xuất hiện rõ ở nhân vật.
+  - [4]
+    - **id**: dp-expand-33-rooftop-garden:lex:04
+    - **phrase**: raised wooden planter
+    - **meaningVi**: bồn trồng cây bằng gỗ được kê cao
+    - **kind**: noun_phrase
+    - **evidence**:
+      - **type**: observable
+      - **factIndex**: 4
+      - **exactSourceFact**: Several raised wooden planters are filled with green plants.
+      - **semanticReviewNoteVi**: Cụm từ được biên soạn dựa trên hành động hoặc vật thể nhìn thấy trong ảnh AI; không phải lời thoại hay trích dẫn của người được chụp.
+    - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+    - **claimClass**: visible
+    - **usageInThisImageVi**: Raised wooden planter chỉ bồn cây hình hộp bằng gỗ nằm cao hơn nền, không đồng nghĩa với chậu nhỏ hay luống cây dưới đất.
+    - **groundedExampleSentence**: Several raised wooden planters are filled with green plants.
+    - **activeRecall**:
+      - **promptVi**: Nhìn ảnh rồi tự diễn đạt bằng tiếng Anh: bồn trồng cây bằng gỗ được kê cao.
+      - **answer**: raised wooden planter
+      - **acceptableVariationPolicy**: Chấp nhận cách diễn đạt đồng nghĩa tự nhiên và khớp hình; không suy đoán hành động ngoài khung hình.
+    - **transferPromptVi**: Thử phân biệt raised planter, flowerpot và garden bed ở ảnh chăm sóc cây tiếp theo.
+  - [5]
+    - **id**: dp-expand-33-rooftop-garden:lex:05
+    - **phrase**: rooftop railing
+    - **meaningVi**: lan can sân thượng
+    - **kind**: compound_noun
+    - **evidence**:
+      - **type**: observable
+      - **factIndex**: 5
+      - **exactSourceFact**: A black metal railing runs along the edge of the rooftop.
+      - **semanticReviewNoteVi**: Cụm từ được biên soạn dựa trên hành động hoặc vật thể nhìn thấy trong ảnh AI; không phải lời thoại hay trích dẫn của người được chụp.
+    - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+    - **claimClass**: visible
+    - **usageInThisImageVi**: Rooftop railing gọi đúng thanh chắn kim loại ở mép sân thượng; đây là mốc vị trí để nói về các tòa nhà phía xa.
+    - **groundedExampleSentence**: A black metal railing runs along the edge of the rooftop.
+    - **activeRecall**:
+      - **promptVi**: Nhìn ảnh rồi tự diễn đạt bằng tiếng Anh: lan can sân thượng.
+      - **answer**: rooftop railing
+      - **acceptableVariationPolicy**: Chấp nhận cách diễn đạt đồng nghĩa tự nhiên và khớp hình; không suy đoán hành động ngoài khung hình.
+    - **transferPromptVi**: Trong ảnh ban công khác, so sánh balcony railing và rooftop railing theo vị trí xuất hiện của lan can.
+- **grammarInContext**:
+  - [1]
+    - **theoryRef**: present-continuous
+    - **title**: Present Continuous — hành động đang thể hiện trong ảnh
+    - **pattern**: S + am/is/are + V-ing
+    - **imageEvidenceRef**:
+      - **type**: observable
+      - **index**: 1
+    - **example**: A woman in a green T-shirt is trimming leafy stems with pruning shears.
+    - **focusText**: is trimming
+    - **useInThisPhotoVi**: Is trimming chỉ hành động người phụ nữ đang dùng kéo tỉa cây trong khoảnh khắc chụp; không khẳng định cô ấy đã thu hoạch xong hoặc sẽ bán cây.
+    - **commonErrorVi**: Không dùng she trimming hoặc is trim; phải có cả trợ động từ is và động từ trimming khi viết câu khẳng định.
+    - **activeRecall**:
+      - **prompt**: A woman in a green T-shirt ____ leafy stems with pruning shears.
+      - **answer**: is trimming
+      - **explanationVi**: Is trimming chỉ hành động người phụ nữ đang dùng kéo tỉa cây trong khoảnh khắc chụp; không khẳng định cô ấy đã thu hoạch xong hoặc sẽ bán cây.
+    - **transferPromptVi**: Ở một ảnh mới, chọn một hành động rõ ràng rồi nói cả chủ ngữ, be và V-ing, không chỉ gọi tên vật thể.
+  - [2]
+    - **theoryRef**: there-is-are
+    - **title**: There are — giới thiệu nhiều bồn trồng
+    - **pattern**: There are + plural noun phrase + place
+    - **imageEvidenceRef**:
+      - **type**: authored_model_grounded_in_visible_facts
+    - **example**: There are several raised wooden planters filled with green plants.
+    - **focusText**: There are
+    - **useInThisPhotoVi**: There are giúp giới thiệu nhiều bồn gỗ trong ảnh; dùng danh từ số nhiều planters và có thể thêm vị trí thay vì liệt kê quá mức tên loài cây.
+    - **commonErrorVi**: Không viết There is several planters vì planters là số nhiều; tránh thêm tên cây khi ảnh không đủ để nhận diện chính xác.
+    - **activeRecall**:
+      - **prompt**: ____ several raised wooden planters filled with green plants.
+      - **answer**: There are
+      - **explanationVi**: There are giúp giới thiệu nhiều bồn gỗ trong ảnh; dùng danh từ số nhiều planters và có thể thêm vị trí thay vì liệt kê quá mức tên loài cây.
+    - **transferPromptVi**: Dùng There are để giới thiệu ít nhất hai đồ vật cùng loại trong một ảnh khu vườn khác.
+  - [3]
+    - **theoryRef**: place-prepositions
+    - **title**: Beyond — mô tả cảnh phía xa
+    - **pattern**: S + be + beyond + landmark
+    - **imageEvidenceRef**:
+      - **type**: observable
+      - **index**: 6
+    - **example**: Tall buildings are visible beyond the railing.
+    - **focusText**: beyond the railing
+    - **useInThisPhotoVi**: Beyond the railing định vị các tòa nhà ở phía xa qua lan can sân thượng; không đồng nghĩa với behind the man hoặc ngay cạnh người đang làm vườn.
+    - **commonErrorVi**: Đừng dùng in the railing để mô tả các tòa nhà phía sau lan can; beyond diễn tả vị trí ở phía xa mốc quan sát.
+    - **activeRecall**:
+      - **prompt**: Tall buildings are visible ____.
+      - **answer**: beyond the railing
+      - **explanationVi**: Beyond the railing định vị các tòa nhà ở phía xa qua lan can sân thượng; không đồng nghĩa với behind the man hoặc ngay cạnh người đang làm vườn.
+    - **transferPromptVi**: Trong một bức ảnh khác, chọn mốc gần như hàng rào rồi dùng beyond để nói về cảnh xa.
+  - [4]
+    - **theoryRef**: possibility-modals
+    - **title**: Might — nói điều chưa thể xác nhận
+    - **pattern**: S + might + be + V-ing
+    - **imageEvidenceRef**:
+      - **type**: inference
+      - **index**: 0
+    - **example**: They might be growing herbs to use at home.
+    - **focusText**: might be growing
+    - **useInThisPhotoVi**: Might be growing đánh dấu suy đoán về mục đích trồng cây; ảnh cho thấy tưới và tỉa nhưng không cho biết cây sẽ được sử dụng ở đâu.
+    - **commonErrorVi**: Không viết They are growing herbs to use at home như một sự thật chắc chắn; chủ nhà và mục đích vẫn chưa được hình ảnh xác nhận.
+    - **activeRecall**:
+      - **prompt**: They ____ herbs to use at home.
+      - **answer**: might be growing
+      - **explanationVi**: Might be growing đánh dấu suy đoán về mục đích trồng cây; ảnh cho thấy tưới và tỉa nhưng không cho biết cây sẽ được sử dụng ở đâu.
+    - **transferPromptVi**: Khi mô tả một người chăm sóc cây ở ảnh khác, dùng might be để nêu một khả năng mà không khẳng định chắc chắn.
+- **exam30SecondModel**:
+  - **text**: This photo shows two people working in a rooftop garden. In the foreground, a woman is trimming leafy plants with pruning shears, while a man behind her is watering another planter. Both are wearing gardening gloves. There are several raised wooden planters filled with green plants. A black metal railing and city buildings can be seen in the background.
+  - **wordCount**: 59
+  - **prepSeconds**: 45
+  - **responseSeconds**: 30
+  - **purpose**: one_possible_response_not_single_correct_answer
+  - **modelDisclosure**: after_first_take_or_explicit_skip
+- **claimSafetyVi**: Ảnh cho thấy người phụ nữ tỉa cây và người đàn ông tưới cây, nhưng không chứng minh họ là chủ vườn hoặc cây sẽ được dùng cho món ăn.
+- **independentSpeakingPlan**:
+  - [1]
+    - **move**: scene
+    - **instructionVi**: Nêu bối cảnh khu vườn trên sân thượng và hai nhân vật.
+  - [2]
+    - **move**: main_action
+    - **instructionVi**: Dùng is trimming / is watering cho hai hành động nhìn thấy được.
+  - [3]
+    - **move**: spatial_details
+    - **instructionVi**: Mô tả bồn cây, găng tay, lan can và các tòa nhà phía xa.
+  - [4]
+    - **move**: optional_inference
+    - **instructionVi**: Nếu nói về mục đích trồng cây, dùng might và giải thích đây là suy đoán.
+- **retrievalPractice**:
+  - **observableVsInference**:
+    - **visible**: Two people are tending plants in a rooftop garden.
+    - **tentative**: They might be growing herbs to use at home.
+    - **questionVi**: Câu nào là suy đoán chưa có bằng chứng trực tiếp?
+    - **answer**: tentative
+  - **sequenceAnswer**:
+    - scene
+    - main_action
+    - spatial_details
+    - optional_inference
+  - **rebuildPromptVi**: Đóng bài mẫu, mô tả lại ảnh trong 30 giây theo scene → actions → details, và chỉ nêu inference khi cần.
+- **transfer**:
+  - **taskVi**: Describe another photo of people caring for plants. Distinguish the equipment and actions you can see from guesses about why they are gardening.
+  - **successCriteriaVi**:
+    - Mô tả tối thiểu hai hành động thực sự thấy được trong ảnh.
+    - Dùng đúng am/is/are + V-ing với chủ ngữ phù hợp.
+    - Gọi tên dụng cụ và vị trí đúng với những gì thấy trong hình.
+    - Không khẳng định người trồng là chủ vườn hay mục đích dùng rau nếu ảnh không chứng minh.
+- **review**:
+  - **semanticTextStatus**: DRAFT_REQUIRES_ITEM_LEVEL_REVIEW
+  - **audioStatus**: BROWSER_TTS_OPTIONAL_NO_REFERENCED_AUDIO_REQUIRED
+  - **photoVisualStatus**: one_source_image_checked_full_resolution;further_independent_audit_pending
+  - **semanticAuditRound**: 2026-11-07-new-rooftop-garden-image
+  - **semanticAuditScope**: Image checked full size: woman using shears, man watering with a green can, raised planters, gloves, black railing and distant city buildings. Avoid ownership and future-use assumptions. AI image, not stock.
+  - **semanticGraphSha256**: 8aaf8a6d299a3ff9983f3b2c8d2e08e0c0aa69915e4f15e9db39003d4f8669fb

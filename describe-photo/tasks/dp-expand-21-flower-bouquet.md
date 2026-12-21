@@ -1,0 +1,584 @@
+# dp-expand-21-flower-bouquet — Wrapping a Bouquet for a Customer
+
+- **Dạng bài:** Describe a photo
+- **Level:** B2 · **Topic:** customer-service · **Status:** draft · **Revision:** 3
+- **Timing (giây):** {'learn': 0, 'practice': 65, 'challenge': 30, 'prep': 45}
+
+![A florist in a green apron ties a ribbon around a wrapped bouquet at an outdoor flower stall while a customer watches.](../photos/dp-expand-21-flower-bouquet.jpg)
+
+## Alt text
+
+A florist in a green apron ties a ribbon around a wrapped bouquet at an outdoor flower stall while a customer watches.
+
+## Observable facts (theo dữ liệu)
+
+- A florist in a dark-green apron is working behind a wooden counter.
+- She is tying a burgundy ribbon around a bouquet wrapped in pink paper.
+- A woman stands opposite the counter and watches the bouquet.
+- Buckets filled with white lilies, red roses and other flowers surround the stall.
+- Additional plants and flowers are displayed behind the florist.
+
+## Possible inferences (theo dữ liệu)
+
+- The customer may be buying the bouquet as a gift for someone.
+
+## Prompt
+
+Describe this photograph. Start with the overall scene, then explain visible actions and positions. If you make an inference, signal that it is uncertain.
+
+## Pedagogy (trong catalog)
+
+- **grammarRefs**:
+  - present-continuous
+  - relative-clauses
+  - possibility-modals
+- **analysisPrompt**: Identify the overall scene, main people, visible actions, relative positions and supporting objects. Treat any intention or future event as a cautious inference.
+- **sentenceFrames**:
+  - The photograph shows ...
+  - In the foreground, ...
+  - On the left/right, ...
+  - Behind the main subject, ...
+  - They may be ...
+
+## Transfer prompt
+
+Describe another photo of a customer receiving a handmade or personalised product, including visible actions and a carefully qualified possible purpose.
+
+## Photo teaching (pilotPhotoTeaching)
+
+- **taskId**: dp-expand-21-flower-bouquet
+- **reviewStatus**: draft
+- **descriptionSequence**:
+  - overall
+  - main_subject
+  - visible_actions
+  - spatial_details
+  - secondary_details
+  - cautious_inference
+- **observableFacts**:
+  - A florist in a dark-green apron is working behind a wooden counter.
+  - She is tying a burgundy ribbon around a bouquet wrapped in pink paper.
+  - A woman stands opposite the counter and watches the bouquet.
+  - Buckets filled with white lilies, red roses and other flowers surround the stall.
+  - Additional plants and flowers are displayed behind the florist.
+- **possibleInferences**:
+  - The customer may be buying the bouquet as a gift for someone.
+- **guidedQuestions**:
+  - Which visible details identify the place as a flower stall?
+  - What is the florist doing to the bouquet?
+  - How are the florist and customer positioned in relation to the counter?
+  - Which colours and types of flowers can be identified confidently?
+  - Why might the customer want the flowers, and why must that remain an inference?
+- **vocabularyTargets**:
+  - a hand-tied bouquet
+  - wrap flowers in paper
+  - tie a ribbon
+  - floral arrangement
+  - flower stall
+- **grammarRefs**:
+  - present-continuous
+  - relative-clauses
+  - possibility-modals
+- **referenceDescription**: This photograph captures a transaction at an outdoor flower stall. On the left, a florist wearing a green apron is carefully tying a burgundy ribbon around a bouquet wrapped in pink paper. A customer is standing across the wooden counter, looking towards the flowers. Around them, metal buckets hold red roses, white lilies and various smaller flowers, while greenery fills much of the foreground. The arrangement suggests that the florist is putting the finishing touches on the bouquet. It may be intended as a gift, although the photograph does not reveal the customer’s purpose.
+- **evidencePolicy**: Only describe what can be seen as certain; qualify unobservable relationships, intentions, events and outcomes with may/might/could.
+- **learnerActivities**:
+  - label-observable-facts
+  - sort-observation-vs-inference
+  - organise-description-moves
+  - build-grammatical-sentences
+  - record-first-take
+  - record-second-take
+  - transfer-new-photo
+- **transferPrompt**: Describe another photo of a customer receiving a handmade or personalised product, including visible actions and a carefully qualified possible purpose.
+- **referencePurpose**: This is one evidence-grounded route; students may use different accurate observations and natural wording.
+- **observationVsInferenceDrill**:
+  - **visibleClaims**:
+    - A florist in a dark-green apron is working behind a wooden counter.
+    - She is tying a burgundy ribbon around a bouquet wrapped in pink paper.
+    - A woman stands opposite the counter and watches the bouquet.
+    - Buckets filled with white lilies, red roses and other flowers surround the stall.
+    - Additional plants and flowers are displayed behind the florist.
+  - **tentativeClaims**:
+    - The customer may be buying the bouquet as a gift for someone.
+  - **feedbackRule**: Descriptions must match the visible image. Avoid inferring private facts, identities, relationships, diagnoses or unshown events.
+- **languageFunctions**:
+  - locate-the-scene
+  - identify-main-subject
+  - describe-actions
+  - position-and-details
+  - hedge-inference
+- **descriptionRehearsal**:
+  - [1]
+    - **step**: overview
+    - **prompt**: Summarise the setting with one image-grounded sentence.
+  - [2]
+    - **step**: main-action
+    - **prompt**: Identify the main subject and form a present-continuous sentence.
+  - [3]
+    - **step**: spatial-detail
+    - **prompt**: Connect two visible details using accurate position phrases.
+  - [4]
+    - **step**: inference
+    - **prompt**: Add an optional cautious possibility with may or might.
+  - [5]
+    - **step**: independent-take
+    - **prompt**: Describe the picture without reading the reference answer.
+- **modelDisclosure**: after-independent-first-attempt-or-recorded-skip
+- **wordCountModel**: 94
+- **deepLanguage**:
+  - **version**: 1.0-draft-image-grounded
+  - **assetId**: dp-expand-21-flower-bouquet
+  - **learningObjectiveVi**: Từ mô tả quan sát được đến 4–6 câu liên kết; sử dụng ngôn ngữ phù hợp ảnh, không học thuộc bài mẫu.
+  - **observationChecklist**:
+    - [1]
+      - **factRef**: 0
+      - **claim**: A florist in a dark-green apron is working behind a wooden counter.
+      - **status**: visible_observation_from_source
+      - **learnerQuestionVi**: Chỉ vào chi tiết trong ảnh chứng minh phát biểu này.
+    - [2]
+      - **factRef**: 1
+      - **claim**: She is tying a burgundy ribbon around a bouquet wrapped in pink paper.
+      - **status**: visible_observation_from_source
+      - **learnerQuestionVi**: Chỉ vào chi tiết trong ảnh chứng minh phát biểu này.
+    - [3]
+      - **factRef**: 2
+      - **claim**: A woman stands opposite the counter and watches the bouquet.
+      - **status**: visible_observation_from_source
+      - **learnerQuestionVi**: Chỉ vào chi tiết trong ảnh chứng minh phát biểu này.
+    - [4]
+      - **factRef**: 3
+      - **claim**: Buckets filled with white lilies, red roses and other flowers surround the stall.
+      - **status**: visible_observation_from_source
+      - **learnerQuestionVi**: Chỉ vào chi tiết trong ảnh chứng minh phát biểu này.
+    - [5]
+      - **factRef**: 4
+      - **claim**: Additional plants and flowers are displayed behind the florist.
+      - **status**: visible_observation_from_source
+      - **learnerQuestionVi**: Chỉ vào chi tiết trong ảnh chứng minh phát biểu này.
+  - **cautiousInferenceChecklist**:
+    - [1]
+      - **inferenceRef**: 0
+      - **claim**: The customer may be buying the bouquet as a gift for someone.
+      - **learnerQuestionVi**: Thông tin nào chỉ là suy đoán? Hãy dùng may/might/seem.
+  - **vocabularyAndCollocations**:
+    - [1]
+      - **id**: dp-expand-21-flower-bouquet:lex:01
+      - **phrase**: wrap a bouquet
+      - **meaningVi**: gói một bó hoa
+      - **kind**: collocation
+      - **evidence**:
+        - **type**: observable
+        - **factIndex**: 1
+        - **exactSourceFact**: She is tying a burgundy ribbon around a bouquet wrapped in pink paper.
+        - **semanticReviewNoteVi**: Đã đối chiếu với chi tiết ảnh và nguồn câu; chỉ là cách diễn đạt gợi ý, không khẳng định đây là duy nhất một cách mô tả đúng.
+      - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+      - **claimClass**: visible
+      - **usageInThisImageVi**: Wrap a bouquet nêu khâu hoàn thiện, khác với grow flowers.
+      - **groundedExampleSentence**: She is tying a burgundy ribbon around a bouquet wrapped in pink paper.
+      - **activeRecall**:
+        - **promptVi**: Nhìn ảnh, diễn đạt bằng tiếng Anh ý: “gói một bó hoa”.
+        - **answer**: wrap a bouquet
+        - **acceptableVariationPolicy**: Đáp án gợi ý, không dùng exact-match để bác bỏ cách diễn đạt đúng khác.
+      - **transferPromptVi**: Áp dụng cụm “wrap a bouquet” vào một ảnh khác có bối cảnh phù hợp; nếu không có chi tiết tương ứng, không được tự bịa.
+    - [2]
+      - **id**: dp-expand-21-flower-bouquet:lex:02
+      - **phrase**: tie a ribbon
+      - **meaningVi**: buộc nơ/ruy-băng
+      - **kind**: collocation
+      - **evidence**:
+        - **type**: observable
+        - **factIndex**: 1
+        - **exactSourceFact**: She is tying a burgundy ribbon around a bouquet wrapped in pink paper.
+        - **semanticReviewNoteVi**: Đã đối chiếu với chi tiết ảnh và nguồn câu; chỉ là cách diễn đạt gợi ý, không khẳng định đây là duy nhất một cách mô tả đúng.
+      - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+      - **claimClass**: visible
+      - **usageInThisImageVi**: Tie a ribbon mô tả động tác buộc dây quanh giấy gói.
+      - **groundedExampleSentence**: She is tying a burgundy ribbon around a bouquet wrapped in pink paper.
+      - **activeRecall**:
+        - **promptVi**: Nhìn ảnh, diễn đạt bằng tiếng Anh ý: “buộc nơ/ruy-băng”.
+        - **answer**: tie a ribbon
+        - **acceptableVariationPolicy**: Đáp án gợi ý, không dùng exact-match để bác bỏ cách diễn đạt đúng khác.
+      - **transferPromptVi**: Áp dụng cụm “tie a ribbon” vào một ảnh khác có bối cảnh phù hợp; nếu không có chi tiết tương ứng, không được tự bịa.
+    - [3]
+      - **id**: dp-expand-21-flower-bouquet:lex:03
+      - **phrase**: flower stall
+      - **meaningVi**: sạp hoa
+      - **kind**: noun_phrase
+      - **evidence**:
+        - **type**: observable
+        - **factIndex**: 3
+        - **exactSourceFact**: Buckets filled with white lilies, red roses and other flowers surround the stall.
+        - **semanticReviewNoteVi**: Đã đối chiếu với chi tiết ảnh và nguồn câu; chỉ là cách diễn đạt gợi ý, không khẳng định đây là duy nhất một cách mô tả đúng.
+      - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+      - **claimClass**: visible
+      - **usageInThisImageVi**: Stall là quầy bán hoa nhỏ ngoài trời, không suy ra địa chỉ.
+      - **groundedExampleSentence**: Buckets filled with white lilies, red roses and other flowers surround the stall.
+      - **activeRecall**:
+        - **promptVi**: Nhìn ảnh, diễn đạt bằng tiếng Anh ý: “sạp hoa”.
+        - **answer**: flower stall
+        - **acceptableVariationPolicy**: Đáp án gợi ý, không dùng exact-match để bác bỏ cách diễn đạt đúng khác.
+      - **transferPromptVi**: Áp dụng cụm “flower stall” vào một ảnh khác có bối cảnh phù hợp; nếu không có chi tiết tương ứng, không được tự bịa.
+    - [4]
+      - **id**: dp-expand-21-flower-bouquet:lex:04
+      - **phrase**: across the counter
+      - **meaningVi**: ở phía đối diện qua quầy
+      - **kind**: spatial_expression
+      - **evidence**:
+        - **type**: observable
+        - **factIndex**: 2
+        - **exactSourceFact**: A woman stands opposite the counter and watches the bouquet.
+        - **semanticReviewNoteVi**: Đã đối chiếu với chi tiết ảnh và nguồn câu; chỉ là cách diễn đạt gợi ý, không khẳng định đây là duy nhất một cách mô tả đúng.
+      - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+      - **claimClass**: visible
+      - **usageInThisImageVi**: Cụm này xác định vị trí khách so với người bán.
+      - **groundedExampleSentence**: A woman stands opposite the counter and watches the bouquet.
+      - **activeRecall**:
+        - **promptVi**: Nhìn ảnh, diễn đạt bằng tiếng Anh ý: “ở phía đối diện qua quầy”.
+        - **answer**: across the counter
+        - **acceptableVariationPolicy**: Đáp án gợi ý, không dùng exact-match để bác bỏ cách diễn đạt đúng khác.
+      - **transferPromptVi**: Áp dụng cụm “across the counter” vào một ảnh khác có bối cảnh phù hợp; nếu không có chi tiết tương ứng, không được tự bịa.
+    - [5]
+      - **id**: dp-expand-21-flower-bouquet:lex:05
+      - **phrase**: floral arrangement
+      - **meaningVi**: cách sắp xếp hoa/bó hoa trang trí
+      - **kind**: noun_phrase
+      - **evidence**:
+        - **type**: observable
+        - **factIndex**: 1
+        - **exactSourceFact**: She is tying a burgundy ribbon around a bouquet wrapped in pink paper.
+        - **semanticReviewNoteVi**: Đã đối chiếu với chi tiết ảnh và nguồn câu; chỉ là cách diễn đạt gợi ý, không khẳng định đây là duy nhất một cách mô tả đúng.
+      - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+      - **claimClass**: visible
+      - **usageInThisImageVi**: Arrangement nói cách phối hoa, không suy đoán dịp tặng.
+      - **groundedExampleSentence**: She is tying a burgundy ribbon around a bouquet wrapped in pink paper.
+      - **activeRecall**:
+        - **promptVi**: Nhìn ảnh, diễn đạt bằng tiếng Anh ý: “cách sắp xếp hoa/bó hoa trang trí”.
+        - **answer**: floral arrangement
+        - **acceptableVariationPolicy**: Đáp án gợi ý, không dùng exact-match để bác bỏ cách diễn đạt đúng khác.
+      - **transferPromptVi**: Áp dụng cụm “floral arrangement” vào một ảnh khác có bối cảnh phù hợp; nếu không có chi tiết tương ứng, không được tự bịa.
+  - **grammarInContext**:
+    - [1]
+      - **theoryRef**: present-continuous
+      - **title**: Present Continuous — hoạt động đang diễn ra
+      - **pattern**: S + am/is/are + V-ing
+      - **imageEvidenceRef**:
+        - **type**: observable
+        - **index**: 0
+      - **example**: A florist in a dark-green apron is working behind a wooden counter.
+      - **focusText**: is working
+      - **useInThisPhotoVi**: Trong “A florist in a dark-green apron is working behind a wooden counter.”, cụm “is working” gồm is + V-ing, dùng để mô tả hành động đang diễn ra tại thời điểm chụp. Học viên phải giữ cả trợ động từ và động từ V-ing; hình ảnh không cho biết người này thường làm việc đó hay không.
+      - **commonErrorVi**: Sai: thay “is working” bằng V nguyên mẫu hoặc bỏ is; chủ ngữ và is phải hòa hợp số ít/số nhiều, còn động từ chính giữ dạng V-ing.
+      - **activeRecall**:
+        - **prompt**: A florist in a dark-green apron ____ behind a wooden counter.
+        - **answer**: is working
+        - **explanationVi**: Trong “A florist in a dark-green apron is working behind a wooden counter.”, cụm “is working” gồm is + V-ing, dùng để mô tả hành động đang diễn ra tại thời điểm chụp. Học viên phải giữ cả trợ động từ và động từ V-ing; hình ảnh không cho biết người này thường làm việc đó hay không.
+      - **transferPromptVi**: Tạo một câu mới theo cấu trúc trên về bối cảnh khác; giữ nguyên ranh giới giữa quan sát và suy đoán.
+    - [2]
+      - **theoryRef**: place-prepositions
+      - **title**: Spatial prepositions — vị trí trong ảnh
+      - **pattern**: in / on / at / beside / behind / near / across + noun phrase
+      - **imageEvidenceRef**:
+        - **type**: observable
+        - **index**: 0
+      - **example**: A florist in a dark-green apron is working behind a wooden counter.
+      - **focusText**: behind
+      - **useInThisPhotoVi**: Trong câu “A florist in a dark-green apron is working behind a wooden counter.”, giới từ “behind” tạo ra một quan hệ vị trí cụ thể, không phải mô tả trang phục hoặc một trạng từ đứng riêng. Hãy xác định chính xác hai thực thể mà giới từ liên kết trước khi chuyển sang ảnh khác.
+      - **commonErrorVi**: Không dùng nearby như một giới từ trước danh từ; in a shirt/coat chỉ mô tả trang phục, không chứng minh vị trí không gian.
+      - **activeRecall**:
+        - **prompt**: A florist in a dark-green apron is working ____ a wooden counter.
+        - **answer**: behind
+        - **explanationVi**: Trong câu “A florist in a dark-green apron is working behind a wooden counter.”, giới từ “behind” tạo ra một quan hệ vị trí cụ thể, không phải mô tả trang phục hoặc một trạng từ đứng riêng. Hãy xác định chính xác hai thực thể mà giới từ liên kết trước khi chuyển sang ảnh khác.
+      - **transferPromptVi**: Tạo một câu mới theo cấu trúc trên về bối cảnh khác; giữ nguyên ranh giới giữa quan sát và suy đoán.
+    - [3]
+      - **theoryRef**: possibility-modals
+      - **title**: Cautious inference — suy đoán có điều kiện
+      - **pattern**: S + may/might/could + base verb
+      - **imageEvidenceRef**:
+        - **type**: inference
+        - **index**: 0
+      - **example**: The customer may be buying the bouquet as a gift for someone.
+      - **focusText**: may
+      - **useInThisPhotoVi**: Trong câu nguồn, may đánh dấu mức độ chắc chắn hạn chế: người học không thể nhìn thấy mục đích thật. Đánh dấu suy đoán về mục đích/quan hệ, không trình bày như sự thật đã nhìn thấy.
+      - **commonErrorVi**: Không dùng "may to + verb" hoặc nói chắc điều không thể nhìn thấy.
+      - **activeRecall**:
+        - **prompt**: The customer ____ be buying the bouquet as a gift for someone.
+        - **answer**: may
+        - **explanationVi**: Trong câu nguồn, may đánh dấu mức độ chắc chắn hạn chế: người học không thể nhìn thấy mục đích thật. Đánh dấu suy đoán về mục đích/quan hệ, không trình bày như sự thật đã nhìn thấy.
+      - **transferPromptVi**: Tạo một câu mới theo cấu trúc trên về bối cảnh khác; giữ nguyên ranh giới giữa quan sát và suy đoán.
+  - **exam30SecondModel**:
+    - **text**: This photo shows a florist wrapping flowers at a market stall. She is tying a dark red ribbon around a bouquet covered in pink paper. A customer is standing across the counter and watching. Buckets of roses and other flowers surround them. The florist seems to be finishing the arrangement. The bouquet may be intended as a gift for someone.
+    - **wordCount**: 60
+    - **prepSeconds**: 45
+    - **responseSeconds**: 30
+    - **purpose**: one_possible_response_not_single_correct_answer
+    - **modelDisclosure**: after_first_take_or_explicit_skip
+  - **claimSafetyVi**: Không khẳng định khách mua hoa tặng ai hoặc dịp gì.
+  - **independentSpeakingPlan**:
+    - [1]
+      - **move**: scene
+      - **instructionVi**: Nói 1 câu giới thiệu khung cảnh dựa vào những gì nhìn thấy.
+    - [2]
+      - **move**: main_action
+      - **instructionVi**: Nói 1–2 câu về người/vật và hành động chính bằng hiện tại tiếp diễn.
+    - [3]
+      - **move**: spatial_details
+      - **instructionVi**: Nói 1 câu làm rõ vị trí và một chi tiết phụ.
+    - [4]
+      - **move**: optional_inference
+      - **instructionVi**: Nếu còn thời gian, đưa ra 1 suy đoán dè dặt và không gán ý định chắc chắn.
+  - **retrievalPractice**:
+    - **observableVsInference**:
+      - **visible**: A florist in a dark-green apron is working behind a wooden counter.
+      - **tentative**: The customer may be buying the bouquet as a gift for someone.
+      - **questionVi**: Trong hai phát biểu, phát biểu nào chỉ là suy đoán?
+      - **answer**: tentative
+    - **sequenceAnswer**:
+      - scene
+      - main_action
+      - spatial_details
+      - optional_inference
+    - **rebuildPromptVi**: Nhìn lại ảnh 10 giây, sau đó nói mà không đọc bài mẫu.
+  - **transfer**:
+    - **taskVi**: Describe another photo of a customer receiving a handmade or personalised product, including visible actions and a carefully qualified possible purpose.
+    - **successCriteriaVi**:
+      - Mô tả đúng chi tiết nhìn thấy
+      - Dùng ít nhất một hành động V-ing
+      - Dùng một cụm chỉ vị trí
+      - Không biến suy đoán thành sự thật
+  - **review**:
+    - **semanticTextStatus**: DRAFT_REQUIRES_ITEM_LEVEL_REVIEW
+    - **audioStatus**: BROWSER_TTS_OPTIONAL_NO_REFERENCED_AUDIO_REQUIRED
+    - **photoVisualStatus**: contact_sheet_plus_targeted_fullsize_revision; final_fullsize_item_signoff_pending
+    - **semanticAuditRound**: photo-image-corpus-2026-11-06-evidence-and-grammar-fix
+    - **semanticAuditScope**: 33 images contact-sheet visual cross-check; targeted full-size review for ambiguous claims; authored language anchors reviewed; not a claim of finished independent approval
+    - **semanticGraphSha256**: 4ffd06d7fec169c6213b90a7a71d4247bf76a0d1c0f976ca351126da30c98a3c
+- **taskRevision**: 3
+
+## Deep teaching V56
+
+- **version**: 1.0-draft-image-grounded
+- **assetId**: dp-expand-21-flower-bouquet
+- **learningObjectiveVi**: Từ mô tả quan sát được đến 4–6 câu liên kết; sử dụng ngôn ngữ phù hợp ảnh, không học thuộc bài mẫu.
+- **observationChecklist**:
+  - [1]
+    - **factRef**: 0
+    - **claim**: A florist in a dark-green apron is working behind a wooden counter.
+    - **status**: visible_observation_from_source
+    - **learnerQuestionVi**: Chỉ vào chi tiết trong ảnh chứng minh phát biểu này.
+  - [2]
+    - **factRef**: 1
+    - **claim**: She is tying a burgundy ribbon around a bouquet wrapped in pink paper.
+    - **status**: visible_observation_from_source
+    - **learnerQuestionVi**: Chỉ vào chi tiết trong ảnh chứng minh phát biểu này.
+  - [3]
+    - **factRef**: 2
+    - **claim**: A woman stands opposite the counter and watches the bouquet.
+    - **status**: visible_observation_from_source
+    - **learnerQuestionVi**: Chỉ vào chi tiết trong ảnh chứng minh phát biểu này.
+  - [4]
+    - **factRef**: 3
+    - **claim**: Buckets filled with white lilies, red roses and other flowers surround the stall.
+    - **status**: visible_observation_from_source
+    - **learnerQuestionVi**: Chỉ vào chi tiết trong ảnh chứng minh phát biểu này.
+  - [5]
+    - **factRef**: 4
+    - **claim**: Additional plants and flowers are displayed behind the florist.
+    - **status**: visible_observation_from_source
+    - **learnerQuestionVi**: Chỉ vào chi tiết trong ảnh chứng minh phát biểu này.
+- **cautiousInferenceChecklist**:
+  - [1]
+    - **inferenceRef**: 0
+    - **claim**: The customer may be buying the bouquet as a gift for someone.
+    - **learnerQuestionVi**: Thông tin nào chỉ là suy đoán? Hãy dùng may/might/seem.
+- **vocabularyAndCollocations**:
+  - [1]
+    - **id**: dp-expand-21-flower-bouquet:lex:01
+    - **phrase**: wrap a bouquet
+    - **meaningVi**: gói một bó hoa
+    - **kind**: collocation
+    - **evidence**:
+      - **type**: observable
+      - **factIndex**: 1
+      - **exactSourceFact**: She is tying a burgundy ribbon around a bouquet wrapped in pink paper.
+      - **semanticReviewNoteVi**: Đã đối chiếu với chi tiết ảnh và nguồn câu; chỉ là cách diễn đạt gợi ý, không khẳng định đây là duy nhất một cách mô tả đúng.
+    - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+    - **claimClass**: visible
+    - **usageInThisImageVi**: Wrap a bouquet nêu khâu hoàn thiện, khác với grow flowers.
+    - **groundedExampleSentence**: She is tying a burgundy ribbon around a bouquet wrapped in pink paper.
+    - **activeRecall**:
+      - **promptVi**: Nhìn ảnh, diễn đạt bằng tiếng Anh ý: “gói một bó hoa”.
+      - **answer**: wrap a bouquet
+      - **acceptableVariationPolicy**: Đáp án gợi ý, không dùng exact-match để bác bỏ cách diễn đạt đúng khác.
+    - **transferPromptVi**: Áp dụng cụm “wrap a bouquet” vào một ảnh khác có bối cảnh phù hợp; nếu không có chi tiết tương ứng, không được tự bịa.
+  - [2]
+    - **id**: dp-expand-21-flower-bouquet:lex:02
+    - **phrase**: tie a ribbon
+    - **meaningVi**: buộc nơ/ruy-băng
+    - **kind**: collocation
+    - **evidence**:
+      - **type**: observable
+      - **factIndex**: 1
+      - **exactSourceFact**: She is tying a burgundy ribbon around a bouquet wrapped in pink paper.
+      - **semanticReviewNoteVi**: Đã đối chiếu với chi tiết ảnh và nguồn câu; chỉ là cách diễn đạt gợi ý, không khẳng định đây là duy nhất một cách mô tả đúng.
+    - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+    - **claimClass**: visible
+    - **usageInThisImageVi**: Tie a ribbon mô tả động tác buộc dây quanh giấy gói.
+    - **groundedExampleSentence**: She is tying a burgundy ribbon around a bouquet wrapped in pink paper.
+    - **activeRecall**:
+      - **promptVi**: Nhìn ảnh, diễn đạt bằng tiếng Anh ý: “buộc nơ/ruy-băng”.
+      - **answer**: tie a ribbon
+      - **acceptableVariationPolicy**: Đáp án gợi ý, không dùng exact-match để bác bỏ cách diễn đạt đúng khác.
+    - **transferPromptVi**: Áp dụng cụm “tie a ribbon” vào một ảnh khác có bối cảnh phù hợp; nếu không có chi tiết tương ứng, không được tự bịa.
+  - [3]
+    - **id**: dp-expand-21-flower-bouquet:lex:03
+    - **phrase**: flower stall
+    - **meaningVi**: sạp hoa
+    - **kind**: noun_phrase
+    - **evidence**:
+      - **type**: observable
+      - **factIndex**: 3
+      - **exactSourceFact**: Buckets filled with white lilies, red roses and other flowers surround the stall.
+      - **semanticReviewNoteVi**: Đã đối chiếu với chi tiết ảnh và nguồn câu; chỉ là cách diễn đạt gợi ý, không khẳng định đây là duy nhất một cách mô tả đúng.
+    - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+    - **claimClass**: visible
+    - **usageInThisImageVi**: Stall là quầy bán hoa nhỏ ngoài trời, không suy ra địa chỉ.
+    - **groundedExampleSentence**: Buckets filled with white lilies, red roses and other flowers surround the stall.
+    - **activeRecall**:
+      - **promptVi**: Nhìn ảnh, diễn đạt bằng tiếng Anh ý: “sạp hoa”.
+      - **answer**: flower stall
+      - **acceptableVariationPolicy**: Đáp án gợi ý, không dùng exact-match để bác bỏ cách diễn đạt đúng khác.
+    - **transferPromptVi**: Áp dụng cụm “flower stall” vào một ảnh khác có bối cảnh phù hợp; nếu không có chi tiết tương ứng, không được tự bịa.
+  - [4]
+    - **id**: dp-expand-21-flower-bouquet:lex:04
+    - **phrase**: across the counter
+    - **meaningVi**: ở phía đối diện qua quầy
+    - **kind**: spatial_expression
+    - **evidence**:
+      - **type**: observable
+      - **factIndex**: 2
+      - **exactSourceFact**: A woman stands opposite the counter and watches the bouquet.
+      - **semanticReviewNoteVi**: Đã đối chiếu với chi tiết ảnh và nguồn câu; chỉ là cách diễn đạt gợi ý, không khẳng định đây là duy nhất một cách mô tả đúng.
+    - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+    - **claimClass**: visible
+    - **usageInThisImageVi**: Cụm này xác định vị trí khách so với người bán.
+    - **groundedExampleSentence**: A woman stands opposite the counter and watches the bouquet.
+    - **activeRecall**:
+      - **promptVi**: Nhìn ảnh, diễn đạt bằng tiếng Anh ý: “ở phía đối diện qua quầy”.
+      - **answer**: across the counter
+      - **acceptableVariationPolicy**: Đáp án gợi ý, không dùng exact-match để bác bỏ cách diễn đạt đúng khác.
+    - **transferPromptVi**: Áp dụng cụm “across the counter” vào một ảnh khác có bối cảnh phù hợp; nếu không có chi tiết tương ứng, không được tự bịa.
+  - [5]
+    - **id**: dp-expand-21-flower-bouquet:lex:05
+    - **phrase**: floral arrangement
+    - **meaningVi**: cách sắp xếp hoa/bó hoa trang trí
+    - **kind**: noun_phrase
+    - **evidence**:
+      - **type**: observable
+      - **factIndex**: 1
+      - **exactSourceFact**: She is tying a burgundy ribbon around a bouquet wrapped in pink paper.
+      - **semanticReviewNoteVi**: Đã đối chiếu với chi tiết ảnh và nguồn câu; chỉ là cách diễn đạt gợi ý, không khẳng định đây là duy nhất một cách mô tả đúng.
+    - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+    - **claimClass**: visible
+    - **usageInThisImageVi**: Arrangement nói cách phối hoa, không suy đoán dịp tặng.
+    - **groundedExampleSentence**: She is tying a burgundy ribbon around a bouquet wrapped in pink paper.
+    - **activeRecall**:
+      - **promptVi**: Nhìn ảnh, diễn đạt bằng tiếng Anh ý: “cách sắp xếp hoa/bó hoa trang trí”.
+      - **answer**: floral arrangement
+      - **acceptableVariationPolicy**: Đáp án gợi ý, không dùng exact-match để bác bỏ cách diễn đạt đúng khác.
+    - **transferPromptVi**: Áp dụng cụm “floral arrangement” vào một ảnh khác có bối cảnh phù hợp; nếu không có chi tiết tương ứng, không được tự bịa.
+- **grammarInContext**:
+  - [1]
+    - **theoryRef**: present-continuous
+    - **title**: Present Continuous — hoạt động đang diễn ra
+    - **pattern**: S + am/is/are + V-ing
+    - **imageEvidenceRef**:
+      - **type**: observable
+      - **index**: 0
+    - **example**: A florist in a dark-green apron is working behind a wooden counter.
+    - **focusText**: is working
+    - **useInThisPhotoVi**: Trong “A florist in a dark-green apron is working behind a wooden counter.”, cụm “is working” gồm is + V-ing, dùng để mô tả hành động đang diễn ra tại thời điểm chụp. Học viên phải giữ cả trợ động từ và động từ V-ing; hình ảnh không cho biết người này thường làm việc đó hay không.
+    - **commonErrorVi**: Sai: thay “is working” bằng V nguyên mẫu hoặc bỏ is; chủ ngữ và is phải hòa hợp số ít/số nhiều, còn động từ chính giữ dạng V-ing.
+    - **activeRecall**:
+      - **prompt**: A florist in a dark-green apron ____ behind a wooden counter.
+      - **answer**: is working
+      - **explanationVi**: Trong “A florist in a dark-green apron is working behind a wooden counter.”, cụm “is working” gồm is + V-ing, dùng để mô tả hành động đang diễn ra tại thời điểm chụp. Học viên phải giữ cả trợ động từ và động từ V-ing; hình ảnh không cho biết người này thường làm việc đó hay không.
+    - **transferPromptVi**: Tạo một câu mới theo cấu trúc trên về bối cảnh khác; giữ nguyên ranh giới giữa quan sát và suy đoán.
+  - [2]
+    - **theoryRef**: place-prepositions
+    - **title**: Spatial prepositions — vị trí trong ảnh
+    - **pattern**: in / on / at / beside / behind / near / across + noun phrase
+    - **imageEvidenceRef**:
+      - **type**: observable
+      - **index**: 0
+    - **example**: A florist in a dark-green apron is working behind a wooden counter.
+    - **focusText**: behind
+    - **useInThisPhotoVi**: Trong câu “A florist in a dark-green apron is working behind a wooden counter.”, giới từ “behind” tạo ra một quan hệ vị trí cụ thể, không phải mô tả trang phục hoặc một trạng từ đứng riêng. Hãy xác định chính xác hai thực thể mà giới từ liên kết trước khi chuyển sang ảnh khác.
+    - **commonErrorVi**: Không dùng nearby như một giới từ trước danh từ; in a shirt/coat chỉ mô tả trang phục, không chứng minh vị trí không gian.
+    - **activeRecall**:
+      - **prompt**: A florist in a dark-green apron is working ____ a wooden counter.
+      - **answer**: behind
+      - **explanationVi**: Trong câu “A florist in a dark-green apron is working behind a wooden counter.”, giới từ “behind” tạo ra một quan hệ vị trí cụ thể, không phải mô tả trang phục hoặc một trạng từ đứng riêng. Hãy xác định chính xác hai thực thể mà giới từ liên kết trước khi chuyển sang ảnh khác.
+    - **transferPromptVi**: Tạo một câu mới theo cấu trúc trên về bối cảnh khác; giữ nguyên ranh giới giữa quan sát và suy đoán.
+  - [3]
+    - **theoryRef**: possibility-modals
+    - **title**: Cautious inference — suy đoán có điều kiện
+    - **pattern**: S + may/might/could + base verb
+    - **imageEvidenceRef**:
+      - **type**: inference
+      - **index**: 0
+    - **example**: The customer may be buying the bouquet as a gift for someone.
+    - **focusText**: may
+    - **useInThisPhotoVi**: Trong câu nguồn, may đánh dấu mức độ chắc chắn hạn chế: người học không thể nhìn thấy mục đích thật. Đánh dấu suy đoán về mục đích/quan hệ, không trình bày như sự thật đã nhìn thấy.
+    - **commonErrorVi**: Không dùng "may to + verb" hoặc nói chắc điều không thể nhìn thấy.
+    - **activeRecall**:
+      - **prompt**: The customer ____ be buying the bouquet as a gift for someone.
+      - **answer**: may
+      - **explanationVi**: Trong câu nguồn, may đánh dấu mức độ chắc chắn hạn chế: người học không thể nhìn thấy mục đích thật. Đánh dấu suy đoán về mục đích/quan hệ, không trình bày như sự thật đã nhìn thấy.
+    - **transferPromptVi**: Tạo một câu mới theo cấu trúc trên về bối cảnh khác; giữ nguyên ranh giới giữa quan sát và suy đoán.
+- **exam30SecondModel**:
+  - **text**: This photo shows a florist wrapping flowers at a market stall. She is tying a dark red ribbon around a bouquet covered in pink paper. A customer is standing across the counter and watching. Buckets of roses and other flowers surround them. The florist seems to be finishing the arrangement. The bouquet may be intended as a gift for someone.
+  - **wordCount**: 60
+  - **prepSeconds**: 45
+  - **responseSeconds**: 30
+  - **purpose**: one_possible_response_not_single_correct_answer
+  - **modelDisclosure**: after_first_take_or_explicit_skip
+- **claimSafetyVi**: Không khẳng định khách mua hoa tặng ai hoặc dịp gì.
+- **independentSpeakingPlan**:
+  - [1]
+    - **move**: scene
+    - **instructionVi**: Nói 1 câu giới thiệu khung cảnh dựa vào những gì nhìn thấy.
+  - [2]
+    - **move**: main_action
+    - **instructionVi**: Nói 1–2 câu về người/vật và hành động chính bằng hiện tại tiếp diễn.
+  - [3]
+    - **move**: spatial_details
+    - **instructionVi**: Nói 1 câu làm rõ vị trí và một chi tiết phụ.
+  - [4]
+    - **move**: optional_inference
+    - **instructionVi**: Nếu còn thời gian, đưa ra 1 suy đoán dè dặt và không gán ý định chắc chắn.
+- **retrievalPractice**:
+  - **observableVsInference**:
+    - **visible**: A florist in a dark-green apron is working behind a wooden counter.
+    - **tentative**: The customer may be buying the bouquet as a gift for someone.
+    - **questionVi**: Trong hai phát biểu, phát biểu nào chỉ là suy đoán?
+    - **answer**: tentative
+  - **sequenceAnswer**:
+    - scene
+    - main_action
+    - spatial_details
+    - optional_inference
+  - **rebuildPromptVi**: Nhìn lại ảnh 10 giây, sau đó nói mà không đọc bài mẫu.
+- **transfer**:
+  - **taskVi**: Describe another photo of a customer receiving a handmade or personalised product, including visible actions and a carefully qualified possible purpose.
+  - **successCriteriaVi**:
+    - Mô tả đúng chi tiết nhìn thấy
+    - Dùng ít nhất một hành động V-ing
+    - Dùng một cụm chỉ vị trí
+    - Không biến suy đoán thành sự thật
+- **review**:
+  - **semanticTextStatus**: DRAFT_REQUIRES_ITEM_LEVEL_REVIEW
+  - **audioStatus**: BROWSER_TTS_OPTIONAL_NO_REFERENCED_AUDIO_REQUIRED
+  - **photoVisualStatus**: contact_sheet_plus_targeted_fullsize_revision; final_fullsize_item_signoff_pending
+  - **semanticAuditRound**: photo-image-corpus-2026-11-06-evidence-and-grammar-fix
+  - **semanticAuditScope**: 33 images contact-sheet visual cross-check; targeted full-size review for ambiguous claims; authored language anchors reviewed; not a claim of finished independent approval
+  - **semanticGraphSha256**: 4ffd06d7fec169c6213b90a7a71d4247bf76a0d1c0f976ca351126da30c98a3c

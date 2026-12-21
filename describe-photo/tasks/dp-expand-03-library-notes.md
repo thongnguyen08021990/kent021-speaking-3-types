@@ -1,0 +1,612 @@
+# dp-expand-03-library-notes — Studying Alone in a Library
+
+- **Dạng bài:** Describe a photo
+- **Level:** A2 · **Topic:** study-habits · **Status:** draft · **Revision:** 4
+- **Timing (giây):** {'learn': 0, 'practice': 55, 'challenge': 30, 'prep': 45}
+
+![A young woman is sitting at a wooden desk. She is writing notes beside an open book.](../photos/dp-expand-03-library-notes.jpg)
+
+## Alt text
+
+A young woman is sitting at a wooden desk. She is writing notes beside an open book.
+
+## Observable facts (theo dữ liệu)
+
+- A young woman is sitting at a wooden desk.
+- She is writing notes beside an open book.
+- Several books are stacked on the desk.
+- Tall bookshelves fill much of the background.
+- Another person is seated with a laptop further away.
+
+## Possible inferences (theo dữ liệu)
+
+- She might be preparing for a class or an exam.
+
+## Prompt
+
+Describe this photograph. Begin with the overall scene; explain visible actions and positions before making any cautious inference.
+
+## Pedagogy (trong catalog)
+
+- **grammarRefs**:
+  - present-continuous
+  - there-is-are
+  - place-prepositions
+- **analysisPrompt**: Start with what is clearly visible. Locate the main subjects, describe their actions and positions, and mark uncertain interpretations with may/might/seem.
+- **sentenceFrames**:
+  - The photograph shows ...
+  - In the foreground, ...
+  - On the left/right, ...
+  - In the background, ...
+  - They may be ...
+
+## Transfer prompt
+
+Describe another image with a different setting but the same sequence: overview, subjects, actions, spatial details, then cautious inference.
+
+## Photo teaching (pilotPhotoTeaching)
+
+- **taskId**: dp-expand-03-library-notes
+- **reviewStatus**: draft
+- **descriptionSequence**:
+  - overall
+  - main_subject
+  - visible_actions
+  - spatial_details
+  - secondary_details
+  - cautious_inference
+- **observableFacts**:
+  - A young woman is sitting at a wooden desk.
+  - She is writing notes beside an open book.
+  - Several books are stacked on the desk.
+  - Tall bookshelves fill much of the background.
+  - Another person is seated with a laptop further away.
+- **possibleInferences**:
+  - She might be preparing for a class or an exam.
+- **guidedQuestions**:
+  - What makes the setting look like a library or study space?
+  - What is the woman doing with her notebook?
+  - Where is the other person with a laptop?
+  - What objects can you see on the desk and on the shelves?
+  - Can you know whether she is studying for an exam from the photo alone?
+- **vocabularyTargets**:
+  - take notes
+  - open book
+  - bookshelf
+  - study area
+- **grammarRefs**:
+  - present-continuous
+  - there-is-are
+  - place-prepositions
+- **referenceDescription**: The picture shows a quiet study area in a library. A young woman is sitting at a desk and writing notes beside an open book. There are several books on the table and tall bookshelves behind her. Another person is working at a laptop in the background. She may be studying for a class.
+- **evidencePolicy**: Keep visible observation distinct from interpretation; never invent names, destinations or private intentions.
+- **learnerActivities**:
+  - label-observable-facts
+  - order-description-moves
+  - select-language-frames
+  - record-first-take
+  - record-second-take
+  - describe-new-context
+- **transferPrompt**: Describe a different individual study scene, focusing on activity, desk objects and background details.
+- **referencePurpose**: Illustration of one defensible overall→actions→positions→details→hedged inference sequence; other accurate descriptions are acceptable.
+- **observationVsInferenceDrill**:
+  - **visibleClaims**:
+    - A young woman is sitting at a wooden desk.
+    - She is writing notes beside an open book.
+    - Several books are stacked on the desk.
+    - Tall bookshelves fill much of the background.
+    - Another person is seated with a laptop further away.
+  - **tentativeClaims**:
+    - She might be preparing for a class or an exam.
+  - **feedbackRule**: An unsupported conclusion must be reframed with may/might/could, not taught as certain fact.
+- **languageFunctions**:
+  - locate-the-scene
+  - identify-main-subject
+  - describe-actions
+  - position-and-details
+  - hedge-inference
+- **descriptionRehearsal**:
+  - [1]
+    - **step**: overview
+    - **prompt**: State the place or overall scene using only visible evidence.
+  - [2]
+    - **step**: main-action
+    - **prompt**: Use the present continuous for visible ongoing activity.
+  - [3]
+    - **step**: spatial-detail
+    - **prompt**: Add precise foreground/background and place expressions.
+  - [4]
+    - **step**: inference
+    - **prompt**: If useful, include one inference with may, might, could or seems; explain that it is uncertain.
+  - [5]
+    - **step**: independent-take
+    - **prompt**: Describe the photo in your own words without reading the model.
+- **modelDisclosure**: after-independent-first-attempt-or-recorded-skip
+- **wordCountModel**: 54
+- **deepLanguage**:
+  - **version**: 1.0-draft-image-grounded
+  - **assetId**: dp-expand-03-library-notes
+  - **learningObjectiveVi**: Từ mô tả quan sát được đến 4–6 câu liên kết; sử dụng ngôn ngữ phù hợp ảnh, không học thuộc bài mẫu.
+  - **observationChecklist**:
+    - [1]
+      - **factRef**: 0
+      - **claim**: A young woman is sitting at a wooden desk.
+      - **status**: visible_observation_from_source
+      - **learnerQuestionVi**: Chỉ vào chi tiết trong ảnh chứng minh phát biểu này.
+    - [2]
+      - **factRef**: 1
+      - **claim**: She is writing notes beside an open book.
+      - **status**: visible_observation_from_source
+      - **learnerQuestionVi**: Chỉ vào chi tiết trong ảnh chứng minh phát biểu này.
+    - [3]
+      - **factRef**: 2
+      - **claim**: Several books are stacked on the desk.
+      - **status**: visible_observation_from_source
+      - **learnerQuestionVi**: Chỉ vào chi tiết trong ảnh chứng minh phát biểu này.
+    - [4]
+      - **factRef**: 3
+      - **claim**: Tall bookshelves fill much of the background.
+      - **status**: visible_observation_from_source
+      - **learnerQuestionVi**: Chỉ vào chi tiết trong ảnh chứng minh phát biểu này.
+    - [5]
+      - **factRef**: 4
+      - **claim**: Another person is seated with a laptop further away.
+      - **status**: visible_observation_from_source
+      - **learnerQuestionVi**: Chỉ vào chi tiết trong ảnh chứng minh phát biểu này.
+  - **cautiousInferenceChecklist**:
+    - [1]
+      - **inferenceRef**: 0
+      - **claim**: She might be preparing for a class or an exam.
+      - **learnerQuestionVi**: Thông tin nào chỉ là suy đoán? Hãy dùng may/might/seem.
+  - **vocabularyAndCollocations**:
+    - [1]
+      - **id**: dp-expand-03-library-notes:lex:01
+      - **phrase**: take notes
+      - **meaningVi**: ghi chép
+      - **kind**: collocation
+      - **evidence**:
+        - **type**: observable
+        - **factIndex**: 1
+        - **exactSourceFact**: She is writing notes beside an open book.
+        - **semanticReviewNoteVi**: Đã đối chiếu với chi tiết ảnh và nguồn câu; chỉ là cách diễn đạt gợi ý, không khẳng định đây là duy nhất một cách mô tả đúng.
+      - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+      - **claimClass**: visible
+      - **usageInThisImageVi**: Take notes là cụm thường dùng khi ghi thông tin trong lúc đọc; khác với write a book.
+      - **groundedExampleSentence**: She is writing notes beside an open book.
+      - **activeRecall**:
+        - **promptVi**: Nhìn ảnh, diễn đạt bằng tiếng Anh ý: “ghi chép”.
+        - **answer**: take notes
+        - **acceptableVariationPolicy**: Đáp án gợi ý, không dùng exact-match để bác bỏ cách diễn đạt đúng khác.
+      - **transferPromptVi**: Áp dụng cụm “take notes” vào một ảnh khác có bối cảnh phù hợp; nếu không có chi tiết tương ứng, không được tự bịa.
+    - [2]
+      - **id**: dp-expand-03-library-notes:lex:02
+      - **phrase**: open book
+      - **meaningVi**: quyển sách đang mở
+      - **kind**: noun_phrase
+      - **evidence**:
+        - **type**: observable
+        - **factIndex**: 1
+        - **exactSourceFact**: She is writing notes beside an open book.
+        - **semanticReviewNoteVi**: Đã đối chiếu với chi tiết ảnh và nguồn câu; chỉ là cách diễn đạt gợi ý, không khẳng định đây là duy nhất một cách mô tả đúng.
+      - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+      - **claimClass**: visible
+      - **usageInThisImageVi**: Mô tả quyển sách trước mặt cô gái, không suy đoán tên sách.
+      - **groundedExampleSentence**: She is writing notes beside an open book.
+      - **activeRecall**:
+        - **promptVi**: Nhìn ảnh, diễn đạt bằng tiếng Anh ý: “quyển sách đang mở”.
+        - **answer**: open book
+        - **acceptableVariationPolicy**: Đáp án gợi ý, không dùng exact-match để bác bỏ cách diễn đạt đúng khác.
+      - **transferPromptVi**: Áp dụng cụm “open book” vào một ảnh khác có bối cảnh phù hợp; nếu không có chi tiết tương ứng, không được tự bịa.
+    - [3]
+      - **id**: dp-expand-03-library-notes:lex:03
+      - **phrase**: stack of books
+      - **meaningVi**: chồng sách
+      - **kind**: noun_phrase
+      - **evidence**:
+        - **type**: observable
+        - **factIndex**: 2
+        - **exactSourceFact**: Several books are stacked on the desk.
+        - **semanticReviewNoteVi**: Đã đối chiếu với chi tiết ảnh và nguồn câu; chỉ là cách diễn đạt gợi ý, không khẳng định đây là duy nhất một cách mô tả đúng.
+      - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+      - **claimClass**: visible
+      - **usageInThisImageVi**: A stack of nhấn mạnh nhiều cuốn xếp chồng lên nhau.
+      - **groundedExampleSentence**: Several books are stacked on the desk.
+      - **activeRecall**:
+        - **promptVi**: Nhìn ảnh, diễn đạt bằng tiếng Anh ý: “chồng sách”.
+        - **answer**: stack of books
+        - **acceptableVariationPolicy**: Đáp án gợi ý, không dùng exact-match để bác bỏ cách diễn đạt đúng khác.
+      - **transferPromptVi**: Áp dụng cụm “stack of books” vào một ảnh khác có bối cảnh phù hợp; nếu không có chi tiết tương ứng, không được tự bịa.
+    - [4]
+      - **id**: dp-expand-03-library-notes:lex:04
+      - **phrase**: bookshelves
+      - **meaningVi**: các giá sách
+      - **kind**: noun_phrase
+      - **evidence**:
+        - **type**: observable
+        - **factIndex**: 3
+        - **exactSourceFact**: Tall bookshelves fill much of the background.
+        - **semanticReviewNoteVi**: Đã đối chiếu với chi tiết ảnh và nguồn câu; chỉ là cách diễn đạt gợi ý, không khẳng định đây là duy nhất một cách mô tả đúng.
+      - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+      - **claimClass**: visible
+      - **usageInThisImageVi**: Bookshelves là số nhiều của bookshelf; dùng để chỉ các hàng giá ở hậu cảnh.
+      - **groundedExampleSentence**: Tall bookshelves fill much of the background.
+      - **activeRecall**:
+        - **promptVi**: Nhìn ảnh, diễn đạt bằng tiếng Anh ý: “các giá sách”.
+        - **answer**: bookshelves
+        - **acceptableVariationPolicy**: Đáp án gợi ý, không dùng exact-match để bác bỏ cách diễn đạt đúng khác.
+      - **transferPromptVi**: Áp dụng cụm “bookshelves” vào một ảnh khác có bối cảnh phù hợp; nếu không có chi tiết tương ứng, không được tự bịa.
+    - [5]
+      - **id**: dp-expand-03-library-notes:lex:05
+      - **phrase**: be seated with a laptop
+      - **meaningVi**: ngồi cùng máy tính xách tay ở gần
+      - **kind**: action_chunk
+      - **evidence**:
+        - **type**: observable
+        - **factIndex**: 4
+        - **exactSourceFact**: Another person is seated with a laptop further away.
+        - **semanticReviewNoteVi**: Đã đối chiếu với chi tiết ảnh và nguồn câu; chỉ là cách diễn đạt gợi ý, không khẳng định đây là duy nhất một cách mô tả đúng.
+      - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+      - **claimClass**: visible
+      - **usageInThisImageVi**: Câu nguồn chỉ cho thấy một người khác đang ngồi và có laptop ở gần; be seated with a laptop không khẳng định người đó đang gõ, học hay làm việc trên máy. Nếu thấy tay gõ phím mới có thể dùng type on a laptop.
+      - **groundedExampleSentence**: Another person is seated with a laptop further away.
+      - **activeRecall**:
+        - **promptVi**: Quan sát người ở phía xa và diễn đạt việc ngồi có laptop ở gần mà không khẳng định đang làm việc.
+        - **answer**: be seated with a laptop
+        - **acceptableVariationPolicy**: Đáp án gợi ý, không dùng exact-match để bác bỏ cách diễn đạt đúng khác.
+      - **transferPromptVi**: Trong ảnh khác, phân biệt be seated with a laptop (ngồi cùng laptop) với work on a laptop (có bằng chứng đang thao tác trên máy).
+  - **grammarInContext**:
+    - [1]
+      - **theoryRef**: present-continuous
+      - **title**: Present Continuous — hoạt động đang diễn ra
+      - **pattern**: S + am/is/are + V-ing
+      - **imageEvidenceRef**:
+        - **type**: observable
+        - **index**: 0
+      - **example**: A young woman is sitting at a wooden desk.
+      - **focusText**: is sitting
+      - **useInThisPhotoVi**: Trong “A young woman is sitting at a wooden desk.”, cụm “is sitting” gồm is + V-ing, dùng để mô tả hành động đang diễn ra tại thời điểm chụp. Học viên phải giữ cả trợ động từ và động từ V-ing; hình ảnh không cho biết người này thường làm việc đó hay không.
+      - **commonErrorVi**: Sai: thay “is sitting” bằng V nguyên mẫu hoặc bỏ is; chủ ngữ và is phải hòa hợp số ít/số nhiều, còn động từ chính giữ dạng V-ing.
+      - **activeRecall**:
+        - **prompt**: A young woman ____ at a wooden desk.
+        - **answer**: is sitting
+        - **explanationVi**: Trong “A young woman is sitting at a wooden desk.”, cụm “is sitting” gồm is + V-ing, dùng để mô tả hành động đang diễn ra tại thời điểm chụp. Học viên phải giữ cả trợ động từ và động từ V-ing; hình ảnh không cho biết người này thường làm việc đó hay không.
+      - **transferPromptVi**: Tạo một câu mới theo cấu trúc trên về bối cảnh khác; giữ nguyên ranh giới giữa quan sát và suy đoán.
+    - [2]
+      - **theoryRef**: place-prepositions
+      - **title**: Spatial prepositions — vị trí trong ảnh
+      - **pattern**: in / on / at / beside / behind / near / across + noun phrase
+      - **imageEvidenceRef**:
+        - **type**: observable
+        - **index**: 1
+      - **example**: She is writing notes beside an open book.
+      - **focusText**: beside
+      - **useInThisPhotoVi**: Trong câu nguồn, beside chỉ quan hệ không gian giữa những đối tượng đang hiện diện trong ảnh. Dùng để tạo sơ đồ tiền cảnh, hậu cảnh, trái/phải; giới từ phải phù hợp vật thể thực sự.
+      - **commonErrorVi**: Không hoán đổi on, in, at hoặc beside/behind chỉ để có câu dài hơn.
+      - **activeRecall**:
+        - **prompt**: She is writing notes ____ an open book.
+        - **answer**: beside
+        - **explanationVi**: Trong câu nguồn, beside chỉ quan hệ không gian giữa những đối tượng đang hiện diện trong ảnh. Dùng để tạo sơ đồ tiền cảnh, hậu cảnh, trái/phải; giới từ phải phù hợp vật thể thực sự.
+      - **transferPromptVi**: Tạo một câu mới theo cấu trúc trên về bối cảnh khác; giữ nguyên ranh giới giữa quan sát và suy đoán.
+    - [3]
+      - **theoryRef**: possibility-modals
+      - **title**: Cautious inference — suy đoán có điều kiện
+      - **pattern**: S + may/might/could + base verb
+      - **imageEvidenceRef**:
+        - **type**: inference
+        - **index**: 0
+      - **example**: She might be preparing for a class or an exam.
+      - **focusText**: might
+      - **useInThisPhotoVi**: Trong câu nguồn, might đánh dấu mức độ chắc chắn hạn chế: người học không thể nhìn thấy mục đích thật. Đánh dấu suy đoán về mục đích/quan hệ, không trình bày như sự thật đã nhìn thấy.
+      - **commonErrorVi**: Không dùng "may to + verb" hoặc nói chắc điều không thể nhìn thấy.
+      - **activeRecall**:
+        - **prompt**: She ____ be preparing for a class or an exam.
+        - **answer**: might
+        - **explanationVi**: Trong câu nguồn, might đánh dấu mức độ chắc chắn hạn chế: người học không thể nhìn thấy mục đích thật. Đánh dấu suy đoán về mục đích/quan hệ, không trình bày như sự thật đã nhìn thấy.
+      - **transferPromptVi**: Tạo một câu mới theo cấu trúc trên về bối cảnh khác; giữ nguyên ranh giới giữa quan sát và suy đoán.
+    - [4]
+      - **theoryRef**: passive-forms
+      - **title**: Present passive — nhấn mạnh vật thể/trạng thái
+      - **pattern**: S + is/are + past participle
+      - **imageEvidenceRef**:
+        - **type**: authored_model_grounded_in_visible_facts
+      - **example**: A few books are stacked on her desk, and tall shelves stand behind her.
+      - **focusText**: are stacked
+      - **useInThisPhotoVi**: Thể bị động giúp đưa đồ vật và trạng thái quan sát được lên làm chủ ngữ, khi người thực hiện không quan trọng hoặc không thấy rõ.
+      - **commonErrorVi**: Không nhầm is displayed (bị động) với is displaying (đang trưng bày).
+      - **activeRecall**:
+        - **prompt**: A few books ____ on her desk, and tall shelves stand behind her.
+        - **answer**: are stacked
+        - **explanationVi**: Thể bị động giúp đưa đồ vật và trạng thái quan sát được lên làm chủ ngữ, khi người thực hiện không quan trọng hoặc không thấy rõ.
+      - **transferPromptVi**: Mô tả một vật được đặt hoặc trưng bày ở ảnh khác bằng hiện tại bị động.
+  - **exam30SecondModel**:
+    - **text**: The photo shows a woman studying in a library. She is writing notes beside an open book. A few books are stacked on her desk, and tall shelves stand behind her. Another person is using a laptop in the background. A water bottle is beside the books, and she seems focused on her work.
+    - **wordCount**: 54
+    - **prepSeconds**: 45
+    - **responseSeconds**: 30
+    - **purpose**: one_possible_response_not_single_correct_answer
+    - **modelDisclosure**: after_first_take_or_explicit_skip
+  - **claimSafetyVi**: Không khẳng định người phụ nữ là sinh viên, học môn gì hoặc đang chuẩn bị thi.
+  - **independentSpeakingPlan**:
+    - [1]
+      - **move**: scene
+      - **instructionVi**: Nói 1 câu giới thiệu khung cảnh dựa vào những gì nhìn thấy.
+    - [2]
+      - **move**: main_action
+      - **instructionVi**: Nói 1–2 câu về người/vật và hành động chính bằng hiện tại tiếp diễn.
+    - [3]
+      - **move**: spatial_details
+      - **instructionVi**: Nói 1 câu làm rõ vị trí và một chi tiết phụ.
+    - [4]
+      - **move**: optional_inference
+      - **instructionVi**: Nếu còn thời gian, đưa ra 1 suy đoán dè dặt và không gán ý định chắc chắn.
+  - **retrievalPractice**:
+    - **observableVsInference**:
+      - **visible**: A young woman is sitting at a wooden desk.
+      - **tentative**: She might be preparing for a class or an exam.
+      - **questionVi**: Trong hai phát biểu, phát biểu nào chỉ là suy đoán?
+      - **answer**: tentative
+    - **sequenceAnswer**:
+      - scene
+      - main_action
+      - spatial_details
+      - optional_inference
+    - **rebuildPromptVi**: Nhìn lại ảnh 10 giây, sau đó nói mà không đọc bài mẫu.
+  - **transfer**:
+    - **taskVi**: Describe a different individual study scene, focusing on activity, desk objects and background details.
+    - **successCriteriaVi**:
+      - Mô tả đúng chi tiết nhìn thấy
+      - Dùng ít nhất một hành động V-ing
+      - Dùng một cụm chỉ vị trí
+      - Không biến suy đoán thành sự thật
+  - **review**:
+    - **semanticTextStatus**: DRAFT_REQUIRES_ITEM_LEVEL_REVIEW
+    - **audioStatus**: BROWSER_TTS_OPTIONAL_NO_REFERENCED_AUDIO_REQUIRED
+    - **photoVisualStatus**: contact_sheet_plus_targeted_fullsize_revision; final_fullsize_item_signoff_pending
+    - **semanticAuditRound**: 2026-11-07-deep-lexical-and-grammar-regression
+    - **semanticAuditScope**: Targeted semantic corrections verified against exact photo fact sentences, inference dependencies and learning drills; no audio claim and not a final approval.
+    - **semanticGraphSha256**: 7b49a3bca582f00aa7c2374ea627532aece123657546881197bd1b63058a5f2c
+- **taskRevision**: 4
+
+## Deep teaching V56
+
+- **version**: 1.0-draft-image-grounded
+- **assetId**: dp-expand-03-library-notes
+- **learningObjectiveVi**: Từ mô tả quan sát được đến 4–6 câu liên kết; sử dụng ngôn ngữ phù hợp ảnh, không học thuộc bài mẫu.
+- **observationChecklist**:
+  - [1]
+    - **factRef**: 0
+    - **claim**: A young woman is sitting at a wooden desk.
+    - **status**: visible_observation_from_source
+    - **learnerQuestionVi**: Chỉ vào chi tiết trong ảnh chứng minh phát biểu này.
+  - [2]
+    - **factRef**: 1
+    - **claim**: She is writing notes beside an open book.
+    - **status**: visible_observation_from_source
+    - **learnerQuestionVi**: Chỉ vào chi tiết trong ảnh chứng minh phát biểu này.
+  - [3]
+    - **factRef**: 2
+    - **claim**: Several books are stacked on the desk.
+    - **status**: visible_observation_from_source
+    - **learnerQuestionVi**: Chỉ vào chi tiết trong ảnh chứng minh phát biểu này.
+  - [4]
+    - **factRef**: 3
+    - **claim**: Tall bookshelves fill much of the background.
+    - **status**: visible_observation_from_source
+    - **learnerQuestionVi**: Chỉ vào chi tiết trong ảnh chứng minh phát biểu này.
+  - [5]
+    - **factRef**: 4
+    - **claim**: Another person is seated with a laptop further away.
+    - **status**: visible_observation_from_source
+    - **learnerQuestionVi**: Chỉ vào chi tiết trong ảnh chứng minh phát biểu này.
+- **cautiousInferenceChecklist**:
+  - [1]
+    - **inferenceRef**: 0
+    - **claim**: She might be preparing for a class or an exam.
+    - **learnerQuestionVi**: Thông tin nào chỉ là suy đoán? Hãy dùng may/might/seem.
+- **vocabularyAndCollocations**:
+  - [1]
+    - **id**: dp-expand-03-library-notes:lex:01
+    - **phrase**: take notes
+    - **meaningVi**: ghi chép
+    - **kind**: collocation
+    - **evidence**:
+      - **type**: observable
+      - **factIndex**: 1
+      - **exactSourceFact**: She is writing notes beside an open book.
+      - **semanticReviewNoteVi**: Đã đối chiếu với chi tiết ảnh và nguồn câu; chỉ là cách diễn đạt gợi ý, không khẳng định đây là duy nhất một cách mô tả đúng.
+    - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+    - **claimClass**: visible
+    - **usageInThisImageVi**: Take notes là cụm thường dùng khi ghi thông tin trong lúc đọc; khác với write a book.
+    - **groundedExampleSentence**: She is writing notes beside an open book.
+    - **activeRecall**:
+      - **promptVi**: Nhìn ảnh, diễn đạt bằng tiếng Anh ý: “ghi chép”.
+      - **answer**: take notes
+      - **acceptableVariationPolicy**: Đáp án gợi ý, không dùng exact-match để bác bỏ cách diễn đạt đúng khác.
+    - **transferPromptVi**: Áp dụng cụm “take notes” vào một ảnh khác có bối cảnh phù hợp; nếu không có chi tiết tương ứng, không được tự bịa.
+  - [2]
+    - **id**: dp-expand-03-library-notes:lex:02
+    - **phrase**: open book
+    - **meaningVi**: quyển sách đang mở
+    - **kind**: noun_phrase
+    - **evidence**:
+      - **type**: observable
+      - **factIndex**: 1
+      - **exactSourceFact**: She is writing notes beside an open book.
+      - **semanticReviewNoteVi**: Đã đối chiếu với chi tiết ảnh và nguồn câu; chỉ là cách diễn đạt gợi ý, không khẳng định đây là duy nhất một cách mô tả đúng.
+    - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+    - **claimClass**: visible
+    - **usageInThisImageVi**: Mô tả quyển sách trước mặt cô gái, không suy đoán tên sách.
+    - **groundedExampleSentence**: She is writing notes beside an open book.
+    - **activeRecall**:
+      - **promptVi**: Nhìn ảnh, diễn đạt bằng tiếng Anh ý: “quyển sách đang mở”.
+      - **answer**: open book
+      - **acceptableVariationPolicy**: Đáp án gợi ý, không dùng exact-match để bác bỏ cách diễn đạt đúng khác.
+    - **transferPromptVi**: Áp dụng cụm “open book” vào một ảnh khác có bối cảnh phù hợp; nếu không có chi tiết tương ứng, không được tự bịa.
+  - [3]
+    - **id**: dp-expand-03-library-notes:lex:03
+    - **phrase**: stack of books
+    - **meaningVi**: chồng sách
+    - **kind**: noun_phrase
+    - **evidence**:
+      - **type**: observable
+      - **factIndex**: 2
+      - **exactSourceFact**: Several books are stacked on the desk.
+      - **semanticReviewNoteVi**: Đã đối chiếu với chi tiết ảnh và nguồn câu; chỉ là cách diễn đạt gợi ý, không khẳng định đây là duy nhất một cách mô tả đúng.
+    - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+    - **claimClass**: visible
+    - **usageInThisImageVi**: A stack of nhấn mạnh nhiều cuốn xếp chồng lên nhau.
+    - **groundedExampleSentence**: Several books are stacked on the desk.
+    - **activeRecall**:
+      - **promptVi**: Nhìn ảnh, diễn đạt bằng tiếng Anh ý: “chồng sách”.
+      - **answer**: stack of books
+      - **acceptableVariationPolicy**: Đáp án gợi ý, không dùng exact-match để bác bỏ cách diễn đạt đúng khác.
+    - **transferPromptVi**: Áp dụng cụm “stack of books” vào một ảnh khác có bối cảnh phù hợp; nếu không có chi tiết tương ứng, không được tự bịa.
+  - [4]
+    - **id**: dp-expand-03-library-notes:lex:04
+    - **phrase**: bookshelves
+    - **meaningVi**: các giá sách
+    - **kind**: noun_phrase
+    - **evidence**:
+      - **type**: observable
+      - **factIndex**: 3
+      - **exactSourceFact**: Tall bookshelves fill much of the background.
+      - **semanticReviewNoteVi**: Đã đối chiếu với chi tiết ảnh và nguồn câu; chỉ là cách diễn đạt gợi ý, không khẳng định đây là duy nhất một cách mô tả đúng.
+    - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+    - **claimClass**: visible
+    - **usageInThisImageVi**: Bookshelves là số nhiều của bookshelf; dùng để chỉ các hàng giá ở hậu cảnh.
+    - **groundedExampleSentence**: Tall bookshelves fill much of the background.
+    - **activeRecall**:
+      - **promptVi**: Nhìn ảnh, diễn đạt bằng tiếng Anh ý: “các giá sách”.
+      - **answer**: bookshelves
+      - **acceptableVariationPolicy**: Đáp án gợi ý, không dùng exact-match để bác bỏ cách diễn đạt đúng khác.
+    - **transferPromptVi**: Áp dụng cụm “bookshelves” vào một ảnh khác có bối cảnh phù hợp; nếu không có chi tiết tương ứng, không được tự bịa.
+  - [5]
+    - **id**: dp-expand-03-library-notes:lex:05
+    - **phrase**: be seated with a laptop
+    - **meaningVi**: ngồi cùng máy tính xách tay ở gần
+    - **kind**: action_chunk
+    - **evidence**:
+      - **type**: observable
+      - **factIndex**: 4
+      - **exactSourceFact**: Another person is seated with a laptop further away.
+      - **semanticReviewNoteVi**: Đã đối chiếu với chi tiết ảnh và nguồn câu; chỉ là cách diễn đạt gợi ý, không khẳng định đây là duy nhất một cách mô tả đúng.
+    - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+    - **claimClass**: visible
+    - **usageInThisImageVi**: Câu nguồn chỉ cho thấy một người khác đang ngồi và có laptop ở gần; be seated with a laptop không khẳng định người đó đang gõ, học hay làm việc trên máy. Nếu thấy tay gõ phím mới có thể dùng type on a laptop.
+    - **groundedExampleSentence**: Another person is seated with a laptop further away.
+    - **activeRecall**:
+      - **promptVi**: Quan sát người ở phía xa và diễn đạt việc ngồi có laptop ở gần mà không khẳng định đang làm việc.
+      - **answer**: be seated with a laptop
+      - **acceptableVariationPolicy**: Đáp án gợi ý, không dùng exact-match để bác bỏ cách diễn đạt đúng khác.
+    - **transferPromptVi**: Trong ảnh khác, phân biệt be seated with a laptop (ngồi cùng laptop) với work on a laptop (có bằng chứng đang thao tác trên máy).
+- **grammarInContext**:
+  - [1]
+    - **theoryRef**: present-continuous
+    - **title**: Present Continuous — hoạt động đang diễn ra
+    - **pattern**: S + am/is/are + V-ing
+    - **imageEvidenceRef**:
+      - **type**: observable
+      - **index**: 0
+    - **example**: A young woman is sitting at a wooden desk.
+    - **focusText**: is sitting
+    - **useInThisPhotoVi**: Trong “A young woman is sitting at a wooden desk.”, cụm “is sitting” gồm is + V-ing, dùng để mô tả hành động đang diễn ra tại thời điểm chụp. Học viên phải giữ cả trợ động từ và động từ V-ing; hình ảnh không cho biết người này thường làm việc đó hay không.
+    - **commonErrorVi**: Sai: thay “is sitting” bằng V nguyên mẫu hoặc bỏ is; chủ ngữ và is phải hòa hợp số ít/số nhiều, còn động từ chính giữ dạng V-ing.
+    - **activeRecall**:
+      - **prompt**: A young woman ____ at a wooden desk.
+      - **answer**: is sitting
+      - **explanationVi**: Trong “A young woman is sitting at a wooden desk.”, cụm “is sitting” gồm is + V-ing, dùng để mô tả hành động đang diễn ra tại thời điểm chụp. Học viên phải giữ cả trợ động từ và động từ V-ing; hình ảnh không cho biết người này thường làm việc đó hay không.
+    - **transferPromptVi**: Tạo một câu mới theo cấu trúc trên về bối cảnh khác; giữ nguyên ranh giới giữa quan sát và suy đoán.
+  - [2]
+    - **theoryRef**: place-prepositions
+    - **title**: Spatial prepositions — vị trí trong ảnh
+    - **pattern**: in / on / at / beside / behind / near / across + noun phrase
+    - **imageEvidenceRef**:
+      - **type**: observable
+      - **index**: 1
+    - **example**: She is writing notes beside an open book.
+    - **focusText**: beside
+    - **useInThisPhotoVi**: Trong câu nguồn, beside chỉ quan hệ không gian giữa những đối tượng đang hiện diện trong ảnh. Dùng để tạo sơ đồ tiền cảnh, hậu cảnh, trái/phải; giới từ phải phù hợp vật thể thực sự.
+    - **commonErrorVi**: Không hoán đổi on, in, at hoặc beside/behind chỉ để có câu dài hơn.
+    - **activeRecall**:
+      - **prompt**: She is writing notes ____ an open book.
+      - **answer**: beside
+      - **explanationVi**: Trong câu nguồn, beside chỉ quan hệ không gian giữa những đối tượng đang hiện diện trong ảnh. Dùng để tạo sơ đồ tiền cảnh, hậu cảnh, trái/phải; giới từ phải phù hợp vật thể thực sự.
+    - **transferPromptVi**: Tạo một câu mới theo cấu trúc trên về bối cảnh khác; giữ nguyên ranh giới giữa quan sát và suy đoán.
+  - [3]
+    - **theoryRef**: possibility-modals
+    - **title**: Cautious inference — suy đoán có điều kiện
+    - **pattern**: S + may/might/could + base verb
+    - **imageEvidenceRef**:
+      - **type**: inference
+      - **index**: 0
+    - **example**: She might be preparing for a class or an exam.
+    - **focusText**: might
+    - **useInThisPhotoVi**: Trong câu nguồn, might đánh dấu mức độ chắc chắn hạn chế: người học không thể nhìn thấy mục đích thật. Đánh dấu suy đoán về mục đích/quan hệ, không trình bày như sự thật đã nhìn thấy.
+    - **commonErrorVi**: Không dùng "may to + verb" hoặc nói chắc điều không thể nhìn thấy.
+    - **activeRecall**:
+      - **prompt**: She ____ be preparing for a class or an exam.
+      - **answer**: might
+      - **explanationVi**: Trong câu nguồn, might đánh dấu mức độ chắc chắn hạn chế: người học không thể nhìn thấy mục đích thật. Đánh dấu suy đoán về mục đích/quan hệ, không trình bày như sự thật đã nhìn thấy.
+    - **transferPromptVi**: Tạo một câu mới theo cấu trúc trên về bối cảnh khác; giữ nguyên ranh giới giữa quan sát và suy đoán.
+  - [4]
+    - **theoryRef**: passive-forms
+    - **title**: Present passive — nhấn mạnh vật thể/trạng thái
+    - **pattern**: S + is/are + past participle
+    - **imageEvidenceRef**:
+      - **type**: authored_model_grounded_in_visible_facts
+    - **example**: A few books are stacked on her desk, and tall shelves stand behind her.
+    - **focusText**: are stacked
+    - **useInThisPhotoVi**: Thể bị động giúp đưa đồ vật và trạng thái quan sát được lên làm chủ ngữ, khi người thực hiện không quan trọng hoặc không thấy rõ.
+    - **commonErrorVi**: Không nhầm is displayed (bị động) với is displaying (đang trưng bày).
+    - **activeRecall**:
+      - **prompt**: A few books ____ on her desk, and tall shelves stand behind her.
+      - **answer**: are stacked
+      - **explanationVi**: Thể bị động giúp đưa đồ vật và trạng thái quan sát được lên làm chủ ngữ, khi người thực hiện không quan trọng hoặc không thấy rõ.
+    - **transferPromptVi**: Mô tả một vật được đặt hoặc trưng bày ở ảnh khác bằng hiện tại bị động.
+- **exam30SecondModel**:
+  - **text**: The photo shows a woman studying in a library. She is writing notes beside an open book. A few books are stacked on her desk, and tall shelves stand behind her. Another person is using a laptop in the background. A water bottle is beside the books, and she seems focused on her work.
+  - **wordCount**: 54
+  - **prepSeconds**: 45
+  - **responseSeconds**: 30
+  - **purpose**: one_possible_response_not_single_correct_answer
+  - **modelDisclosure**: after_first_take_or_explicit_skip
+- **claimSafetyVi**: Không khẳng định người phụ nữ là sinh viên, học môn gì hoặc đang chuẩn bị thi.
+- **independentSpeakingPlan**:
+  - [1]
+    - **move**: scene
+    - **instructionVi**: Nói 1 câu giới thiệu khung cảnh dựa vào những gì nhìn thấy.
+  - [2]
+    - **move**: main_action
+    - **instructionVi**: Nói 1–2 câu về người/vật và hành động chính bằng hiện tại tiếp diễn.
+  - [3]
+    - **move**: spatial_details
+    - **instructionVi**: Nói 1 câu làm rõ vị trí và một chi tiết phụ.
+  - [4]
+    - **move**: optional_inference
+    - **instructionVi**: Nếu còn thời gian, đưa ra 1 suy đoán dè dặt và không gán ý định chắc chắn.
+- **retrievalPractice**:
+  - **observableVsInference**:
+    - **visible**: A young woman is sitting at a wooden desk.
+    - **tentative**: She might be preparing for a class or an exam.
+    - **questionVi**: Trong hai phát biểu, phát biểu nào chỉ là suy đoán?
+    - **answer**: tentative
+  - **sequenceAnswer**:
+    - scene
+    - main_action
+    - spatial_details
+    - optional_inference
+  - **rebuildPromptVi**: Nhìn lại ảnh 10 giây, sau đó nói mà không đọc bài mẫu.
+- **transfer**:
+  - **taskVi**: Describe a different individual study scene, focusing on activity, desk objects and background details.
+  - **successCriteriaVi**:
+    - Mô tả đúng chi tiết nhìn thấy
+    - Dùng ít nhất một hành động V-ing
+    - Dùng một cụm chỉ vị trí
+    - Không biến suy đoán thành sự thật
+- **review**:
+  - **semanticTextStatus**: DRAFT_REQUIRES_ITEM_LEVEL_REVIEW
+  - **audioStatus**: BROWSER_TTS_OPTIONAL_NO_REFERENCED_AUDIO_REQUIRED
+  - **photoVisualStatus**: contact_sheet_plus_targeted_fullsize_revision; final_fullsize_item_signoff_pending
+  - **semanticAuditRound**: 2026-11-07-deep-lexical-and-grammar-regression
+  - **semanticAuditScope**: Targeted semantic corrections verified against exact photo fact sentences, inference dependencies and learning drills; no audio claim and not a final approval.
+  - **semanticGraphSha256**: 7b49a3bca582f00aa7c2374ea627532aece123657546881197bd1b63058a5f2c

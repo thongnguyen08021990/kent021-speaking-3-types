@@ -1,0 +1,605 @@
+# dp-expand-32-pastry-counter — Choosing Pastries at a Bakery Counter
+
+- **Dạng bài:** Describe a photo
+- **Level:** A2 · **Topic:** shopping · **Status:** draft · **Revision:** 1
+- **Timing (giây):** {'learn': 0, 'practice': 55, 'challenge': 30, 'prep': 45}
+
+![A customer points towards pastries while a bakery assistant lifts a croissant with tongs over a glass display counter.](../photos/dp-expand-32-pastry-counter.jpg)
+
+## Alt text
+
+A customer points towards pastries while a bakery assistant lifts a croissant with tongs over a glass display counter.
+
+## Observable facts (theo dữ liệu)
+
+- A customer and a shop assistant are standing on opposite sides of a bakery counter.
+- The customer is pointing to a pastry on the glass counter.
+- The assistant is lifting a croissant with metal tongs.
+- A glass display case contains cakes and pastries.
+- A brown paper bag is standing on the counter beside the assistant.
+- Baskets of bread are arranged on shelves behind the assistant.
+- A vase of small white flowers is beside the window.
+
+## Possible inferences (theo dữ liệu)
+
+- The customer might be choosing a pastry to buy.
+
+## Prompt
+
+Describe the picture. Mention the two people, what their hands are doing, the pastries in the glass case and the items behind the counter. Do not assume the customer has paid.
+
+## Pedagogy (trong catalog)
+
+- **grammarRefs**:
+  - present-continuous
+  - there-is-are
+  - place-prepositions
+- **analysisPrompt**: Identify the customer, assistant, pointing gesture, tongs, pastry case, paper bag and bread shelves; do not claim the pastry has been paid for.
+- **sentenceFrames**:
+  - The photograph shows ...
+  - A customer is pointing to ...
+  - The shop assistant is lifting ...
+  - There are ... inside ...
+  - Behind the assistant, ...
+
+## Transfer prompt
+
+Describe a different shop counter. Identify what the customer is looking at, what the assistant is doing and where products are displayed; do not invent payment or a completed purchase.
+
+## Photo teaching (pilotPhotoTeaching)
+
+- **taskId**: dp-expand-32-pastry-counter
+- **reviewStatus**: draft
+- **descriptionSequence**:
+  - overall
+  - main_subject
+  - visible_actions
+  - spatial_details
+  - secondary_details
+  - cautious_inference
+- **observableFacts**:
+  - A customer and a shop assistant are standing on opposite sides of a bakery counter.
+  - The customer is pointing to a pastry on the glass counter.
+  - The assistant is lifting a croissant with metal tongs.
+  - A glass display case contains cakes and pastries.
+  - A brown paper bag is standing on the counter beside the assistant.
+  - Baskets of bread are arranged on shelves behind the assistant.
+  - A vase of small white flowers is beside the window.
+- **possibleInferences**:
+  - The customer might be choosing a pastry to buy.
+- **guidedQuestions**:
+  - Where are the customer and the assistant standing?
+  - Which pastry is the customer pointing at?
+  - What is the assistant using to lift a croissant?
+  - What is inside the glass display case, and what is on the counter?
+  - What can be seen on the shelves, and what can we only guess about the purchase?
+- **vocabularyTargets**:
+  - point to a pastry
+  - lift a croissant with tongs
+  - glass display case
+  - brown paper bag
+  - baskets of bread
+- **grammarRefs**:
+  - present-continuous
+  - there-is-are
+  - place-prepositions
+- **referenceDescription**: In this photograph, a customer is standing on one side of a bakery counter, and a shop assistant is on the other side. The customer is pointing towards a pastry in the display area. The assistant is using a pair of metal tongs to lift a golden croissant. A glass display case holds several kinds of cakes, including chocolate cakes and slices of cake with red fruit on top. A brown paper bag is placed on the counter beside the assistant. Behind her, baskets of bread are lined up on wooden shelves. There is also a vase of small white flowers near the large window. The customer might be deciding which pastry to choose, but the image does not show whether a purchase has been completed.
+- **evidencePolicy**: Distinguish pointing at a pastry and lifting it with tongs from claims about orders, ownership, payment or a completed sale.
+- **learnerActivities**:
+  - label-observable-facts
+  - order-description-moves
+  - select-language-frames
+  - record-first-take
+  - record-second-take
+  - describe-new-context
+- **transferPrompt**: Describe a different shop counter. Identify what the customer is looking at, what the assistant is doing and where products are displayed; do not invent payment or a completed purchase.
+- **referencePurpose**: Longer image-grounded model shown only after the learner tries independently; it is not a required script.
+- **observationVsInferenceDrill**:
+  - **visibleClaims**:
+    - A customer and a shop assistant are standing on opposite sides of a bakery counter.
+    - The customer is pointing to a pastry on the glass counter.
+    - The assistant is lifting a croissant with metal tongs.
+    - A glass display case contains cakes and pastries.
+    - A brown paper bag is standing on the counter beside the assistant.
+    - Baskets of bread are arranged on shelves behind the assistant.
+    - A vase of small white flowers is beside the window.
+  - **tentativeClaims**:
+    - The customer might be choosing a pastry to buy.
+  - **teachingPointVi**: Ảnh chứng minh hành động chỉ và gắp bánh nhưng không chứng minh giao dịch hoặc việc thanh toán.
+- **languageFunctions**:
+  - locate-the-scene
+  - identify-main-subject
+  - describe-actions
+  - position-and-details
+  - hedge-inference
+- **descriptionRehearsal**:
+  - [1]
+    - **step**: first_take
+    - **prompt**: Describe the picture independently before seeing the reference.
+  - [2]
+    - **step**: analysis
+    - **prompt**: Check which actions and locations are directly visible.
+  - [3]
+    - **step**: language_lab
+    - **prompt**: Practice three grammar patterns and five image-grounded phrases.
+  - [4]
+    - **step**: guided_build
+    - **prompt**: Describe the people, action, pastries and positions in your own sentences.
+  - [5]
+    - **step**: second_take
+    - **prompt**: Record a more organised description and transfer to another shop image.
+- **modelDisclosure**: after-independent-first-attempt-or-recorded-skip
+- **wordCountModel**: 126
+- **deepLanguage**:
+  - **version**: 1.0-draft-image-grounded
+  - **assetId**: dp-expand-32-pastry-counter
+  - **learningObjectiveVi**: Dùng quan sát thực tế để mô tả cách khách và nhân viên tương tác tại quầy bánh; luyện động từ tiếp diễn, danh từ số nhiều và giới từ vị trí.
+  - **observationChecklist**:
+    - [1]
+      - **factRef**: 0
+      - **claim**: A customer and a shop assistant are standing on opposite sides of a bakery counter.
+      - **status**: visible_observation_from_source
+      - **learnerQuestionVi**: Chỉ vào chi tiết cụ thể trong hình làm bằng chứng; nếu không thấy rõ thì không kết luận.
+    - [2]
+      - **factRef**: 1
+      - **claim**: The customer is pointing to a pastry on the glass counter.
+      - **status**: visible_observation_from_source
+      - **learnerQuestionVi**: Chỉ vào chi tiết cụ thể trong hình làm bằng chứng; nếu không thấy rõ thì không kết luận.
+    - [3]
+      - **factRef**: 2
+      - **claim**: The assistant is lifting a croissant with metal tongs.
+      - **status**: visible_observation_from_source
+      - **learnerQuestionVi**: Chỉ vào chi tiết cụ thể trong hình làm bằng chứng; nếu không thấy rõ thì không kết luận.
+    - [4]
+      - **factRef**: 3
+      - **claim**: A glass display case contains cakes and pastries.
+      - **status**: visible_observation_from_source
+      - **learnerQuestionVi**: Chỉ vào chi tiết cụ thể trong hình làm bằng chứng; nếu không thấy rõ thì không kết luận.
+    - [5]
+      - **factRef**: 4
+      - **claim**: A brown paper bag is standing on the counter beside the assistant.
+      - **status**: visible_observation_from_source
+      - **learnerQuestionVi**: Chỉ vào chi tiết cụ thể trong hình làm bằng chứng; nếu không thấy rõ thì không kết luận.
+    - [6]
+      - **factRef**: 5
+      - **claim**: Baskets of bread are arranged on shelves behind the assistant.
+      - **status**: visible_observation_from_source
+      - **learnerQuestionVi**: Chỉ vào chi tiết cụ thể trong hình làm bằng chứng; nếu không thấy rõ thì không kết luận.
+    - [7]
+      - **factRef**: 6
+      - **claim**: A vase of small white flowers is beside the window.
+      - **status**: visible_observation_from_source
+      - **learnerQuestionVi**: Chỉ vào chi tiết cụ thể trong hình làm bằng chứng; nếu không thấy rõ thì không kết luận.
+  - **cautiousInferenceChecklist**:
+    - [1]
+      - **inferenceRef**: 0
+      - **claim**: The customer might be choosing a pastry to buy.
+      - **learnerQuestionVi**: Vì sao việc khách chuẩn bị mua bánh chỉ có thể diễn đạt bằng might?
+  - **vocabularyAndCollocations**:
+    - [1]
+      - **id**: dp-expand-32-pastry-counter:lex:01
+      - **phrase**: point to a pastry
+      - **meaningVi**: chỉ vào một chiếc bánh
+      - **kind**: action_chunk
+      - **evidence**:
+        - **type**: observable
+        - **factIndex**: 1
+        - **exactSourceFact**: The customer is pointing to a pastry on the glass counter.
+        - **semanticReviewNoteVi**: Đây là cụm từ biên soạn từ hành động và vật thể quan sát được trên ảnh, không phải lời nói thực tế của người trong hình.
+      - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+      - **claimClass**: visible
+      - **usageInThisImageVi**: Point to a pastry diễn tả cử chỉ ngón tay hướng về bánh. Ảnh không chứng minh người mua đã gọi món hoặc trả tiền.
+      - **groundedExampleSentence**: The customer is pointing to a pastry on the glass counter.
+      - **activeRecall**:
+        - **promptVi**: Nhìn ảnh và diễn đạt bằng tiếng Anh: chỉ vào một chiếc bánh.
+        - **answer**: point to a pastry
+        - **acceptableVariationPolicy**: Chấp nhận đáp án diễn đạt tự nhiên khác cùng sự việc có bằng chứng, không tự khẳng định ý định hoặc giao dịch.
+      - **transferPromptVi**: Nếu ảnh khác chỉ cho thấy khách nhìn bánh mà không chỉ tay, hãy dùng look at thay vì point to.
+    - [2]
+      - **id**: dp-expand-32-pastry-counter:lex:02
+      - **phrase**: lift a croissant with tongs
+      - **meaningVi**: dùng kẹp gắp một chiếc bánh sừng bò
+      - **kind**: action_chunk
+      - **evidence**:
+        - **type**: observable
+        - **factIndex**: 2
+        - **exactSourceFact**: The assistant is lifting a croissant with metal tongs.
+        - **semanticReviewNoteVi**: Đây là cụm từ biên soạn từ hành động và vật thể quan sát được trên ảnh, không phải lời nói thực tế của người trong hình.
+      - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+      - **claimClass**: visible
+      - **usageInThisImageVi**: Lift a croissant with tongs mô tả cả động tác nhấc bánh và công cụ thực tế đang được sử dụng; không nói bánh đã vào túi.
+      - **groundedExampleSentence**: The assistant is lifting a croissant with metal tongs.
+      - **activeRecall**:
+        - **promptVi**: Nhìn ảnh và diễn đạt bằng tiếng Anh: dùng kẹp gắp một chiếc bánh sừng bò.
+        - **answer**: lift a croissant with tongs
+        - **acceptableVariationPolicy**: Chấp nhận đáp án diễn đạt tự nhiên khác cùng sự việc có bằng chứng, không tự khẳng định ý định hoặc giao dịch.
+      - **transferPromptVi**: Với ảnh bán hàng khác, dùng lift ... with tongs khi nhìn rõ kẹp bánh đang giữ một món đồ.
+    - [3]
+      - **id**: dp-expand-32-pastry-counter:lex:03
+      - **phrase**: glass display case
+      - **meaningVi**: tủ trưng bày bằng kính
+      - **kind**: compound_noun
+      - **evidence**:
+        - **type**: observable
+        - **factIndex**: 3
+        - **exactSourceFact**: A glass display case contains cakes and pastries.
+        - **semanticReviewNoteVi**: Đây là cụm từ biên soạn từ hành động và vật thể quan sát được trên ảnh, không phải lời nói thực tế của người trong hình.
+      - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+      - **claimClass**: visible
+      - **usageInThisImageVi**: Glass display case chỉ tủ kính trưng bày bánh có nhiều tầng; không đánh đồng display case với shelf ở phía sau nhân viên.
+      - **groundedExampleSentence**: A glass display case contains cakes and pastries.
+      - **activeRecall**:
+        - **promptVi**: Nhìn ảnh và diễn đạt bằng tiếng Anh: tủ trưng bày bằng kính.
+        - **answer**: glass display case
+        - **acceptableVariationPolicy**: Chấp nhận đáp án diễn đạt tự nhiên khác cùng sự việc có bằng chứng, không tự khẳng định ý định hoặc giao dịch.
+      - **transferPromptVi**: Dùng glass display case để mô tả tủ kính bày sản phẩm và phân biệt với open shelves trong một cửa hàng khác.
+    - [4]
+      - **id**: dp-expand-32-pastry-counter:lex:04
+      - **phrase**: brown paper bag
+      - **meaningVi**: túi giấy màu nâu
+      - **kind**: noun_phrase
+      - **evidence**:
+        - **type**: observable
+        - **factIndex**: 4
+        - **exactSourceFact**: A brown paper bag is standing on the counter beside the assistant.
+        - **semanticReviewNoteVi**: Đây là cụm từ biên soạn từ hành động và vật thể quan sát được trên ảnh, không phải lời nói thực tế của người trong hình.
+      - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+      - **claimClass**: visible
+      - **usageInThisImageVi**: Brown paper bag gọi đúng vật đặt trên mặt quầy, không kết luận túi đã chứa món bánh nào hay đã được giao cho khách.
+      - **groundedExampleSentence**: A brown paper bag is standing on the counter beside the assistant.
+      - **activeRecall**:
+        - **promptVi**: Nhìn ảnh và diễn đạt bằng tiếng Anh: túi giấy màu nâu.
+        - **answer**: brown paper bag
+        - **acceptableVariationPolicy**: Chấp nhận đáp án diễn đạt tự nhiên khác cùng sự việc có bằng chứng, không tự khẳng định ý định hoặc giao dịch.
+      - **transferPromptVi**: Hãy thử mô tả một túi giấy trong hình bán lẻ khác và phân biệt vật ở trên quầy với vật được cầm trên tay.
+    - [5]
+      - **id**: dp-expand-32-pastry-counter:lex:05
+      - **phrase**: baskets of bread
+      - **meaningVi**: những giỏ đựng bánh mì
+      - **kind**: noun_phrase
+      - **evidence**:
+        - **type**: observable
+        - **factIndex**: 5
+        - **exactSourceFact**: Baskets of bread are arranged on shelves behind the assistant.
+        - **semanticReviewNoteVi**: Đây là cụm từ biên soạn từ hành động và vật thể quan sát được trên ảnh, không phải lời nói thực tế của người trong hình.
+      - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+      - **claimClass**: visible
+      - **usageInThisImageVi**: Baskets of bread là cụm danh từ số nhiều cho các giỏ bánh trên kệ phía sau; đừng nói giỏ bánh ở trong tủ kính.
+      - **groundedExampleSentence**: Baskets of bread are arranged on shelves behind the assistant.
+      - **activeRecall**:
+        - **promptVi**: Nhìn ảnh và diễn đạt bằng tiếng Anh: những giỏ đựng bánh mì.
+        - **answer**: baskets of bread
+        - **acceptableVariationPolicy**: Chấp nhận đáp án diễn đạt tự nhiên khác cùng sự việc có bằng chứng, không tự khẳng định ý định hoặc giao dịch.
+      - **transferPromptVi**: Trong ảnh cửa hàng thực phẩm khác, dùng baskets of + noun để mô tả các giỏ hàng thật sự xuất hiện.
+  - **grammarInContext**:
+    - [1]
+      - **theoryRef**: present-continuous
+      - **title**: Present Continuous – hành động ở thời điểm chụp
+      - **pattern**: S + am/is/are + V-ing
+      - **imageEvidenceRef**:
+        - **type**: observable
+        - **index**: 2
+      - **example**: The assistant is lifting a croissant with metal tongs.
+      - **focusText**: is lifting
+      - **useInThisPhotoVi**: Is lifting mô tả hành động nhân viên đang nâng chiếc bánh bằng kẹp trong ảnh tĩnh; không cho biết bánh sẽ được đặt vào đâu sau đó.
+      - **commonErrorVi**: Không viết The assistant lifting a croissant làm một câu độc lập; phải dùng is lifting và phân biệt lift với hold khi mô tả động tác.
+      - **activeRecall**:
+        - **prompt**: The assistant ____ a croissant with metal tongs.
+        - **answer**: is lifting
+        - **explanationVi**: Is lifting mô tả hành động nhân viên đang nâng chiếc bánh bằng kẹp trong ảnh tĩnh; không cho biết bánh sẽ được đặt vào đâu sau đó.
+      - **transferPromptVi**: Trong một ảnh tiệm bánh khác, hãy dùng is/are + V-ing cho hành động thực sự thấy được.
+    - [2]
+      - **theoryRef**: there-is-are
+      - **title**: There are – giới thiệu nhiều sản phẩm
+      - **pattern**: There are + plural noun phrase + place
+      - **imageEvidenceRef**:
+        - **type**: authored_model_grounded_in_visible_facts
+      - **example**: There are cakes and other pastries inside a glass display case.
+      - **focusText**: There are
+      - **useInThisPhotoVi**: There are giới thiệu các bánh và bánh ngọt số nhiều bên trong tủ kính; tránh liệt kê loại bánh hoặc nhân khi không nhìn rõ.
+      - **commonErrorVi**: Không dùng There is cakes, vì cakes là danh từ đếm được số nhiều; trong câu khẳng định dùng There are, không đảo Are there.
+      - **activeRecall**:
+        - **prompt**: ____ cakes and other pastries inside a glass display case.
+        - **answer**: There are
+        - **explanationVi**: There are giới thiệu các bánh và bánh ngọt số nhiều bên trong tủ kính; tránh liệt kê loại bánh hoặc nhân khi không nhìn rõ.
+      - **transferPromptVi**: Hãy dùng There are cùng danh từ số nhiều trong một ảnh cửa hàng khác, với vị trí chính xác.
+    - [3]
+      - **theoryRef**: place-prepositions
+      - **title**: Prepositions of place – on the counter
+      - **pattern**: S + be + on + surface
+      - **imageEvidenceRef**:
+        - **type**: authored_model_grounded_in_visible_facts
+      - **example**: A brown paper bag is on the counter.
+      - **focusText**: on the counter
+      - **useInThisPhotoVi**: On the counter mô tả túi giấy đặt trên mặt quầy; khác inside a display case dành cho bánh ở phía trong tủ.
+      - **commonErrorVi**: Không dùng in the counter cho túi nằm trên mặt quầy, và đừng suy diễn túi đã thuộc về khách hàng.
+      - **activeRecall**:
+        - **prompt**: A brown paper bag is ____.
+        - **answer**: on the counter
+        - **explanationVi**: On the counter mô tả túi giấy đặt trên mặt quầy; khác inside a display case dành cho bánh ở phía trong tủ.
+      - **transferPromptVi**: Quan sát ảnh khác và dùng on cho vật trên mặt phẳng, inside cho vật nằm trong hộp hoặc tủ.
+  - **exam30SecondModel**:
+    - **text**: The photo shows a customer at a bakery counter. She is pointing to a pastry, while a shop assistant is lifting a croissant with tongs. There are cakes and other pastries inside a glass display case. A brown paper bag is on the counter. Baskets of bread are visible on the shelves behind the assistant.
+    - **wordCount**: 55
+    - **prepSeconds**: 45
+    - **responseSeconds**: 30
+    - **purpose**: one_possible_response_not_single_correct_answer
+    - **modelDisclosure**: after_first_take_or_explicit_skip
+  - **claimSafetyVi**: Ảnh cho thấy khách chỉ vào bánh và nhân viên dùng kẹp gắp bánh, nhưng không chứng minh khách đã trả tiền, chọn xong hay mua một loại bánh cụ thể.
+  - **independentSpeakingPlan**:
+    - [1]
+      - **move**: scene
+      - **instructionVi**: Định vị hai người tại quầy bánh trong tiệm.
+    - [2]
+      - **move**: main_action
+      - **instructionVi**: Mô tả khách chỉ bánh và nhân viên dùng kẹp nâng bánh bằng hiện tại tiếp diễn.
+    - [3]
+      - **move**: spatial_details
+      - **instructionVi**: Nêu bánh trong tủ kính, túi trên quầy và giỏ bánh trên kệ phía sau.
+    - [4]
+      - **move**: optional_inference
+      - **instructionVi**: Chỉ dùng might khi suy đoán khách sắp chọn bánh; không khẳng định đã thanh toán.
+  - **retrievalPractice**:
+    - **observableVsInference**:
+      - **visible**: A customer and a shop assistant are standing on opposite sides of a bakery counter.
+      - **tentative**: The customer might be choosing a pastry to buy.
+      - **questionVi**: Điều nào chỉ là suy đoán về việc mua hàng?
+      - **answer**: tentative
+    - **sequenceAnswer**:
+      - scene
+      - main_action
+      - spatial_details
+      - optional_inference
+    - **rebuildPromptVi**: Ẩn bài mẫu, mô tả lại cảnh theo bốn ý từ bao quát đến chi tiết mà không bịa hành động trả tiền.
+  - **transfer**:
+    - **taskVi**: Describe a different shop counter. Identify what the customer is looking at, what the assistant is doing and where products are displayed; do not invent payment or a completed purchase.
+    - **successCriteriaVi**:
+      - Có ít nhất hai thông tin về nhân vật và hành động nhìn thấy được
+      - Dùng đầy đủ am/is/are + V-ing cho hành động ở thời điểm chụp
+      - Dùng there are với danh từ số nhiều và giới từ vị trí đúng
+      - Không khẳng định đơn hàng hoặc thanh toán khi ảnh không chứng minh
+  - **review**:
+    - **semanticTextStatus**: DRAFT_REQUIRES_ITEM_LEVEL_REVIEW
+    - **audioStatus**: BROWSER_TTS_OPTIONAL_NO_REFERENCED_AUDIO_REQUIRED
+    - **photoVisualStatus**: one_source_image_checked_full_resolution;further_independent_audit_pending
+    - **semanticAuditRound**: new-image-batch-2026-11-07-pastry-counter
+    - **semanticAuditScope**: One generated image inspected full size for customer, assistant, tongs, cakes, paper bag and bread shelves. Model and lexical graph authored from those visible elements. Academic DRAFT.
+    - **semanticGraphSha256**: dfc93bdf90c342cedf92d5373162c5de7fcca180fa6989000f23e3e0bdbd5f38
+- **taskRevision**: 1
+
+## Deep teaching V56
+
+- **version**: 1.0-draft-image-grounded
+- **assetId**: dp-expand-32-pastry-counter
+- **learningObjectiveVi**: Dùng quan sát thực tế để mô tả cách khách và nhân viên tương tác tại quầy bánh; luyện động từ tiếp diễn, danh từ số nhiều và giới từ vị trí.
+- **observationChecklist**:
+  - [1]
+    - **factRef**: 0
+    - **claim**: A customer and a shop assistant are standing on opposite sides of a bakery counter.
+    - **status**: visible_observation_from_source
+    - **learnerQuestionVi**: Chỉ vào chi tiết cụ thể trong hình làm bằng chứng; nếu không thấy rõ thì không kết luận.
+  - [2]
+    - **factRef**: 1
+    - **claim**: The customer is pointing to a pastry on the glass counter.
+    - **status**: visible_observation_from_source
+    - **learnerQuestionVi**: Chỉ vào chi tiết cụ thể trong hình làm bằng chứng; nếu không thấy rõ thì không kết luận.
+  - [3]
+    - **factRef**: 2
+    - **claim**: The assistant is lifting a croissant with metal tongs.
+    - **status**: visible_observation_from_source
+    - **learnerQuestionVi**: Chỉ vào chi tiết cụ thể trong hình làm bằng chứng; nếu không thấy rõ thì không kết luận.
+  - [4]
+    - **factRef**: 3
+    - **claim**: A glass display case contains cakes and pastries.
+    - **status**: visible_observation_from_source
+    - **learnerQuestionVi**: Chỉ vào chi tiết cụ thể trong hình làm bằng chứng; nếu không thấy rõ thì không kết luận.
+  - [5]
+    - **factRef**: 4
+    - **claim**: A brown paper bag is standing on the counter beside the assistant.
+    - **status**: visible_observation_from_source
+    - **learnerQuestionVi**: Chỉ vào chi tiết cụ thể trong hình làm bằng chứng; nếu không thấy rõ thì không kết luận.
+  - [6]
+    - **factRef**: 5
+    - **claim**: Baskets of bread are arranged on shelves behind the assistant.
+    - **status**: visible_observation_from_source
+    - **learnerQuestionVi**: Chỉ vào chi tiết cụ thể trong hình làm bằng chứng; nếu không thấy rõ thì không kết luận.
+  - [7]
+    - **factRef**: 6
+    - **claim**: A vase of small white flowers is beside the window.
+    - **status**: visible_observation_from_source
+    - **learnerQuestionVi**: Chỉ vào chi tiết cụ thể trong hình làm bằng chứng; nếu không thấy rõ thì không kết luận.
+- **cautiousInferenceChecklist**:
+  - [1]
+    - **inferenceRef**: 0
+    - **claim**: The customer might be choosing a pastry to buy.
+    - **learnerQuestionVi**: Vì sao việc khách chuẩn bị mua bánh chỉ có thể diễn đạt bằng might?
+- **vocabularyAndCollocations**:
+  - [1]
+    - **id**: dp-expand-32-pastry-counter:lex:01
+    - **phrase**: point to a pastry
+    - **meaningVi**: chỉ vào một chiếc bánh
+    - **kind**: action_chunk
+    - **evidence**:
+      - **type**: observable
+      - **factIndex**: 1
+      - **exactSourceFact**: The customer is pointing to a pastry on the glass counter.
+      - **semanticReviewNoteVi**: Đây là cụm từ biên soạn từ hành động và vật thể quan sát được trên ảnh, không phải lời nói thực tế của người trong hình.
+    - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+    - **claimClass**: visible
+    - **usageInThisImageVi**: Point to a pastry diễn tả cử chỉ ngón tay hướng về bánh. Ảnh không chứng minh người mua đã gọi món hoặc trả tiền.
+    - **groundedExampleSentence**: The customer is pointing to a pastry on the glass counter.
+    - **activeRecall**:
+      - **promptVi**: Nhìn ảnh và diễn đạt bằng tiếng Anh: chỉ vào một chiếc bánh.
+      - **answer**: point to a pastry
+      - **acceptableVariationPolicy**: Chấp nhận đáp án diễn đạt tự nhiên khác cùng sự việc có bằng chứng, không tự khẳng định ý định hoặc giao dịch.
+    - **transferPromptVi**: Nếu ảnh khác chỉ cho thấy khách nhìn bánh mà không chỉ tay, hãy dùng look at thay vì point to.
+  - [2]
+    - **id**: dp-expand-32-pastry-counter:lex:02
+    - **phrase**: lift a croissant with tongs
+    - **meaningVi**: dùng kẹp gắp một chiếc bánh sừng bò
+    - **kind**: action_chunk
+    - **evidence**:
+      - **type**: observable
+      - **factIndex**: 2
+      - **exactSourceFact**: The assistant is lifting a croissant with metal tongs.
+      - **semanticReviewNoteVi**: Đây là cụm từ biên soạn từ hành động và vật thể quan sát được trên ảnh, không phải lời nói thực tế của người trong hình.
+    - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+    - **claimClass**: visible
+    - **usageInThisImageVi**: Lift a croissant with tongs mô tả cả động tác nhấc bánh và công cụ thực tế đang được sử dụng; không nói bánh đã vào túi.
+    - **groundedExampleSentence**: The assistant is lifting a croissant with metal tongs.
+    - **activeRecall**:
+      - **promptVi**: Nhìn ảnh và diễn đạt bằng tiếng Anh: dùng kẹp gắp một chiếc bánh sừng bò.
+      - **answer**: lift a croissant with tongs
+      - **acceptableVariationPolicy**: Chấp nhận đáp án diễn đạt tự nhiên khác cùng sự việc có bằng chứng, không tự khẳng định ý định hoặc giao dịch.
+    - **transferPromptVi**: Với ảnh bán hàng khác, dùng lift ... with tongs khi nhìn rõ kẹp bánh đang giữ một món đồ.
+  - [3]
+    - **id**: dp-expand-32-pastry-counter:lex:03
+    - **phrase**: glass display case
+    - **meaningVi**: tủ trưng bày bằng kính
+    - **kind**: compound_noun
+    - **evidence**:
+      - **type**: observable
+      - **factIndex**: 3
+      - **exactSourceFact**: A glass display case contains cakes and pastries.
+      - **semanticReviewNoteVi**: Đây là cụm từ biên soạn từ hành động và vật thể quan sát được trên ảnh, không phải lời nói thực tế của người trong hình.
+    - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+    - **claimClass**: visible
+    - **usageInThisImageVi**: Glass display case chỉ tủ kính trưng bày bánh có nhiều tầng; không đánh đồng display case với shelf ở phía sau nhân viên.
+    - **groundedExampleSentence**: A glass display case contains cakes and pastries.
+    - **activeRecall**:
+      - **promptVi**: Nhìn ảnh và diễn đạt bằng tiếng Anh: tủ trưng bày bằng kính.
+      - **answer**: glass display case
+      - **acceptableVariationPolicy**: Chấp nhận đáp án diễn đạt tự nhiên khác cùng sự việc có bằng chứng, không tự khẳng định ý định hoặc giao dịch.
+    - **transferPromptVi**: Dùng glass display case để mô tả tủ kính bày sản phẩm và phân biệt với open shelves trong một cửa hàng khác.
+  - [4]
+    - **id**: dp-expand-32-pastry-counter:lex:04
+    - **phrase**: brown paper bag
+    - **meaningVi**: túi giấy màu nâu
+    - **kind**: noun_phrase
+    - **evidence**:
+      - **type**: observable
+      - **factIndex**: 4
+      - **exactSourceFact**: A brown paper bag is standing on the counter beside the assistant.
+      - **semanticReviewNoteVi**: Đây là cụm từ biên soạn từ hành động và vật thể quan sát được trên ảnh, không phải lời nói thực tế của người trong hình.
+    - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+    - **claimClass**: visible
+    - **usageInThisImageVi**: Brown paper bag gọi đúng vật đặt trên mặt quầy, không kết luận túi đã chứa món bánh nào hay đã được giao cho khách.
+    - **groundedExampleSentence**: A brown paper bag is standing on the counter beside the assistant.
+    - **activeRecall**:
+      - **promptVi**: Nhìn ảnh và diễn đạt bằng tiếng Anh: túi giấy màu nâu.
+      - **answer**: brown paper bag
+      - **acceptableVariationPolicy**: Chấp nhận đáp án diễn đạt tự nhiên khác cùng sự việc có bằng chứng, không tự khẳng định ý định hoặc giao dịch.
+    - **transferPromptVi**: Hãy thử mô tả một túi giấy trong hình bán lẻ khác và phân biệt vật ở trên quầy với vật được cầm trên tay.
+  - [5]
+    - **id**: dp-expand-32-pastry-counter:lex:05
+    - **phrase**: baskets of bread
+    - **meaningVi**: những giỏ đựng bánh mì
+    - **kind**: noun_phrase
+    - **evidence**:
+      - **type**: observable
+      - **factIndex**: 5
+      - **exactSourceFact**: Baskets of bread are arranged on shelves behind the assistant.
+      - **semanticReviewNoteVi**: Đây là cụm từ biên soạn từ hành động và vật thể quan sát được trên ảnh, không phải lời nói thực tế của người trong hình.
+    - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+    - **claimClass**: visible
+    - **usageInThisImageVi**: Baskets of bread là cụm danh từ số nhiều cho các giỏ bánh trên kệ phía sau; đừng nói giỏ bánh ở trong tủ kính.
+    - **groundedExampleSentence**: Baskets of bread are arranged on shelves behind the assistant.
+    - **activeRecall**:
+      - **promptVi**: Nhìn ảnh và diễn đạt bằng tiếng Anh: những giỏ đựng bánh mì.
+      - **answer**: baskets of bread
+      - **acceptableVariationPolicy**: Chấp nhận đáp án diễn đạt tự nhiên khác cùng sự việc có bằng chứng, không tự khẳng định ý định hoặc giao dịch.
+    - **transferPromptVi**: Trong ảnh cửa hàng thực phẩm khác, dùng baskets of + noun để mô tả các giỏ hàng thật sự xuất hiện.
+- **grammarInContext**:
+  - [1]
+    - **theoryRef**: present-continuous
+    - **title**: Present Continuous – hành động ở thời điểm chụp
+    - **pattern**: S + am/is/are + V-ing
+    - **imageEvidenceRef**:
+      - **type**: observable
+      - **index**: 2
+    - **example**: The assistant is lifting a croissant with metal tongs.
+    - **focusText**: is lifting
+    - **useInThisPhotoVi**: Is lifting mô tả hành động nhân viên đang nâng chiếc bánh bằng kẹp trong ảnh tĩnh; không cho biết bánh sẽ được đặt vào đâu sau đó.
+    - **commonErrorVi**: Không viết The assistant lifting a croissant làm một câu độc lập; phải dùng is lifting và phân biệt lift với hold khi mô tả động tác.
+    - **activeRecall**:
+      - **prompt**: The assistant ____ a croissant with metal tongs.
+      - **answer**: is lifting
+      - **explanationVi**: Is lifting mô tả hành động nhân viên đang nâng chiếc bánh bằng kẹp trong ảnh tĩnh; không cho biết bánh sẽ được đặt vào đâu sau đó.
+    - **transferPromptVi**: Trong một ảnh tiệm bánh khác, hãy dùng is/are + V-ing cho hành động thực sự thấy được.
+  - [2]
+    - **theoryRef**: there-is-are
+    - **title**: There are – giới thiệu nhiều sản phẩm
+    - **pattern**: There are + plural noun phrase + place
+    - **imageEvidenceRef**:
+      - **type**: authored_model_grounded_in_visible_facts
+    - **example**: There are cakes and other pastries inside a glass display case.
+    - **focusText**: There are
+    - **useInThisPhotoVi**: There are giới thiệu các bánh và bánh ngọt số nhiều bên trong tủ kính; tránh liệt kê loại bánh hoặc nhân khi không nhìn rõ.
+    - **commonErrorVi**: Không dùng There is cakes, vì cakes là danh từ đếm được số nhiều; trong câu khẳng định dùng There are, không đảo Are there.
+    - **activeRecall**:
+      - **prompt**: ____ cakes and other pastries inside a glass display case.
+      - **answer**: There are
+      - **explanationVi**: There are giới thiệu các bánh và bánh ngọt số nhiều bên trong tủ kính; tránh liệt kê loại bánh hoặc nhân khi không nhìn rõ.
+    - **transferPromptVi**: Hãy dùng There are cùng danh từ số nhiều trong một ảnh cửa hàng khác, với vị trí chính xác.
+  - [3]
+    - **theoryRef**: place-prepositions
+    - **title**: Prepositions of place – on the counter
+    - **pattern**: S + be + on + surface
+    - **imageEvidenceRef**:
+      - **type**: authored_model_grounded_in_visible_facts
+    - **example**: A brown paper bag is on the counter.
+    - **focusText**: on the counter
+    - **useInThisPhotoVi**: On the counter mô tả túi giấy đặt trên mặt quầy; khác inside a display case dành cho bánh ở phía trong tủ.
+    - **commonErrorVi**: Không dùng in the counter cho túi nằm trên mặt quầy, và đừng suy diễn túi đã thuộc về khách hàng.
+    - **activeRecall**:
+      - **prompt**: A brown paper bag is ____.
+      - **answer**: on the counter
+      - **explanationVi**: On the counter mô tả túi giấy đặt trên mặt quầy; khác inside a display case dành cho bánh ở phía trong tủ.
+    - **transferPromptVi**: Quan sát ảnh khác và dùng on cho vật trên mặt phẳng, inside cho vật nằm trong hộp hoặc tủ.
+- **exam30SecondModel**:
+  - **text**: The photo shows a customer at a bakery counter. She is pointing to a pastry, while a shop assistant is lifting a croissant with tongs. There are cakes and other pastries inside a glass display case. A brown paper bag is on the counter. Baskets of bread are visible on the shelves behind the assistant.
+  - **wordCount**: 55
+  - **prepSeconds**: 45
+  - **responseSeconds**: 30
+  - **purpose**: one_possible_response_not_single_correct_answer
+  - **modelDisclosure**: after_first_take_or_explicit_skip
+- **claimSafetyVi**: Ảnh cho thấy khách chỉ vào bánh và nhân viên dùng kẹp gắp bánh, nhưng không chứng minh khách đã trả tiền, chọn xong hay mua một loại bánh cụ thể.
+- **independentSpeakingPlan**:
+  - [1]
+    - **move**: scene
+    - **instructionVi**: Định vị hai người tại quầy bánh trong tiệm.
+  - [2]
+    - **move**: main_action
+    - **instructionVi**: Mô tả khách chỉ bánh và nhân viên dùng kẹp nâng bánh bằng hiện tại tiếp diễn.
+  - [3]
+    - **move**: spatial_details
+    - **instructionVi**: Nêu bánh trong tủ kính, túi trên quầy và giỏ bánh trên kệ phía sau.
+  - [4]
+    - **move**: optional_inference
+    - **instructionVi**: Chỉ dùng might khi suy đoán khách sắp chọn bánh; không khẳng định đã thanh toán.
+- **retrievalPractice**:
+  - **observableVsInference**:
+    - **visible**: A customer and a shop assistant are standing on opposite sides of a bakery counter.
+    - **tentative**: The customer might be choosing a pastry to buy.
+    - **questionVi**: Điều nào chỉ là suy đoán về việc mua hàng?
+    - **answer**: tentative
+  - **sequenceAnswer**:
+    - scene
+    - main_action
+    - spatial_details
+    - optional_inference
+  - **rebuildPromptVi**: Ẩn bài mẫu, mô tả lại cảnh theo bốn ý từ bao quát đến chi tiết mà không bịa hành động trả tiền.
+- **transfer**:
+  - **taskVi**: Describe a different shop counter. Identify what the customer is looking at, what the assistant is doing and where products are displayed; do not invent payment or a completed purchase.
+  - **successCriteriaVi**:
+    - Có ít nhất hai thông tin về nhân vật và hành động nhìn thấy được
+    - Dùng đầy đủ am/is/are + V-ing cho hành động ở thời điểm chụp
+    - Dùng there are với danh từ số nhiều và giới từ vị trí đúng
+    - Không khẳng định đơn hàng hoặc thanh toán khi ảnh không chứng minh
+- **review**:
+  - **semanticTextStatus**: DRAFT_REQUIRES_ITEM_LEVEL_REVIEW
+  - **audioStatus**: BROWSER_TTS_OPTIONAL_NO_REFERENCED_AUDIO_REQUIRED
+  - **photoVisualStatus**: one_source_image_checked_full_resolution;further_independent_audit_pending
+  - **semanticAuditRound**: new-image-batch-2026-11-07-pastry-counter
+  - **semanticAuditScope**: One generated image inspected full size for customer, assistant, tongs, cakes, paper bag and bread shelves. Model and lexical graph authored from those visible elements. Academic DRAFT.
+  - **semanticGraphSha256**: dfc93bdf90c342cedf92d5373162c5de7fcca180fa6989000f23e3e0bdbd5f38

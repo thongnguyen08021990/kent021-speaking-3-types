@@ -1,0 +1,644 @@
+# dp-expand-35-food-donation — Packing Food Donations in a Community Kitchen
+
+- **Dạng bài:** Describe a photo
+- **Level:** B1 · **Topic:** community-events · **Status:** draft · **Revision:** 1
+- **Timing (giây):** {'learn': 0, 'practice': 55, 'challenge': 30, 'prep': 45}
+
+![Three people wearing green volunteer aprons and white gloves pack cans and pasta beside food donation signs and boxes.](../photos/dp-expand-35-food-donation.jpg)
+
+## Alt text
+
+Three people wearing green volunteer aprons and white gloves pack cans and pasta beside food donation signs and boxes.
+
+## Observable facts (theo dữ liệu)
+
+- Three people in green aprons are packing food in a bright room.
+- A woman on the left is placing a metal can into a cardboard box.
+- A man in the middle is holding a clear bag of pasta.
+- A woman on the right is holding a jar of red sauce.
+- All three people are wearing white gloves.
+- There is a green Food Donation sign behind the group.
+- Several tins, bags of rice, and vegetables are on the table.
+
+## Possible inferences (theo dữ liệu)
+
+- They might be preparing food parcels for families who need assistance.
+
+## Prompt
+
+Describe the image by identifying the visible people, their actions, equipment and positions. Separate what you can see from any guesses about jobs, plans or outcomes.
+
+## Pedagogy (trong catalog)
+
+- **grammarRefs**:
+  - present-continuous
+  - there-is-are
+  - place-prepositions
+  - possibility-modals
+- **analysisPrompt**: Identify subjects, visible actions, nearby objects and spatial details. Do not treat unverified goals, professions or future events as facts.
+- **sentenceFrames**:
+  - The picture shows ...
+  - In the foreground, ...
+  - The person is ...
+  - There is/are ...
+  - Behind/above/inside ..., ...
+  - They might be ...
+
+## Transfer prompt
+
+Describe another photograph of volunteers sorting or distributing supplies, separating visible packing actions from predictions about the final destination.
+
+## Photo teaching (pilotPhotoTeaching)
+
+- **taskId**: dp-expand-35-food-donation
+- **taskRevision**: 1
+- **reviewStatus**: draft
+- **descriptionSequence**:
+  - overall
+  - main_subject
+  - visible_actions
+  - spatial_details
+  - secondary_details
+  - cautious_inference
+- **observableFacts**:
+  - Three people in green aprons are packing food in a bright room.
+  - A woman on the left is placing a metal can into a cardboard box.
+  - A man in the middle is holding a clear bag of pasta.
+  - A woman on the right is holding a jar of red sauce.
+  - All three people are wearing white gloves.
+  - There is a green Food Donation sign behind the group.
+  - Several tins, bags of rice, and vegetables are on the table.
+- **possibleInferences**:
+  - They might be preparing food parcels for families who need assistance.
+- **guidedQuestions**:
+  - How many people are involved, and what kind of clothing are they wearing?
+  - What is the woman on the left putting into the box?
+  - What different food items are the other two people holding?
+  - Which signs and food supplies can be seen around the table?
+  - Does the image show the final recipients or delivery destination?
+- **vocabularyTargets**:
+  - pack food into boxes
+  - place a can into a box
+  - hold a bag of pasta
+  - wear white gloves
+  - a Food Donation sign
+- **grammarRefs**:
+  - present-continuous
+  - there-is-are
+  - place-prepositions
+  - possibility-modals
+- **referenceDescription**: The image shows three people preparing food donations together in a bright room. They are standing around a wooden table and wearing green aprons with the word VOLUNTEER printed on them, as well as white gloves. On the left, a woman is putting a metal can into a large cardboard box. In the middle, a man is holding a clear bag of pasta, while the woman on the right is holding a jar of red sauce. Bags of rice, cans, vegetables and other food supplies are arranged around them. A green Food Donation sign is visible behind the group, and another label appears on the box. The picture strongly suggests a food donation activity, but it does not show who will receive the food or where it will be delivered.
+- **evidencePolicy**: Không khẳng định đã giao hàng hay người nhận cuối cùng; ảnh chỉ cho thấy hoạt động đóng gói và biển quyên góp thực phẩm.
+- **learnerActivities**:
+  - label-observable-facts
+  - order-description-moves
+  - select-language-frames
+  - record-first-take
+  - record-second-take
+  - describe-new-context
+- **transferPrompt**: Describe another photograph of volunteers sorting or distributing supplies, separating visible packing actions from predictions about the final destination.
+- **referencePurpose**: Longer image-grounded example disclosed after learner first try, not a memorization target.
+- **observationVsInferenceDrill**:
+  - **visibleClaims**:
+    - Three people in green aprons are packing food in a bright room.
+    - A woman on the left is placing a metal can into a cardboard box.
+    - A man in the middle is holding a clear bag of pasta.
+    - A woman on the right is holding a jar of red sauce.
+    - All three people are wearing white gloves.
+    - There is a green Food Donation sign behind the group.
+    - Several tins, bags of rice, and vegetables are on the table.
+  - **tentativeClaims**:
+    - They might be preparing food parcels for families who need assistance.
+  - **teachingPointVi**: Không khẳng định đã giao hàng hay người nhận cuối cùng; ảnh chỉ cho thấy hoạt động đóng gói và biển quyên góp thực phẩm.
+- **languageFunctions**:
+  - locate-the-scene
+  - identify-main-subject
+  - describe-actions
+  - position-and-details
+  - hedge-inference
+- **descriptionRehearsal**:
+  - [1]
+    - **step**: first_take
+    - **prompt**: Describe the image on your own before opening any reference.
+  - [2]
+    - **step**: analysis
+    - **prompt**: Identify the visible facts and distinguish them from intentions or guesses.
+  - [3]
+    - **step**: language_lab
+    - **prompt**: Practise the five phrases and four grammar patterns with answer feedback.
+  - [4]
+    - **step**: guided_build
+    - **prompt**: Connect the main actions with accurate scene and position details.
+  - [5]
+    - **step**: second_take
+    - **prompt**: Record a revised 30-second answer then transfer to a new picture.
+- **modelDisclosure**: after-independent-first-attempt-or-recorded-skip
+- **wordCountModel**: 130
+- **deepLanguage**:
+  - **version**: 1.0-draft-image-grounded
+  - **assetId**: dp-expand-35-food-donation
+  - **learningObjectiveVi**: Mô tả cảnh packing food donations in a community kitchen bằng từ vựng theo ảnh, ngữ pháp theo chức năng và lời suy đoán có kiểm soát.
+  - **observationChecklist**:
+    - [1]
+      - **factRef**: 0
+      - **claim**: Three people in green aprons are packing food in a bright room.
+      - **status**: visible_observation_from_source
+      - **learnerQuestionVi**: Chỉ nêu chi tiết thật sự nhìn thấy trong ảnh; không tự nhận định nghề nghiệp, mục đích hay kết quả.
+    - [2]
+      - **factRef**: 1
+      - **claim**: A woman on the left is placing a metal can into a cardboard box.
+      - **status**: visible_observation_from_source
+      - **learnerQuestionVi**: Chỉ nêu chi tiết thật sự nhìn thấy trong ảnh; không tự nhận định nghề nghiệp, mục đích hay kết quả.
+    - [3]
+      - **factRef**: 2
+      - **claim**: A man in the middle is holding a clear bag of pasta.
+      - **status**: visible_observation_from_source
+      - **learnerQuestionVi**: Chỉ nêu chi tiết thật sự nhìn thấy trong ảnh; không tự nhận định nghề nghiệp, mục đích hay kết quả.
+    - [4]
+      - **factRef**: 3
+      - **claim**: A woman on the right is holding a jar of red sauce.
+      - **status**: visible_observation_from_source
+      - **learnerQuestionVi**: Chỉ nêu chi tiết thật sự nhìn thấy trong ảnh; không tự nhận định nghề nghiệp, mục đích hay kết quả.
+    - [5]
+      - **factRef**: 4
+      - **claim**: All three people are wearing white gloves.
+      - **status**: visible_observation_from_source
+      - **learnerQuestionVi**: Chỉ nêu chi tiết thật sự nhìn thấy trong ảnh; không tự nhận định nghề nghiệp, mục đích hay kết quả.
+    - [6]
+      - **factRef**: 5
+      - **claim**: There is a green Food Donation sign behind the group.
+      - **status**: visible_observation_from_source
+      - **learnerQuestionVi**: Chỉ nêu chi tiết thật sự nhìn thấy trong ảnh; không tự nhận định nghề nghiệp, mục đích hay kết quả.
+    - [7]
+      - **factRef**: 6
+      - **claim**: Several tins, bags of rice, and vegetables are on the table.
+      - **status**: visible_observation_from_source
+      - **learnerQuestionVi**: Chỉ nêu chi tiết thật sự nhìn thấy trong ảnh; không tự nhận định nghề nghiệp, mục đích hay kết quả.
+  - **cautiousInferenceChecklist**:
+    - [1]
+      - **inferenceRef**: 0
+      - **claim**: They might be preparing food parcels for families who need assistance.
+      - **learnerQuestionVi**: Vì sao câu này phải dùng might thay vì được khẳng định như một sự thật?
+  - **vocabularyAndCollocations**:
+    - [1]
+      - **id**: dp-expand-35-food-donation:lex:01
+      - **phrase**: pack food into boxes
+      - **meaningVi**: đóng thực phẩm vào thùng
+      - **kind**: action_chunk
+      - **evidence**:
+        - **type**: observable
+        - **factIndex**: 0
+        - **exactSourceFact**: Three people in green aprons are packing food in a bright room.
+        - **semanticReviewNoteVi**: Cụm từ được viết dựa trên chi tiết nhìn rõ trong ảnh AI đã tạo cho KENT, không phải trích nguyên văn lời nói của nhân vật.
+      - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+      - **claimClass**: visible
+      - **usageInThisImageVi**: Pack food into boxes diễn tả thao tác chuẩn bị thực phẩm trong các thùng, phù hợp hơn deliver vì không thấy xe giao hàng.
+      - **groundedExampleSentence**: Three people in green aprons are packing food in a bright room.
+      - **activeRecall**:
+        - **promptVi**: Nhìn ảnh và diễn đạt bằng tiếng Anh: đóng thực phẩm vào thùng.
+        - **answer**: pack food into boxes
+        - **acceptableVariationPolicy**: Chấp nhận cách diễn đạt đồng nghĩa tự nhiên và đúng bằng chứng hình ảnh, không ép trùng chuỗi.
+      - **transferPromptVi**: Trong ảnh quyên góp khác, dùng pack khi nhìn thấy việc xếp đồ vào hộp, tránh nói distribute khi chưa có bằng chứng.
+    - [2]
+      - **id**: dp-expand-35-food-donation:lex:02
+      - **phrase**: place a can into a box
+      - **meaningVi**: đặt một hộp thiếc vào thùng
+      - **kind**: action_chunk
+      - **evidence**:
+        - **type**: observable
+        - **factIndex**: 1
+        - **exactSourceFact**: A woman on the left is placing a metal can into a cardboard box.
+        - **semanticReviewNoteVi**: Cụm từ được viết dựa trên chi tiết nhìn rõ trong ảnh AI đã tạo cho KENT, không phải trích nguyên văn lời nói của nhân vật.
+      - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+      - **claimClass**: visible
+      - **usageInThisImageVi**: Place ... into nói chuyển động đặt vật vào trong thùng, khác với on the box chỉ vị trí trên nắp.
+      - **groundedExampleSentence**: A woman on the left is placing a metal can into a cardboard box.
+      - **activeRecall**:
+        - **promptVi**: Nhìn ảnh và diễn đạt bằng tiếng Anh: đặt một hộp thiếc vào thùng.
+        - **answer**: place a can into a box
+        - **acceptableVariationPolicy**: Chấp nhận cách diễn đạt đồng nghĩa tự nhiên và đúng bằng chứng hình ảnh, không ép trùng chuỗi.
+      - **transferPromptVi**: Khi thấy một người bỏ hàng vào giỏ trong ảnh khác, dùng place ... into để mô tả động tác.
+    - [3]
+      - **id**: dp-expand-35-food-donation:lex:03
+      - **phrase**: hold a bag of pasta
+      - **meaningVi**: cầm một túi mì ống
+      - **kind**: action_chunk
+      - **evidence**:
+        - **type**: observable
+        - **factIndex**: 2
+        - **exactSourceFact**: A man in the middle is holding a clear bag of pasta.
+        - **semanticReviewNoteVi**: Cụm từ được viết dựa trên chi tiết nhìn rõ trong ảnh AI đã tạo cho KENT, không phải trích nguyên văn lời nói của nhân vật.
+      - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+      - **claimClass**: visible
+      - **usageInThisImageVi**: Hold a bag of pasta mô tả thứ người đàn ông cầm, không chứng minh anh ấy đã mở hay chia túi mì.
+      - **groundedExampleSentence**: A man in the middle is holding a clear bag of pasta.
+      - **activeRecall**:
+        - **promptVi**: Nhìn ảnh và diễn đạt bằng tiếng Anh: cầm một túi mì ống.
+        - **answer**: hold a bag of pasta
+        - **acceptableVariationPolicy**: Chấp nhận cách diễn đạt đồng nghĩa tự nhiên và đúng bằng chứng hình ảnh, không ép trùng chuỗi.
+      - **transferPromptVi**: Hãy mô tả một người đang cầm túi hàng trong ảnh siêu thị bằng hold, không tự nói họ đã mua.
+    - [4]
+      - **id**: dp-expand-35-food-donation:lex:04
+      - **phrase**: wear white gloves
+      - **meaningVi**: đeo găng tay trắng
+      - **kind**: action_chunk
+      - **evidence**:
+        - **type**: observable
+        - **factIndex**: 4
+        - **exactSourceFact**: All three people are wearing white gloves.
+        - **semanticReviewNoteVi**: Cụm từ được viết dựa trên chi tiết nhìn rõ trong ảnh AI đã tạo cho KENT, không phải trích nguyên văn lời nói của nhân vật.
+      - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+      - **claimClass**: visible
+      - **usageInThisImageVi**: Wear white gloves dùng để mô tả trang phục bảo vệ nhìn thấy ở cả ba người; không khẳng định họ có chứng chỉ vệ sinh.
+      - **groundedExampleSentence**: All three people are wearing white gloves.
+      - **activeRecall**:
+        - **promptVi**: Nhìn ảnh và diễn đạt bằng tiếng Anh: đeo găng tay trắng.
+        - **answer**: wear white gloves
+        - **acceptableVariationPolicy**: Chấp nhận cách diễn đạt đồng nghĩa tự nhiên và đúng bằng chứng hình ảnh, không ép trùng chuỗi.
+      - **transferPromptVi**: Trong ảnh bếp khác, dùng wear gloves đúng chủ thể rồi tách hành động khỏi suy luận về nghề nghiệp.
+    - [5]
+      - **id**: dp-expand-35-food-donation:lex:05
+      - **phrase**: a Food Donation sign
+      - **meaningVi**: biển ghi Food Donation, quyên góp thực phẩm
+      - **kind**: noun_phrase
+      - **evidence**:
+        - **type**: observable
+        - **factIndex**: 5
+        - **exactSourceFact**: There is a green Food Donation sign behind the group.
+        - **semanticReviewNoteVi**: Cụm từ được viết dựa trên chi tiết nhìn rõ trong ảnh AI đã tạo cho KENT, không phải trích nguyên văn lời nói của nhân vật.
+      - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+      - **claimClass**: visible
+      - **usageInThisImageVi**: Food Donation là chữ hiện trên biển xanh và hộp giấy; ảnh chỉ xác nhận hoạt động đóng gói dưới biển đó.
+      - **groundedExampleSentence**: There is a green Food Donation sign behind the group.
+      - **activeRecall**:
+        - **promptVi**: Nhìn ảnh và diễn đạt bằng tiếng Anh: biển ghi Food Donation, quyên góp thực phẩm.
+        - **answer**: a Food Donation sign
+        - **acceptableVariationPolicy**: Chấp nhận cách diễn đạt đồng nghĩa tự nhiên và đúng bằng chứng hình ảnh, không ép trùng chuỗi.
+      - **transferPromptVi**: Trong ảnh sự kiện khác, trích nội dung biển khi đọc rõ nhưng không đoán đơn vị tổ chức hoặc người nhận.
+  - **grammarInContext**:
+    - [1]
+      - **theoryRef**: present-continuous
+      - **title**: Present Continuous — hành động bỏ thực phẩm vào thùng
+      - **pattern**: S + am/is/are + V-ing
+      - **imageEvidenceRef**:
+        - **type**: observable
+        - **index**: 1
+      - **example**: A woman on the left is placing a metal can into a cardboard box.
+      - **focusText**: is placing
+      - **useInThisPhotoVi**: Is placing cho thấy người phụ nữ đang đưa hộp thiếc vào thùng carton; không khẳng định việc đóng thùng đã hoàn thành.
+      - **commonErrorVi**: Không viết She placing a can hoặc is place; phải có is và dạng placing.
+      - **activeRecall**:
+        - **prompt**: A woman on the left ____ a metal can into a cardboard box.
+        - **answer**: is placing
+        - **explanationVi**: Is placing cho thấy người phụ nữ đang đưa hộp thiếc vào thùng carton; không khẳng định việc đóng thùng đã hoàn thành.
+      - **transferPromptVi**: Trong ảnh đóng gói khác, chọn một chuyển động thấy rõ rồi dùng hiện tại tiếp diễn đầy đủ.
+    - [2]
+      - **theoryRef**: there-is-are
+      - **title**: There is — nêu biển báo
+      - **pattern**: There is + singular noun + place
+      - **imageEvidenceRef**:
+        - **type**: observable
+        - **index**: 5
+      - **example**: There is a green Food Donation sign behind the group.
+      - **focusText**: There is
+      - **useInThisPhotoVi**: There is dùng để giới thiệu một tấm biển xanh duy nhất ở phía sau nhóm; không nhầm với ba người đang đứng trước.
+      - **commonErrorVi**: Không dùng There are a sign khi sign là danh từ đếm được số ít.
+      - **activeRecall**:
+        - **prompt**: ____ a green Food Donation sign behind the group.
+        - **answer**: There is
+        - **explanationVi**: There is dùng để giới thiệu một tấm biển xanh duy nhất ở phía sau nhóm; không nhầm với ba người đang đứng trước.
+      - **transferPromptVi**: Trong ảnh sự kiện mới, giới thiệu một vật hoặc biển báo kèm vị trí cụ thể bằng There is.
+    - [3]
+      - **theoryRef**: place-prepositions
+      - **title**: Into — hướng chuyển động vào thùng
+      - **pattern**: S + be + V-ing + into + container
+      - **imageEvidenceRef**:
+        - **type**: observable
+        - **index**: 1
+      - **example**: A woman on the left is placing a metal can into a cardboard box.
+      - **focusText**: into a cardboard box
+      - **useInThisPhotoVi**: Into a cardboard box nói hướng di chuyển vào bên trong thùng, khác với on the box khi vật nằm trên mặt thùng.
+      - **commonErrorVi**: Tránh dùng on a cardboard box cho động tác bỏ đồ vào trong thùng giấy.
+      - **activeRecall**:
+        - **prompt**: A woman on the left is placing a metal can ____.
+        - **answer**: into a cardboard box
+        - **explanationVi**: Into a cardboard box nói hướng di chuyển vào bên trong thùng, khác với on the box khi vật nằm trên mặt thùng.
+      - **transferPromptVi**: Ở ảnh khác, phân biệt into và on tùy chuyển động hay vị trí được nhìn thấy.
+    - [4]
+      - **theoryRef**: possibility-modals
+      - **title**: Might be — phân biệt dự đoán và sự thật
+      - **pattern**: S + might + be + V-ing
+      - **imageEvidenceRef**:
+        - **type**: inference
+        - **index**: 0
+      - **example**: They might be preparing food parcels for families who need assistance.
+      - **focusText**: might be preparing
+      - **useInThisPhotoVi**: Might be preparing đánh dấu suy đoán về người sẽ nhận các gói đồ; ảnh không cho biết địa điểm phân phối hay danh tính người nhận.
+      - **commonErrorVi**: Không nói They are delivering food to families như sự thật khi ảnh chỉ cho thấy đóng gói.
+      - **activeRecall**:
+        - **prompt**: They ____ food parcels for families who need assistance.
+        - **answer**: might be preparing
+        - **explanationVi**: Might be preparing đánh dấu suy đoán về người sẽ nhận các gói đồ; ảnh không cho biết địa điểm phân phối hay danh tính người nhận.
+      - **transferPromptVi**: Trong ảnh tình nguyện khác, dùng might để nói mục đích có thể xảy ra mà không khẳng định kết quả.
+  - **exam30SecondModel**:
+    - **text**: This picture shows three people packing food donations together. They are wearing green volunteer aprons and white gloves. A woman is placing a can into a cardboard box, while a man is holding a bag of pasta. Another woman is carrying a jar of sauce. There are tins and vegetables on the table, and a Food Donation sign behind them.
+    - **wordCount**: 60
+    - **prepSeconds**: 45
+    - **responseSeconds**: 30
+    - **purpose**: one_possible_response_not_single_correct_answer
+    - **modelDisclosure**: after_first_take_or_explicit_skip
+  - **claimSafetyVi**: Không khẳng định đã giao hàng hay người nhận cuối cùng; ảnh chỉ cho thấy hoạt động đóng gói và biển quyên góp thực phẩm.
+  - **independentSpeakingPlan**:
+    - [1]
+      - **move**: scene
+      - **instructionVi**: Giới thiệu bối cảnh và các nhân vật, không thêm địa danh không có chứng cứ.
+    - [2]
+      - **move**: main_action
+      - **instructionVi**: Diễn tả các hành động nhìn thấy bằng is/are + V-ing.
+    - [3]
+      - **move**: spatial_details
+      - **instructionVi**: Nêu vị trí đồ vật và các chi tiết khác theo đúng ảnh.
+    - [4]
+      - **move**: optional_inference
+      - **instructionVi**: Chỉ dùng might khi nói về mục đích hoặc kết quả chưa biết.
+  - **retrievalPractice**:
+    - **observableVsInference**:
+      - **visible**: Three people in green aprons are packing food in a bright room.
+      - **tentative**: They might be preparing food parcels for families who need assistance.
+      - **questionVi**: Câu nào là suy đoán không được ảnh xác nhận trực tiếp?
+      - **answer**: tentative
+    - **sequenceAnswer**:
+      - scene
+      - main_action
+      - spatial_details
+      - optional_inference
+    - **rebuildPromptVi**: Ẩn bài mẫu rồi nói lại trong 30 giây: cảnh → hành động → chi tiết, dùng might khi thực sự cần đoán.
+  - **transfer**:
+    - **taskVi**: Describe another photograph of volunteers sorting or distributing supplies, separating visible packing actions from predictions about the final destination.
+    - **successCriteriaVi**:
+      - Nêu ít nhất hai sự kiện quan sát trực tiếp đúng với ảnh.
+      - Sử dụng đúng chủ ngữ và cả am/is/are + V-ing.
+      - Dùng từ theo đúng dụng cụ và vị trí nhìn thấy trong ảnh.
+      - Phân biệt sự kiện chắc chắn với suy đoán về ý định, người nhận hoặc kết quả.
+  - **review**:
+    - **semanticTextStatus**: DRAFT_REQUIRES_ITEM_LEVEL_REVIEW
+    - **audioStatus**: BROWSER_TTS_OPTIONAL_NO_REFERENCED_AUDIO_REQUIRED
+    - **photoVisualStatus**: one_source_image_checked_full_resolution;further_independent_audit_pending
+    - **semanticAuditRound**: 2026-11-07-two-new-image-scenes
+    - **semanticAuditScope**: Full-size image: three individuals have green VOLUNTEER aprons and gloves; food donation signs; left woman can in carton, central man pasta packet, right woman sauce jar. No van/delivery despite old brief.
+    - **semanticGraphSha256**: 80a457f442ff3c9651234f5688addc89d58d4650597cf5263a85ad764b37ffff
+
+## Deep teaching V56
+
+- **version**: 1.0-draft-image-grounded
+- **assetId**: dp-expand-35-food-donation
+- **learningObjectiveVi**: Mô tả cảnh packing food donations in a community kitchen bằng từ vựng theo ảnh, ngữ pháp theo chức năng và lời suy đoán có kiểm soát.
+- **observationChecklist**:
+  - [1]
+    - **factRef**: 0
+    - **claim**: Three people in green aprons are packing food in a bright room.
+    - **status**: visible_observation_from_source
+    - **learnerQuestionVi**: Chỉ nêu chi tiết thật sự nhìn thấy trong ảnh; không tự nhận định nghề nghiệp, mục đích hay kết quả.
+  - [2]
+    - **factRef**: 1
+    - **claim**: A woman on the left is placing a metal can into a cardboard box.
+    - **status**: visible_observation_from_source
+    - **learnerQuestionVi**: Chỉ nêu chi tiết thật sự nhìn thấy trong ảnh; không tự nhận định nghề nghiệp, mục đích hay kết quả.
+  - [3]
+    - **factRef**: 2
+    - **claim**: A man in the middle is holding a clear bag of pasta.
+    - **status**: visible_observation_from_source
+    - **learnerQuestionVi**: Chỉ nêu chi tiết thật sự nhìn thấy trong ảnh; không tự nhận định nghề nghiệp, mục đích hay kết quả.
+  - [4]
+    - **factRef**: 3
+    - **claim**: A woman on the right is holding a jar of red sauce.
+    - **status**: visible_observation_from_source
+    - **learnerQuestionVi**: Chỉ nêu chi tiết thật sự nhìn thấy trong ảnh; không tự nhận định nghề nghiệp, mục đích hay kết quả.
+  - [5]
+    - **factRef**: 4
+    - **claim**: All three people are wearing white gloves.
+    - **status**: visible_observation_from_source
+    - **learnerQuestionVi**: Chỉ nêu chi tiết thật sự nhìn thấy trong ảnh; không tự nhận định nghề nghiệp, mục đích hay kết quả.
+  - [6]
+    - **factRef**: 5
+    - **claim**: There is a green Food Donation sign behind the group.
+    - **status**: visible_observation_from_source
+    - **learnerQuestionVi**: Chỉ nêu chi tiết thật sự nhìn thấy trong ảnh; không tự nhận định nghề nghiệp, mục đích hay kết quả.
+  - [7]
+    - **factRef**: 6
+    - **claim**: Several tins, bags of rice, and vegetables are on the table.
+    - **status**: visible_observation_from_source
+    - **learnerQuestionVi**: Chỉ nêu chi tiết thật sự nhìn thấy trong ảnh; không tự nhận định nghề nghiệp, mục đích hay kết quả.
+- **cautiousInferenceChecklist**:
+  - [1]
+    - **inferenceRef**: 0
+    - **claim**: They might be preparing food parcels for families who need assistance.
+    - **learnerQuestionVi**: Vì sao câu này phải dùng might thay vì được khẳng định như một sự thật?
+- **vocabularyAndCollocations**:
+  - [1]
+    - **id**: dp-expand-35-food-donation:lex:01
+    - **phrase**: pack food into boxes
+    - **meaningVi**: đóng thực phẩm vào thùng
+    - **kind**: action_chunk
+    - **evidence**:
+      - **type**: observable
+      - **factIndex**: 0
+      - **exactSourceFact**: Three people in green aprons are packing food in a bright room.
+      - **semanticReviewNoteVi**: Cụm từ được viết dựa trên chi tiết nhìn rõ trong ảnh AI đã tạo cho KENT, không phải trích nguyên văn lời nói của nhân vật.
+    - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+    - **claimClass**: visible
+    - **usageInThisImageVi**: Pack food into boxes diễn tả thao tác chuẩn bị thực phẩm trong các thùng, phù hợp hơn deliver vì không thấy xe giao hàng.
+    - **groundedExampleSentence**: Three people in green aprons are packing food in a bright room.
+    - **activeRecall**:
+      - **promptVi**: Nhìn ảnh và diễn đạt bằng tiếng Anh: đóng thực phẩm vào thùng.
+      - **answer**: pack food into boxes
+      - **acceptableVariationPolicy**: Chấp nhận cách diễn đạt đồng nghĩa tự nhiên và đúng bằng chứng hình ảnh, không ép trùng chuỗi.
+    - **transferPromptVi**: Trong ảnh quyên góp khác, dùng pack khi nhìn thấy việc xếp đồ vào hộp, tránh nói distribute khi chưa có bằng chứng.
+  - [2]
+    - **id**: dp-expand-35-food-donation:lex:02
+    - **phrase**: place a can into a box
+    - **meaningVi**: đặt một hộp thiếc vào thùng
+    - **kind**: action_chunk
+    - **evidence**:
+      - **type**: observable
+      - **factIndex**: 1
+      - **exactSourceFact**: A woman on the left is placing a metal can into a cardboard box.
+      - **semanticReviewNoteVi**: Cụm từ được viết dựa trên chi tiết nhìn rõ trong ảnh AI đã tạo cho KENT, không phải trích nguyên văn lời nói của nhân vật.
+    - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+    - **claimClass**: visible
+    - **usageInThisImageVi**: Place ... into nói chuyển động đặt vật vào trong thùng, khác với on the box chỉ vị trí trên nắp.
+    - **groundedExampleSentence**: A woman on the left is placing a metal can into a cardboard box.
+    - **activeRecall**:
+      - **promptVi**: Nhìn ảnh và diễn đạt bằng tiếng Anh: đặt một hộp thiếc vào thùng.
+      - **answer**: place a can into a box
+      - **acceptableVariationPolicy**: Chấp nhận cách diễn đạt đồng nghĩa tự nhiên và đúng bằng chứng hình ảnh, không ép trùng chuỗi.
+    - **transferPromptVi**: Khi thấy một người bỏ hàng vào giỏ trong ảnh khác, dùng place ... into để mô tả động tác.
+  - [3]
+    - **id**: dp-expand-35-food-donation:lex:03
+    - **phrase**: hold a bag of pasta
+    - **meaningVi**: cầm một túi mì ống
+    - **kind**: action_chunk
+    - **evidence**:
+      - **type**: observable
+      - **factIndex**: 2
+      - **exactSourceFact**: A man in the middle is holding a clear bag of pasta.
+      - **semanticReviewNoteVi**: Cụm từ được viết dựa trên chi tiết nhìn rõ trong ảnh AI đã tạo cho KENT, không phải trích nguyên văn lời nói của nhân vật.
+    - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+    - **claimClass**: visible
+    - **usageInThisImageVi**: Hold a bag of pasta mô tả thứ người đàn ông cầm, không chứng minh anh ấy đã mở hay chia túi mì.
+    - **groundedExampleSentence**: A man in the middle is holding a clear bag of pasta.
+    - **activeRecall**:
+      - **promptVi**: Nhìn ảnh và diễn đạt bằng tiếng Anh: cầm một túi mì ống.
+      - **answer**: hold a bag of pasta
+      - **acceptableVariationPolicy**: Chấp nhận cách diễn đạt đồng nghĩa tự nhiên và đúng bằng chứng hình ảnh, không ép trùng chuỗi.
+    - **transferPromptVi**: Hãy mô tả một người đang cầm túi hàng trong ảnh siêu thị bằng hold, không tự nói họ đã mua.
+  - [4]
+    - **id**: dp-expand-35-food-donation:lex:04
+    - **phrase**: wear white gloves
+    - **meaningVi**: đeo găng tay trắng
+    - **kind**: action_chunk
+    - **evidence**:
+      - **type**: observable
+      - **factIndex**: 4
+      - **exactSourceFact**: All three people are wearing white gloves.
+      - **semanticReviewNoteVi**: Cụm từ được viết dựa trên chi tiết nhìn rõ trong ảnh AI đã tạo cho KENT, không phải trích nguyên văn lời nói của nhân vật.
+    - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+    - **claimClass**: visible
+    - **usageInThisImageVi**: Wear white gloves dùng để mô tả trang phục bảo vệ nhìn thấy ở cả ba người; không khẳng định họ có chứng chỉ vệ sinh.
+    - **groundedExampleSentence**: All three people are wearing white gloves.
+    - **activeRecall**:
+      - **promptVi**: Nhìn ảnh và diễn đạt bằng tiếng Anh: đeo găng tay trắng.
+      - **answer**: wear white gloves
+      - **acceptableVariationPolicy**: Chấp nhận cách diễn đạt đồng nghĩa tự nhiên và đúng bằng chứng hình ảnh, không ép trùng chuỗi.
+    - **transferPromptVi**: Trong ảnh bếp khác, dùng wear gloves đúng chủ thể rồi tách hành động khỏi suy luận về nghề nghiệp.
+  - [5]
+    - **id**: dp-expand-35-food-donation:lex:05
+    - **phrase**: a Food Donation sign
+    - **meaningVi**: biển ghi Food Donation, quyên góp thực phẩm
+    - **kind**: noun_phrase
+    - **evidence**:
+      - **type**: observable
+      - **factIndex**: 5
+      - **exactSourceFact**: There is a green Food Donation sign behind the group.
+      - **semanticReviewNoteVi**: Cụm từ được viết dựa trên chi tiết nhìn rõ trong ảnh AI đã tạo cho KENT, không phải trích nguyên văn lời nói của nhân vật.
+    - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+    - **claimClass**: visible
+    - **usageInThisImageVi**: Food Donation là chữ hiện trên biển xanh và hộp giấy; ảnh chỉ xác nhận hoạt động đóng gói dưới biển đó.
+    - **groundedExampleSentence**: There is a green Food Donation sign behind the group.
+    - **activeRecall**:
+      - **promptVi**: Nhìn ảnh và diễn đạt bằng tiếng Anh: biển ghi Food Donation, quyên góp thực phẩm.
+      - **answer**: a Food Donation sign
+      - **acceptableVariationPolicy**: Chấp nhận cách diễn đạt đồng nghĩa tự nhiên và đúng bằng chứng hình ảnh, không ép trùng chuỗi.
+    - **transferPromptVi**: Trong ảnh sự kiện khác, trích nội dung biển khi đọc rõ nhưng không đoán đơn vị tổ chức hoặc người nhận.
+- **grammarInContext**:
+  - [1]
+    - **theoryRef**: present-continuous
+    - **title**: Present Continuous — hành động bỏ thực phẩm vào thùng
+    - **pattern**: S + am/is/are + V-ing
+    - **imageEvidenceRef**:
+      - **type**: observable
+      - **index**: 1
+    - **example**: A woman on the left is placing a metal can into a cardboard box.
+    - **focusText**: is placing
+    - **useInThisPhotoVi**: Is placing cho thấy người phụ nữ đang đưa hộp thiếc vào thùng carton; không khẳng định việc đóng thùng đã hoàn thành.
+    - **commonErrorVi**: Không viết She placing a can hoặc is place; phải có is và dạng placing.
+    - **activeRecall**:
+      - **prompt**: A woman on the left ____ a metal can into a cardboard box.
+      - **answer**: is placing
+      - **explanationVi**: Is placing cho thấy người phụ nữ đang đưa hộp thiếc vào thùng carton; không khẳng định việc đóng thùng đã hoàn thành.
+    - **transferPromptVi**: Trong ảnh đóng gói khác, chọn một chuyển động thấy rõ rồi dùng hiện tại tiếp diễn đầy đủ.
+  - [2]
+    - **theoryRef**: there-is-are
+    - **title**: There is — nêu biển báo
+    - **pattern**: There is + singular noun + place
+    - **imageEvidenceRef**:
+      - **type**: observable
+      - **index**: 5
+    - **example**: There is a green Food Donation sign behind the group.
+    - **focusText**: There is
+    - **useInThisPhotoVi**: There is dùng để giới thiệu một tấm biển xanh duy nhất ở phía sau nhóm; không nhầm với ba người đang đứng trước.
+    - **commonErrorVi**: Không dùng There are a sign khi sign là danh từ đếm được số ít.
+    - **activeRecall**:
+      - **prompt**: ____ a green Food Donation sign behind the group.
+      - **answer**: There is
+      - **explanationVi**: There is dùng để giới thiệu một tấm biển xanh duy nhất ở phía sau nhóm; không nhầm với ba người đang đứng trước.
+    - **transferPromptVi**: Trong ảnh sự kiện mới, giới thiệu một vật hoặc biển báo kèm vị trí cụ thể bằng There is.
+  - [3]
+    - **theoryRef**: place-prepositions
+    - **title**: Into — hướng chuyển động vào thùng
+    - **pattern**: S + be + V-ing + into + container
+    - **imageEvidenceRef**:
+      - **type**: observable
+      - **index**: 1
+    - **example**: A woman on the left is placing a metal can into a cardboard box.
+    - **focusText**: into a cardboard box
+    - **useInThisPhotoVi**: Into a cardboard box nói hướng di chuyển vào bên trong thùng, khác với on the box khi vật nằm trên mặt thùng.
+    - **commonErrorVi**: Tránh dùng on a cardboard box cho động tác bỏ đồ vào trong thùng giấy.
+    - **activeRecall**:
+      - **prompt**: A woman on the left is placing a metal can ____.
+      - **answer**: into a cardboard box
+      - **explanationVi**: Into a cardboard box nói hướng di chuyển vào bên trong thùng, khác với on the box khi vật nằm trên mặt thùng.
+    - **transferPromptVi**: Ở ảnh khác, phân biệt into và on tùy chuyển động hay vị trí được nhìn thấy.
+  - [4]
+    - **theoryRef**: possibility-modals
+    - **title**: Might be — phân biệt dự đoán và sự thật
+    - **pattern**: S + might + be + V-ing
+    - **imageEvidenceRef**:
+      - **type**: inference
+      - **index**: 0
+    - **example**: They might be preparing food parcels for families who need assistance.
+    - **focusText**: might be preparing
+    - **useInThisPhotoVi**: Might be preparing đánh dấu suy đoán về người sẽ nhận các gói đồ; ảnh không cho biết địa điểm phân phối hay danh tính người nhận.
+    - **commonErrorVi**: Không nói They are delivering food to families như sự thật khi ảnh chỉ cho thấy đóng gói.
+    - **activeRecall**:
+      - **prompt**: They ____ food parcels for families who need assistance.
+      - **answer**: might be preparing
+      - **explanationVi**: Might be preparing đánh dấu suy đoán về người sẽ nhận các gói đồ; ảnh không cho biết địa điểm phân phối hay danh tính người nhận.
+    - **transferPromptVi**: Trong ảnh tình nguyện khác, dùng might để nói mục đích có thể xảy ra mà không khẳng định kết quả.
+- **exam30SecondModel**:
+  - **text**: This picture shows three people packing food donations together. They are wearing green volunteer aprons and white gloves. A woman is placing a can into a cardboard box, while a man is holding a bag of pasta. Another woman is carrying a jar of sauce. There are tins and vegetables on the table, and a Food Donation sign behind them.
+  - **wordCount**: 60
+  - **prepSeconds**: 45
+  - **responseSeconds**: 30
+  - **purpose**: one_possible_response_not_single_correct_answer
+  - **modelDisclosure**: after_first_take_or_explicit_skip
+- **claimSafetyVi**: Không khẳng định đã giao hàng hay người nhận cuối cùng; ảnh chỉ cho thấy hoạt động đóng gói và biển quyên góp thực phẩm.
+- **independentSpeakingPlan**:
+  - [1]
+    - **move**: scene
+    - **instructionVi**: Giới thiệu bối cảnh và các nhân vật, không thêm địa danh không có chứng cứ.
+  - [2]
+    - **move**: main_action
+    - **instructionVi**: Diễn tả các hành động nhìn thấy bằng is/are + V-ing.
+  - [3]
+    - **move**: spatial_details
+    - **instructionVi**: Nêu vị trí đồ vật và các chi tiết khác theo đúng ảnh.
+  - [4]
+    - **move**: optional_inference
+    - **instructionVi**: Chỉ dùng might khi nói về mục đích hoặc kết quả chưa biết.
+- **retrievalPractice**:
+  - **observableVsInference**:
+    - **visible**: Three people in green aprons are packing food in a bright room.
+    - **tentative**: They might be preparing food parcels for families who need assistance.
+    - **questionVi**: Câu nào là suy đoán không được ảnh xác nhận trực tiếp?
+    - **answer**: tentative
+  - **sequenceAnswer**:
+    - scene
+    - main_action
+    - spatial_details
+    - optional_inference
+  - **rebuildPromptVi**: Ẩn bài mẫu rồi nói lại trong 30 giây: cảnh → hành động → chi tiết, dùng might khi thực sự cần đoán.
+- **transfer**:
+  - **taskVi**: Describe another photograph of volunteers sorting or distributing supplies, separating visible packing actions from predictions about the final destination.
+  - **successCriteriaVi**:
+    - Nêu ít nhất hai sự kiện quan sát trực tiếp đúng với ảnh.
+    - Sử dụng đúng chủ ngữ và cả am/is/are + V-ing.
+    - Dùng từ theo đúng dụng cụ và vị trí nhìn thấy trong ảnh.
+    - Phân biệt sự kiện chắc chắn với suy đoán về ý định, người nhận hoặc kết quả.
+- **review**:
+  - **semanticTextStatus**: DRAFT_REQUIRES_ITEM_LEVEL_REVIEW
+  - **audioStatus**: BROWSER_TTS_OPTIONAL_NO_REFERENCED_AUDIO_REQUIRED
+  - **photoVisualStatus**: one_source_image_checked_full_resolution;further_independent_audit_pending
+  - **semanticAuditRound**: 2026-11-07-two-new-image-scenes
+  - **semanticAuditScope**: Full-size image: three individuals have green VOLUNTEER aprons and gloves; food donation signs; left woman can in carton, central man pasta packet, right woman sauce jar. No van/delivery despite old brief.
+  - **semanticGraphSha256**: 80a457f442ff3c9651234f5688addc89d58d4650597cf5263a85ad764b37ffff

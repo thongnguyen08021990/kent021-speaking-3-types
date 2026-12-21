@@ -1,0 +1,639 @@
+# dp-expand-44-station-accessibility — Helping a Passenger onto a Train
+
+- **Dạng bài:** Describe a photo
+- **Level:** B2 · **Topic:** transportation · **Status:** draft · **Revision:** 2
+- **Timing (giây):** {'learn': 0, 'practice': 45, 'challenge': 30, 'prep': 45}
+
+![The photograph shows a wheelchair user beside a train doorway. A railway worker is positioning a portable access ramp.](../photos/dp-expand-44-station-accessibility.jpg)
+
+## Alt text
+
+The photograph shows a wheelchair user beside a train doorway. A railway worker is positioning a portable access ramp.
+
+## Observable facts (theo dữ liệu)
+
+- The photograph shows a wheelchair user beside a train doorway.
+- A railway worker is positioning a portable access ramp.
+- A dark travel bag is on the platform near the wheelchair.
+- There are train windows and doors along the platform.
+- The open train doorway is directly behind the ramp.
+
+## Possible inferences (theo dữ liệu)
+
+- The worker might be helping the passenger board the train.
+
+## Prompt
+
+Describe the main subjects, visible actions and spatial details in the photograph. Separate observation from possible interpretations.
+
+## Pedagogy (trong catalog)
+
+- **grammarRefs**:
+  - present-continuous
+  - there-is-are
+  - place-prepositions
+  - possibility-modals
+- **analysisPrompt**: Identify what is actually visible. Do not infer personal relationships, exact jobs, intentions, locations or successful processes from one still photograph.
+- **sentenceFrames**:
+  - The photograph shows ...
+  - The person is ...ing ...
+  - On / beside / near ..., ...
+  - There are ...
+  - The group might be ...
+
+## Transfer prompt
+
+Describe another image that differs from helping a passenger onto a train; explain its foreground, background and visible action without claiming anything you cannot see.
+
+## Photo teaching (pilotPhotoTeaching)
+
+- **taskId**: dp-expand-44-station-accessibility
+- **reviewStatus**: draft
+- **descriptionSequence**:
+  - overall
+  - main_subject
+  - visible_actions
+  - spatial_details
+  - secondary_details
+  - cautious_inference
+- **observableFacts**:
+  - The photograph shows a wheelchair user beside a train doorway.
+  - A railway worker is positioning a portable access ramp.
+  - A dark travel bag is on the platform near the wheelchair.
+  - There are train windows and doors along the platform.
+  - The open train doorway is directly behind the ramp.
+- **possibleInferences**:
+  - The worker might be helping the passenger board the train.
+- **guidedQuestions**:
+  - What objects in the picture support the overview: “The photograph shows a wheelchair user beside a train doorway.”?
+  - What is the visible action in this scene? “A railway worker is positioning a portable access ramp.”
+  - Where is this object located? “A dark travel bag is on the platform near the wheelchair.”
+  - Which additional items are present? “There are train windows and doors along the platform.”
+  - Which part of “The worker might be helping the passenger board the train.” cannot be confirmed from the image?
+- **vocabularyTargets**:
+  - portable access ramp
+  - wheelchair user
+  - train doorway
+  - in the background
+  - might be
+- **grammarRefs**:
+  - present-continuous
+  - there-is-are
+  - place-prepositions
+  - possibility-modals
+- **referenceDescription**: The photograph shows a wheelchair user beside a train doorway. A railway worker is positioning a portable access ramp. A dark travel bag is on the platform near the wheelchair. There are train windows and doors along the platform. The open train doorway is directly behind the ramp. The worker might be helping the passenger board the train. The metal ramp reaches towards the train entrance, and the staff member is holding it in position. The traveller is still beside the doorway rather than already inside the carriage. A dark bag has been left on the platform within reach of the wheelchair.
+- **evidencePolicy**: State observations as observations; hedge plausible but unverifiable purposes, roles, relationships or outcomes.
+- **learnerActivities**:
+  - label-observable-facts
+  - order-description-moves
+  - select-language-frames
+  - record-first-take
+  - record-second-take
+  - describe-new-context
+- **transferPrompt**: Describe another image that differs from helping a passenger onto a train; explain its foreground, background and visible action without claiming anything you cannot see.
+- **referencePurpose**: An illustrative description after an independent attempt; multiple truthful descriptions are valid.
+- **observationVsInferenceDrill**:
+  - **visibleClaims**:
+    - The photograph shows a wheelchair user beside a train doorway.
+    - A railway worker is positioning a portable access ramp.
+    - A dark travel bag is on the platform near the wheelchair.
+    - There are train windows and doors along the platform.
+    - The open train doorway is directly behind the ramp.
+  - **tentativeClaims**:
+    - The worker might be helping the passenger board the train.
+  - **feedbackRule**: Over-specific claims unsupported by the photo should be removed or introduced with may/might/could and explicit uncertainty.
+- **languageFunctions**:
+  - locate-the-scene
+  - identify-main-subject
+  - describe-actions
+  - position-and-details
+  - hedge-inference
+- **descriptionRehearsal**:
+  - [1]
+    - **step**: overview
+    - **prompt**: State the overall scene using only identifiable elements in the photo.
+  - [2]
+    - **step**: main-action
+    - **prompt**: Name one visible subject and say what that person is doing.
+  - [3]
+    - **step**: spatial-detail
+    - **prompt**: Use a location phrase and add a relevant object or background detail.
+  - [4]
+    - **step**: inference
+    - **prompt**: If helpful, cautiously suggest a possible purpose using may or might.
+  - [5]
+    - **step**: independent-take
+    - **prompt**: Look at the photo again and describe it without memorising the model.
+- **modelDisclosure**: after-independent-first-attempt-or-recorded-skip
+- **wordCountModel**: 102
+- **deepLanguage**:
+  - **version**: 1.0-draft-image-grounded
+  - **assetId**: dp-expand-44-station-accessibility
+  - **learningObjectiveVi**: Tạo một phần mô tả tự nhiên gồm bao quát, hành động, vị trí, chi tiết và suy đoán có kiểm soát từ chính bức ảnh này.
+  - **observationChecklist**:
+    - [1]
+      - **factRef**: 0
+      - **claim**: The photograph shows a wheelchair user beside a train doorway.
+      - **status**: contact_sheet_screened_not_final_fullsize_verified
+      - **learnerQuestionVi**: Chỉ vào đúng đối tượng hoặc chi tiết trong ảnh chứng minh phát biểu này.
+    - [2]
+      - **factRef**: 1
+      - **claim**: A railway worker is positioning a portable access ramp.
+      - **status**: contact_sheet_screened_not_final_fullsize_verified
+      - **learnerQuestionVi**: Chỉ vào đúng đối tượng hoặc chi tiết trong ảnh chứng minh phát biểu này.
+    - [3]
+      - **factRef**: 2
+      - **claim**: A dark travel bag is on the platform near the wheelchair.
+      - **status**: contact_sheet_screened_not_final_fullsize_verified
+      - **learnerQuestionVi**: Chỉ vào đúng đối tượng hoặc chi tiết trong ảnh chứng minh phát biểu này.
+    - [4]
+      - **factRef**: 3
+      - **claim**: There are train windows and doors along the platform.
+      - **status**: contact_sheet_screened_not_final_fullsize_verified
+      - **learnerQuestionVi**: Chỉ vào đúng đối tượng hoặc chi tiết trong ảnh chứng minh phát biểu này.
+    - [5]
+      - **factRef**: 4
+      - **claim**: The open train doorway is directly behind the ramp.
+      - **status**: contact_sheet_screened_not_final_fullsize_verified
+      - **learnerQuestionVi**: Chỉ vào đúng đối tượng hoặc chi tiết trong ảnh chứng minh phát biểu này.
+  - **cautiousInferenceChecklist**:
+    - [1]
+      - **inferenceRef**: 0
+      - **claim**: The worker might be helping the passenger board the train.
+      - **learnerQuestionVi**: Phần nào trong câu chỉ là suy đoán? Vì sao không thể kết luận chắc chắn?
+  - **vocabularyAndCollocations**:
+    - [1]
+      - **id**: dp-expand-44-station-accessibility:lex:01
+      - **phrase**: portable access ramp
+      - **meaningVi**: đường dốc di động
+      - **kind**: collocation
+      - **evidence**:
+        - **type**: observable
+        - **factIndex**: 1
+        - **exactSourceFact**: A railway worker is positioning a portable access ramp.
+        - **semanticReviewNoteVi**: Đã đối chiếu thuật ngữ, câu luyện tập và factRef trên ảnh tổng hợp 56 cảnh; ảnh gốc từng mục và mức độ tự nhiên của diễn đạt vẫn cần kiểm định cuối trước khi Academic APPROVED.
+      - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+      - **claimClass**: visible
+      - **usageInThisImageVi**: “portable access ramp” diễn đạt đường dốc di động trong chính bối cảnh ảnh. Chi tiết làm căn cứ: “A railway worker is positioning a portable access ramp.”. Không mở rộng thành nghề nghiệp, động cơ hay kết quả không thể nhìn thấy.
+      - **groundedExampleSentence**: A railway worker is positioning a portable access ramp.
+      - **activeRecall**:
+        - **promptVi**: Nhìn ảnh, nói cụm tiếng Anh cho “đường dốc di động”.
+        - **answer**: portable access ramp
+        - **acceptableVariationPolicy**: Đây là cụm gợi ý; chấp nhận diễn đạt tương đương đúng, không chấm exact-match.
+      - **transferPromptVi**: Hãy tìm một bức ảnh khác phù hợp để dùng “portable access ramp”, rồi viết một câu đúng với chi tiết nhìn thấy, không bịa thêm bối cảnh.
+      - **exampleEvidenceMode**: authored_image_grounded_paraphrase_draft
+      - **exampleEvidenceSourceFact**: A railway worker is positioning a portable access ramp.
+    - [2]
+      - **id**: dp-expand-44-station-accessibility:lex:02
+      - **phrase**: wheelchair user
+      - **meaningVi**: người sử dụng xe lăn
+      - **kind**: noun_phrase
+      - **evidence**:
+        - **type**: observable
+        - **factIndex**: 0
+        - **exactSourceFact**: The photograph shows a wheelchair user beside a train doorway.
+        - **semanticReviewNoteVi**: Đã đối chiếu thuật ngữ, câu luyện tập và factRef trên ảnh tổng hợp 56 cảnh; ảnh gốc từng mục và mức độ tự nhiên của diễn đạt vẫn cần kiểm định cuối trước khi Academic APPROVED.
+      - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+      - **claimClass**: visible
+      - **usageInThisImageVi**: “wheelchair user” diễn đạt người sử dụng xe lăn trong chính bối cảnh ảnh. Chi tiết làm căn cứ: “The photograph shows a wheelchair user beside a train doorway.”. Không mở rộng thành nghề nghiệp, động cơ hay kết quả không thể nhìn thấy.
+      - **groundedExampleSentence**: The photograph shows a wheelchair user beside a train doorway.
+      - **activeRecall**:
+        - **promptVi**: Nhìn ảnh, nói cụm tiếng Anh cho “người sử dụng xe lăn”.
+        - **answer**: wheelchair user
+        - **acceptableVariationPolicy**: Đây là cụm gợi ý; chấp nhận diễn đạt tương đương đúng, không chấm exact-match.
+      - **transferPromptVi**: Hãy tìm một bức ảnh khác phù hợp để dùng “wheelchair user”, rồi viết một câu đúng với chi tiết nhìn thấy, không bịa thêm bối cảnh.
+      - **exampleEvidenceMode**: authored_image_grounded_paraphrase_draft
+      - **exampleEvidenceSourceFact**: The photograph shows a wheelchair user beside a train doorway.
+    - [3]
+      - **id**: dp-expand-44-station-accessibility:lex:03
+      - **phrase**: train doorway
+      - **meaningVi**: cửa lên tàu
+      - **kind**: noun_phrase
+      - **evidence**:
+        - **type**: observable
+        - **factIndex**: 0
+        - **exactSourceFact**: The photograph shows a wheelchair user beside a train doorway.
+        - **semanticReviewNoteVi**: Đã đối chiếu thuật ngữ, câu luyện tập và factRef trên ảnh tổng hợp 56 cảnh; ảnh gốc từng mục và mức độ tự nhiên của diễn đạt vẫn cần kiểm định cuối trước khi Academic APPROVED.
+      - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+      - **claimClass**: visible
+      - **usageInThisImageVi**: “train doorway” diễn đạt cửa lên tàu trong chính bối cảnh ảnh. Chi tiết làm căn cứ: “The photograph shows a wheelchair user beside a train doorway.”. Không mở rộng thành nghề nghiệp, động cơ hay kết quả không thể nhìn thấy.
+      - **groundedExampleSentence**: The photograph shows a wheelchair user beside a train doorway.
+      - **activeRecall**:
+        - **promptVi**: Nhìn ảnh, nói cụm tiếng Anh cho “cửa lên tàu”.
+        - **answer**: train doorway
+        - **acceptableVariationPolicy**: Đây là cụm gợi ý; chấp nhận diễn đạt tương đương đúng, không chấm exact-match.
+      - **transferPromptVi**: Hãy tìm một bức ảnh khác phù hợp để dùng “train doorway”, rồi viết một câu đúng với chi tiết nhìn thấy, không bịa thêm bối cảnh.
+      - **exampleEvidenceMode**: authored_image_grounded_paraphrase_draft
+      - **exampleEvidenceSourceFact**: The photograph shows a wheelchair user beside a train doorway.
+    - [4]
+      - **id**: dp-expand-44-station-accessibility:lex:04
+      - **phrase**: in the background
+      - **meaningVi**: ở phía sau khung hình
+      - **kind**: spatial_expression
+      - **evidence**:
+        - **type**: observable
+        - **factIndex**: 4
+        - **exactSourceFact**: The open train doorway is directly behind the ramp.
+        - **semanticReviewNoteVi**: Đã đối chiếu thuật ngữ, câu luyện tập và factRef trên ảnh tổng hợp 56 cảnh; ảnh gốc từng mục và mức độ tự nhiên của diễn đạt vẫn cần kiểm định cuối trước khi Academic APPROVED.
+      - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+      - **claimClass**: visible
+      - **usageInThisImageVi**: Chỉ dùng “in the background” để chỉ chi tiết nằm phía xa người xem; ở ảnh này liên hệ với câu nguồn: “The open train doorway is directly behind the ramp.”. Không dùng cho đồ vật ở tiền cảnh.
+      - **groundedExampleSentence**: In the background, the open train doorway can be seen just behind the ramp.
+      - **activeRecall**:
+        - **promptVi**: Nhìn ảnh, nói cụm tiếng Anh cho “ở phía sau khung hình”.
+        - **answer**: in the background
+        - **acceptableVariationPolicy**: Đây là cụm gợi ý; chấp nhận diễn đạt tương đương đúng, không chấm exact-match.
+      - **transferPromptVi**: Hãy tìm một bức ảnh khác phù hợp để dùng “in the background”, rồi viết một câu đúng với chi tiết nhìn thấy, không bịa thêm bối cảnh.
+      - **exampleEvidenceMode**: authored_image_grounded_paraphrase_draft
+      - **exampleEvidenceSourceFact**: The open train doorway is directly behind the ramp.
+    - [5]
+      - **id**: dp-expand-44-station-accessibility:lex:05
+      - **phrase**: might be
+      - **meaningVi**: có thể đang hoặc có khả năng là
+      - **kind**: phrasal_chunk
+      - **evidence**:
+        - **type**: inference
+        - **factIndex**: 0
+        - **exactSourceFact**: The worker might be helping the passenger board the train.
+        - **semanticReviewNoteVi**: Đã đối chiếu thuật ngữ, câu luyện tập và factRef trên ảnh tổng hợp 56 cảnh; ảnh gốc từng mục và mức độ tự nhiên của diễn đạt vẫn cần kiểm định cuối trước khi Academic APPROVED.
+      - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+      - **claimClass**: tentative
+      - **usageInThisImageVi**: “Might be” diễn tả suy đoán, không phải sự thật đã được ảnh xác nhận. Câu “The worker might be helping the passenger board the train.” là một khả năng; học viên phải phân biệt với năm chi tiết quan sát được.
+      - **groundedExampleSentence**: The worker might be helping the passenger board the train.
+      - **activeRecall**:
+        - **promptVi**: Nhìn ảnh, nói cụm tiếng Anh cho “có thể đang hoặc có khả năng là”.
+        - **answer**: might be
+        - **acceptableVariationPolicy**: Đây là cụm gợi ý; chấp nhận diễn đạt tương đương đúng, không chấm exact-match.
+      - **transferPromptVi**: Hãy tìm một bức ảnh khác phù hợp để dùng “might be”, rồi viết một câu đúng với chi tiết nhìn thấy, không bịa thêm bối cảnh.
+      - **exampleEvidenceMode**: authored_image_grounded_paraphrase_draft
+      - **exampleEvidenceSourceFact**: The worker might be helping the passenger board the train.
+  - **grammarInContext**:
+    - [1]
+      - **theoryRef**: present-continuous
+      - **title**: Present Continuous — hành động trong ảnh
+      - **pattern**: S + am/is/are + V-ing
+      - **imageEvidenceRef**:
+        - **type**: observable
+        - **index**: 1
+      - **example**: A railway worker is positioning a portable access ramp.
+      - **focusText**: is positioning
+      - **useInThisPhotoVi**: Trong câu “A railway worker is positioning a portable access ramp.”, cụm “is positioning” diễn tả hành động tại khoảnh khắc được chụp, không khẳng định thói quen hoặc mục đích của nhân vật.
+      - **commonErrorVi**: Không bỏ trợ động từ hoặc chia động từ sau trợ động từ về dạng nguyên mẫu; nhớ hòa hợp số ít và số nhiều.
+      - **activeRecall**:
+        - **prompt**: A railway worker ____ a portable access ramp.
+        - **answer**: is positioning
+        - **explanationVi**: Trong câu “A railway worker is positioning a portable access ramp.”, cụm “is positioning” diễn tả hành động tại khoảnh khắc được chụp, không khẳng định thói quen hoặc mục đích của nhân vật.
+      - **transferPromptVi**: Viết một câu mới dùng chính cấu trúc này về ảnh khác; chỉ mô tả chi tiết thực sự quan sát được.
+    - [2]
+      - **theoryRef**: there-is-are
+      - **title**: There is / There are — liệt kê chi tiết
+      - **pattern**: There is/are + danh từ phù hợp
+      - **imageEvidenceRef**:
+        - **type**: observable
+        - **index**: 3
+      - **example**: There are train windows and doors along the platform.
+      - **focusText**: There are
+      - **useInThisPhotoVi**: Câu “There are train windows and doors along the platform.” giới thiệu vật thể thật sự có mặt trong khung hình; cần chọn is hoặc are theo số lượng danh từ được nhắc đến.
+      - **commonErrorVi**: Tránh dùng There is với danh từ số nhiều; không biến vật thể có mặt trong ảnh thành hành động chưa được chứng minh.
+      - **activeRecall**:
+        - **prompt**: ____ train windows and doors along the platform.
+        - **answer**: There are
+        - **explanationVi**: Câu “There are train windows and doors along the platform.” giới thiệu vật thể thật sự có mặt trong khung hình; cần chọn is hoặc are theo số lượng danh từ được nhắc đến.
+      - **transferPromptVi**: Viết một câu mới dùng chính cấu trúc này về ảnh khác; chỉ mô tả chi tiết thực sự quan sát được.
+    - [3]
+      - **theoryRef**: place-prepositions
+      - **title**: Spatial preposition — vị trí trong ảnh
+      - **pattern**: noun phrase + spatial preposition + place
+      - **imageEvidenceRef**:
+        - **type**: observable
+        - **index**: 2
+      - **example**: A dark travel bag is on the platform near the wheelchair.
+      - **focusText**: on
+      - **useInThisPhotoVi**: Từ “on” trong câu “A dark travel bag is on the platform near the wheelchair.” cho biết vị trí tương đối, giúp người nghe định vị đồ vật mà không suy đoán sự kiện trước khi chụp.
+      - **commonErrorVi**: Đừng dùng giới từ theo phép dịch từng chữ; phải kiểm tra đúng quan hệ vị trí giữa các vật thể trong ảnh.
+      - **activeRecall**:
+        - **prompt**: A dark travel bag is ____ the platform near the wheelchair.
+        - **answer**: on
+        - **explanationVi**: Từ “on” trong câu “A dark travel bag is on the platform near the wheelchair.” cho biết vị trí tương đối, giúp người nghe định vị đồ vật mà không suy đoán sự kiện trước khi chụp.
+      - **transferPromptVi**: Viết một câu mới dùng chính cấu trúc này về ảnh khác; chỉ mô tả chi tiết thực sự quan sát được.
+    - [4]
+      - **theoryRef**: possibility-modals
+      - **title**: Might — suy đoán có điều kiện
+      - **pattern**: S + might + be + V-ing / complement
+      - **imageEvidenceRef**:
+        - **type**: inference
+        - **index**: 0
+      - **example**: The worker might be helping the passenger board the train.
+      - **focusText**: might
+      - **useInThisPhotoVi**: Câu “The worker might be helping the passenger board the train.” dùng “might” vì ảnh không xác nhận được ý định, nghề nghiệp, quan hệ hay kết quả; người học phải phân biệt điều thấy với điều phỏng đoán.
+      - **commonErrorVi**: Không đổi might thành definitely hoặc hiện tại đơn khẳng định khi ảnh không cung cấp đủ bằng chứng.
+      - **activeRecall**:
+        - **prompt**: The worker ____ be helping the passenger board the train.
+        - **answer**: might
+        - **explanationVi**: Câu “The worker might be helping the passenger board the train.” dùng “might” vì ảnh không xác nhận được ý định, nghề nghiệp, quan hệ hay kết quả; người học phải phân biệt điều thấy với điều phỏng đoán.
+      - **transferPromptVi**: Viết một câu mới dùng chính cấu trúc này về ảnh khác; chỉ mô tả chi tiết thực sự quan sát được.
+  - **exam30SecondModel**:
+    - **text**: The photograph shows a wheelchair user beside a train doorway. A railway worker is positioning a portable access ramp. A dark travel bag is on the platform near the wheelchair. There are train windows and doors along the platform. The open train doorway is directly behind the ramp. The worker might be helping the passenger board the train.
+    - **wordCount**: 58
+    - **prepSeconds**: 45
+    - **responseSeconds**: 30
+    - **purpose**: One possible image-grounded response, not a memorisation template or the only acceptable answer.
+    - **modelDisclosure**: after_first_take_or_explicit_skip
+  - **claimSafetyVi**: Không khẳng định tên riêng, thời điểm, công việc chính xác, quan hệ nhân vật, hành động trước/sau ảnh hoặc kết quả chưa quan sát được.
+  - **independentSpeakingPlan**:
+    - [1]
+      - **move**: scene
+      - **instructionVi**: Nói một câu bao quát bối cảnh chỉ dựa trên các vật thể và người nhìn thấy.
+    - [2]
+      - **move**: main_action
+      - **instructionVi**: Mô tả hành động nhìn thấy bằng chủ ngữ phù hợp và am/is/are + V-ing.
+    - [3]
+      - **move**: spatial_details
+      - **instructionVi**: Thêm vị trí vật thể và một chi tiết ở phía trước hoặc phía sau khung hình.
+    - [4]
+      - **move**: optional_inference
+      - **instructionVi**: Chỉ đưa ra suy đoán nếu cần, dùng may/might/could và không biến mục đích thành sự thật.
+  - **retrievalPractice**:
+    - **observableVsInference**:
+      - **visible**: The photograph shows a wheelchair user beside a train doorway.
+      - **tentative**: The worker might be helping the passenger board the train.
+      - **questionVi**: Phát biểu nào chỉ là suy đoán thay vì quan sát chắc chắn?
+      - **answer**: tentative
+    - **sequenceAnswer**:
+      - scene
+      - main_action
+      - spatial_details
+      - optional_inference
+    - **rebuildPromptVi**: Ẩn toàn bộ câu mẫu và tự mô tả lại ảnh, theo thứ tự cảnh chung → hành động → vị trí/chi tiết → suy đoán nếu cần.
+  - **transfer**:
+    - **taskVi**: Describe another image that differs from helping a passenger onto a train; explain its foreground, background and visible action without claiming anything you cannot see.
+    - **successCriteriaVi**:
+      - Nêu đúng ít nhất ba sự vật hoặc hành động thấy rõ
+      - Sử dụng động từ V-ing cho hành động quan sát được
+      - Dùng ít nhất một cụm chỉ vị trí chính xác
+      - Không biến suy đoán thành sự thật
+  - **review**:
+    - **semanticTextStatus**: DRAFT_REQUIRES_ITEM_LEVEL_REVIEW
+    - **audioStatus**: BROWSER_TTS_OPTIONAL_NO_REFERENCED_AUDIO_REQUIRED
+    - **photoVisualStatus**: contact_sheet_screened_full_size_item_signoff_pending
+    - **semanticAuditRound**: visual-fact-and-contrast-grammar-revision-2026-11-08
+    - **semanticAuditScope**: 49 additional high-resolution scene previews screened individually across 13 audit plates; targeted native-size visual spot-checks on risky scenes; 56 negative distractors grammar-reviewed. DRAFT, no individual owner academic approval, and commercial image rights unverified.
+    - **semanticGraphSha256**: b473ee1d8ef66c6b7e628cfcedb9d32bdc6eb55f9e3074bbae163d3b055d3c55
+    - **lexicalEvidenceLinkStatus**: REVISED_DRAFT_NOT_APPROVED
+- **taskRevision**: 2
+
+## Deep teaching V56
+
+- **version**: 1.0-draft-image-grounded
+- **assetId**: dp-expand-44-station-accessibility
+- **learningObjectiveVi**: Tạo một phần mô tả tự nhiên gồm bao quát, hành động, vị trí, chi tiết và suy đoán có kiểm soát từ chính bức ảnh này.
+- **observationChecklist**:
+  - [1]
+    - **factRef**: 0
+    - **claim**: The photograph shows a wheelchair user beside a train doorway.
+    - **status**: contact_sheet_screened_not_final_fullsize_verified
+    - **learnerQuestionVi**: Chỉ vào đúng đối tượng hoặc chi tiết trong ảnh chứng minh phát biểu này.
+  - [2]
+    - **factRef**: 1
+    - **claim**: A railway worker is positioning a portable access ramp.
+    - **status**: contact_sheet_screened_not_final_fullsize_verified
+    - **learnerQuestionVi**: Chỉ vào đúng đối tượng hoặc chi tiết trong ảnh chứng minh phát biểu này.
+  - [3]
+    - **factRef**: 2
+    - **claim**: A dark travel bag is on the platform near the wheelchair.
+    - **status**: contact_sheet_screened_not_final_fullsize_verified
+    - **learnerQuestionVi**: Chỉ vào đúng đối tượng hoặc chi tiết trong ảnh chứng minh phát biểu này.
+  - [4]
+    - **factRef**: 3
+    - **claim**: There are train windows and doors along the platform.
+    - **status**: contact_sheet_screened_not_final_fullsize_verified
+    - **learnerQuestionVi**: Chỉ vào đúng đối tượng hoặc chi tiết trong ảnh chứng minh phát biểu này.
+  - [5]
+    - **factRef**: 4
+    - **claim**: The open train doorway is directly behind the ramp.
+    - **status**: contact_sheet_screened_not_final_fullsize_verified
+    - **learnerQuestionVi**: Chỉ vào đúng đối tượng hoặc chi tiết trong ảnh chứng minh phát biểu này.
+- **cautiousInferenceChecklist**:
+  - [1]
+    - **inferenceRef**: 0
+    - **claim**: The worker might be helping the passenger board the train.
+    - **learnerQuestionVi**: Phần nào trong câu chỉ là suy đoán? Vì sao không thể kết luận chắc chắn?
+- **vocabularyAndCollocations**:
+  - [1]
+    - **id**: dp-expand-44-station-accessibility:lex:01
+    - **phrase**: portable access ramp
+    - **meaningVi**: đường dốc di động
+    - **kind**: collocation
+    - **evidence**:
+      - **type**: observable
+      - **factIndex**: 1
+      - **exactSourceFact**: A railway worker is positioning a portable access ramp.
+      - **semanticReviewNoteVi**: Đã đối chiếu thuật ngữ, câu luyện tập và factRef trên ảnh tổng hợp 56 cảnh; ảnh gốc từng mục và mức độ tự nhiên của diễn đạt vẫn cần kiểm định cuối trước khi Academic APPROVED.
+    - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+    - **claimClass**: visible
+    - **usageInThisImageVi**: “portable access ramp” diễn đạt đường dốc di động trong chính bối cảnh ảnh. Chi tiết làm căn cứ: “A railway worker is positioning a portable access ramp.”. Không mở rộng thành nghề nghiệp, động cơ hay kết quả không thể nhìn thấy.
+    - **groundedExampleSentence**: A railway worker is positioning a portable access ramp.
+    - **activeRecall**:
+      - **promptVi**: Nhìn ảnh, nói cụm tiếng Anh cho “đường dốc di động”.
+      - **answer**: portable access ramp
+      - **acceptableVariationPolicy**: Đây là cụm gợi ý; chấp nhận diễn đạt tương đương đúng, không chấm exact-match.
+    - **transferPromptVi**: Hãy tìm một bức ảnh khác phù hợp để dùng “portable access ramp”, rồi viết một câu đúng với chi tiết nhìn thấy, không bịa thêm bối cảnh.
+    - **exampleEvidenceMode**: authored_image_grounded_paraphrase_draft
+    - **exampleEvidenceSourceFact**: A railway worker is positioning a portable access ramp.
+  - [2]
+    - **id**: dp-expand-44-station-accessibility:lex:02
+    - **phrase**: wheelchair user
+    - **meaningVi**: người sử dụng xe lăn
+    - **kind**: noun_phrase
+    - **evidence**:
+      - **type**: observable
+      - **factIndex**: 0
+      - **exactSourceFact**: The photograph shows a wheelchair user beside a train doorway.
+      - **semanticReviewNoteVi**: Đã đối chiếu thuật ngữ, câu luyện tập và factRef trên ảnh tổng hợp 56 cảnh; ảnh gốc từng mục và mức độ tự nhiên của diễn đạt vẫn cần kiểm định cuối trước khi Academic APPROVED.
+    - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+    - **claimClass**: visible
+    - **usageInThisImageVi**: “wheelchair user” diễn đạt người sử dụng xe lăn trong chính bối cảnh ảnh. Chi tiết làm căn cứ: “The photograph shows a wheelchair user beside a train doorway.”. Không mở rộng thành nghề nghiệp, động cơ hay kết quả không thể nhìn thấy.
+    - **groundedExampleSentence**: The photograph shows a wheelchair user beside a train doorway.
+    - **activeRecall**:
+      - **promptVi**: Nhìn ảnh, nói cụm tiếng Anh cho “người sử dụng xe lăn”.
+      - **answer**: wheelchair user
+      - **acceptableVariationPolicy**: Đây là cụm gợi ý; chấp nhận diễn đạt tương đương đúng, không chấm exact-match.
+    - **transferPromptVi**: Hãy tìm một bức ảnh khác phù hợp để dùng “wheelchair user”, rồi viết một câu đúng với chi tiết nhìn thấy, không bịa thêm bối cảnh.
+    - **exampleEvidenceMode**: authored_image_grounded_paraphrase_draft
+    - **exampleEvidenceSourceFact**: The photograph shows a wheelchair user beside a train doorway.
+  - [3]
+    - **id**: dp-expand-44-station-accessibility:lex:03
+    - **phrase**: train doorway
+    - **meaningVi**: cửa lên tàu
+    - **kind**: noun_phrase
+    - **evidence**:
+      - **type**: observable
+      - **factIndex**: 0
+      - **exactSourceFact**: The photograph shows a wheelchair user beside a train doorway.
+      - **semanticReviewNoteVi**: Đã đối chiếu thuật ngữ, câu luyện tập và factRef trên ảnh tổng hợp 56 cảnh; ảnh gốc từng mục và mức độ tự nhiên của diễn đạt vẫn cần kiểm định cuối trước khi Academic APPROVED.
+    - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+    - **claimClass**: visible
+    - **usageInThisImageVi**: “train doorway” diễn đạt cửa lên tàu trong chính bối cảnh ảnh. Chi tiết làm căn cứ: “The photograph shows a wheelchair user beside a train doorway.”. Không mở rộng thành nghề nghiệp, động cơ hay kết quả không thể nhìn thấy.
+    - **groundedExampleSentence**: The photograph shows a wheelchair user beside a train doorway.
+    - **activeRecall**:
+      - **promptVi**: Nhìn ảnh, nói cụm tiếng Anh cho “cửa lên tàu”.
+      - **answer**: train doorway
+      - **acceptableVariationPolicy**: Đây là cụm gợi ý; chấp nhận diễn đạt tương đương đúng, không chấm exact-match.
+    - **transferPromptVi**: Hãy tìm một bức ảnh khác phù hợp để dùng “train doorway”, rồi viết một câu đúng với chi tiết nhìn thấy, không bịa thêm bối cảnh.
+    - **exampleEvidenceMode**: authored_image_grounded_paraphrase_draft
+    - **exampleEvidenceSourceFact**: The photograph shows a wheelchair user beside a train doorway.
+  - [4]
+    - **id**: dp-expand-44-station-accessibility:lex:04
+    - **phrase**: in the background
+    - **meaningVi**: ở phía sau khung hình
+    - **kind**: spatial_expression
+    - **evidence**:
+      - **type**: observable
+      - **factIndex**: 4
+      - **exactSourceFact**: The open train doorway is directly behind the ramp.
+      - **semanticReviewNoteVi**: Đã đối chiếu thuật ngữ, câu luyện tập và factRef trên ảnh tổng hợp 56 cảnh; ảnh gốc từng mục và mức độ tự nhiên của diễn đạt vẫn cần kiểm định cuối trước khi Academic APPROVED.
+    - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+    - **claimClass**: visible
+    - **usageInThisImageVi**: Chỉ dùng “in the background” để chỉ chi tiết nằm phía xa người xem; ở ảnh này liên hệ với câu nguồn: “The open train doorway is directly behind the ramp.”. Không dùng cho đồ vật ở tiền cảnh.
+    - **groundedExampleSentence**: In the background, the open train doorway can be seen just behind the ramp.
+    - **activeRecall**:
+      - **promptVi**: Nhìn ảnh, nói cụm tiếng Anh cho “ở phía sau khung hình”.
+      - **answer**: in the background
+      - **acceptableVariationPolicy**: Đây là cụm gợi ý; chấp nhận diễn đạt tương đương đúng, không chấm exact-match.
+    - **transferPromptVi**: Hãy tìm một bức ảnh khác phù hợp để dùng “in the background”, rồi viết một câu đúng với chi tiết nhìn thấy, không bịa thêm bối cảnh.
+    - **exampleEvidenceMode**: authored_image_grounded_paraphrase_draft
+    - **exampleEvidenceSourceFact**: The open train doorway is directly behind the ramp.
+  - [5]
+    - **id**: dp-expand-44-station-accessibility:lex:05
+    - **phrase**: might be
+    - **meaningVi**: có thể đang hoặc có khả năng là
+    - **kind**: phrasal_chunk
+    - **evidence**:
+      - **type**: inference
+      - **factIndex**: 0
+      - **exactSourceFact**: The worker might be helping the passenger board the train.
+      - **semanticReviewNoteVi**: Đã đối chiếu thuật ngữ, câu luyện tập và factRef trên ảnh tổng hợp 56 cảnh; ảnh gốc từng mục và mức độ tự nhiên của diễn đạt vẫn cần kiểm định cuối trước khi Academic APPROVED.
+    - **sourceType**: photo_grounded_authored_phrase_not_verbatim_quote
+    - **claimClass**: tentative
+    - **usageInThisImageVi**: “Might be” diễn tả suy đoán, không phải sự thật đã được ảnh xác nhận. Câu “The worker might be helping the passenger board the train.” là một khả năng; học viên phải phân biệt với năm chi tiết quan sát được.
+    - **groundedExampleSentence**: The worker might be helping the passenger board the train.
+    - **activeRecall**:
+      - **promptVi**: Nhìn ảnh, nói cụm tiếng Anh cho “có thể đang hoặc có khả năng là”.
+      - **answer**: might be
+      - **acceptableVariationPolicy**: Đây là cụm gợi ý; chấp nhận diễn đạt tương đương đúng, không chấm exact-match.
+    - **transferPromptVi**: Hãy tìm một bức ảnh khác phù hợp để dùng “might be”, rồi viết một câu đúng với chi tiết nhìn thấy, không bịa thêm bối cảnh.
+    - **exampleEvidenceMode**: authored_image_grounded_paraphrase_draft
+    - **exampleEvidenceSourceFact**: The worker might be helping the passenger board the train.
+- **grammarInContext**:
+  - [1]
+    - **theoryRef**: present-continuous
+    - **title**: Present Continuous — hành động trong ảnh
+    - **pattern**: S + am/is/are + V-ing
+    - **imageEvidenceRef**:
+      - **type**: observable
+      - **index**: 1
+    - **example**: A railway worker is positioning a portable access ramp.
+    - **focusText**: is positioning
+    - **useInThisPhotoVi**: Trong câu “A railway worker is positioning a portable access ramp.”, cụm “is positioning” diễn tả hành động tại khoảnh khắc được chụp, không khẳng định thói quen hoặc mục đích của nhân vật.
+    - **commonErrorVi**: Không bỏ trợ động từ hoặc chia động từ sau trợ động từ về dạng nguyên mẫu; nhớ hòa hợp số ít và số nhiều.
+    - **activeRecall**:
+      - **prompt**: A railway worker ____ a portable access ramp.
+      - **answer**: is positioning
+      - **explanationVi**: Trong câu “A railway worker is positioning a portable access ramp.”, cụm “is positioning” diễn tả hành động tại khoảnh khắc được chụp, không khẳng định thói quen hoặc mục đích của nhân vật.
+    - **transferPromptVi**: Viết một câu mới dùng chính cấu trúc này về ảnh khác; chỉ mô tả chi tiết thực sự quan sát được.
+  - [2]
+    - **theoryRef**: there-is-are
+    - **title**: There is / There are — liệt kê chi tiết
+    - **pattern**: There is/are + danh từ phù hợp
+    - **imageEvidenceRef**:
+      - **type**: observable
+      - **index**: 3
+    - **example**: There are train windows and doors along the platform.
+    - **focusText**: There are
+    - **useInThisPhotoVi**: Câu “There are train windows and doors along the platform.” giới thiệu vật thể thật sự có mặt trong khung hình; cần chọn is hoặc are theo số lượng danh từ được nhắc đến.
+    - **commonErrorVi**: Tránh dùng There is với danh từ số nhiều; không biến vật thể có mặt trong ảnh thành hành động chưa được chứng minh.
+    - **activeRecall**:
+      - **prompt**: ____ train windows and doors along the platform.
+      - **answer**: There are
+      - **explanationVi**: Câu “There are train windows and doors along the platform.” giới thiệu vật thể thật sự có mặt trong khung hình; cần chọn is hoặc are theo số lượng danh từ được nhắc đến.
+    - **transferPromptVi**: Viết một câu mới dùng chính cấu trúc này về ảnh khác; chỉ mô tả chi tiết thực sự quan sát được.
+  - [3]
+    - **theoryRef**: place-prepositions
+    - **title**: Spatial preposition — vị trí trong ảnh
+    - **pattern**: noun phrase + spatial preposition + place
+    - **imageEvidenceRef**:
+      - **type**: observable
+      - **index**: 2
+    - **example**: A dark travel bag is on the platform near the wheelchair.
+    - **focusText**: on
+    - **useInThisPhotoVi**: Từ “on” trong câu “A dark travel bag is on the platform near the wheelchair.” cho biết vị trí tương đối, giúp người nghe định vị đồ vật mà không suy đoán sự kiện trước khi chụp.
+    - **commonErrorVi**: Đừng dùng giới từ theo phép dịch từng chữ; phải kiểm tra đúng quan hệ vị trí giữa các vật thể trong ảnh.
+    - **activeRecall**:
+      - **prompt**: A dark travel bag is ____ the platform near the wheelchair.
+      - **answer**: on
+      - **explanationVi**: Từ “on” trong câu “A dark travel bag is on the platform near the wheelchair.” cho biết vị trí tương đối, giúp người nghe định vị đồ vật mà không suy đoán sự kiện trước khi chụp.
+    - **transferPromptVi**: Viết một câu mới dùng chính cấu trúc này về ảnh khác; chỉ mô tả chi tiết thực sự quan sát được.
+  - [4]
+    - **theoryRef**: possibility-modals
+    - **title**: Might — suy đoán có điều kiện
+    - **pattern**: S + might + be + V-ing / complement
+    - **imageEvidenceRef**:
+      - **type**: inference
+      - **index**: 0
+    - **example**: The worker might be helping the passenger board the train.
+    - **focusText**: might
+    - **useInThisPhotoVi**: Câu “The worker might be helping the passenger board the train.” dùng “might” vì ảnh không xác nhận được ý định, nghề nghiệp, quan hệ hay kết quả; người học phải phân biệt điều thấy với điều phỏng đoán.
+    - **commonErrorVi**: Không đổi might thành definitely hoặc hiện tại đơn khẳng định khi ảnh không cung cấp đủ bằng chứng.
+    - **activeRecall**:
+      - **prompt**: The worker ____ be helping the passenger board the train.
+      - **answer**: might
+      - **explanationVi**: Câu “The worker might be helping the passenger board the train.” dùng “might” vì ảnh không xác nhận được ý định, nghề nghiệp, quan hệ hay kết quả; người học phải phân biệt điều thấy với điều phỏng đoán.
+    - **transferPromptVi**: Viết một câu mới dùng chính cấu trúc này về ảnh khác; chỉ mô tả chi tiết thực sự quan sát được.
+- **exam30SecondModel**:
+  - **text**: The photograph shows a wheelchair user beside a train doorway. A railway worker is positioning a portable access ramp. A dark travel bag is on the platform near the wheelchair. There are train windows and doors along the platform. The open train doorway is directly behind the ramp. The worker might be helping the passenger board the train.
+  - **wordCount**: 58
+  - **prepSeconds**: 45
+  - **responseSeconds**: 30
+  - **purpose**: One possible image-grounded response, not a memorisation template or the only acceptable answer.
+  - **modelDisclosure**: after_first_take_or_explicit_skip
+- **claimSafetyVi**: Không khẳng định tên riêng, thời điểm, công việc chính xác, quan hệ nhân vật, hành động trước/sau ảnh hoặc kết quả chưa quan sát được.
+- **independentSpeakingPlan**:
+  - [1]
+    - **move**: scene
+    - **instructionVi**: Nói một câu bao quát bối cảnh chỉ dựa trên các vật thể và người nhìn thấy.
+  - [2]
+    - **move**: main_action
+    - **instructionVi**: Mô tả hành động nhìn thấy bằng chủ ngữ phù hợp và am/is/are + V-ing.
+  - [3]
+    - **move**: spatial_details
+    - **instructionVi**: Thêm vị trí vật thể và một chi tiết ở phía trước hoặc phía sau khung hình.
+  - [4]
+    - **move**: optional_inference
+    - **instructionVi**: Chỉ đưa ra suy đoán nếu cần, dùng may/might/could và không biến mục đích thành sự thật.
+- **retrievalPractice**:
+  - **observableVsInference**:
+    - **visible**: The photograph shows a wheelchair user beside a train doorway.
+    - **tentative**: The worker might be helping the passenger board the train.
+    - **questionVi**: Phát biểu nào chỉ là suy đoán thay vì quan sát chắc chắn?
+    - **answer**: tentative
+  - **sequenceAnswer**:
+    - scene
+    - main_action
+    - spatial_details
+    - optional_inference
+  - **rebuildPromptVi**: Ẩn toàn bộ câu mẫu và tự mô tả lại ảnh, theo thứ tự cảnh chung → hành động → vị trí/chi tiết → suy đoán nếu cần.
+- **transfer**:
+  - **taskVi**: Describe another image that differs from helping a passenger onto a train; explain its foreground, background and visible action without claiming anything you cannot see.
+  - **successCriteriaVi**:
+    - Nêu đúng ít nhất ba sự vật hoặc hành động thấy rõ
+    - Sử dụng động từ V-ing cho hành động quan sát được
+    - Dùng ít nhất một cụm chỉ vị trí chính xác
+    - Không biến suy đoán thành sự thật
+- **review**:
+  - **semanticTextStatus**: DRAFT_REQUIRES_ITEM_LEVEL_REVIEW
+  - **audioStatus**: BROWSER_TTS_OPTIONAL_NO_REFERENCED_AUDIO_REQUIRED
+  - **photoVisualStatus**: contact_sheet_screened_full_size_item_signoff_pending
+  - **semanticAuditRound**: visual-fact-and-contrast-grammar-revision-2026-11-08
+  - **semanticAuditScope**: 49 additional high-resolution scene previews screened individually across 13 audit plates; targeted native-size visual spot-checks on risky scenes; 56 negative distractors grammar-reviewed. DRAFT, no individual owner academic approval, and commercial image rights unverified.
+  - **semanticGraphSha256**: b473ee1d8ef66c6b7e628cfcedb9d32bdc6eb55f9e3074bbae163d3b055d3c55
+  - **lexicalEvidenceLinkStatus**: REVISED_DRAFT_NOT_APPROVED
